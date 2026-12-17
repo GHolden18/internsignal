@@ -1,0 +1,201 @@
+[
+ {
+  "key": "hadrian",
+  "name": "Hadrian",
+  "ats": "ashby",
+  "slug": "hadrian",
+  "fields": [
+   "mechanical",
+   "manufacturing"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "varda",
+  "name": "Varda Space",
+  "ats": "ashby",
+  "slug": "varda",
+  "fields": [
+   "aerospace"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "northrop",
+  "name": "Northrop Grumman",
+  "ats": "workday",
+  "host": "ngc.wd1.myworkdayjobs.com",
+  "tenant": "ngc",
+  "site": "Northrop_Grumman_External_Site",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "rtx",
+  "name": "RTX (Raytheon, Pratt & Whitney, Collins)",
+  "ats": "workday",
+  "host": "globalhr.wd5.myworkdayjobs.com",
+  "tenant": "globalhr",
+  "site": "REC_RTX_Ext_Gateway",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "mechanical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "blueorigin",
+  "name": "Blue Origin",
+  "ats": "workday",
+  "host": "blueorigin.wd5.myworkdayjobs.com",
+  "tenant": "blueorigin",
+  "site": "BlueOrigin",
+  "fields": [
+   "aerospace",
+   "mechanical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "geaerospace",
+  "name": "GE Aerospace",
+  "ats": "workday",
+  "host": "geaerospace.wd5.myworkdayjobs.com",
+  "tenant": "geaerospace",
+  "site": "GE_ExternalSite",
+  "fields": [
+   "aerospace",
+   "mechanical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "boeing",
+  "name": "Boeing",
+  "ats": "workday",
+  "host": "boeing.wd1.myworkdayjobs.com",
+  "tenant": "boeing",
+  "site": "EXTERNAL_CAREERS",
+  "fields": [
+   "aerospace",
+   "mechanical",
+   "electrical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "honeywell",
+  "name": "Honeywell",
+  "ats": "workday",
+  "host": "honeywell.wd5.myworkdayjobs.com",
+  "tenant": "honeywell",
+  "site": "Honeywell",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "chemical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "medtronic",
+  "name": "Medtronic",
+  "ats": "workday",
+  "host": "medtronic.wd1.myworkdayjobs.com",
+  "tenant": "medtronic",
+  "site": "MedtronicCareers",
+  "fields": [
+   "biomedical",
+   "mechanical",
+   "electrical"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "caterpillar",
+  "name": "Caterpillar",
+  "ats": "workday",
+  "host": "cat.wd5.myworkdayjobs.com",
+  "tenant": "cat",
+  "site": "CaterpillarCareers",
+  "fields": [
+   "mechanical",
+   "industrial"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "nvidia",
+  "name": "NVIDIA",
+  "ats": "workday",
+  "host": "nvidia.wd5.myworkdayjobs.com",
+  "tenant": "nvidia",
+  "site": "NVIDIAExternalCareerSite",
+  "fields": [
+   "electrical",
+   "software"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "intel",
+  "name": "Intel",
+  "ats": "workday",
+  "host": "intel.wd1.myworkdayjobs.com",
+  "tenant": "intel",
+  "site": "External",
+  "fields": [
+   "electrical",
+   "chemical",
+   "software"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "gm",
+  "name": "General Motors",
+  "ats": "workday",
+  "host": "generalmotors.wd5.myworkdayjobs.com",
+  "tenant": "generalmotors",
+  "site": "Careers_GM",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "industrial"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "3m",
+  "name": "3M",
+  "ats": "workday",
+  "host": "3m.wd1.myworkdayjobs.com",
+  "tenant": "3m",
+  "site": "Search",
+  "fields": [
+   "chemical",
+   "mechanical",
+   "materials"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "chevron",
+  "name": "Chevron",
+  "ats": "workday",
+  "host": "chevron.wd5.myworkdayjobs.com",
+  "tenant": "chevron",
+  "site": "jobs",
+  "fields": [
+   "chemical",
+   "mechanical",
+   "petroleum"
+  ],
+  "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ }
+]
