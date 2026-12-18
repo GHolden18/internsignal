@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-18T20:44Z",
+ "updated": "2026-12-18T20:55Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:crystaldynamics:4765932005",
+   "title": "Production Intern [Summer 2027]",
+   "location": "Remote/Flexible - United States",
+   "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T15:54:20-05:00",
+   "company": "Crystal Dynamics",
+   "ck": "crystaldynamics",
+   "fields": [
+    "mechanical",
+    "industrial"
+   ],
+   "first_seen": "2026-12-18T20:55Z"
+  },
   {
    "id": "ab:apex-technology-inc:67d59485-3586-43cf-9889-65e0b7615064",
    "title": "Software Engineering (FPGA) Internship (Summer 2027)",

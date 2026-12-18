@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 75,
+ "postings_measured": 76,
  "median_min": 4,
  "p90_min": 238,
  "within_60_min_pct": 71,
@@ -16,6 +16,7 @@
   "Braze": 4,
   "Continental": 678,
   "Crusoe": 7,
+  "Crystal Dynamics": 1,
   "Eulerity": 5,
   "Eurofins": 116,
   "GoFundMe": 1,
@@ -42,5 +43,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-18T20:44Z"
+ "updated": "2026-12-18T20:55Z"
 }
