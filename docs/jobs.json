@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:50Z",
+ "updated": "2026-12-18T23:00Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -22681,62 +22681,6 @@
    "first_seen": "2026-11-19T00:00Z"
   },
   {
-   "id": "gh:southernpovertylawcenter:8955457002",
-   "title": "Intern, Human Resources (Summer 2027)",
-   "location": "Montgomery, Alabama; New Orleans, LA; Atlanta, GA; Miami, FL; Washington, D.C.; Jackson, MS",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955457002",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T18:19:57-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8955692002",
-   "title": "Intern, IT Project Management (Summer 2027)",
-   "location": "Montgomery, AL; Atlanta, GA",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955692002",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T18:56:40-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8954805002",
-   "title": "Intern, Public & Media Relations (Summer 2027)",
-   "location": "Atlanta, GA",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8954805002",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T17:37:08-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8955345002",
-   "title": "Intern, State Community Organizer, Mississippi State Office (Summer 2027)",
-   "location": "Jackson, MS",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955345002",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T18:02:49-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000162610809",
    "title": "Logistics Materials Intern/Co-Op - Spring 2027",
    "location": "Florence, KY, US",
@@ -23563,34 +23507,6 @@
    "posted_at": "2026-11-18T19:22:15-05:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-18T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8950751002",
-   "title": "Intern, Federal Policy (Summer 2027)",
-   "location": "Washington, D.C.",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950751002",
-   "posted": "2026-11-18",
-   "posted_at": "2026-11-18T17:44:57-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-18T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8950825002",
-   "title": "Intern, Hate Prevention (Summer 2027)",
-   "location": "Remote",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8950825002",
-   "posted": "2026-11-18",
-   "posted_at": "2026-11-18T18:04:36-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
    "fields": [
     "other"
    ],

@@ -2291,12 +2291,6 @@ gh:snorkelai:6275141004
 gh:snorkelai:6275583004
 gh:snorkelai:6277005004
 gh:solutions:4723696006
-gh:southernpovertylawcenter:8950751002
-gh:southernpovertylawcenter:8950825002
-gh:southernpovertylawcenter:8954805002
-gh:southernpovertylawcenter:8955345002
-gh:southernpovertylawcenter:8955457002
-gh:southernpovertylawcenter:8955692002
 gh:southernpovertylawcenter:8965539002
 gh:southernpovertylawcenter:8967767002
 gh:southernpovertylawcenter:8985982002
