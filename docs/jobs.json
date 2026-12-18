@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:29Z",
+ "updated": "2026-12-18T22:32Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -41178,20 +41178,6 @@
    "posted_at": "2026-10-08T15:20:12.949000+00:00",
    "company": "Equitable Bank",
    "ck": "eqbank",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-08T00:00Z"
-  },
-  {
-   "id": "lv:genbio:7d0b5764-48ce-4d06-93d2-431742d35604",
-   "title": "Research Scientist Intern, AI Molecular Design (Winter/Spring)",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.lever.co/genbio/7d0b5764-48ce-4d06-93d2-431742d35604",
-   "posted": "2026-10-08",
-   "posted_at": "2026-10-08T15:54:03.521000+00:00",
-   "company": "GenBio AI",
-   "ck": "genbio",
    "fields": [
     "software"
    ],
