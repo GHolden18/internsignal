@@ -1,1 +1,6 @@
-{"mode": "send", "note": "Gabe OK'd automatic instant alerts to paying buyers (tag paid-season) on Dec 18, 2026, and upgraded Buttondown to Basic so tag filters work (checked: filter picks only paid-season subscribers). Set to draft to pause."}
+{
+ "mode": "send",
+ "note": "Gabe OK'd automatic instant alerts to paying buyers (tag paid-season) on Dec 18, 2026, and upgraded Buttondown to Basic so tag filters work (checked: filter picks only paid-season subscribers). Set to draft to pause.",
+ "weekly_mode": "draft",
+ "weekly_note": "Free weekly roundup (weekly.py, Mondays 7 AM Central) saves a DRAFT in Buttondown until Gabe OKs automatic sending; then set weekly_mode to send."
+}
