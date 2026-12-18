@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:36Z",
+ "updated": "2026-12-18T19:39Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515449008",
+   "title": "DALLAS - Transportation, Internship",
+   "location": "700 North Pearl Street, Suite 2100 Dallas, Texas 75201",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515449008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:36:27-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-18T19:39Z"
+  },
   {
    "id": "ab:hudson-pacific-properties:c80693d7-d157-4eb8-8b18-afbb420d7002",
    "title": "2027 NextGen Summer Internship - Leasing",
@@ -53260,20 +53274,6 @@
    "ck": "axq",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5415657008",
-   "title": "DALLAS - Transportation, Internship",
-   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034; 700 North Pearl Street, Suite 2100 Dallas, Texas 75201; 777 Main St., Suite 1900, Fort Worth, Texas 76102",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5415657008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T21:00:22-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
