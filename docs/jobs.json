@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:48Z",
+ "updated": "2026-12-18T12:59Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -29,20 +29,6 @@
     "mechanical"
    ],
    "first_seen": "2026-12-18T12:45Z"
-  },
-  {
-   "id": "gh:nasdaq:4536616009",
-   "title": "Issuer Surveillance Analyst (Student)",
-   "location": "Vilnius",
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536616009",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T10:16:03-05:00",
-   "company": "Nasdaq",
-   "ck": "nasdaq",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-18T12:09Z"
   },
   {
    "id": "sr:Bertelsmann-Jobs:744000167817879",
