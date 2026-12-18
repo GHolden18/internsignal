@@ -4883,7 +4883,6 @@ wk:we-are-social-1:D330D55B19
 wk:we-are-social-1:D33DE47160
 wk:we-are-social-1:E00F223160
 wk:we-are-social-1:F27E982604
-wk:weekday-1:1567282DB3
 wk:weekday-1:59B92D4922
 wk:weekday-1:5E88A31664
 wk:weekday-1:865B1AB341
