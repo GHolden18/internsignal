@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T20:31Z",
+ "updated": "2026-12-18T20:36Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:ambiqmicroinc:4469944009",
+   "title": "MCU Software Security Summer Intern",
+   "location": "Austin, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T15:32:35-05:00",
+   "company": "Ambiq",
+   "ck": "ambiqmicroinc",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T20:36Z"
+  },
   {
    "id": "ab:Antares:7f0f42b2-22f7-40aa-83ed-98a3a50216da",
    "title": "Communications Intern - Summer 2027",
