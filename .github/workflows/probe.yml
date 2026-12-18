@@ -2,20 +2,12 @@ name: Probe job boards (temporary)
 on:
   push:
     branches: [claude/project-thread-cskt2h]
-    paths: [.github/workflows/probe.yml]
+    paths: [.github/workflows/probe.yml, .github/probe/**]
 jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          wd() { curl -s -o /tmp/o -w "$1 %{http_code} %{size_download} %{time_total}\n" -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -A 'Mozilla/5.0 (compatible; internship-alerts/0.1)' -d '{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}' "https://$1/wday/cxs/$2/$3/jobs"; head -c 200 /tmp/o; echo; }
-          wd boeing.wd1.myworkdayjobs.com boeing EXTERNAL_CAREERS
-          wd nvidia.wd5.myworkdayjobs.com nvidia NVIDIAExternalCareerSite
-          wd micron.wd1.myworkdayjobs.com micron External
-          wd ngc.wd1.myworkdayjobs.com ngc Northrop_Grumman_External_Site
-          wd amat.wd1.myworkdayjobs.com amat External
-          for i in 1 2 3 4 5 6 7 8 9 10; do wd kla.wd1.myworkdayjobs.com kla Search | head -1; done
-          curl -s -o /tmp/o -w "robots %{http_code}\n" https://boeing.wd1.myworkdayjobs.com/robots.txt; head -c 600 /tmp/o; echo
-          curl -s -o /tmp/o -w "smartrecruiters %{http_code} %{size_download}\n" "https://api.smartrecruiters.com/v1/companies/Visa/postings?q=intern&limit=100"; head -c 300 /tmp/o; echo
-          curl -s -o /tmp/o -w "workable %{http_code} %{size_download}\n" "https://apply.workable.com/api/v1/widget/accounts/huggingface"; head -c 300 /tmp/o; echo
-          curl -s -o /tmp/o -w "ashby %{http_code}\n" https://api.ashbyhq.com/posting-api/job-board/varda; head -c 200 /tmp/o; echo
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python .github/probe/probe.py
