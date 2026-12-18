@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:09Z",
+ "updated": "2026-12-18T16:31Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -43480,40 +43480,26 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441771008",
-   "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Orlando, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T17:30:58-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:dlrgroup:5441041008",
-   "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Portland, Oregon, United States; Seattle, Washington, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441041008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:13:02-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:dlrgroup:5441194008",
    "title": "Electrical Engineering Intern | Summer 2027",
    "location": "Minneapolis, Minnesota, United States",
    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T12:25:57-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:dlrgroup:5441771008",
+   "title": "Electrical Engineering Intern | Summer 2027",
+   "location": "Orlando, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441771008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T17:30:58-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43550,12 +43536,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441865008",
+   "id": "gh:dlrgroup:5441262008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Overland Park, Kansas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:16:39-04:00",
+   "posted_at": "2026-10-01T13:00:21-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43564,12 +43550,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441262008",
+   "id": "gh:dlrgroup:5441865008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+   "location": "Overland Park, Kansas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T13:00:21-04:00",
+   "posted_at": "2026-10-01T19:16:39-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43606,12 +43592,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441384008",
+   "id": "gh:dlrgroup:5441148008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Denver, Colorado, United States; Phoenix, Arizona, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441384008",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T14:26:13-04:00",
+   "posted_at": "2026-10-01T12:04:42-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43620,12 +43606,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441148008",
+   "id": "gh:dlrgroup:5441384008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
+   "location": "Denver, Colorado, United States; Phoenix, Arizona, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441384008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:04:42-04:00",
+   "posted_at": "2026-10-01T14:26:13-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
