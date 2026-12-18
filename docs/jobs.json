@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:58Z",
+ "updated": "2026-12-18T20:01Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -12172,20 +12172,6 @@
    "ck": "rescale",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "ab:rivianvw.tech:69cf5348-3371-44b5-88ad-796c5fc61a61",
-   "title": "Mechanical Lab Engineering Intern (May/June - December 2027)",
-   "location": "Palo Alto, California",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T22:08:33.807+00:00",
-   "company": "Rivian and Volkswagen Group Technologies",
-   "ck": "rivianvwtech",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
