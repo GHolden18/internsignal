@@ -1,12 +1,12 @@
 # InternSignal (working name): engineering internship alerts
 
-Every hour, a GitHub Action checks 21 engineering companies' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
+Every 5 minutes, a GitHub Action checks 21 engineering companies' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
 
 ## What's here
 - `scanner.py`: checks the boards in `companies.json` and writes `docs/jobs.json` (the site list), `state/seen.json` (what we've already seen) and `out/new.json` (new since the last run).
 - `notify.py`: turns new postings into a Buttondown email. It saves a **draft** by default and only sends when the repo variable `ALERT_MODE=send` is set.
 - `docs/index.html`: the signup page and live list, served by GitHub Pages.
-- `.github/workflows/scan.yml`: the hourly schedule.
+- `.github/workflows/scan.yml`: the 5-minute schedule.
 - `companies-not-active.json`: big companies (Boeing, Northrop, RTX and others) whose job sites refused automated checks. They need an official data source before they can be added.
 
 ## Setup (Gabe)
