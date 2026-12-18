@@ -277,6 +277,9 @@ def main():
     save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "jobs": open_now})
     save(os.path.join(ROOT, "out", "new.json"), new)
     save(os.path.join(ROOT, "state", "companies_scanned.json"), sorted(scanned))
+    # Plain list of open posting ids: the workflow saves a run only when this or seen.json changes.
+    with open(os.path.join(ROOT, "state", "open_ids.txt"), "w") as f:
+        f.write("\n".join(sorted(p["id"] for p in open_now)) + "\n")
     append_jsonl(os.path.join(ROOT, "state", "lag.jsonl"), lag_rows)
     append_jsonl(os.path.join(ROOT, "state", "runs.jsonl"), [{
         "at": now, "companies_ok": sum(r.startswith("ok") for r in report),
