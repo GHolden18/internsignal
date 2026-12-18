@@ -25,11 +25,20 @@
 <main>
   <p class="lab">ORDER CONFIRMED</p>
   <h1>Thanks. You're in.</h1>
+  <div id="pb">
   <p><b>Check your email.</b> Your download link for The Internship Playbook is on its way to the address you used at checkout. It usually arrives within a minute.</p>
   <p>The link works for 7 days, so save the PDF somewhere you'll find it. Your copy is licensed to you and marked with your email, so please don't share or repost it.</p>
-  <p>Bought the bundle? Your season of instant alerts goes to that same email.</p>
+  <p>Bought the bundle? Your season of instant alerts goes to that same email. Watch for a confirmation email from InternSignal and click its link so alerts can start.</p>
+  </div>
+  <div id="season" hidden>
+  <p><b>Your season of instant alerts is on.</b> Watch your inbox for a confirmation email from InternSignal and click its link so alerts can start.</p>
+  <p>After that, you'll get an email minutes after a matching internship or co-op opens.</p>
+  </div>
   <p>Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
   <p><a href="/">Back to the openings</a></p>
 </main>
+<script>
+if (new URLSearchParams(location.search).get("p") === "season") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
+</script>
 </body>
 </html>
