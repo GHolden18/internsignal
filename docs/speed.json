@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 34,
- "median_min": 3,
+ "postings_measured": 35,
+ "median_min": 2,
  "p90_min": 237,
- "within_60_min_pct": 65,
+ "within_60_min_pct": 66,
  "by_company_median_min": {
   "Astranis": 0,
   "BGE": 2,
@@ -16,6 +16,7 @@
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
   "Pacific Fusion": 0,
+  "Planet": 1,
   "Ramboll": 1,
   "Red Bull": 237,
   "Renaissance": 0,
@@ -25,5 +26,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:20Z"
+ "updated": "2026-12-18T19:25Z"
 }

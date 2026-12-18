@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:20Z",
+ "updated": "2026-12-18T19:25Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:planetlabs:8458221",
+   "title": "Intern, RF Engineer",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:24:10-05:00",
+   "company": "Planet",
+   "ck": "planetlabs",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-18T19:25Z"
+  },
   {
    "id": "gh:renaissancelearning-nam:5508493008",
    "title": "Government Affairs Intern",
