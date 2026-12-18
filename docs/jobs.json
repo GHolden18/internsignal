@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:42Z",
+ "updated": "2026-12-18T15:12Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -27124,12 +27124,12 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5473749008",
+   "id": "gh:lightmatter:5475081008",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+   "location": "Boston, MA; Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
    "posted": "2026-11-11",
-   "posted_at": "2026-11-11T13:07:08-05:00",
+   "posted_at": "2026-11-11T17:01:46-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
@@ -27138,12 +27138,12 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5475081008",
+   "id": "gh:lightmatter:5473749008",
    "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Boston, MA; Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475081008?gh_jid=5475081008",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
    "posted": "2026-11-11",
-   "posted_at": "2026-11-11T17:01:46-05:00",
+   "posted_at": "2026-11-11T13:07:08-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
@@ -27233,20 +27233,6 @@
    "fields": [
     "aerospace",
     "mechanical"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "gh:lightmatter:5479605008",
-   "title": "Photonics Engineer Intern - Summer 2027",
-   "location": "Boston, MA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5479605008?gh_jid=5479605008",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T16:05:58-05:00",
-   "company": "Lightmatter",
-   "ck": "lightmatter",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
