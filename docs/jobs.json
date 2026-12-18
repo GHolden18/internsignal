@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T16:34Z",
+ "updated": "2026-12-18T16:36Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:Superhuman%20Platform%20Inc:e981057f-bde5-46fb-b86e-8654e8379e56",
+   "title": "Software Engineer, Intern, Summer 2027",
+   "location": "Hub - Berlin",
+   "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/e981057f-bde5-46fb-b86e-8654e8379e56",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T16:34:04.688+00:00",
+   "company": "Superhuman",
+   "ck": "superhuman20platform20inc",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T16:36Z"
+  },
   {
    "id": "gh:scoutmotors:5287139007",
    "title": "Intern, Production",

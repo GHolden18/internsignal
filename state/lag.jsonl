@@ -12,3 +12,4 @@
 {"id": "gh:braze:8494675", "company": "Braze", "title": "Application Security Intern", "posted_at": "2026-12-18T10:20:43-05:00", "first_seen": "2026-12-18T15:25Z", "lag_min": 4, "suspect": false}
 {"id": "gh:krollbondratingagency:8992750002", "company": "Kroll Bond Rating Agency", "title": "2027 Intern - ABS (Dublin)", "posted_at": "2026-12-18T11:03:03-05:00", "first_seen": "2026-12-18T16:04Z", "lag_min": 1, "suspect": false}
 {"id": "gh:scoutmotors:5287139007", "company": "Scout Motors", "title": "Intern, Production", "posted_at": "2026-11-09T10:51:26-05:00", "first_seen": "2026-12-18T16:34Z", "lag_min": 56203, "suspect": true}
+{"id": "ab:Superhuman%20Platform%20Inc:e981057f-bde5-46fb-b86e-8654e8379e56", "company": "Superhuman", "title": "Software Engineer, Intern, Summer 2027", "posted_at": "2026-12-18T16:34:04.688+00:00", "first_seen": "2026-12-18T16:36Z", "lag_min": 2, "suspect": false}
