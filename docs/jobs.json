@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T18:50Z",
+ "updated": "2026-12-18T18:56Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:astranis:4716173006",
+   "title": "IT Support Technician Associate (Summer 2027)",
+   "location": "San Francisco",
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4716173006",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T13:55:33-05:00",
+   "company": "Astranis",
+   "ck": "astranis",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T18:56Z"
+  },
   {
    "id": "gh:bgeinc:5515325008",
    "title": "FORT WORTH - Public Works, Internship",
@@ -53034,20 +53048,6 @@
    "fields": [
     "software",
     "industrial"
-   ],
-   "first_seen": "2026-09-04T00:00Z"
-  },
-  {
-   "id": "gh:schonfeld:8172068",
-   "title": "2027 Equity Middle Office Intern",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8172068",
-   "posted": "2026-09-04",
-   "posted_at": "2026-09-04T12:44:00-04:00",
-   "company": "Schonfeld",
-   "ck": "schonfeld",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-04T00:00Z"
   },
