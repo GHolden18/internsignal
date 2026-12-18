@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:37Z",
+ "updated": "2026-12-18T04:45Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -7093,6 +7093,20 @@
    "first_seen": "2026-10-20T00:00Z"
   },
   {
+   "id": "gh:hyannisportresearch:8016173003",
+   "title": "Applications Engineering Intern - Summer 2027",
+   "location": "Needham, MA",
+   "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/8016173003",
+   "posted": "2026-10-20",
+   "posted_at": "2026-10-20T13:28:33-04:00",
+   "company": "HPR (Hyannis Port Research)",
+   "ck": "hyannisportresearch",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-20T00:00Z"
+  },
+  {
    "id": "wk:fuku:BAA8BBC49F",
    "title": "Talent Acquisition & Planning Governance Internship",
    "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
@@ -11060,6 +11074,20 @@
    "company": "Palantir",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-07-31T00:00Z"
+  },
+  {
+   "id": "gh:hyannisportresearch:7822801003",
+   "title": "FPGA Engineering Intern - Summer 2027",
+   "location": "Needham, MA",
+   "url": "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003",
+   "posted": "2026-07-31",
+   "posted_at": "2026-07-31T13:24:31-04:00",
+   "company": "HPR (Hyannis Port Research)",
+   "ck": "hyannisportresearch",
+   "fields": [
+    "electrical"
    ],
    "first_seen": "2026-07-31T00:00Z"
   },
