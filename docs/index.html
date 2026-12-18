@@ -98,11 +98,11 @@
   .pn { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
   .pp { font-family:"Inter Tight",Inter,sans-serif; font-size:48px; font-weight:700; letter-spacing:-.04em; margin-top:10px; line-height:1; }
   .pp small { font-size:18px; font-weight:500; color:var(--muted); letter-spacing:0; }
-  .ps { font-size:13px; color:var(--muted); margin-top:6px; min-height:18px; }
+  .ps { font-size:13px; color:var(--muted); margin-top:6px; min-height:20px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .plan ul { list-style:none; padding:0; margin:18px 0 22px; font-size:15px; flex:1; }
   .plan li { padding:7px 0 7px 22px; position:relative; border-top:1px solid var(--line); }
   .plan li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:700; }
-  .pbtn { display:block; text-align:center; padding:12px 14px; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  .pbtn { display:block; text-align:center; padding:12px 14px; border:1px solid transparent; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
   .pbtn.ghost { background:transparent; color:var(--ink); border:1px solid var(--ink); }
   .plan.hot { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 60% at 90% 0%,rgba(59,130,246,.55),transparent 70%); }
   .plan.hot .pn, .plan.hot .ps, .plan.hot .pp small { color:#b6c4d9; }
@@ -184,12 +184,12 @@
     <div class="pr-head"><div class="pr-lab">• [PRICING]</div><h2>Start free. Pay when it's worth it.</h2><p class="pr-sub">Paid plans open soon. Join the waitlist and you'll hear first, with no payment needed now.</p></div>
     <div class="pr-grid">
       <div class="plan">
-        <div class="pn">Free</div><div class="pp">$0</div>
+        <div class="pn">Free</div><div class="pp">$0</div><div class="ps">free forever</div>
         <ul><li>Every open internship on this site</li><li>Weekly roundup email</li><li>Filter by field and company</li></ul>
         <a class="pbtn ghost" href="#signup" onclick="return joinList('')">Get free alerts</a>
       </div>
       <div class="plan">
-        <div class="pn">Instant alerts</div><div class="pp">$5<small>/mo</small></div><div class="ps">or $19 for the whole season</div>
+        <div class="pn">Instant alerts</div><div class="pp">$5<small>/mo</small></div><div class="ps">or $19 for the season</div>
         <ul><li>An email minutes after a role opens</li><li>Only the fields and companies you pick</li><li>Cancel anytime in one click</li></ul>
         <a class="pbtn" href="#signup" onclick="return joinList('waitlist-alerts')">Join the waitlist</a>
       </div>
@@ -200,7 +200,7 @@
       </div>
       <div class="plan hot">
         <div class="pbadge">BEST VALUE</div>
-        <div class="pn">Bundle</div><div class="pp">$39</div><div class="ps">playbook + a season of instant alerts</div>
+        <div class="pn">Bundle</div><div class="pp">$39</div><div class="ps">playbook + a season of alerts</div>
         <ul><li>Everything in Instant alerts</li><li>Everything in the Playbook</li><li>Save $9 vs. buying both</li></ul>
         <a class="pbtn solid" href="#signup" onclick="return joinList('waitlist-bundle')">Get early access</a>
       </div>
