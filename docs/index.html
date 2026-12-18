@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>InternSignal: find engineering internships first, land them with the playbook</title>
-<meta name="description" content="New engineering internships from top companies, checked every few minutes, plus a step-by-step playbook for landing them.">
+<meta name="description" content="New engineering internships and co-ops from top companies, checked every few minutes, plus a step-by-step playbook for landing them.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="InternSignal: Find it first. Land it with the playbook.">
 <meta property="og:description" content="Free alerts when engineering internships open, plus the playbook for landing them.">
@@ -69,6 +69,7 @@
   .row b { font-weight:600; font-size:15px; display:block; }
   .tags { display:flex; gap:6px; flex-wrap:wrap; margin-top:5px; }
   .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
+  .tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
   .t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
   .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; }
   .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -128,7 +129,7 @@
       <div class="links"><a href="#openings">OPENINGS</a><a href="#playbook">PLAYBOOK</a><a href="#pricing">PRICING</a><a href="#openings" onclick="setTimeout(()=>document.getElementById('co').focus(),400)">COMPANIES</a></div>
     </nav>
     <h1>Find it first.<br>Land it with the playbook.</h1>
-    <p class="sub">New engineering internships from <span id="h-cos">80+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
+    <p class="sub">New engineering internships and co-ops from <span id="h-cos">80+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
     <div class="hbot">
       <!-- Signup: Buttondown newsletter "internsignal". -->
       <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
@@ -140,7 +141,7 @@
       </form>
     </div>
     <div class="hstats" aria-label="Live numbers">
-      <div><b id="s-roles">–</b><span>Open internships</span></div>
+      <div><b id="s-roles">–</b><span>Open internships and co-ops</span></div>
       <div><b id="s-cos">–</b><span>Companies tracked</span></div>
       <div><b>24/7</b><span>Checked every few min</span></div>
       <div><b id="s-week">–</b><span>Opened this week</span></div>
@@ -211,7 +212,7 @@
   <section id="openings">
     <div class="bar">
       <div><h2>Open right now</h2><div id="updated">Loading…</div></div>
-      <div class="pick"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
+      <div class="pick"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="btn" id="moreBtn" type="button" hidden>Show more</button></p>
@@ -232,7 +233,10 @@ function joinList(tag) {
 }
 const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"]];
 const LABEL = Object.fromEntries(FIELDS);
-let jobs = [], field = "all", company = "", shown = 25;
+let jobs = [], field = "all", company = "", kind = "", shown = 25;
+const isCoop = j => /co-?op/i.test(j.title);
+const isIntern = j => /intern/i.test(j.title) || !isCoop(j);
+const term = j => { const m = j.title.match(/\b(summer|fall|spring|winter)\b/i); return m ? m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() : ""; };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const seenAt = j => Date.parse(String(j.first_seen).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
 function ago(t) {
@@ -243,10 +247,10 @@ function ago(t) {
   const d = Math.floor(h / 24);
   return d === 1 ? "yesterday" : d < 30 ? d + "d ago" : "30d+";
 }
-const tags = j => (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
+const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
 function render() {
-  const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company));
+  const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
     return `<a class="row" href="${esc(j.url)}" target="_blank" rel="noopener"><div><b>${esc(j.title)}</b><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></a>`;
@@ -274,6 +278,7 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   const sel = document.getElementById("co");
   sel.innerHTML += cos.map(c => `<option value="${esc(c)}">${esc(c)} (${jobs.filter(j => j.company === c).length})</option>`).join("");
   sel.onchange = () => { company = sel.value; shown = 25; render(); };
+  const kd = document.getElementById("kind"); kd.onchange = () => { kind = kd.value; shown = 25; render(); };
   document.getElementById("h-cos").textContent = tracked;
   const when = new Date(String(d.updated).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
   document.getElementById("updated").textContent = "Checked " + (isNaN(when) ? d.updated : when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }));
