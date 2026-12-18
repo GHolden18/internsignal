@@ -10,4 +10,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python .github/probe/probe.py
+      - run: |
+          /usr/bin/time -f "RUN1 %e s" python scanner.py > run1.log 2>&1; tail -3 run1.log; grep -c "^ok" run1.log; grep "^FAIL" run1.log | head -30; grep RUN1 run1.log
+          ls -la docs/jobs.json state/seen.json cache/checks.json
+          sleep 60
+          /usr/bin/time -f "RUN2 %e s" python scanner.py > run2.log 2>&1; grep -E "checked|RUN2|open intern" run2.log; grep -c "^FAIL" run2.log

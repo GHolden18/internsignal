@@ -30,6 +30,7 @@ import sys
 import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -186,24 +187,31 @@ def fetch_workday(c):
 
 
 def fetch_smartrecruiters(c):
-    """SmartRecruiters' public Posting API (meant for career sites and job boards)."""
-    offset = 0
-    while offset < 1000:
-        d = http_json(f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings?limit=100&offset={offset}", gap=0.5)
-        posts = d.get("content", [])
-        for j in posts:
-            loc = j.get("location") or {}
-            yield {
-                "id": f"sr:{c['slug']}:{j['id']}",
-                "title": (j.get("name") or "").strip(),
-                "location": ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country", "").upper()) if x),
-                "url": f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
-                "posted": (j.get("releasedDate") or "")[:10],
-                "posted_at": j.get("releasedDate") or "",
-            }
-        if len(posts) < 100:
-            break
-        offset += 100
+    """SmartRecruiters' public Posting API (meant for career sites and job boards).
+    Big employers list thousands of jobs here, so ask only for intern and co-op matches."""
+    ids = set()
+    for term in ("intern", "co-op", "student"):
+        offset = 0
+        while offset < 500:
+            d = http_json(f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings"
+                          f"?q={urllib.parse.quote(term)}&limit=100&offset={offset}", gap=0.3)
+            posts = d.get("content", [])
+            for j in posts:
+                if j["id"] in ids:
+                    continue
+                ids.add(j["id"])
+                loc = j.get("location") or {}
+                yield {
+                    "id": f"sr:{c['slug']}:{j['id']}",
+                    "title": (j.get("name") or "").strip(),
+                    "location": ", ".join(x for x in (loc.get("city"), loc.get("region"), (loc.get("country") or "").upper()) if x),
+                    "url": f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
+                    "posted": (j.get("releasedDate") or "")[:10],
+                    "posted_at": j.get("releasedDate") or "",
+                }
+            if len(posts) < 100:
+                break
+            offset += 100
 
 
 def fetch_workable(c):
