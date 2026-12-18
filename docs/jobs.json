@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:42Z",
+ "updated": "2026-12-18T14:12Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -29862,20 +29862,6 @@
    "ck": "hoyoverse",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "gh:lilasciences:4480337009",
-   "title": "Co-op, AI for Protein Design",
-   "location": "San Francisco, CA USA",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4480337009",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T14:19:08-05:00",
-   "company": "Lila Sciences",
-   "ck": "lilasciences",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
