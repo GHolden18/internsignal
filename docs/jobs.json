@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:34Z",
+ "updated": "2026-12-18T17:42Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -12515,20 +12515,6 @@
    "ck": "maticrobots",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "gh:metron:5316213007",
-   "title": "Technical Summer Internship - Electrical Engineering & Applied Computing",
-   "location": "Portland, OR",
-   "url": "https://job-boards.greenhouse.io/metron/jobs/5316213007",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T15:34:03-05:00",
-   "company": "Metron",
-   "ck": "metron",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
