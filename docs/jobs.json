@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:13Z",
+ "updated": "2026-12-18T20:15Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -31616,20 +31616,6 @@
    "posted_at": "2026-11-04T20:38:35.114000+00:00",
    "company": "Palantir",
    "ck": "palantir",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-04T00:00Z"
-  },
-  {
-   "id": "gh:figma:6241542004",
-   "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-   "location": "San Francisco, CA • New York, NY",
-   "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-   "posted": "2026-11-04",
-   "posted_at": "2026-11-04T11:53:19-05:00",
-   "company": "Figma",
-   "ck": "figma",
    "fields": [
     "software"
    ],
