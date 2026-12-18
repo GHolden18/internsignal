@@ -2833,7 +2833,6 @@ lv:immuta:3c4cb235-6138-4a50-add2-666a5216427e
 lv:intropic:04c2808b-f2ca-459c-8cde-2ac2c6a09196
 lv:kitware:db050983-7500-4b6d-96f5-19b75d5d7515
 lv:kitware:ff25a349-a362-45d2-b1e4-2487c1df4f75
-lv:kpler:7c05bdbd-4fe3-4063-9a81-3c80abe0b661
 lv:lcbcchurch:bd40d213-e2d5-4a6f-81f1-e73f9f3ed249
 lv:lcbcchurch:dd815385-5026-4c53-96e1-d0b0486dd3af
 lv:lcbcchurch:f6e02381-e7ff-451b-9944-6238cb5f8214

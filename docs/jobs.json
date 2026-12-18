@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:28Z",
+ "updated": "2026-12-18T11:34Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -29267,20 +29267,6 @@
    "posted_at": "2026-11-09T22:38:59.903+00:00",
    "company": "Illumio",
    "ck": "illumio",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-09T00:00Z"
-  },
-  {
-   "id": "lv:kpler:7c05bdbd-4fe3-4063-9a81-3c80abe0b661",
-   "title": "Product Analyst Intern – Price & Transaction",
-   "location": "Paris",
-   "url": "https://jobs.lever.co/kpler/7c05bdbd-4fe3-4063-9a81-3c80abe0b661",
-   "posted": "2026-11-09",
-   "posted_at": "2026-11-09T14:02:58.514000+00:00",
-   "company": "Kpler",
-   "ck": "kpler",
    "fields": [
     "other"
    ],
