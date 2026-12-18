@@ -234,7 +234,7 @@ FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch
 
 # How many boards of each hiring system are checked at once. Greenhouse starts answering
 # "429 slow down" above a handful of parallel requests; Workday gets one host at a time per thread.
-WORKERS = {"greenhouse": 4, "lever": 3, "ashby": 3, "workday": 3, "smartrecruiters": 2, "workable": 2}
+WORKERS = {"greenhouse": 4, "lever": 3, "ashby": 2, "workday": 3, "smartrecruiters": 2, "workable": 2}
 # Default minutes between checks of one company. Hand-picked companies (no "every" set) are
 # checked on every run; the big list rotates so each run only touches a slice of it.
 DEFAULT_EVERY = {"workday": 5}
