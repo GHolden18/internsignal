@@ -1,7 +1,119 @@
 {
- "updated": "2026-12-18T18:13Z",
+ "updated": "2026-12-18T18:14Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "sr:RedBull:744000167903619",
+   "title": "Field Marketing Events Intern",
+   "location": "Milan, Lombardy, IT",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167903619",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:48:25.081Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167817669",
+   "title": "Internship Transactional Data & Process Development - Procurement",
+   "location": "Elsbethen, Salzburg, AT",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167817669",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T07:42:43.323Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167921070",
+   "title": "Student Marketeer - Rowan University",
+   "location": "Glassboro, NJ, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167921070",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T16:09:40.740Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167923626",
+   "title": "Student Marketeer - Stockton University",
+   "location": "Galloway, NJ, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167923626",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T16:07:48.671Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167922416",
+   "title": "Student Marketeer - Rutgers University - Camden",
+   "location": "Camden, NJ, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167922416",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T16:05:24.068Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167895749",
+   "title": "Red Bull Student Marketeer - Rostock",
+   "location": "Rostock, MV, DE",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167895749",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:16:46.226Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167894500",
+   "title": "Red Bull Student Marketeer - Karlsruhe",
+   "location": "Karlsruhe, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167894500",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:16:24.045Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
+  {
+   "id": "sr:RedBull:744000167881339",
+   "title": "Working Student Knowledge Management",
+   "location": "Elsbethen, Salzburg, AT",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167881339",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T13:12:47.339Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T18:14Z"
+  },
   {
    "id": "gh:lucidmotors:5290820007",
    "title": "AME Intern - Vehicle ExT",
@@ -3198,20 +3310,6 @@
    "url": "https://jobs.smartrecruiters.com/RedBull/744000167464789",
    "posted": "2026-12-16",
    "posted_at": "2026-12-16T15:55:11.548Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000167380905",
-   "title": "Red Bull Student Marketeer - Karlsruhe",
-   "location": "Karlsruhe, BW, DE",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000167380905",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T09:09:15.315Z",
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
@@ -24713,20 +24811,6 @@
    "ck": "continental",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000161809729",
-   "title": "Red Bull Student Marketeer - Rostock",
-   "location": "Rostock, MV, DE",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000161809729",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T13:33:18.905Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },

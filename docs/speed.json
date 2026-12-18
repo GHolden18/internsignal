@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 17,
- "median_min": 1,
- "p90_min": 173,
- "within_60_min_pct": 76,
+ "postings_measured": 25,
+ "median_min": 26,
+ "p90_min": 238,
+ "within_60_min_pct": 52,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
@@ -15,9 +15,10 @@
   "Lucid Motors": 0,
   "Pacific Fusion": 0,
   "Ramboll": 1,
+  "Red Bull": 237,
   "Robert Bosch Venture Capital": 173,
   "Superhuman": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T18:13Z"
+ "updated": "2026-12-18T18:14Z"
 }
