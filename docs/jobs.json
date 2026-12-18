@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T10:51Z",
+ "updated": "2026-12-18T11:17Z",
  "tracked": 2155,
  "jobs": [
+  {
+   "id": "sr:Bertelsmann-Jobs:744000167817879",
+   "title": "Working Student Finance, Controlling & Accounting (m/f/d)",
+   "location": "Baden-Baden, Baden-Württemberg, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167817879",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T07:47:10.202Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T11:17Z"
+  },
   {
    "id": "sr:BoschGroup:744000167843212",
    "title": "Extracurricular Internship: Hardware Test Intern (f/m/div.)",

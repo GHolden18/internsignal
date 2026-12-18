@@ -1,11 +1,12 @@
 {
  "window_days": 30,
- "postings_measured": 2,
+ "postings_measured": 3,
  "median_min": 173,
- "p90_min": 173,
- "within_60_min_pct": 50,
+ "p90_min": 210,
+ "within_60_min_pct": 33,
  "by_company_median_min": {
+  "Bertelsmann": 210,
   "Robert Bosch Venture Capital": 173
  },
- "updated": "2026-12-18T10:51Z"
+ "updated": "2026-12-18T11:17Z"
 }
