@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:36Z",
+ "updated": "2026-12-18T16:39Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -8037,34 +8037,6 @@
    "fields": [
     "mechanical",
     "systems"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "ab:cerebras:088ea695-e264-447a-a5ce-b1534b0bac6b",
-   "title": "System Engineer Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T17:02:46.210+00:00",
-   "company": "Cerebras",
-   "ck": "cerebras",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "ab:cerebras:fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
-   "title": "SI/PI Intern",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T17:05:14.693+00:00",
-   "company": "Cerebras",
-   "ck": "cerebras",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
