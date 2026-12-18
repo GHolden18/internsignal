@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:28Z",
+ "updated": "2026-12-18T21:32Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -25728,20 +25728,6 @@
    "first_seen": "2026-11-15T00:00Z"
   },
   {
-   "id": "gh:iconiqhandshake:8391972",
-   "title": "2027 Data & Analytics (Science) Intern",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972",
-   "posted": "2026-11-15",
-   "posted_at": "2026-11-15T22:02:14-05:00",
-   "company": "ICONIQ Capital",
-   "ck": "iconiqhandshake",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-15T00:00Z"
-  },
-  {
    "id": "gh:iconiqhandshake:8391969",
    "title": "2027 Tax Intern",
    "location": "New York, New York",
@@ -44363,20 +44349,6 @@
    "ck": "ecjobb",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "gh:ecjobb:8230750",
-   "title": "Data Platform Engineer Intern",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T16:56:07-04:00",
-   "company": "CarGurus",
-   "ck": "ecjobb",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
