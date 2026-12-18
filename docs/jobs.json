@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:05Z",
+ "updated": "2026-12-18T19:06Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515349008",
+   "title": "FORT WORTH - Survey, Internship",
+   "location": "777 Main St., Suite 1900, Fort Worth, Texas 76102",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515349008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T13:59:59-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:06Z"
+  },
   {
    "id": "gh:southernpovertylawcenter:8993166002",
    "title": "Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027)",
@@ -53176,20 +53190,6 @@
    "ck": "bgeinc",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5397024008",
-   "title": "FORT WORTH - Survey, Internship",
-   "location": "777 Main St., Suite 1900, Fort Worth, Texas 76102",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5397024008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T21:17:41-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
