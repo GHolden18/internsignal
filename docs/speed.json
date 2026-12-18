@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 78,
+ "postings_measured": 86,
  "median_min": 4,
- "p90_min": 238,
- "within_60_min_pct": 72,
+ "p90_min": 237,
+ "within_60_min_pct": 66,
  "by_company_median_min": {
   "AECOM": 342,
   "Ambiq": 3,
@@ -31,7 +31,7 @@
   "Pacific Fusion": 0,
   "Planet": 1,
   "Ramboll": 1,
-  "Red Bull": 126,
+  "Red Bull": 134,
   "Renaissance": 0,
   "Renesas Electronics": 30,
   "Robert Bosch Venture Capital": 173,
@@ -40,10 +40,10 @@
   "Strava": 1,
   "Superhuman": 2,
   "Tanium": 2,
-  "The Wonderful Company": 180,
+  "The Wonderful Company": 63,
   "Verkada": 0,
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-18T23:00Z"
+ "updated": "2026-12-18T23:08Z"
 }

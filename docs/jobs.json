@@ -1,7 +1,120 @@
 {
- "updated": "2026-12-18T23:00Z",
+ "updated": "2026-12-18T23:08Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000167960469",
+   "title": "Video Production Intern - Summer 2027 - Diablo Tools",
+   "location": "Atlanta, GA, US",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167960469",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:33:49.437Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "mechanical",
+    "industrial"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:TheWonderfulCompany:744000167974638",
+   "title": "Wonderful Education Internship, High School Success",
+   "location": "Shafter, CA, US",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167974638",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T22:46:55.288Z",
+   "company": "The Wonderful Company",
+   "ck": "thewonderfulcompany",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167968234",
+   "title": "Student Marketeer - San Francisco State University",
+   "location": "San Francisco, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167968234",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T22:02:04.176Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167963159",
+   "title": "Student Marketeer - California State University - Dominguez Hills",
+   "location": "Los Angeles, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167963159",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:53:49.007Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167963149",
+   "title": "Student Marketeer - California State University - Fullerton",
+   "location": "Los Angeles, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167963149",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:53:10.799Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167963079",
+   "title": "Student Marketeer - LA City College",
+   "location": "Los Angeles, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167963079",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:52:46.954Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167962587",
+   "title": "Student Marketeer - El Camino Community College",
+   "location": "Torrance, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167962587",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:49:51.151Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
+  {
+   "id": "sr:RedBull:744000167961308",
+   "title": "Student Marketeer - Stony Brook University",
+   "location": "Stony Brook, NY, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167961308",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:38:18.991Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T23:08Z"
+  },
   {
    "id": "ab:opusclip:26ae2e7c-2a11-453f-a661-96431051a939",
    "title": "Product Manager Intern",
@@ -2705,20 +2818,6 @@
    "fields": [
     "mechanical",
     "civil"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "sr:NorthwesternMedicine:744000167701982",
-   "title": "Final Semester Student Nurse Intern Program (Part Time) – Lake Forest Hospital – Spring 2027",
-   "location": "Lake Forest, IL, US",
-   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167701982",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T15:25:30.373Z",
-   "company": "Northwestern Medicine",
-   "ck": "northwesternmedicine",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -5931,20 +6030,6 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
-   "id": "sr:AECOM2:744000167011630",
-   "title": "Program & Project Management Intern",
-   "location": "New York, NY, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167011630",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T17:56:33.199Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
    "id": "sr:AECOM2:744000166978565",
    "title": "Design Intern – CalPoly LA-Metro",
    "location": "Los Angeles, CA, US",
@@ -8713,20 +8798,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "gh:waymo:8465430",
-   "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:30-05:00",
-   "company": "Waymo",
-   "ck": "waymo",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
    "id": "gh:lucidmotors:5290774007",
    "title": "Intern, IT Salesforce Engineering, Summer 2027",
    "location": "Newark, CA",
@@ -11300,22 +11371,6 @@
    "fields": [
     "mechanical",
     "software",
-    "systems"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:hawkeyeinnovations:386c1517-3be3-4a8f-8427-265943095814",
-   "title": "Student Placement: Broadcast Production Systems Operator 2027/28",
-   "location": "UK Based with Global Travel",
-   "url": "https://jobs.ashbyhq.com/hawkeyeinnovations/386c1517-3be3-4a8f-8427-265943095814",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T11:46:27.074+00:00",
-   "company": "Hawk-Eye Innovations",
-   "ck": "hawkeyeinnovations",
-   "fields": [
-    "mechanical",
-    "industrial",
     "systems"
    ],
    "first_seen": "2026-12-07T00:00Z"
@@ -16952,22 +17007,6 @@
    "first_seen": "2026-11-30T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000164350259",
-   "title": "Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools",
-   "location": "Atlanta, GA, US",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164350259",
-   "posted": "2026-11-30",
-   "posted_at": "2026-11-30T16:20:25.576Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical",
-    "software",
-    "industrial"
-   ],
-   "first_seen": "2026-11-30T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000164302829",
    "title": "Painter Intern",
    "location": "Bethlehem, PA, US",
@@ -17313,20 +17352,6 @@
    "url": "https://jobs.smartrecruiters.com/RedBull/744000164336830",
    "posted": "2026-11-30",
    "posted_at": "2026-11-30T15:36:44.494Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-30T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000164337369",
-   "title": "Student Marketeer - University of Wisconsin-Whitewater",
-   "location": "Whitewater, WI, US",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000164337369",
-   "posted": "2026-11-30",
-   "posted_at": "2026-11-30T15:35:25.107Z",
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
@@ -30933,12 +30958,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332683",
+   "id": "gh:stripe:8332681",
    "title": "Product Design Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:43-05:00",
+   "posted_at": "2026-11-05T18:57:20-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -30947,12 +30972,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332681",
+   "id": "gh:stripe:8332683",
    "title": "Product Design Intern",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:20-05:00",
+   "posted_at": "2026-11-05T18:57:43-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33395,20 +33420,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333122",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:21-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333074",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
@@ -33423,12 +33434,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328662",
-   "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "id": "gh:stripe:8333122",
+   "title": "Master's Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:28-04:00",
+   "posted_at": "2026-10-30T12:19:21-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33443,6 +33454,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:24-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328662",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:28-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -35320,20 +35345,6 @@
    "ck": "resurgentindustries",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-27T00:00Z"
-  },
-  {
-   "id": "lv:saviynt:183188c3-c043-4f91-b3f0-30ec4961f4c7",
-   "title": "Research Scientist Intern - PhD",
-   "location": "Milpitas, California",
-   "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7",
-   "posted": "2026-10-27",
-   "posted_at": "2026-10-27T00:21:37.126000+00:00",
-   "company": "Saviynt",
-   "ck": "saviynt",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -37458,21 +37469,6 @@
    "ck": "faradayfuture",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-10-21T00:00Z"
-  },
-  {
-   "id": "gh:industrialelectricmanufacturing:4411786009",
-   "title": "Manufacturing Engineer Co-Op (Spring 2027)",
-   "location": "Jacksonville, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/industrialelectricmanufacturing/jobs/4411786009",
-   "posted": "2026-10-21",
-   "posted_at": "2026-10-21T19:27:18-04:00",
-   "company": "IEM",
-   "ck": "industrialelectricmanufacturing",
-   "fields": [
-    "mechanical",
-    "industrial"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -43163,12 +43159,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194283",
+   "id": "gh:stripe:8194285",
    "title": "PhD Data Scientist, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:25-04:00",
+   "posted_at": "2026-10-01T11:05:33-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -43177,12 +43173,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194285",
+   "id": "gh:stripe:8194283",
    "title": "PhD Data Scientist, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:33-04:00",
+   "posted_at": "2026-10-01T11:05:25-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -47560,12 +47556,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
+   "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47574,12 +47570,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -48028,21 +48024,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7987020003",
-   "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-09-16T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -48058,12 +48039,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984564003",
-   "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "id": "gh:rocketlab:7987020003",
+   "title": "Manufacturing Engineering Intern Spring 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:36-04:00",
+   "posted_at": "2026-09-16T15:02:20-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -48079,6 +48060,21 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
    "posted": "2026-09-16",
    "posted_at": "2026-09-16T16:41:44-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "mechanical",
+    "industrial"
+   ],
+   "first_seen": "2026-09-16T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7984564003",
+   "title": "Manufacturing Engineering Intern Summer 2027",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "posted": "2026-09-16",
+   "posted_at": "2026-09-16T15:02:36-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -52280,12 +52276,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -52294,12 +52290,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -57678,6 +57674,20 @@
    "ck": "eurofins",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-07-28T00:00Z"
+  },
+  {
+   "id": "sr:Eurofins:744000140191984",
+   "title": "[Tan Phu, HCM] - Report Admin Intern - Testing Lab",
+   "location": "Ho Chi Minh, Tan Phu, VN",
+   "url": "https://jobs.smartrecruiters.com/Eurofins/744000140191984",
+   "posted": "2026-07-28",
+   "posted_at": "2026-07-28T09:41:10.706Z",
+   "company": "Eurofins",
+   "ck": "eurofins",
+   "fields": [
+    "systems"
    ],
    "first_seen": "2026-07-28T00:00Z"
   },
