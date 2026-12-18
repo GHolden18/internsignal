@@ -74,3 +74,4 @@
 {"id": "sr:Bertelsmann-Jobs:744000167881379", "company": "Bertelsmann", "title": "Intern Digital Campaign Management (m/f/d)", "posted_at": "2026-12-18T13:13:05.025Z", "first_seen": "2026-12-18T20:07Z", "lag_min": 414, "suspect": false}
 {"id": "sr:Socotec:744000167946589", "company": "SOCOTEC Global", "title": "Construction Materials Engineering Technician Co-Op/Internship", "posted_at": "2026-12-18T18:23:15.169Z", "first_seen": "2026-12-18T20:07Z", "lag_min": 104, "suspect": false}
 {"id": "sr:StowGroup:744000167820140", "company": "stow Group", "title": "Cross Media Design Internship (m/f/x)", "posted_at": "2026-12-18T08:06:41.083Z", "first_seen": "2026-12-18T20:07Z", "lag_min": 720, "suspect": false}
+{"id": "gh:virtu:6440066002", "company": "Virtu Financial", "title": "Internship \u2013 Site Reliability Engineer", "posted_at": "2022-10-13T14:07:24-04:00", "first_seen": "2026-12-18T20:23Z", "lag_min": 2199016, "suspect": true}
