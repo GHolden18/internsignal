@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 38,
- "median_min": 3,
- "p90_min": 237,
- "within_60_min_pct": 68,
+ "postings_measured": 41,
+ "median_min": 2,
+ "p90_min": 210,
+ "within_60_min_pct": 71,
  "by_company_median_min": {
   "Astranis": 0,
   "BGE": 3,
@@ -12,6 +12,7 @@
   "Braze": 4,
   "Eurofins": 116,
   "GoFundMe": 1,
+  "Hudson Pacific Properties": 1,
   "Kira": 2,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
@@ -27,5 +28,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:35Z"
+ "updated": "2026-12-18T19:36Z"
 }

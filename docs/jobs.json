@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-18T19:35Z",
+ "updated": "2026-12-18T19:36Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:hudson-pacific-properties:c80693d7-d157-4eb8-8b18-afbb420d7002",
+   "title": "2027 NextGen Summer Internship - Leasing",
+   "location": "San Francisco, CA",
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/c80693d7-d157-4eb8-8b18-afbb420d7002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:35:43.812+00:00",
+   "company": "Hudson Pacific Properties",
+   "ck": "hudsonpacificproperties",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:36Z"
+  },
+  {
+   "id": "ab:hudson-pacific-properties:2b0158a6-30bc-4843-8b58-c10efc3ad0f5",
+   "title": "2027 NextGen Summer Internship - Innovation, Sustainability, and Social Impact",
+   "location": "Los Angeles CA",
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/2b0158a6-30bc-4843-8b58-c10efc3ad0f5",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:33:32.454+00:00",
+   "company": "Hudson Pacific Properties",
+   "ck": "hudsonpacificproperties",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:36Z"
+  },
+  {
+   "id": "ab:hudson-pacific-properties:274543ab-0f02-43a5-a80e-10ecdf4636a9",
+   "title": "2027 NextGen Summer Internship - Investments",
+   "location": "Los Angeles CA",
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/274543ab-0f02-43a5-a80e-10ecdf4636a9",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:35:15.593+00:00",
+   "company": "Hudson Pacific Properties",
+   "ck": "hudsonpacificproperties",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:36Z"
+  },
   {
    "id": "gh:southernpovertylawcenter:8993279002",
    "title": "Intern, Major Gifts and Institutional Giving (Summer 2027)",
