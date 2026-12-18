@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:56Z",
+ "updated": "2026-12-18T17:06Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -6164,20 +6164,6 @@
    "ck": "chartahealth",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "ab:clera:29296ec4-3893-49b5-890f-1b774fa0b4b6",
-   "title": "Product Engineer Intern, Mobile",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/Clera/29296ec4-3893-49b5-890f-1b774fa0b4b6",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T17:27:57.820+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
