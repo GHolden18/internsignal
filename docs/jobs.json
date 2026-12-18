@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:44Z",
+ "updated": "2026-12-18T18:45Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -24455,21 +24455,6 @@
    "ck": "pacificfusion",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
-   "id": "gh:pacificfusion:4505488009",
-   "title": "Summer 2027 Materials Science Internship",
-   "location": "San Leandro, CA",
-   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505488009",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T14:32:40-05:00",
-   "company": "Pacific Fusion",
-   "ck": "pacificfusion",
-   "fields": [
-    "mechanical",
-    "chemical"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -56294,7 +56279,7 @@
   {
    "id": "gh:xantium:4371217009",
    "title": "Quantitative Researcher Intern",
-   "location": "London, England, New York, New York",
+   "location": "London, England",
    "url": "https://job-boards.greenhouse.io/xantium/jobs/4371217009",
    "posted": "2026-08-17",
    "posted_at": "2026-08-17T16:10:51-04:00",
