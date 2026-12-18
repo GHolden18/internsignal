@@ -11,6 +11,15 @@ import json, os, sys, urllib.request
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
 new = json.load(open(os.path.join(root, "out", "new.json")))
+# Mode: alerts.json in the repo (so every scanner picks it up on its next pull), else ALERT_MODE.
+try:
+    MODE = json.load(open(os.path.join(root, "alerts.json"))).get("mode", "draft")
+except FileNotFoundError:
+    MODE = os.environ.get("ALERT_MODE", "draft")
+# Guard: a burst this big is almost always a glitch (e.g. a board re-listing everything), not real news.
+if len(new) > 150:
+    print(f"{len(new)} new at once looks like a glitch; saving as draft instead of sending")
+    MODE = "draft"
 if not key or not new:
     print("nothing to send" if key else "no BUTTONDOWN_API_KEY set; skipping")
     sys.exit(0)
@@ -41,7 +50,7 @@ if not tag_id:
     print("no paid-season tag yet (no paying buyers); skipping")
     sys.exit(0)
 
-status = "about_to_send" if os.environ.get("ALERT_MODE") == "send" else "draft"
+status = "about_to_send" if MODE == "send" else "draft"
 req = urllib.request.Request(
     "https://api.buttondown.com/v1/emails",
     # Instant alerts go only to paying buyers (season pass or bundle), tagged by the playbook webhook.
