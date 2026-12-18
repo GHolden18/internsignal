@@ -1516,7 +1516,6 @@ gh:kairospower:6123620004
 gh:kairospower:6123657004
 gh:kairospower:6123676004
 gh:kairospower:6123830004
-gh:kensingtontours:5264871007
 gh:kensingtontours:5307073007
 gh:kensingtontours:5312133007
 gh:kensingtontours:5316042007

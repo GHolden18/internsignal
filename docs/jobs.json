@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:32Z",
+ "updated": "2026-12-18T21:33Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -40364,20 +40364,6 @@
    "ck": "groma",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-10-13T00:00Z"
-  },
-  {
-   "id": "gh:kensingtontours:5264871007",
-   "title": "Intern - Sales Support",
-   "location": "Toronto, ON, Canada",
-   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5264871007",
-   "posted": "2026-10-13",
-   "posted_at": "2026-10-13T15:55:25-04:00",
-   "company": "Kensington",
-   "ck": "kensingtontours",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
