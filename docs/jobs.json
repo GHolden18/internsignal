@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:06Z",
+ "updated": "2026-12-18T16:09Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -32324,20 +32324,6 @@
    "first_seen": "2026-11-02T00:00Z"
   },
   {
-   "id": "gh:paretocaptiveservicesllc:4725323006",
-   "title": "Cost Containment Summer Intern",
-   "location": "Philadelphia, Pennsylvania, United States",
-   "url": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725323006",
-   "posted": "2026-11-02",
-   "posted_at": "2026-11-02T08:04:09-05:00",
-   "company": "ParetoHealth",
-   "ck": "paretocaptiveservicesllc",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-02T00:00Z"
-  },
-  {
    "id": "gh:paretocaptiveservicesllc:4725351006",
    "title": "Product Manager Summer Intern",
    "location": "Philadelphia, Pennsylvania, United States",
@@ -51578,26 +51564,12 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4399038009",
+   "id": "gh:secretariatadvisorsllc:4399027009",
    "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Houston, Texas, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399038009",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399027009",
    "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:54:21-04:00",
-   "company": "Secretariat",
-   "ck": "secretariatadvisorsllc",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:secretariatadvisorsllc:4399042009",
-   "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Chicago, Illinois, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399042009",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:54:01-04:00",
+   "posted_at": "2026-09-09T08:53:05-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -51620,12 +51592,26 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4399027009",
+   "id": "gh:secretariatadvisorsllc:4399042009",
    "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Atlanta, Georgia, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399027009",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399042009",
    "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:53:05-04:00",
+   "posted_at": "2026-09-09T08:54:01-04:00",
+   "company": "Secretariat",
+   "ck": "secretariatadvisorsllc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:secretariatadvisorsllc:4399038009",
+   "title": "Intern, Engineering Sciences (Summer 2027)",
+   "location": "Houston, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399038009",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T08:54:21-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
