@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:03Z",
+ "updated": "2026-12-18T22:22Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -12467,20 +12467,6 @@
    "ck": "rescale",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "ab:sunday:438e399c-2976-4897-b796-1f1daba2be50",
-   "title": "Robotics Systems Engineering Intern - Spring 2027",
-   "location": "Redwood City, CA",
-   "url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T00:57:09.476+00:00",
-   "company": "Sunday Robotics",
-   "ck": "sunday",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -25215,21 +25201,6 @@
    "ck": "sharkninjaoperatingllc",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
-   "id": "ab:sunday:fc993997-fb7f-4977-bdff-f09c51d96bf6",
-   "title": "Manufacturing Engineering Intern (Winter 2027)",
-   "location": "Redwood City, CA",
-   "url": "https://jobs.ashbyhq.com/sunday/fc993997-fb7f-4977-bdff-f09c51d96bf6",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T19:45:41.110+00:00",
-   "company": "Sunday Robotics",
-   "ck": "sunday",
-   "fields": [
-    "mechanical",
-    "industrial"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
