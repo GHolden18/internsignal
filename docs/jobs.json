@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T15:12Z",
+ "updated": "2026-12-18T15:25Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:braze:8494675",
+   "title": "Application Security Intern",
+   "location": "New York City",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8494675",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T10:20:43-05:00",
+   "company": "Braze",
+   "ck": "braze",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T15:25Z"
+  },
   {
    "id": "gh:gofundme:8380612",
    "title": "Infrastructure Security Intern (2027)",
