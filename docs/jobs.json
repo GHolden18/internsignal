@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:29Z",
+ "updated": "2026-12-18T19:34Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -8485,20 +8485,6 @@
    "ck": "krollbondratingagency",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "gh:nasdaq:4536640009",
-   "title": "Business Analyst Intern - 2027 Summer Internship",
-   "location": "Atlanta",
-   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536640009",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T13:18:57-05:00",
-   "company": "Nasdaq",
-   "ck": "nasdaq",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -53232,20 +53218,6 @@
    "ck": "bgeinc",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5368011008",
-   "title": "Frisco, Transportation, Internship",
-   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5368011008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T21:07:03-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
