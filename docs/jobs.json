@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:34Z",
+ "updated": "2026-12-18T04:37Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -1731,6 +1731,20 @@
    "first_seen": "2026-12-04T00:00Z"
   },
   {
+   "id": "gh:dept:8445853",
+   "title": "Community Manager - Working student",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8445853",
+   "posted": "2026-12-04",
+   "posted_at": "2026-12-04T04:41:44-05:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-04T00:00Z"
+  },
+  {
    "id": "wk:fifty-five:5E038F85EA",
    "title": "Digital Analytics Consultant Intern - Paris (H/F)",
    "location": "Paris, Île-de-France, France",
@@ -2824,6 +2838,20 @@
    "company": "Lightmatter",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-11-24T00:00Z"
+  },
+  {
+   "id": "gh:dept:8413625",
+   "title": "Influencer Marketing Intern",
+   "location": "Amsterdam, Hybrid",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8413625",
+   "posted": "2026-11-24",
+   "posted_at": "2026-11-24T05:52:42-05:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -5597,6 +5625,48 @@
    "company": "Brex",
    "fields": [
     "industrial"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "gh:dept:8364817",
+   "title": "Intern Backend Developer",
+   "location": "Amsterdam, Rotterdam",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8364817",
+   "posted": "2026-11-10",
+   "posted_at": "2026-11-10T05:17:39-05:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "gh:dept:8364818",
+   "title": "Intern Frontend Developer",
+   "location": "Amsterdam, Rotterdam",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8364818",
+   "posted": "2026-11-10",
+   "posted_at": "2026-11-10T05:21:09-05:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "gh:dept:8364831",
+   "title": "Intern Research & Digital Strategy",
+   "location": "Amsterdam, Rotterdam",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8364831",
+   "posted": "2026-11-10",
+   "posted_at": "2026-11-10T05:26:53-05:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -11157,6 +11227,20 @@
     "business"
    ],
    "first_seen": "2026-07-13T00:00Z"
+  },
+  {
+   "id": "gh:dept:8050721",
+   "title": "Media Strategy Intern",
+   "location": "Amsterdam, Hybrid",
+   "url": "https://job-boards.greenhouse.io/dept/jobs/8050721",
+   "posted": "2026-07-09",
+   "posted_at": "2026-07-09T04:23:20-04:00",
+   "company": "DEPT",
+   "ck": "dept",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-07-09T00:00Z"
   },
   {
    "id": "wk:healthcorpsorg:712255E014",
