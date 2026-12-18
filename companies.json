@@ -219,5 +219,615 @@
    "nuclear",
    "mechanical"
   ]
+ },
+ {
+  "key": "apptronik",
+  "name": "Apptronik",
+  "ats": "greenhouse",
+  "slug": "apptronik",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "cfsenergy",
+  "name": "Commonwealth Fusion Systems",
+  "ats": "lever",
+  "slug": "cfsenergy",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "formlabs",
+  "name": "Formlabs",
+  "ats": "greenhouse",
+  "slug": "formlabs",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "divergent",
+  "name": "Divergent",
+  "ats": "greenhouse",
+  "slug": "divergent",
+  "fields": [
+   "mechanical",
+   "industrial",
+   "software"
+  ]
+ },
+ {
+  "key": "ursamajor",
+  "name": "Ursa Major",
+  "ats": "greenhouse",
+  "slug": "ursamajor",
+  "fields": [
+   "aerospace",
+   "mechanical"
+  ]
+ },
+ {
+  "key": "albedo",
+  "name": "Albedo",
+  "ats": "greenhouse",
+  "slug": "albedo",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "muonspace",
+  "name": "Muon Space",
+  "ats": "greenhouse",
+  "slug": "muonspace",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "inversionspace",
+  "name": "Inversion Space",
+  "ats": "greenhouse",
+  "slug": "inversionspace",
+  "fields": [
+   "aerospace",
+   "mechanical",
+   "electrical"
+  ]
+ },
+ {
+  "key": "valaratomics",
+  "name": "Valar Atomics",
+  "ats": "greenhouse",
+  "slug": "valaratomics",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "kairospower",
+  "name": "Kairos Power",
+  "ats": "greenhouse",
+  "slug": "kairospower",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "pacificfusion",
+  "name": "Pacific Fusion",
+  "ats": "greenhouse",
+  "slug": "pacificfusion",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "sila",
+  "name": "Sila",
+  "ats": "lever",
+  "slug": "sila",
+  "fields": [
+   "mechanical",
+   "industrial"
+  ]
+ },
+ {
+  "key": "kodiak",
+  "name": "Kodiak",
+  "ats": "greenhouse",
+  "slug": "kodiak",
+  "fields": [
+   "software",
+   "electrical"
+  ]
+ },
+ {
+  "key": "pathrobotics",
+  "name": "Path Robotics",
+  "ats": "greenhouse",
+  "slug": "pathrobotics",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "brightmachines",
+  "name": "Bright Machines",
+  "ats": "lever",
+  "slug": "brightmachines",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "planetlabs",
+  "name": "Planet",
+  "ats": "greenhouse",
+  "slug": "planetlabs",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "spire",
+  "name": "Spire Global",
+  "ats": "greenhouse",
+  "slug": "spire",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "capellaspace",
+  "name": "Capella Space",
+  "ats": "greenhouse",
+  "slug": "capellaspace",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "blacksky",
+  "name": "BlackSky",
+  "ats": "greenhouse",
+  "slug": "blacksky",
+  "fields": [
+   "aerospace",
+   "software"
+  ]
+ },
+ {
+  "key": "astspacemobile",
+  "name": "AST SpaceMobile",
+  "ats": "greenhouse",
+  "slug": "astspacemobile",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "mechanical"
+  ]
+ },
+ {
+  "key": "stokespacetechnologies",
+  "name": "Stoke Space",
+  "ats": "greenhouse",
+  "slug": "stokespacetechnologies",
+  "fields": [
+   "aerospace",
+   "mechanical",
+   "electrical"
+  ]
+ },
+ {
+  "key": "trueanomalyinc",
+  "name": "True Anomaly",
+  "ats": "greenhouse",
+  "slug": "trueanomalyinc",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "betatechnologiesinc",
+  "name": "BETA Technologies",
+  "ats": "greenhouse",
+  "slug": "betatechnologiesinc",
+  "fields": [
+   "aerospace",
+   "mechanical",
+   "electrical"
+  ]
+ },
+ {
+  "key": "electraaero",
+  "name": "Electra.aero",
+  "ats": "greenhouse",
+  "slug": "electraaero",
+  "fields": [
+   "aerospace",
+   "mechanical",
+   "electrical"
+  ]
+ },
+ {
+  "key": "scaleai",
+  "name": "Scale AI",
+  "ats": "greenhouse",
+  "slug": "scaleai",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "motional",
+  "name": "Motional",
+  "ats": "greenhouse",
+  "slug": "motional",
+  "fields": [
+   "software",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "maymobility",
+  "name": "May Mobility",
+  "ats": "greenhouse",
+  "slug": "maymobility",
+  "fields": [
+   "software",
+   "electrical"
+  ]
+ },
+ {
+  "key": "wing",
+  "name": "Wing",
+  "ats": "greenhouse",
+  "slug": "wing",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "momentus",
+  "name": "Momentus",
+  "ats": "greenhouse",
+  "slug": "momentus",
+  "fields": [
+   "aerospace",
+   "mechanical"
+  ]
+ },
+ {
+  "key": "chaosindustries",
+  "name": "Chaos Industries",
+  "ats": "greenhouse",
+  "slug": "chaosindustries",
+  "fields": [
+   "electrical",
+   "software",
+   "systems"
+  ]
+ },
+ {
+  "key": "palantir",
+  "name": "Palantir",
+  "ats": "lever",
+  "slug": "palantir",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "ionq",
+  "name": "IonQ",
+  "ats": "greenhouse",
+  "slug": "ionq",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "psiquantum",
+  "name": "PsiQuantum",
+  "ats": "greenhouse",
+  "slug": "psiquantum",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "rigetti",
+  "name": "Rigetti",
+  "ats": "lever",
+  "slug": "rigetti",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "lightmatter",
+  "name": "Lightmatter",
+  "ats": "greenhouse",
+  "slug": "lightmatter",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "tenstorrent",
+  "name": "Tenstorrent",
+  "ats": "greenhouse",
+  "slug": "tenstorrent",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "antora",
+  "name": "Antora Energy",
+  "ats": "greenhouse",
+  "slug": "antora",
+  "fields": [
+   "mechanical",
+   "electrical"
+  ]
+ },
+ {
+  "key": "fervoenergy",
+  "name": "Fervo Energy",
+  "ats": "greenhouse",
+  "slug": "fervoenergy",
+  "fields": [
+   "mechanical",
+   "systems"
+  ]
+ },
+ {
+  "key": "velo3d",
+  "name": "Velo3D",
+  "ats": "lever",
+  "slug": "velo3d",
+  "fields": [
+   "mechanical"
+  ]
+ },
+ {
+  "key": "esri",
+  "name": "Esri",
+  "ats": "greenhouse",
+  "slug": "esri",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "tulip",
+  "name": "Tulip",
+  "ats": "greenhouse",
+  "slug": "tulip",
+  "fields": [
+   "software",
+   "industrial"
+  ]
+ },
+ {
+  "key": "verkada",
+  "name": "Verkada",
+  "ats": "greenhouse",
+  "slug": "verkada",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "databricks",
+  "name": "Databricks",
+  "ats": "greenhouse",
+  "slug": "databricks",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "stripe",
+  "name": "Stripe",
+  "ats": "greenhouse",
+  "slug": "stripe",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "cloudflare",
+  "name": "Cloudflare",
+  "ats": "greenhouse",
+  "slug": "cloudflare",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "robinhood",
+  "name": "Robinhood",
+  "ats": "greenhouse",
+  "slug": "robinhood",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "airbnb",
+  "name": "Airbnb",
+  "ats": "greenhouse",
+  "slug": "airbnb",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "lyft",
+  "name": "Lyft",
+  "ats": "greenhouse",
+  "slug": "lyft",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "instacart",
+  "name": "Instacart",
+  "ats": "greenhouse",
+  "slug": "instacart",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "pinterest",
+  "name": "Pinterest",
+  "ats": "greenhouse",
+  "slug": "pinterest",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "coinbase",
+  "name": "Coinbase",
+  "ats": "greenhouse",
+  "slug": "coinbase",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "roblox",
+  "name": "Roblox",
+  "ats": "greenhouse",
+  "slug": "roblox",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "figma",
+  "name": "Figma",
+  "ats": "greenhouse",
+  "slug": "figma",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "duolingo",
+  "name": "Duolingo",
+  "ats": "greenhouse",
+  "slug": "duolingo",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "mongodb",
+  "name": "MongoDB",
+  "ats": "greenhouse",
+  "slug": "mongodb",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "datadog",
+  "name": "Datadog",
+  "ats": "greenhouse",
+  "slug": "datadog",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "asana",
+  "name": "Asana",
+  "ats": "greenhouse",
+  "slug": "asana",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "affirm",
+  "name": "Affirm",
+  "ats": "greenhouse",
+  "slug": "affirm",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "brex",
+  "name": "Brex",
+  "ats": "greenhouse",
+  "slug": "brex",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "dropbox",
+  "name": "Dropbox",
+  "ats": "greenhouse",
+  "slug": "dropbox",
+  "fields": [
+   "software"
+  ]
+ },
+ {
+  "key": "twitch",
+  "name": "Twitch",
+  "ats": "greenhouse",
+  "slug": "twitch",
+  "fields": [
+   "software"
+  ]
  }
 ]

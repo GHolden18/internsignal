@@ -237,7 +237,7 @@ def main():
 
     for i, c in enumerate(companies):
         if i:
-            time.sleep(2)  # space out requests so no site gets hammered
+            time.sleep(1)  # space out requests so no site gets hammered
         try:
             postings = list(FETCHERS[c["ats"]](c))
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
@@ -251,11 +251,14 @@ def main():
             if p["id"] not in seen:
                 # On the first (seed) run, date old postings by when the company posted them,
                 # so they don't all look brand new on the website.
+                # A company's first scan is a seed for that company: its backlog isn't "new",
+                # so it isn't alerted and is dated by the company's own posting date.
+                first_scan = args.seed or c["key"] not in scanned
                 stamp = now
-                if args.seed and re.match(r"\d{4}-\d{2}-\d{2}$", p.get("posted", "")):
+                if first_scan and re.match(r"\d{4}-\d{2}-\d{2}$", p.get("posted", "")):
                     stamp = p["posted"] + "T00:00Z"
                 seen[p["id"]] = stamp
-                if not args.seed:
+                if not first_scan:
                     new.append(p)
                     # Speed check: compare the company's own publish time with when we first saw it.
                     # Skip companies scanned for the first time (their whole backlog looks "new").
