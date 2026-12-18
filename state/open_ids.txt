@@ -817,7 +817,6 @@ gh:argmax:4067268009
 gh:artefactlinkedin:8495723002
 gh:artefactlinkedin:8785636002
 gh:artefactlinkedin:8795538002
-gh:artefactlinkedin:8830149002
 gh:artefactlinkedin:8870459002
 gh:artefactlinkedin:8891211002
 gh:artefactlinkedin:8964062002

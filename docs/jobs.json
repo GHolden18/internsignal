@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:03Z",
+ "updated": "2026-12-18T10:27Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -32964,20 +32964,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333122",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:21-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333074",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
@@ -32992,12 +32978,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "id": "gh:stripe:8333122",
+   "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:21-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33012,6 +32998,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:28-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328664",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -43012,12 +43012,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194291",
+   "id": "gh:stripe:8194287",
    "title": "Data Analyst, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:29-04:00",
+   "posted_at": "2026-10-01T11:05:36-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -43026,12 +43026,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194287",
+   "id": "gh:stripe:8194291",
    "title": "Data Analyst, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:36-04:00",
+   "posted_at": "2026-10-01T11:05:29-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -45872,20 +45872,6 @@
    "posted_at": "2026-09-24T15:18:38-04:00",
    "company": "Lyft",
    "ck": "lyft",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-09-24T00:00Z"
-  },
-  {
-   "id": "gh:artefactlinkedin:8830149002",
-   "title": "Staffing Career Track Internship / Apprenticeship",
-   "location": "9th arrondissement of Paris, 75009, Paris, France",
-   "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8830149002",
-   "posted": "2026-09-24",
-   "posted_at": "2026-09-24T11:01:59-04:00",
-   "company": "Artefact",
-   "ck": "artefactlinkedin",
    "fields": [
     "other"
    ],
