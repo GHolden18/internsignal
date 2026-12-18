@@ -21,13 +21,16 @@
   .mono, .lab, .meta, .links, .pill, .yr { font-family:"JetBrains Mono",ui-monospace,monospace; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
   .top { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; min-height:min(80vh,720px); display:flex; }
-  .bg { position:absolute; inset:-80px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.045) 14px 16px),radial-gradient(60% 55% at 72% 38%,#3b82f6 0%,rgba(59,130,246,.35) 30%,transparent 62%),radial-gradient(40% 40% at 28% 72%,#1e40af 0%,transparent 70%),radial-gradient(30% 60% at 92% 82%,rgba(96,165,250,.33) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); animation:drift 18s ease-in-out infinite alternate; }
+  .bg { position:absolute; inset:-80px; background:radial-gradient(60% 55% at 72% 38%,#3b82f6 0%,rgba(59,130,246,.35) 30%,transparent 62%),radial-gradient(40% 40% at 28% 72%,#1e40af 0%,transparent 70%),radial-gradient(30% 60% at 92% 82%,rgba(96,165,250,.33) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); animation:drift 18s ease-in-out infinite alternate; }
   @keyframes drift { from { transform:skewY(-6deg) translate3d(-2%,0,0); } to { transform:skewY(-6deg) translate3d(2%,-2%,0); } }
-  .streaks i { position:absolute; left:-30%; width:160%; height:3px; background:linear-gradient(90deg,transparent,#93c5fd,transparent); filter:blur(1.5px); opacity:.6; animation:streak 9s linear infinite; }
-  @keyframes streak { from { transform:translateX(-25%); } to { transform:translateX(25%); } }
-  @media (prefers-reduced-motion: reduce) { .bg, .streaks i { animation:none; } }
+  @media (prefers-reduced-motion: reduce) { .bg { animation:none; } }
   .hw { position:relative; width:100%; max-width:1180px; margin:0 auto; padding:28px 24px 36px; display:flex; flex-direction:column; }
-  .hw > h1 { margin-top:auto; padding-top:80px; }
+  .hw > h1 { margin-top:auto; padding-top:56px; max-width:8.6em; }
+  .sub { color:#b6c4d9; font-size:19px; line-height:1.5; max-width:52ch; margin:30px 0 28px; }
+  .hstats { margin-top:48px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid rgba(238,242,248,.25); }
+  .hstats div { padding:22px 0 0 22px; border-left:1px solid rgba(238,242,248,.2); }
+  .hstats b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(34px,4.4vw,56px); font-weight:700; letter-spacing:-.04em; line-height:1; }
+  .hstats span { display:block; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.12em; color:#8ea3c2; margin-top:8px; text-transform:uppercase; }
   .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; }
   .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:#eef2f8; text-decoration:none; }
   .brand svg { width:26px; height:26px; } .yr { font-weight:400; font-size:15px; color:#93a4bd; }
@@ -35,8 +38,8 @@
   .pill { display:inline-flex; align-items:center; justify-content:center; border:1px solid #eef2f8; border-radius:6px; padding:11px 16px; font-size:12px; letter-spacing:.1em; color:#eef2f8; background:transparent; text-decoration:none; cursor:pointer; white-space:nowrap; }
   .pill.solid { background:#eef2f8; color:#07090d; } .pill:hover { background:#fff; color:#07090d; }
   .lab { font-size:13px; letter-spacing:.1em; color:#c8d3e3; margin-top:auto; padding-top:120px; }
-  h1 { font-size:clamp(44px,7vw,100px); line-height:.92; letter-spacing:-.055em; margin:18px 0 0; font-weight:700; }
-  .hbot { margin-top:64px; border-top:1px solid rgba(238,242,248,.35); padding-top:20px; display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
+  h1 { font-size:clamp(48px,9vw,124px); line-height:.92; letter-spacing:-.055em; margin:18px 0 0; font-weight:700; }
+  .hbot { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
   .meta { margin:0; font-size:12px; letter-spacing:.08em; line-height:1.7; color:#c8d3e3; }
   #signup { display:flex; gap:10px; flex-wrap:wrap; }
   #signup input { width:240px; padding:11px 14px; border-radius:6px; border:1px solid rgba(238,242,248,.5); background:rgba(7,9,13,.55); color:#fff; font:inherit; font-size:14px; }
@@ -49,7 +52,7 @@
   .stat span { color:var(--muted); font-size:14px; }
   .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
   .companies strong { color:var(--ink); font-weight:600; }
-  .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:20px 0 0; }
+  .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
   .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
   .why h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
   .why p { margin:0; color:var(--muted); font-size:15px; }
@@ -90,13 +93,12 @@
   .more .btn { background:var(--ink); }
   footer { padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
   @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
-  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } }
+  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding-bottom:16px; } .sub { font-size:16px; } }
 </style>
 </head>
 <body>
 <header class="top" id="top">
   <div class="bg" aria-hidden="true"></div>
-  <div class="streaks" aria-hidden="true"><i style="top:28%"></i><i style="top:44%;animation-delay:-3s;opacity:.35"></i><i style="top:61%;animation-delay:-6s;opacity:.5"></i></div>
   <div class="hw">
     <nav class="nav">
       <a class="brand" href="#top"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal <span class="yr">[2027]</span></a>
@@ -104,8 +106,8 @@
       <a class="pill solid" href="#signup" onclick="document.getElementById('email').focus();return false;">GET ALERTS ↗</a>
     </nav>
     <h1>Find it first.<br>Land it with the playbook.</h1>
+    <p class="sub">New engineering internships from <span id="h-cos">80+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
     <div class="hbot">
-      <p class="meta"><span id="h-roles">–</span> OPEN INTERNSHIPS · <span id="h-cos">–</span> COMPANIES<br>CHECKED EVERY FEW MINUTES.</p>
       <!-- Signup: Buttondown newsletter "internsignal". -->
       <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
         <input id="email" type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
@@ -114,16 +116,16 @@
         <a class="pill" href="#playbook">THE PLAYBOOK</a>
       </form>
     </div>
+    <div class="hstats" aria-label="Live numbers">
+      <div><b id="s-roles">–</b><span>Open internships</span></div>
+      <div><b id="s-cos">–</b><span>Companies tracked</span></div>
+      <div><b>24/7</b><span>Checked every few min</span></div>
+      <div><b id="s-week">–</b><span>Opened this week</span></div>
+    </div>
   </div>
 </header>
 
 <div class="wrap">
-  <section class="stats" aria-label="Live numbers">
-    <div class="stat"><b id="s-roles">–</b><span>open internships</span></div>
-    <div class="stat"><b id="s-cos">–</b><span>companies tracked</span></div>
-    <div class="stat"><b>24/7</b><span>checked every few minutes</span></div>
-    <div class="stat"><b id="s-week">–</b><span>opened this week</span></div>
-  </section>
 
   <section class="why">
     <div><h3>Find it first</h3><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
@@ -213,7 +215,6 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   const sel = document.getElementById("co");
   sel.innerHTML += cos.map(c => `<option value="${esc(c)}">${esc(c)} (${jobs.filter(j => j.company === c).length})</option>`).join("");
   sel.onchange = () => { company = sel.value; shown = 25; render(); };
-  document.getElementById("h-roles").textContent = jobs.length;
   document.getElementById("h-cos").textContent = tracked;
   const when = new Date(String(d.updated).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
   document.getElementById("updated").textContent = "Checked " + (isNaN(when) ? d.updated : when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }));
