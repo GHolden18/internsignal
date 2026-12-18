@@ -20,3 +20,8 @@ Every 5 minutes, a GitHub Action checks 21 engineering companies' public job boa
 ## Rules
 - No company logos and nothing that implies a company endorses this. The footer already says so.
 - Respect each job board: one request per company per hour, with 2 seconds between companies. If a site blocks automated checks, park the company; don't work around the block.
+
+## Fast scanner on Orgo (optional)
+`orgo/runner.sh` runs the scan about once a minute on an always-on computer. Settings live in `~/.internsignal.env` on that computer (a GitHub fine-grained token with Contents read/write on this repo only, and later the Buttondown key). Start it with:
+`tmux new -d -s internsignal '~/internsignal/orgo/runner.sh >> ~/internsignal-runner.log 2>&1'`
+While it's saving at least hourly, the GitHub Actions scan skips itself and acts as a backup.

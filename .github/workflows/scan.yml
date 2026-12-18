@@ -18,17 +18,32 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Check whether the fast scanner is running
+        id: orgo
+        run: |
+          # The Orgo computer saves at least once an hour. If it has saved in the last
+          # 70 minutes, it's alive and this backup run can stop here.
+          last=$(git log -1 --format=%ct --author=orgo-scanner || true)
+          if [ -n "$last" ] && [ $(( $(date +%s) - last )) -lt 4200 ]; then
+            echo "Fast scanner on Orgo is active; skipping backup run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Scan job boards
+        if: steps.orgo.outputs.skip != 'true'
         run: python scanner.py
       - name: Email new postings
+        if: steps.orgo.outputs.skip != 'true'
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
           ALERT_MODE: ${{ vars.ALERT_MODE }}
         run: python notify.py
       - name: Save results
+        if: steps.orgo.outputs.skip != 'true'
         run: |
           git config user.name "internship-scanner"
           git config user.email "actions@users.noreply.github.com"
