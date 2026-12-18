@@ -1,15 +1,16 @@
 {
  "window_days": 30,
- "postings_measured": 7,
+ "postings_measured": 8,
  "median_min": 26,
  "p90_min": 210,
- "within_60_min_pct": 57,
+ "within_60_min_pct": 62,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
   "Bosch": 85,
+  "GoFundMe": 1,
   "Ramboll": 1,
   "Robert Bosch Venture Capital": 173
  },
- "updated": "2026-12-18T14:33Z"
+ "updated": "2026-12-18T14:42Z"
 }

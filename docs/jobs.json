@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T14:33Z",
+ "updated": "2026-12-18T14:42Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:gofundme:8380612",
+   "title": "Infrastructure Security Intern (2027)",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T09:41:12-05:00",
+   "company": "GoFundMe",
+   "ck": "gofundme",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T14:42Z"
+  },
   {
    "id": "gh:bgeinc:5514966008",
    "title": "TAMPA - Transportation, Internship",
