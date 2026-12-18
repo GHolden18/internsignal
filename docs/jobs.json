@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:06Z",
+ "updated": "2026-12-18T17:11Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -7908,20 +7908,6 @@
    "posted_at": "2026-12-09T15:28:03-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "gh:aegworldwide:8971810002",
-   "title": "Spring Intern, Corporate Human Resources and Talent Development",
-   "location": "Los Angeles, CA",
-   "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8971810002",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T16:38:26-05:00",
-   "company": "AEG",
-   "ck": "aegworldwide",
    "fields": [
     "other"
    ],
