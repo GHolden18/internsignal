@@ -80,3 +80,4 @@
 {"id": "gh:bgeinc:5515642008", "company": "BGE", "title": "HOUSTON - Construction Management, Internship", "posted_at": "2026-12-18T15:34:58-05:00", "first_seen": "2026-12-18T20:39Z", "lag_min": 4, "suspect": false}
 {"id": "ab:apex-technology-inc:67d59485-3586-43cf-9889-65e0b7615064", "company": "Apex", "title": "Software Engineering (FPGA) Internship (Summer 2027)", "posted_at": "2026-12-18T20:42:39.105+00:00", "first_seen": "2026-12-18T20:44Z", "lag_min": 1, "suspect": false}
 {"id": "gh:crystaldynamics:4765932005", "company": "Crystal Dynamics", "title": "Production Intern [Summer 2027]", "posted_at": "2026-12-18T15:54:20-05:00", "first_seen": "2026-12-18T20:55Z", "lag_min": 1, "suspect": false}
+{"id": "gh:axontalentcommunity:7978840003", "company": "Axon", "title": "2027 US Mechanical Engineering Internship", "posted_at": "2026-08-26T18:45:42-04:00", "first_seen": "2026-12-18T21:59Z", "lag_min": 164113, "suspect": true}
