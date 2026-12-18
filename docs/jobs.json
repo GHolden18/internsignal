@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T12:09Z",
+ "updated": "2026-12-18T12:45Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000167874819",
+   "title": "Mandatory Internship in Purchasing of Logistics Transport Services",
+   "location": "Stuttgart, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167874819",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T12:41:48.773Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T12:45Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000167857200",
+   "title": "Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)",
+   "location": "Ovar, PT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167857200",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:20:07.671Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-18T12:45Z"
+  },
   {
    "id": "gh:nasdaq:4536616009",
    "title": "Issuer Surveillance Analyst (Student)",
@@ -70,20 +98,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-18T10:30Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000162480485",
-   "title": "Internship International Event Marketing",
-   "location": "Leinfelden-Echterdingen, BW, DE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162480485",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T10:28:08.492Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-18T10:30Z"
   },
