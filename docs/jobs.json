@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:24Z",
+ "updated": "2026-12-18T14:29Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -35293,20 +35293,6 @@
    "ck": "cfsenergy",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5463346008",
-   "title": "TAMPA - Transportation, Internship",
-   "location": "5426 Bay Center Dr., Suite 100, Tampa, Florida 33609",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5463346008",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T09:05:08-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
