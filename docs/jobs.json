@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:27Z",
+ "updated": "2026-12-18T13:42Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -36175,20 +36175,6 @@
    "posted_at": "2026-10-23T21:35:02.297000+00:00",
    "company": "Boson Ai",
    "ck": "bosonai",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-23T00:00Z"
-  },
-  {
-   "id": "lv:foth:3f136255-1052-4b7b-abc4-0aa0c7f354c3",
-   "title": "Geology Intern (Summer 2027)",
-   "location": "Green Bay, Wisconsin",
-   "url": "https://jobs.lever.co/foth/3f136255-1052-4b7b-abc4-0aa0c7f354c3",
-   "posted": "2026-10-23",
-   "posted_at": "2026-10-23T14:56:09.347000+00:00",
-   "company": "FOTH",
-   "ck": "foth",
    "fields": [
     "other"
    ],
