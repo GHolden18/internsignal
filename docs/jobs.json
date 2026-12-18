@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:25Z",
+ "updated": "2026-12-18T19:29Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515421008",
+   "title": "FRISCO - Transportation, Internship",
+   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515421008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:26:19-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-18T19:29Z"
+  },
   {
    "id": "gh:planetlabs:8458221",
    "title": "Intern, RF Engineer",

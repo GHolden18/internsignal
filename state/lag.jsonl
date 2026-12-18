@@ -37,3 +37,4 @@
 {"id": "gh:bgeinc:5515399008", "company": "BGE", "title": "DALLAS - Transportation, Internship", "posted_at": "2026-12-18T14:09:46-05:00", "first_seen": "2026-12-18T19:12Z", "lag_min": 2, "suspect": false}
 {"id": "gh:renaissancelearning-nam:5508493008", "company": "Renaissance", "title": "Government Affairs Intern", "posted_at": "2026-12-18T14:19:54-05:00", "first_seen": "2026-12-18T19:20Z", "lag_min": 0, "suspect": false}
 {"id": "gh:planetlabs:8458221", "company": "Planet", "title": "Intern, RF Engineer", "posted_at": "2026-12-18T14:24:10-05:00", "first_seen": "2026-12-18T19:25Z", "lag_min": 1, "suspect": false}
+{"id": "gh:bgeinc:5515421008", "company": "BGE", "title": "FRISCO - Transportation, Internship", "posted_at": "2026-12-18T14:26:19-05:00", "first_seen": "2026-12-18T19:29Z", "lag_min": 3, "suspect": false}
