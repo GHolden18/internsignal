@@ -22103,5 +22103,37 @@
    "mechanical"
   ],
   "every": 5
+ },
+ {
+  "key": "hawkeye360",
+  "name": "HawkEye 360",
+  "ats": "greenhouse",
+  "slug": "hawkeye360",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "indiesemiconductor",
+  "name": "indie Semiconductor",
+  "ats": "greenhouse",
+  "slug": "indiesemiconductor",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "formic",
+  "name": "Formic",
+  "ats": "greenhouse",
+  "slug": "formic",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "industrial"
+  ]
  }
 ]
