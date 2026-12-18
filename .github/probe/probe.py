@@ -14,9 +14,16 @@ def one(c):
     except Exception as e: return dict(c,status=str(e)[:80])
 # search syntax test
 base="https://boeing.wd1.myworkdayjobs.com/wday/cxs/boeing/EXTERNAL_CAREERS/jobs"
-for q in ["intern","co-op","intern OR co-op","intern co-op","internship"]:
+import subprocess
+print("CURL", subprocess.run(["curl","-s","-o","/dev/null","-w","%{http_code}","-X","POST","-H","Content-Type: application/json","-A",scanner.UA,"-d",'{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}',base],capture_output=True,text=True).stdout)
+for q in ["intern","co-op","intern OR co-op"]:
+  try:
     d=scanner.http_json(base,{"appliedFacets":{},"limit":20,"offset":0,"searchText":q},gap=3)
     print("SEARCH",repr(q),d.get('total'),[j['title'] for j in d.get('jobPostings',[])][:6])
+  except Exception as e: print("SEARCH",q,e)
+  print("CURL", subprocess.run(["curl","-s","-o","/dev/null","-w","%{http_code}","-X","POST","-H","Content-Type: application/json","-A",scanner.UA,"-d",'{"appliedFacets":{},"limit":20,"offset":0,"searchText":"intern"}',base],capture_output=True,text=True).stdout)
+wd=[c for c in cands if c['ats']=='workday'][:40]
+cands=wd+[c for c in cands if c['ats']!='workday']
 start=time.time()
 with cf.ThreadPoolExecutor(6) as ex: res=list(ex.map(one,cands))
 print("ELAPSED",time.time()-start)

@@ -331,12 +331,18 @@ def main():
     cache = {} if args.only else load(cache_path, {})
     ETAGS.update(cache.get("etags", {}))
     last_at = cache.get("last", {})
+    # Companies whose board said "429 slow down" even after a wait rest for 30 minutes.
+    cooling = {k: v for k, v in cache.get("cooling", {}).items() if v > time.time()}
     t_now = time.time()
     minute = int(t_now // 60)
 
     def due(c):
         every = c.get("every", DEFAULT_EVERY.get(c["ats"], 0))
-        if every <= 1 or c["key"] not in scanned or args.only:
+        if args.only:
+            return True
+        if cooling.get(c["key"], 0) > t_now:
+            return False
+        if every <= 1 or c["key"] not in scanned:
             return True
         elapsed = t_now - last_at.get(c["key"], 0)
         # Spread the rotation: each company gets its own minute slot inside its interval.
@@ -373,6 +379,8 @@ def main():
             open_now.extend(carried.get(c["key"], []))
             continue
         if err is not None:
+            if isinstance(err, urllib.error.HTTPError) and err.code == 429:
+                cooling[c["key"]] = t_now + 30 * 60
             report.append(f"FAIL {c['name']}: {err}")
             open_now.extend(carried.get(c["key"], []))
             continue
@@ -412,7 +420,7 @@ def main():
 
     if not args.only:
         live = {c["key"] for c in companies}
-        save(cache_path, {"last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS})
+        save(cache_path, {"last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
 
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
