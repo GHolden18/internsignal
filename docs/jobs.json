@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:29Z",
+ "updated": "2026-12-18T14:33Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -3243,20 +3243,6 @@
    "ck": "geoprobe",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "wk:weekday-1:A7963C1BD9",
-   "title": "Marketing Intern",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://apply.workable.com/j/A7963C1BD9",
-   "posted": "2026-12-16",
-   "posted_at": "",
-   "company": "Weekday AI",
-   "ck": "weekday1",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
