@@ -1,17 +1,18 @@
 {
  "window_days": 30,
- "postings_measured": 9,
+ "postings_measured": 10,
  "median_min": 4,
  "p90_min": 210,
- "within_60_min_pct": 67,
+ "within_60_min_pct": 70,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
   "GoFundMe": 1,
+  "Kroll Bond Rating Agency": 1,
   "Ramboll": 1,
   "Robert Bosch Venture Capital": 173
  },
- "updated": "2026-12-18T16:00Z"
+ "updated": "2026-12-18T16:04Z"
 }
