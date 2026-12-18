@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:22Z",
+ "updated": "2026-12-18T08:10Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -10443,20 +10443,6 @@
    "posted_at": "2026-12-07T17:24:02.152000+00:00",
    "company": "Intropic",
    "ck": "intropic",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "gh:ivalua:8203651",
-   "title": "Value Engineering Specialist (3-Month Internship)",
-   "location": "Redwood City, CA",
-   "url": "https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T03:28:01-05:00",
-   "company": "Ivalua",
-   "ck": "ivalua",
    "fields": [
     "other"
    ],
