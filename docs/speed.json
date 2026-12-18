@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 36,
+ "postings_measured": 38,
  "median_min": 3,
  "p90_min": 237,
- "within_60_min_pct": 67,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "Astranis": 0,
   "BGE": 3,
@@ -21,10 +21,11 @@
   "Red Bull": 237,
   "Renaissance": 0,
   "Robert Bosch Venture Capital": 173,
-  "SPLC": 1,
+  "SPLC": 4,
+  "Strava": 1,
   "Superhuman": 2,
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:34Z"
+ "updated": "2026-12-18T19:35Z"
 }

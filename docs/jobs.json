@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T19:34Z",
+ "updated": "2026-12-18T19:35Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:southernpovertylawcenter:8993279002",
+   "title": "Intern, Major Gifts and Institutional Giving (Summer 2027)",
+   "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
+   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:31:08-05:00",
+   "company": "SPLC",
+   "ck": "southernpovertylawcenter",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:35Z"
+  },
+  {
+   "id": "ab:Strava:597dba32-c67a-4f71-8682-1e3cdfbe0cd3",
+   "title": "Partnership Associate (Intern)",
+   "location": "Strava Paris",
+   "url": "https://jobs.ashbyhq.com/Strava/597dba32-c67a-4f71-8682-1e3cdfbe0cd3",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:34:06.524+00:00",
+   "company": "Strava",
+   "ck": "strava",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:35Z"
+  },
   {
    "id": "gh:bgeinc:5515421008",
    "title": "FRISCO - Transportation, Internship",

@@ -44,6 +44,7 @@ ab:Sierra:34b31b67-268c-4270-b48f-72e59064c96e
 ab:Sierra:7af8aa4e-ba84-49ba-bc53-19358f4564ff
 ab:Sierra:eb8e8b58-394b-43f0-b9bd-4f1407d9aa17
 ab:Sierra:ef896ee9-e903-4a1f-84c2-537373cb9081
+ab:Strava:597dba32-c67a-4f71-8682-1e3cdfbe0cd3
 ab:Superhuman%20Platform%20Inc:27e71e6d-71a3-439d-8c1a-d918f6fb4917
 ab:Superhuman%20Platform%20Inc:51d219e3-94fa-469e-a47a-5b5e485b9f81
 ab:Superhuman%20Platform%20Inc:67f2ea53-e05d-4924-81b7-96c928d29c45
@@ -2302,6 +2303,7 @@ gh:southernpovertylawcenter:8965539002
 gh:southernpovertylawcenter:8967767002
 gh:southernpovertylawcenter:8985982002
 gh:southernpovertylawcenter:8993166002
+gh:southernpovertylawcenter:8993279002
 gh:spaceium:4258525009
 gh:spaceium:4368438009
 gh:spaceium:4368439009
