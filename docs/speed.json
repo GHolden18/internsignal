@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 13,
+ "postings_measured": 14,
  "median_min": 2,
  "p90_min": 173,
- "within_60_min_pct": 77,
+ "within_60_min_pct": 79,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
@@ -15,7 +15,8 @@
   "Pacific Fusion": 0,
   "Ramboll": 1,
   "Robert Bosch Venture Capital": 173,
-  "Superhuman": 2
+  "Superhuman": 2,
+  "Verkada": 0
  },
- "updated": "2026-12-18T17:26Z"
+ "updated": "2026-12-18T17:34Z"
 }

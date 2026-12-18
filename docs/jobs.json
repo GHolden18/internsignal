@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T17:26Z",
+ "updated": "2026-12-18T17:34Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:verkada:5326620007",
+   "title": "Product Design Mechanical Engineer (Summer Co-op)",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T12:34:01-05:00",
+   "company": "Verkada",
+   "ck": "verkada",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-18T17:34Z"
+  },
   {
    "id": "gh:pacificfusion:4556920009",
    "title": "Summer 2027 Pulsed Power Engineering Internship",
