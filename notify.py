@@ -22,14 +22,33 @@ body = "\n".join(lines)
 first = new[0]
 subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) - 1} more)" if len(new) > 1 else "")
 
+H = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
+
+def paid_tag_id():
+    """Buttondown filters need the tag's id, not its name."""
+    url = "https://api.buttondown.com/v1/tags"
+    while url:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=30) as r:
+            page = json.load(r)
+        for t in page.get("results", []):
+            if t.get("name") == "paid-season":
+                return t["id"]
+        url = page.get("next")
+    return None
+
+tag_id = paid_tag_id()
+if not tag_id:
+    print("no paid-season tag yet (no paying buyers); skipping")
+    sys.exit(0)
+
 status = "about_to_send" if os.environ.get("ALERT_MODE") == "send" else "draft"
 req = urllib.request.Request(
     "https://api.buttondown.com/v1/emails",
     # Instant alerts go only to paying buyers (season pass or bundle), tagged by the playbook webhook.
     data=json.dumps({"subject": subject[:140], "body": body, "status": status,
                      "filters": {"predicate": "and", "groups": [], "filters": [
-                         {"field": "subscriber.tags", "operator": "contains", "value": "paid-season"}]}}).encode(),
-    headers={"Authorization": f"Token {key}", "Content-Type": "application/json"},
+                         {"field": "subscriber.tags", "operator": "contains", "value": tag_id}]}}).encode(),
+    headers=H,
 )
 with urllib.request.urlopen(req, timeout=30) as r:
     print("buttondown", r.status, status)
