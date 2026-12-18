@@ -1391,7 +1391,6 @@ gh:grahamcapitalmanagement:4733835005
 gh:graphcore:8857642002
 gh:graphcore:8894738002
 gh:graphcore:8959826002
-gh:grassrootsanalytics:4724135006
 gh:grassrootsanalytics:4724145006
 gh:gravitonresearchcapital:8899671002
 gh:groma:4743488005

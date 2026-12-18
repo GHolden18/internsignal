@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:35Z",
+ "updated": "2026-12-18T15:41Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -36484,20 +36484,6 @@
    "posted_at": "2026-10-22T09:11:11-04:00",
    "company": "EQT Corporation",
    "ck": "eqtcorporation",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
-   "id": "gh:grassrootsanalytics:4724135006",
-   "title": "Digital Intern | Spring 2027",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://job-boards.greenhouse.io/grassrootsanalytics/jobs/4724135006",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T14:03:50-04:00",
-   "company": "Grassroots Analytics",
-   "ck": "grassrootsanalytics",
    "fields": [
     "other"
    ],
