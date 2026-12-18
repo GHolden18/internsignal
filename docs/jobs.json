@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:07Z",
+ "updated": "2026-12-18T21:14Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -26193,20 +26193,6 @@
    "first_seen": "2026-11-13T00:00Z"
   },
   {
-   "id": "ab:reliable-robotics:9e609f4f-cf1c-4171-9140-54e05c5195de",
-   "title": "Reliability Engineering Intern (Summer 2027)",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.ashbyhq.com/reliable-robotics/9e609f4f-cf1c-4171-9140-54e05c5195de",
-   "posted": "2026-11-13",
-   "posted_at": "2026-11-13T17:54:48.110+00:00",
-   "company": "Reliable Robotics",
-   "ck": "reliablerobotics",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
    "id": "ab:reliable-robotics:f4324206-46a8-460d-b674-53d6e0c4423a",
    "title": "System Integration & Test Intern (Summer 2027)",
    "location": "Mountain View, CA",
@@ -35466,12 +35452,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720294006",
+   "id": "gh:sharkninjaoperatingllc:4720208006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:51:59-04:00",
+   "posted_at": "2026-10-27T12:39:23-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
@@ -35480,12 +35466,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720208006",
+   "id": "gh:sharkninjaoperatingllc:4720294006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:39:23-04:00",
+   "posted_at": "2026-10-27T12:51:59-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
