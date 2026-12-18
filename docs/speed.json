@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 12,
- "median_min": 3,
+ "postings_measured": 13,
+ "median_min": 2,
  "p90_min": 173,
- "within_60_min_pct": 75,
+ "within_60_min_pct": 77,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
@@ -12,9 +12,10 @@
   "GoFundMe": 1,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
+  "Pacific Fusion": 0,
   "Ramboll": 1,
   "Robert Bosch Venture Capital": 173,
   "Superhuman": 2
  },
- "updated": "2026-12-18T17:13Z"
+ "updated": "2026-12-18T17:26Z"
 }

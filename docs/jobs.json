@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T17:13Z",
+ "updated": "2026-12-18T17:26Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:pacificfusion:4556920009",
+   "title": "Summer 2027 Pulsed Power Engineering Internship",
+   "location": "Los Lunas, NM",
+   "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T12:26:01-05:00",
+   "company": "Pacific Fusion",
+   "ck": "pacificfusion",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-18T17:26Z"
+  },
   {
    "id": "gh:lucidmotors:5290822007",
    "title": "AME Intern - Powertrain",
