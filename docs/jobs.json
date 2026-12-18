@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:33Z",
+ "updated": "2026-12-18T22:39Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -13386,20 +13386,6 @@
    "ck": "schonfeld",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "lv:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
-   "title": "Software Engineer Intern - 2027 Summer",
-   "location": "Atlanta, GA - Hybrid",
-   "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T16:16:56.523000+00:00",
-   "company": "Sonatype",
-   "ck": "sonatype",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
