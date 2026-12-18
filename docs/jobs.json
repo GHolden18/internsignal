@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T19:39Z",
+ "updated": "2026-12-18T19:41Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:hudson-pacific-properties:57190e57-9c97-42bc-8787-08e872fb95dd",
+   "title": "2027 NextGen Summer Internship - Marketing and Communications",
+   "location": "Los Angeles CA",
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/57190e57-9c97-42bc-8787-08e872fb95dd",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:38:21.100+00:00",
+   "company": "Hudson Pacific Properties",
+   "ck": "hudsonpacificproperties",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T19:41Z"
+  },
+  {
+   "id": "ab:hudson-pacific-properties:eb70298e-3176-4892-91d6-9723d02434f2",
+   "title": "2027 NextGen Summer Internship - Leasing Analysis",
+   "location": "Los Angeles CA",
+   "url": "https://jobs.ashbyhq.com/hudson-pacific-properties/eb70298e-3176-4892-91d6-9723d02434f2",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:36:45.329+00:00",
+   "company": "Hudson Pacific Properties",
+   "ck": "hudsonpacificproperties",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:41Z"
+  },
   {
    "id": "gh:bgeinc:5515449008",
    "title": "DALLAS - Transportation, Internship",
