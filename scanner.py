@@ -89,6 +89,7 @@ def fetch_greenhouse(c):
             "location": (j.get("location") or {}).get("name", ""),
             "url": j.get("absolute_url", ""),
             "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
+            "posted_at": j.get("first_published") or "",  # exact publish time, for speed tracking
         }
 
 
@@ -103,6 +104,7 @@ def fetch_lever(c):
             "location": cats.get("location", ""),
             "url": j.get("hostedUrl", ""),
             "posted": dt.datetime.fromtimestamp(ts / 1000, dt.timezone.utc).strftime("%Y-%m-%d") if ts else "",
+            "posted_at": dt.datetime.fromtimestamp(ts / 1000, dt.timezone.utc).isoformat() if ts else "",
         }
 
 
@@ -115,6 +117,7 @@ def fetch_ashby(c):
             "location": j.get("location", ""),
             "url": j.get("jobUrl", ""),
             "posted": (j.get("publishedAt") or "")[:10],
+            "posted_at": j.get("publishedAt") or "",
         }
 
 
@@ -166,6 +169,55 @@ def save(path, obj):
     os.replace(tmp, path)
 
 
+def parse_ts(s):
+    """Parse an ISO timestamp from a job board (or our own HH:MMZ stamps) to an aware datetime."""
+    if not s:
+        return None
+    s = s.strip().replace("Z", "+00:00")
+    try:
+        t = dt.datetime.fromisoformat(s)
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def append_jsonl(path, rows):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "a") as f:
+        for r in rows:
+            f.write(json.dumps(r) + "\n")
+
+
+def speed_summary(lag_path, days=30):
+    """How fast we catch postings: minutes from the company publishing to our first sighting."""
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    lags, by_co = [], {}
+    if os.path.exists(lag_path):
+        for line in open(lag_path):
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            t = parse_ts(r.get("first_seen"))
+            if not t or t < cutoff or r.get("lag_min") is None or r.get("suspect"):
+                continue
+            lags.append(r["lag_min"])
+            by_co.setdefault(r["company"], []).append(r["lag_min"])
+
+    def pct(xs, q):
+        xs = sorted(xs)
+        return xs[min(len(xs) - 1, int(q * len(xs)))] if xs else None
+
+    return {
+        "window_days": days,
+        "postings_measured": len(lags),
+        "median_min": pct(lags, 0.5),
+        "p90_min": pct(lags, 0.9),
+        "within_60_min_pct": round(100 * sum(x <= 60 for x in lags) / len(lags)) if lags else None,
+        "by_company_median_min": {c: pct(v, 0.5) for c, v in sorted(by_co.items())},
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", action="store_true", help="record everything as seen, alert nothing")
@@ -178,6 +230,8 @@ def main():
         companies = [c for c in companies if c["key"] in keep]
 
     seen = load(os.path.join(ROOT, "state", "seen.json"), {})
+    scanned = set(load(os.path.join(ROOT, "state", "companies_scanned.json"), []))
+    lag_rows = []
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     open_now, new, report = [], [], []
 
@@ -203,13 +257,33 @@ def main():
                 seen[p["id"]] = stamp
                 if not args.seed:
                     new.append(p)
+                    # Speed check: compare the company's own publish time with when we first saw it.
+                    # Skip companies scanned for the first time (their whole backlog looks "new").
+                    pub, seen_t = parse_ts(p.get("posted_at")), parse_ts(now)
+                    if c["key"] in scanned and pub and seen_t:
+                        lag = round((seen_t - pub).total_seconds() / 60)
+                        lag_rows.append({
+                            "id": p["id"], "company": c["name"], "title": p["title"],
+                            "posted_at": p["posted_at"], "first_seen": now, "lag_min": lag,
+                            # Over 3 days usually means a repost or a back-dated listing, not a slow catch.
+                            "suspect": lag > 3 * 24 * 60 or lag < -5,
+                        })
             p["first_seen"] = seen[p["id"]]
             open_now.append(p)
+        scanned.add(c["key"])
 
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
     save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "jobs": open_now})
     save(os.path.join(ROOT, "out", "new.json"), new)
+    save(os.path.join(ROOT, "state", "companies_scanned.json"), sorted(scanned))
+    append_jsonl(os.path.join(ROOT, "state", "lag.jsonl"), lag_rows)
+    append_jsonl(os.path.join(ROOT, "state", "runs.jsonl"), [{
+        "at": now, "companies_ok": sum(r.startswith("ok") for r in report),
+        "companies_failed": sum(r.startswith("FAIL") for r in report), "new": len(new)}])
+    speed = speed_summary(os.path.join(ROOT, "state", "lag.jsonl"))
+    speed["updated"] = now
+    save(os.path.join(ROOT, "docs", "speed.json"), speed)
 
     lines = [f"# {len(new)} new internship posting(s), {now}", ""]
     for p in new:
@@ -219,6 +293,10 @@ def main():
 
     print("\n".join(report))
     print(f"open intern postings: {len(open_now)}, new this run: {len(new)}")
+    for r in lag_rows:
+        print(f"speed: {r['company']} | {r['title']} | caught {r['lag_min']} min after posting" + (" (suspect)" if r["suspect"] else ""))
+    print(f"speed, last 30 days: median {speed['median_min']} min, 90% within {speed['p90_min']} min, "
+          f"{speed['postings_measured']} postings measured")
     if any(r.startswith("FAIL") for r in report) and not open_now:
         sys.exit(1)
 
