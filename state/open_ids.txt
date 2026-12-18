@@ -881,7 +881,6 @@ gh:bgeinc:5415804008
 gh:bgeinc:5415826008
 gh:bgeinc:5416112008
 gh:bgeinc:5416122008
-gh:bgeinc:5416162008
 gh:bgeinc:5441465008
 gh:bgeinc:5451646008
 gh:bgeinc:5461892008
@@ -894,6 +893,7 @@ gh:bgeinc:5514069008
 gh:bgeinc:5514085008
 gh:bgeinc:5514098008
 gh:bgeinc:5514966008
+gh:bgeinc:5515283008
 gh:billiontoone:4747865005
 gh:biohub:8400682
 gh:blueskyinnovators:5509134008
@@ -2401,6 +2401,7 @@ gh:tactilemedical:4535008009
 gh:tactilemedical:4539604009
 gh:tactilemedical:4547461009
 gh:tanium:8176398
+gh:tanium:8176472
 gh:tanium:8180996
 gh:tanium:8181017
 gh:tanium:8181019

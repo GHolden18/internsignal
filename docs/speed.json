@@ -1,11 +1,11 @@
 {
  "window_days": 30,
- "postings_measured": 25,
- "median_min": 26,
+ "postings_measured": 27,
+ "median_min": 4,
  "p90_min": 238,
- "within_60_min_pct": 52,
+ "within_60_min_pct": 56,
  "by_company_median_min": {
-  "BGE": 0,
+  "BGE": 4,
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
@@ -18,7 +18,8 @@
   "Red Bull": 237,
   "Robert Bosch Venture Capital": 173,
   "Superhuman": 2,
+  "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T18:16Z"
+ "updated": "2026-12-18T18:33Z"
 }

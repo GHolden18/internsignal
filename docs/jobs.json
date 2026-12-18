@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-18T18:16Z",
+ "updated": "2026-12-18T18:33Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515283008",
+   "title": "FORT WORTH - Construction Management, Internship",
+   "location": "777 Main St., Suite 1900, Fort Worth, Texas 76102",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515283008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T13:28:52-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-18T18:33Z"
+  },
+  {
+   "id": "gh:tanium:8176472",
+   "title": "AI Data Scientist Intern - Summer 2027",
+   "location": "Durham, NC (Hybrid); Emeryville, CA (Hybrid)",
+   "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T13:31:14-05:00",
+   "company": "Tanium",
+   "ck": "tanium",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T18:33Z"
+  },
   {
    "id": "sr:RedBull:744000167903619",
    "title": "Field Marketing Events Intern",
@@ -33033,20 +33061,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333074",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:26-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333122",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
@@ -33061,12 +33075,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328662",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "id": "gh:stripe:8333074",
+   "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:28-04:00",
+   "posted_at": "2026-10-30T12:19:26-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33081,6 +33095,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:24-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328662",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:28-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -42969,20 +42997,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194291",
-   "title": "Data Analyst, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:29-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:stripe:8194287",
    "title": "Data Analyst, Intern",
    "location": "Toronto",
@@ -42997,12 +43011,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194283",
-   "title": "PhD Data Scientist, Intern",
+   "id": "gh:stripe:8194291",
+   "title": "Data Analyst, Intern",
    "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:25-04:00",
+   "posted_at": "2026-10-01T11:05:29-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -43017,6 +43031,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8194285",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T11:05:33-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8194283",
+   "title": "PhD Data Scientist, Intern",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T11:05:25-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53131,20 +53159,6 @@
    "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5415657008",
    "posted": "2026-09-03",
    "posted_at": "2026-09-03T21:00:22-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5416162008",
-   "title": "FORT WORTH - Construction Management, Internship",
-   "location": "777 Main St., Suite 1900, Fort Worth, Texas 76102",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5416162008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T21:14:35-04:00",
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
