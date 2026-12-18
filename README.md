@@ -1,6 +1,6 @@
 # InternSignal (working name): engineering internship alerts
 
-Every 5 minutes, a GitHub Action checks 21 engineering companies' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
+An always-on computer (Orgo, about once a minute) and a backup GitHub Action (every 5 minutes) check over 2,000 engineering employers' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
 
 ## What's here
 - `scanner.py`: checks the boards in `companies.json` and writes `docs/jobs.json` (the site list), `state/seen.json` (what we've already seen) and `out/new.json` (new since the last run).
@@ -19,7 +19,9 @@ Every 5 minutes, a GitHub Action checks 21 engineering companies' public job boa
 
 ## Rules
 - No company logos and nothing that implies a company endorses this. The footer already says so.
-- Respect each job board: one request per company per hour, with 2 seconds between companies. If a site blocks automated checks, park the company; don't work around the block.
+- Respect each job board: hand-picked companies (no `every` in companies.json) are checked every run; the rest rotate, so each is checked about every 5 minutes (`every`). Boards are asked with their ETag, so an unchanged board answers "304 not modified" and nothing is downloaded. A limited number of parallel requests per hiring system (`WORKERS` in scanner.py), gzip, and a 30-minute rest for any company whose board says "429 slow down". If a site blocks automated checks, park the company; don't work around the block.
+- Hiring systems used: Greenhouse, Lever, Ashby, SmartRecruiters and Workable public job feeds. Workday (Boeing, NVIDIA, Northrop and most big primes) blocks a whole computer after a few requests (tested Dec 18, 2026 from GitHub), so those stay in companies-not-active.json.
+- If a board fails or isn't due this run, its postings from the last run are kept, so nothing looks closed by mistake. `cache/checks.json` (not in git) holds last-check times and ETags.
 
 ## Fast scanner on Orgo (optional)
 `orgo/runner.sh` runs the scan about once a minute on an always-on computer. Settings live in `~/.internsignal.env` on that computer (a GitHub fine-grained token with Contents read/write on this repo only, and later the Buttondown key). Start it with:

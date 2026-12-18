@@ -129,7 +129,7 @@
       <div class="links"><a href="#openings">OPENINGS</a><a href="#playbook">PLAYBOOK</a><a href="#pricing">PRICING</a><a href="#openings" onclick="setTimeout(()=>document.getElementById('co').focus(),400)">COMPANIES</a></div>
     </nav>
     <h1>Find it first.<br>Land it with the playbook.</h1>
-    <p class="sub">New engineering internships and co-ops from <span id="h-cos">80+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
+    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
     <div class="hbot">
       <!-- Signup: Buttondown newsletter "internsignal". -->
       <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
@@ -272,7 +272,7 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;
   document.getElementById("s-roles").textContent = jobs.length;
-  const tracked = d.tracked || "80+";
+  const tracked = d.tracked ? Number(d.tracked).toLocaleString("en-US") : "2,000+";
   document.getElementById("s-cos").textContent = tracked;
   document.getElementById("s-week").textContent = jobs.filter(j => seenAt(j) > weekAgo).length;
   const sel = document.getElementById("co");

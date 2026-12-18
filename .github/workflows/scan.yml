@@ -33,6 +33,13 @@ jobs:
             echo "Fast scanner on Orgo is active; skipping backup run."
             echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
+      - name: Restore board cache (last-check times and ETags, so unchanged boards aren't re-downloaded)
+        if: steps.orgo.outputs.skip != 'true'
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: board-cache-${{ github.run_id }}
+          restore-keys: board-cache-
       - name: Scan job boards
         if: steps.orgo.outputs.skip != 'true'
         run: python scanner.py

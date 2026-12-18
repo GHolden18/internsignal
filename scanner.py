@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Internship alert scanner.
 
-Checks aerospace, space and defense company job boards for new intern and
+Checks engineering employers' public job boards for new intern and
 co-op postings, remembers what it has already seen, and writes:
 
   state/seen.json      ids of every posting already seen
@@ -19,13 +19,18 @@ Usage:
 """
 
 import argparse
+import concurrent.futures as cf
 import datetime as dt
+import gzip
+import hashlib
 import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -48,22 +53,55 @@ FIELDS = {
 }
 
 
-def http_json(url, body=None, timeout=30):
+class NotModified(Exception):
+    """The board hasn't changed since our last check (HTTP 304), so nothing was downloaded."""
+
+
+# ETag per board URL, so an unchanged board answers "304 not modified" with no download.
+ETAGS = {}
+_host_locks, _host_last = {}, {}
+_host_guard = threading.Lock()
+
+
+def host_wait(host, gap):
+    """Space requests to one host by at least `gap` seconds, across threads."""
+    with _host_guard:
+        lock = _host_locks.setdefault(host, threading.Lock())
+    with lock:
+        wait = _host_last.get(host, 0) + gap - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        _host_last[host] = time.monotonic()
+
+
+def http_json(url, body=None, timeout=30, gap=0):
     data = None
-    headers = {"User-Agent": UA, "Accept": "application/json"}
+    headers = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip"}
     if body is not None:
         data = json.dumps(body).encode()
         headers["Content-Type"] = "application/json"
+    elif url in ETAGS:
+        headers["If-None-Match"] = ETAGS[url]
+    host = url.split("/")[2]
     for attempt in range(2):
+        if gap:
+            host_wait(host, gap)
         req = urllib.request.Request(url, data=data, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+                if body is None and r.headers.get("ETag"):
+                    ETAGS[url] = r.headers["ETag"]
+                return json.loads(raw.decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
-            # Be polite: if the site says "slow down", wait as long as it asks, once.
+            if e.code == 304:
+                raise NotModified()
+            # Be polite: if the site says "slow down", wait as long as it asks (up to 30s), once.
             if e.code == 429 and attempt == 0:
-                wait = int(e.headers.get("Retry-After") or 30)
-                time.sleep(min(wait, 120))
+                wait = int(e.headers.get("Retry-After") or 15)
+                time.sleep(min(wait, 30))
                 continue
             raise
 
@@ -128,7 +166,8 @@ def fetch_workday(c):
     for term in c.get("search", ["intern", "co-op"]):
         offset = 0
         while offset < 200:
-            d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term})
+            # Workday throttles bursts, so keep at least 3 seconds between requests to one host.
+            d = http_json(f"{base}/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term}, gap=3)
             posts = d.get("jobPostings", [])
             for j in posts:
                 path = j.get("externalPath", "")
@@ -145,10 +184,60 @@ def fetch_workday(c):
             if len(posts) < 20:
                 break
             offset += 20
-            time.sleep(0.5)
 
 
-FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby, "workday": fetch_workday}
+def fetch_smartrecruiters(c):
+    """SmartRecruiters' public Posting API (meant for career sites and job boards).
+    Big employers list thousands of jobs here, so ask only for intern and co-op matches."""
+    ids = set()
+    for term in ("intern", "co-op", "student"):
+        offset = 0
+        while offset < 500:
+            d = http_json(f"https://api.smartrecruiters.com/v1/companies/{c['slug']}/postings"
+                          f"?q={urllib.parse.quote(term)}&limit=100&offset={offset}", gap=0.3)
+            posts = d.get("content", [])
+            for j in posts:
+                if j["id"] in ids:
+                    continue
+                ids.add(j["id"])
+                loc = j.get("location") or {}
+                yield {
+                    "id": f"sr:{c['slug']}:{j['id']}",
+                    "title": (j.get("name") or "").strip(),
+                    "location": ", ".join(x for x in (loc.get("city"), loc.get("region"), (loc.get("country") or "").upper()) if x),
+                    "url": f"https://jobs.smartrecruiters.com/{c['slug']}/{j['id']}",
+                    "posted": (j.get("releasedDate") or "")[:10],
+                    "posted_at": j.get("releasedDate") or "",
+                }
+            if len(posts) < 100:
+                break
+            offset += 100
+
+
+def fetch_workable(c):
+    """Workable's public job widget feed (what companies embed on their own sites)."""
+    d = http_json(f"https://apply.workable.com/api/v1/widget/accounts/{c['slug']}", gap=0.5)
+    for j in d.get("jobs", []):
+        loc = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        yield {
+            "id": f"wk:{c['slug']}:{j.get('shortcode')}",
+            "title": (j.get("title") or "").strip(),
+            "location": loc,
+            "url": j.get("url") or j.get("shortlink") or "",
+            "posted": (j.get("published_on") or "")[:10],
+            "posted_at": "",
+        }
+
+
+FETCHERS = {"greenhouse": fetch_greenhouse, "lever": fetch_lever, "ashby": fetch_ashby, "workday": fetch_workday,
+            "smartrecruiters": fetch_smartrecruiters, "workable": fetch_workable}
+
+# How many boards of each hiring system are checked at once. Greenhouse starts answering
+# "429 slow down" above a handful of parallel requests; Workday gets one host at a time per thread.
+WORKERS = {"greenhouse": 4, "lever": 3, "ashby": 2, "workday": 3, "smartrecruiters": 2, "workable": 2}
+# Default minutes between checks of one company. Hand-picked companies (no "every" set) are
+# checked on every run; the big list rotates so each run only touches a slice of it.
+DEFAULT_EVERY = {"workday": 5}
 
 
 # ---------- main run ----------
@@ -235,18 +324,80 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     open_now, new, report = [], [], []
 
-    for i, c in enumerate(companies):
-        if i:
-            time.sleep(1)  # space out requests so no site gets hammered
+    # Last run's open postings, by company: kept as they were for any company that isn't
+    # checked this run (not due yet, unchanged since last check, or its board failed),
+    # so one flaky board never makes its postings look closed.
+    prev_jobs = load(os.path.join(ROOT, "docs", "jobs.json"), {}).get("jobs", [])
+    name_to_key = {c["name"]: c["key"] for c in companies}
+    carried = {}
+    for p in prev_jobs:
+        carried.setdefault(p.get("ck") or name_to_key.get(p.get("company")), []).append(p)
+
+    # When each company was last checked, plus board ETags. Kept outside git (cache/), so a
+    # missing cache just means everything is checked once.
+    cache_path = os.path.join(ROOT, "cache", "checks.json")
+    cache = {} if args.only else load(cache_path, {})
+    ETAGS.update(cache.get("etags", {}))
+    last_at = cache.get("last", {})
+    # Companies whose board said "429 slow down" even after a wait rest for 30 minutes.
+    cooling = {k: v for k, v in cache.get("cooling", {}).items() if v > time.time()}
+    t_now = time.time()
+    minute = int(t_now // 60)
+
+    def due(c):
+        every = c.get("every", DEFAULT_EVERY.get(c["ats"], 0))
+        if args.only:
+            return True
+        if cooling.get(c["key"], 0) > t_now:
+            return False
+        if every <= 1 or c["key"] not in scanned:
+            return True
+        elapsed = t_now - last_at.get(c["key"], 0)
+        # Spread the rotation: each company gets its own minute slot inside its interval.
+        slot = int(hashlib.md5(c["key"].encode()).hexdigest(), 16) % every
+        return elapsed >= (every + 1) * 60 or (minute % every == slot and elapsed >= (every - 1) * 60)
+
+    def check(c):
         try:
-            postings = list(FETCHERS[c["ats"]](c))
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError) as e:
-            report.append(f"FAIL {c['name']}: {e}")
+            return c, list(FETCHERS[c["ats"]](c)), None
+        except NotModified:
+            return c, None, "unchanged"
+        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, OSError) as e:
+            return c, None, e
+
+    todo = [c for c in companies if due(c)]
+    results = {}
+    pools = {ats: cf.ThreadPoolExecutor(WORKERS.get(ats, 2)) for ats in {c["ats"] for c in todo}}
+    futures = [pools[c["ats"]].submit(check, c) for c in todo]
+    for f in futures:
+        c, postings, err = f.result()
+        results[c["key"]] = (postings, err)
+    for pool in pools.values():
+        pool.shutdown()
+    print(f"checked {len(todo)} of {len(companies)} companies this run "
+          f"({sum(1 for v in results.values() if v[1] == 'unchanged')} unchanged since last check)")
+
+    for c in companies:
+        if c["key"] not in results:
+            open_now.extend(carried.get(c["key"], []))
             continue
+        postings, err = results[c["key"]]
+        if err == "unchanged":
+            last_at[c["key"]] = t_now
+            open_now.extend(carried.get(c["key"], []))
+            continue
+        if err is not None:
+            if isinstance(err, urllib.error.HTTPError) and err.code == 429:
+                cooling[c["key"]] = t_now + 30 * 60
+            report.append(f"FAIL {c['name']}: {err}")
+            open_now.extend(carried.get(c["key"], []))
+            continue
+        last_at[c["key"]] = t_now
         interns = [p for p in postings if is_intern(p["title"])]
         report.append(f"ok   {c['name']}: {len(postings)} postings, {len(interns)} intern")
         for p in interns:
             p["company"] = c["name"]
+            p["ck"] = c["key"]
             p["fields"] = tag_fields(p["title"])
             if p["id"] not in seen:
                 # On the first (seed) run, date old postings by when the company posted them,
@@ -274,6 +425,10 @@ def main():
             p["first_seen"] = seen[p["id"]]
             open_now.append(p)
         scanned.add(c["key"])
+
+    if not args.only:
+        live = {c["key"] for c in companies}
+        save(cache_path, {"last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
 
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
@@ -303,7 +458,7 @@ def main():
         print(f"speed: {r['company']} | {r['title']} | caught {r['lag_min']} min after posting" + (" (suspect)" if r["suspect"] else ""))
     print(f"speed, last 30 days: median {speed['median_min']} min, 90% within {speed['p90_min']} min, "
           f"{speed['postings_measured']} postings measured")
-    if any(r.startswith("FAIL") for r in report) and not open_now:
+    if report and all(r.startswith("FAIL") for r in report) and not open_now:
         sys.exit(1)
 
 
