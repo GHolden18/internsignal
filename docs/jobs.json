@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:25Z",
+ "updated": "2026-12-18T15:35Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -141,6 +141,20 @@
    "ck": "boschgroup",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-12-18T10:30Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000162480485",
+   "title": "Internship International Event Marketing",
+   "location": "Leinfelden-Echterdingen, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162480485",
+   "posted": "2026-11-19",
+   "posted_at": "2026-11-19T10:28:08.492Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-12-18T10:30Z"
   },
@@ -12132,20 +12146,6 @@
    "fields": [
     "software",
     "systems"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000165187141",
-   "title": "Working Student in Planning Team",
-   "location": "Cluj, Jucu, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165187141",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T08:50:03.069Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -33095,20 +33095,6 @@
    "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8107647003",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T13:38:41-04:00",
-   "company": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
-   "ck": "fccincinnati",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
-   "id": "gh:fccincinnati:8106933003",
-   "title": "Guest Experience Intern",
-   "location": "Cincinnati, OH",
-   "url": "https://job-boards.greenhouse.io/fccincinnati/jobs/8106933003",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:43:48-04:00",
    "company": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
    "ck": "fccincinnati",
    "fields": [
