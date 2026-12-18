@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 50,
+ "postings_measured": 51,
  "median_min": 3,
- "p90_min": 210,
+ "p90_min": 206,
  "within_60_min_pct": 76,
  "by_company_median_min": {
   "Astranis": 0,
@@ -10,6 +10,7 @@
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
+  "Eulerity": 2,
   "Eurofins": 116,
   "GoFundMe": 1,
   "Hudson Pacific Properties": 2,
@@ -28,5 +29,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:55Z"
+ "updated": "2026-12-18T19:58Z"
 }
