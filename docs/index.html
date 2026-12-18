@@ -71,12 +71,24 @@
   .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
   .age.fresh { color:#0a7a3e; font-weight:600; }
   .more { margin:16px 0 0; text-align:center; }
+  .playbook { position:relative; overflow:hidden; margin:56px 0; background:#07090d; color:#eef2f8; border-radius:18px; }
+  .pb-bg { position:absolute; inset:-60px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.04) 14px 16px),radial-gradient(50% 70% at 12% 20%,rgba(59,130,246,.55) 0%,transparent 60%),radial-gradient(40% 60% at 95% 95%,rgba(30,64,175,.6) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); }
+  .pb-in { position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:48px; padding:56px; align-items:start; }
+  .pb-lab { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.12em; color:#cfe0ff; }
+  .pb-lab span { margin-left:10px; padding:3px 8px; border:1px solid rgba(238,242,248,.35); border-radius:4px; color:#eef2f8; }
+  .playbook h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(48px,7vw,88px); line-height:.95; letter-spacing:-.04em; margin:18px 0 18px; font-weight:700; }
+  .pb-head p { color:#b6c4d9; font-size:17px; max-width:44ch; margin:0 0 28px; }
+  .pb-cta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .pb-note { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.08em; color:#8ea3c2; text-transform:uppercase; }
+  .pb-ch { list-style:none; margin:0; padding:0; border-top:1px solid rgba(238,242,248,.14); }
+  .pb-ch li { display:grid; grid-template-columns:44px 1fr; column-gap:8px; padding:14px 0; border-bottom:1px solid rgba(238,242,248,.14); font-weight:600; font-size:17px; }
+  .pb-ch li span { grid-row:span 2; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; color:#5b9bff; padding-top:4px; }
+  .pb-ch li em { font-style:normal; font-weight:400; font-size:14px; color:#8ea3c2; }
+  .btn { display:inline-block; padding:12px 18px; border-radius:8px; border:0; color:#fff; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+  @media (max-width:820px) { .pb-in { grid-template-columns:1fr; padding:32px 22px; gap:32px; } }
   .more .btn { background:var(--ink); }
-  .playbook { margin:56px 0; padding:36px; background:var(--ink); color:#fff; border-radius:18px; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:24px; align-items:center; }
-  .playbook p { color:var(--navy-text); margin:6px 0 0; max-width:56ch; }
-  .playbook .soon { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent2); }
   footer { padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
-  @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } .playbook { grid-template-columns:1fr; } }
+  @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
   @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } }
 </style>
 </head>
@@ -119,12 +131,27 @@
   </section>
 
   <section class="playbook" id="playbook">
-    <div>
-      <div class="soon">Coming soon</div>
-      <h2>The Internship Playbook</h2>
-      <p>Built by a two-time NASA intern and defense-industry intern with a return offer. The exact steps behind every offer: who to reach, what to send, and how to turn a 15-minute call into a referral.</p>
+    <div class="pb-bg" aria-hidden="true"></div>
+    <div class="pb-in">
+      <div class="pb-head">
+        <div class="pb-lab">• [THE PLAYBOOK] <span>COMING SOON</span></div>
+        <h2>Land it.</h2>
+        <p>The exact steps behind two NASA internships and a defense-industry return offer: who to reach, what to send, and how one 15-minute call turns into a referral.</p>
+        <div class="pb-cta">
+          <a class="pill solid" href="#signup" onclick="document.getElementById('email').focus();return false;">GET EARLY ACCESS ↗</a>
+          <span class="pb-note">Free alert subscribers hear first.</span>
+        </div>
+      </div>
+      <ol class="pb-ch">
+        <li><span>01</span>Find your people<em>Alumni at any company, no Premium</em></li>
+        <li><span>02</span>The first message<em>Short, curious, gets replies</em></li>
+        <li><span>03</span>The 15-minute call<em>Five questions that open doors</em></li>
+        <li><span>04</span>Apply early<em>Timing, alerts and a deadline plan</em></li>
+        <li><span>05</span>The résumé that gets read<em>What engineers actually skim for</em></li>
+        <li><span>06</span>Funding routes most students miss<em>Make yourself easy to host</em></li>
+        <li><span>07</span>Turn one internship into the next<em>Network from the inside</em></li>
+      </ol>
     </div>
-    <a class="btn" href="#top" onclick="document.getElementById('email').focus(); return false;" style="text-decoration:none">Get early access</a>
   </section>
 
   <section id="openings">
