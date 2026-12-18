@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:43Z",
+ "updated": "2026-12-18T17:53Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -41802,20 +41802,6 @@
    "fields": [
     "mechanical",
     "electrical"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "gh:arcboatcompany:5442902008",
-   "title": "Vehicle Controls Engineering Intern",
-   "location": "Torrance, CA",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442902008",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T13:05:53-04:00",
-   "company": "Arc",
-   "ck": "arcboatcompany",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
