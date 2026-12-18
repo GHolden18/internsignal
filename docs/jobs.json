@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T03:40Z",
- "tracked": 82,
+ "updated": "2026-12-18T04:34Z",
+ "tracked": 2155,
  "jobs": [
   {
    "id": "gh:planetlabs:8458821",
@@ -157,6 +157,20 @@
    "company": "MongoDB",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-12-17T00:00Z"
+  },
+  {
+   "id": "wk:perryhomes:FDAB63789A",
+   "title": "2027 Summer Construction Management Internship - Jacksonville, Florida",
+   "location": "Jacksonville, Florida, United States",
+   "url": "https://apply.workable.com/j/FDAB63789A",
+   "posted": "2026-12-17",
+   "posted_at": "",
+   "company": "Perry Homes",
+   "ck": "perryhomes",
+   "fields": [
+    "civil"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -330,6 +344,202 @@
    "first_seen": "2026-12-16T00:00Z"
   },
   {
+   "id": "wk:premium-merchant-funding-3:46C731A4A8",
+   "title": "Part-Time Finance Intern - Fresh Meadows, Queens",
+   "location": "Flushing, New York, United States",
+   "url": "https://apply.workable.com/j/46C731A4A8",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "Premium Merchant Funding",
+   "ck": "premiummerchantfunding3",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:1B760E701F",
+   "title": "Teen Health Education Internship",
+   "location": "Charleston, West Virginia, United States",
+   "url": "https://apply.workable.com/j/1B760E701F",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:1B760E701F",
+   "title": "Teen Health Education Internship",
+   "location": "Huntington, West Virginia, United States",
+   "url": "https://apply.workable.com/j/1B760E701F",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:AE64B716B6",
+   "title": "Teens Make Health Happen Marketing & Communications Internship at HealthCorps",
+   "location": "Houston, Texas, United States",
+   "url": "https://apply.workable.com/j/AE64B716B6",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:geoprobe:540C0AE19A",
+   "title": "Engineering Intern",
+   "location": "Salina, Kansas, United States",
+   "url": "https://apply.workable.com/j/540C0AE19A",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "Geoprobe Systems",
+   "ck": "geoprobe",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:A7963C1BD9",
+   "title": "Marketing Intern",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://apply.workable.com/j/A7963C1BD9",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:FBFBF2B2A3",
+   "title": "Social Media Executive Intern",
+   "location": "India",
+   "url": "https://apply.workable.com/j/FBFBF2B2A3",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:1567282DB3",
+   "title": "Talent Acquisition Intern",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://apply.workable.com/j/1567282DB3",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Midland, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Hancock, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Saginaw, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Petoskey, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Kalamazoo, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:60F69B047C",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Northern Michigan",
+   "location": "Mount Pleasant, Michigan, United States",
+   "url": "https://apply.workable.com/j/60F69B047C",
+   "posted": "2026-12-16",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5286702007",
    "title": "2027 Program Manager Intern",
    "location": "Honolulu, Hawaii, United States",
@@ -395,6 +605,49 @@
    "first_seen": "2026-12-15T00:00Z"
   },
   {
+   "id": "wk:raveaerospace:D583C1C288",
+   "title": "Intern - Manufacturing Software Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/D583C1C288",
+   "posted": "2026-12-15",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "mechanical",
+    "software"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
+   "id": "wk:matternet:E030ADEC67",
+   "title": "PR & Community Engagement Intern",
+   "location": "Mountain View, California, United States",
+   "url": "https://apply.workable.com/j/E030ADEC67",
+   "posted": "2026-12-15",
+   "posted_at": "",
+   "company": "Matternet",
+   "ck": "matternet",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
+   "id": "wk:fuku:22CF99E9C6",
+   "title": "Accounts Intern",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/22CF99E9C6",
+   "posted": "2026-12-15",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5291693007",
    "title": "2027 Operational Support Specialist Intern",
    "location": "Quincy, Massachusetts, United States",
@@ -421,6 +674,121 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
+   "id": "wk:premium-merchant-funding-3:0733771D6D",
+   "title": "Winter Sales Internship",
+   "location": "Hoboken, New Jersey, United States",
+   "url": "https://apply.workable.com/j/0733771D6D",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Premium Merchant Funding",
+   "ck": "premiummerchantfunding3",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:7EE2632079",
+   "title": "Mechanical/Aeronautical Year In Industry Student",
+   "location": "Bristol, England, United Kingdom",
+   "url": "https://apply.workable.com/j/7EE2632079",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "aerospace",
+    "mechanical"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:7EE2632079",
+   "title": "Mechanical/Aeronautical Year In Industry Student",
+   "location": "Glasgow, Scotland, United Kingdom",
+   "url": "https://apply.workable.com/j/7EE2632079",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "aerospace",
+    "mechanical"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:7EE2632079",
+   "title": "Mechanical/Aeronautical Year In Industry Student",
+   "location": "Burton upon Trent, England, United Kingdom",
+   "url": "https://apply.workable.com/j/7EE2632079",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "aerospace",
+    "mechanical"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:76C3ECFB7C",
+   "title": "Nuclear Year In Industry Student",
+   "location": "Bristol, England, United Kingdom",
+   "url": "https://apply.workable.com/j/76C3ECFB7C",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "nuclear"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:76C3ECFB7C",
+   "title": "Nuclear Year In Industry Student",
+   "location": "Glasgow, Scotland, United Kingdom",
+   "url": "https://apply.workable.com/j/76C3ECFB7C",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "nuclear"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:frazer-nash-15:76C3ECFB7C",
+   "title": "Nuclear Year In Industry Student",
+   "location": "Burton upon Trent, England, United Kingdom",
+   "url": "https://apply.workable.com/j/76C3ECFB7C",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "Frazer-Nash Consultancy",
+   "ck": "frazernash15",
+   "fields": [
+    "nuclear"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:E00F223160",
+   "title": "Account Management Intern",
+   "location": "Singapore, Central Singapore, Singapore",
+   "url": "https://apply.workable.com/j/E00F223160",
+   "posted": "2026-12-14",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:8232634003",
    "title": "Flight Software Intern Summer 2027",
    "location": "Long Beach, CA",
@@ -442,6 +810,7 @@
    "posted": "2026-12-11",
    "posted_at": "2026-12-11T12:51:52-05:00",
    "company": "Redwood Materials",
+   "ck": "redwood",
    "fields": [
     "electrical",
     "systems"
@@ -670,6 +1039,34 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
+   "id": "wk:raveaerospace:88DCD438EA",
+   "title": "Intern - Account Management Support",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/88DCD438EA",
+   "posted": "2026-12-10",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
+   "id": "wk:fuku:DC2511C0E8",
+   "title": "Event & Marketing Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/DC2511C0E8",
+   "posted": "2026-12-10",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
    "id": "gh:waymo:8465430",
    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
    "location": "Mountain View, California, United States",
@@ -745,6 +1142,76 @@
    "company": "Lightmatter",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:94E5006A83",
+   "title": "Intern - Hardware Technical Project Management",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/94E5006A83",
+   "posted": "2026-12-09",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:8991373FD4",
+   "title": "Intern - Software Release Management",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/8991373FD4",
+   "posted": "2026-12-09",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "wk:javelin-global-commodities:E8A0DF125D",
+   "title": "Summer Intern: Software Engineering",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/E8A0DF125D",
+   "posted": "2026-12-09",
+   "posted_at": "",
+   "company": "Javelin Global Commodities",
+   "ck": "javelinglobalcommodities",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "wk:jcc-greater-boston:CFAC3D16A5",
+   "title": "Advocate Camp Counselor, children w/disabilities, JCC Sports Camp, Summer 2027",
+   "location": "Newton, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/CFAC3D16A5",
+   "posted": "2026-12-09",
+   "posted_at": "",
+   "company": "JCC Greater Boston",
+   "ck": "jccgreaterboston",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:B35D72DBC2",
+   "title": "Finance Intern",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://apply.workable.com/j/B35D72DBC2",
+   "posted": "2026-12-09",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -920,6 +1387,90 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
+   "id": "wk:raveaerospace:782E373262",
+   "title": "Intern - Mechanical Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/782E373262",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:3DB5554B06",
+   "title": "Intern - Product Management",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/3DB5554B06",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:567199A75F",
+   "title": "Intern - Product Support Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/567199A75F",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "wk:validus-risk-management:61D0F5E0CF",
+   "title": "Macro Strategies Co-Op Internship - Winter 2027",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://apply.workable.com/j/61D0F5E0CF",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "Validus Risk Management",
+   "ck": "validusriskmanagement",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "wk:geoprobe:C17B5D6E69",
+   "title": "Software Development Intern",
+   "location": "Salina, Kansas, United States",
+   "url": "https://apply.workable.com/j/C17B5D6E69",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "Geoprobe Systems",
+   "ck": "geoprobe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "wk:fuku:3F0CCF3BC9",
+   "title": "HR & Admin Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/3F0CCF3BC9",
+   "posted": "2026-12-08",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
    "id": "gh:waymo:8458009",
    "title": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
    "location": "Mountain View, California",
@@ -998,6 +1549,175 @@
    "first_seen": "2026-12-07T00:00Z"
   },
   {
+   "id": "ab:crusoe:ffe60cf3-0ddc-4227-9f51-72794e36f4e6",
+   "title": "Legal Intern",
+   "location": "Denver, CO - US",
+   "url": "https://jobs.ashbyhq.com/Crusoe/ffe60cf3-0ddc-4227-9f51-72794e36f4e6",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T21:54:27.418+00:00",
+   "company": "Crusoe",
+   "ck": "crusoe",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:C0C0A96921",
+   "title": "Intern - Certification Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/C0C0A96921",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:B0B7D8C6D4",
+   "title": "Intern - Desktop Support",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/B0B7D8C6D4",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:181611F66A",
+   "title": "Intern - Engineering Analytics",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/181611F66A",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:7DFA5624D0",
+   "title": "Intern - Passenger Experience",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/7DFA5624D0",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:E4D60BF601",
+   "title": "Intern - Program Support",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/E4D60BF601",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:919DDDFFFC",
+   "title": "Intern - Qualification Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/919DDDFFFC",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:0BCE5B00A6",
+   "title": "Intern - Software Engineering",
+   "location": "Brea, California, United States",
+   "url": "https://apply.workable.com/j/0BCE5B00A6",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:raveaerospace:CB75F1E391",
+   "title": "Intern - Software Engineering (Test Automation)",
+   "location": "Laramie, Wyoming, United States",
+   "url": "https://apply.workable.com/j/CB75F1E391",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "RAVE Aerospace",
+   "ck": "raveaerospace",
+   "fields": [
+    "software",
+    "systems"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:altalink:2FE5868535",
+   "title": "Co-Op Student - Capital Project Delivery",
+   "location": "Calgary, Alberta, Canada",
+   "url": "https://apply.workable.com/j/2FE5868535",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "AltaLink",
+   "ck": "altalink",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:altalink:DF7B369CBB",
+   "title": "Summer Student - Materials",
+   "location": "Calgary, Alberta, Canada",
+   "url": "https://apply.workable.com/j/DF7B369CBB",
+   "posted": "2026-12-07",
+   "posted_at": "",
+   "company": "AltaLink",
+   "ck": "altalink",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "wk:bestex-research:8F247F916E",
+   "title": "Intern - FIX Onboarding Electronic Trading Engineer",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://apply.workable.com/j/8F247F916E",
+   "posted": "2026-12-05",
+   "posted_at": "",
+   "company": "BestEx Research",
+   "ck": "bestexresearch",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-05T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5316836007",
    "title": "Accounting Intern",
    "location": "Amsterdam, NH",
@@ -1011,6 +1731,48 @@
    "first_seen": "2026-12-04T00:00Z"
   },
   {
+   "id": "wk:fifty-five:5E038F85EA",
+   "title": "Digital Analytics Consultant Intern - Paris (H/F)",
+   "location": "Paris, Île-de-France, France",
+   "url": "https://apply.workable.com/j/5E038F85EA",
+   "posted": "2026-12-04",
+   "posted_at": "",
+   "company": "Fifty-Five",
+   "ck": "fiftyfive",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-04T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:F27E982604",
+   "title": "Content Creation Intern",
+   "location": "Dubai, Dubai, United Arab Emirates",
+   "url": "https://apply.workable.com/j/F27E982604",
+   "posted": "2026-12-04",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-04T00:00Z"
+  },
+  {
+   "id": "wk:fuku:A10008A52F",
+   "title": "Data Engineer Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/A10008A52F",
+   "posted": "2026-12-04",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-04T00:00Z"
+  },
+  {
    "id": "gh:motional:8223062003",
    "title": "Machine Learning Intern, Perception(End-to-end, synthetic data, VLMs)",
    "location": "Singapore, Central, Singapore",
@@ -1020,6 +1782,90 @@
    "company": "Motional",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:costello-medical:B1F662A16C",
+   "title": "Health Economics Internship",
+   "location": "Cambridge, England, United Kingdom",
+   "url": "https://apply.workable.com/j/B1F662A16C",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:costello-medical:B1F662A16C",
+   "title": "Health Economics Internship",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/B1F662A16C",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:costello-medical:B1F662A16C",
+   "title": "Health Economics Internship",
+   "location": "Bristol, England, United Kingdom",
+   "url": "https://apply.workable.com/j/B1F662A16C",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:costello-medical:B1F662A16C",
+   "title": "Health Economics Internship",
+   "location": "Manchester, England, United Kingdom",
+   "url": "https://apply.workable.com/j/B1F662A16C",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:pacific-defense:C5EDC22A89",
+   "title": "Software Engineering Intern- Mukilteo, WA",
+   "location": "Mukilteo, Washington, United States",
+   "url": "https://apply.workable.com/j/C5EDC22A89",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "Pacific Defense",
+   "ck": "pacificdefense",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "wk:jcc-greater-boston:77FA274252",
+   "title": "2027 Summer Day Camp Photographer/Social Media Intern, Camp Grossman",
+   "location": "Dover, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/77FA274252",
+   "posted": "2026-12-03",
+   "posted_at": "",
+   "company": "JCC Greater Boston",
+   "ck": "jccgreaterboston",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -1048,6 +1894,48 @@
    "fields": [
     "mechanical",
     "industrial"
+   ],
+   "first_seen": "2026-12-02T00:00Z"
+  },
+  {
+   "id": "wk:flexion-robotics:41D551E5FD",
+   "title": "Research Intern - World Representations",
+   "location": "Zürich, Zurich, Switzerland",
+   "url": "https://apply.workable.com/j/41D551E5FD",
+   "posted": "2026-12-02",
+   "posted_at": "",
+   "company": "Flexion Robotics",
+   "ck": "flexionrobotics",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-02T00:00Z"
+  },
+  {
+   "id": "wk:flexion-robotics:41D551E5FD",
+   "title": "Research Intern - World Representations",
+   "location": "San Francisco, California, United States",
+   "url": "https://apply.workable.com/j/41D551E5FD",
+   "posted": "2026-12-02",
+   "posted_at": "",
+   "company": "Flexion Robotics",
+   "ck": "flexionrobotics",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-02T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:D33DE47160",
+   "title": "Content Creator Intern (Art + Video)",
+   "location": "Singapore, Central Singapore, Singapore",
+   "url": "https://apply.workable.com/j/D33DE47160",
+   "posted": "2026-12-02",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -1378,6 +2266,48 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
+   "id": "wk:healthcorpsorg:1497997B99",
+   "title": "Teens Make Health Happen Marketing & Communications Internship",
+   "location": "Philadelphia, Pennsylvania, United States",
+   "url": "https://apply.workable.com/j/1497997B99",
+   "posted": "2026-12-01",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:1497997B99",
+   "title": "Teens Make Health Happen Marketing & Communications Internship",
+   "location": "Wilmington, Delaware, United States",
+   "url": "https://apply.workable.com/j/1497997B99",
+   "posted": "2026-12-01",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:4E4DD3A240",
+   "title": "Teens Make Health Happen Marketing and Communication Internship",
+   "location": "Tucson, Arizona, United States",
+   "url": "https://apply.workable.com/j/4E4DD3A240",
+   "posted": "2026-12-01",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5275848007",
    "title": "2027 Business Systems Engineer Intern - AES",
    "location": "Costa Mesa, California, United States",
@@ -1494,6 +2424,76 @@
     "other"
    ],
    "first_seen": "2026-11-30T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:28FBD07490",
+   "title": "Finance Intern | Season 2027 | Villa Sant'Andrea, a Belmond Hotel",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/28FBD07490",
+   "posted": "2026-11-30",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-30T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:FCA8C15D1C",
+   "title": "Front Desk Intern | Season 2027 | Villa Sant'Andrea, a Belmond Hotel",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/FCA8C15D1C",
+   "posted": "2026-11-30",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-30T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:BC17EF80F8",
+   "title": "Warehouse Data Entry Intern | Stagione 2027 | Timeo & Villa Sant'Andrea",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/BC17EF80F8",
+   "posted": "2026-11-30",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-30T00:00Z"
+  },
+  {
+   "id": "wk:fuku:D2C527754E",
+   "title": "DE Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/D2C527754E",
+   "posted": "2026-11-30",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-30T00:00Z"
+  },
+  {
+   "id": "wk:fifty-five:D8F4443694",
+   "title": "Data Analyst Consultant Intern (H/F)",
+   "location": "Paris, Île-de-France, France",
+   "url": "https://apply.workable.com/j/D8F4443694",
+   "posted": "2026-11-27",
+   "posted_at": "",
+   "company": "Fifty-Five",
+   "ck": "fiftyfive",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-27T00:00Z"
   },
   {
    "id": "gh:lucidmotors:5306854007",
@@ -1705,6 +2705,62 @@
    "first_seen": "2026-11-25T00:00Z"
   },
   {
+   "id": "wk:connectprep:9F465A2E1A",
+   "title": "Data Analyst Internship",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://apply.workable.com/j/9F465A2E1A",
+   "posted": "2026-11-25",
+   "posted_at": "",
+   "company": "ConnectPrep",
+   "ck": "connectprep",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
+   "id": "wk:digital-control:A481153EA8",
+   "title": "Quality Control Intern",
+   "location": "Kent, Washington, United States",
+   "url": "https://apply.workable.com/j/A481153EA8",
+   "posted": "2026-11-25",
+   "posted_at": "",
+   "company": "Digital Control",
+   "ck": "digitalcontrol",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
+   "id": "wk:jcc-greater-boston:D2899ACF0F",
+   "title": "Summer 2027 Day Camp Kitchen Manager, Camp Grossman",
+   "location": "Dover, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/D2899ACF0F",
+   "posted": "2026-11-25",
+   "posted_at": "",
+   "company": "JCC Greater Boston",
+   "ck": "jccgreaterboston",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
+   "id": "wk:jcc-greater-boston:74EE238474",
+   "title": "Summer 2027 Day Camper Support Advocate, Camp Grossman",
+   "location": "Dover, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/74EE238474",
+   "posted": "2026-11-25",
+   "posted_at": "",
+   "company": "JCC Greater Boston",
+   "ck": "jccgreaterboston",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
    "id": "gh:neuralink:8197808003",
    "title": "Electrical Test Engineer Intern",
    "location": "South San Francisco, California, United States",
@@ -1772,6 +2828,20 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
+   "id": "wk:fuku:ADE76BEEA1",
+   "title": "Human Resources Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/ADE76BEEA1",
+   "posted": "2026-11-24",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-24T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5290844007",
    "title": "Intern, Automotive Interior Design, Summer 2027",
    "location": "Newark, CA",
@@ -1820,6 +2890,76 @@
    "company": "Planet",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "wk:blueprint-health:6C902886A5",
+   "title": "Product Engineering Internship",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://apply.workable.com/j/6C902886A5",
+   "posted": "2026-11-23",
+   "posted_at": "",
+   "company": "Blueprint AI (Mental Health)",
+   "ck": "blueprinthealth",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "wk:blueprint-health:6C902886A5",
+   "title": "Product Engineering Internship",
+   "location": "Los Angeles, California, United States",
+   "url": "https://apply.workable.com/j/6C902886A5",
+   "posted": "2026-11-23",
+   "posted_at": "",
+   "company": "Blueprint AI (Mental Health)",
+   "ck": "blueprinthealth",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "wk:blueprint-health:6C902886A5",
+   "title": "Product Engineering Internship",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/j/6C902886A5",
+   "posted": "2026-11-23",
+   "posted_at": "",
+   "company": "Blueprint AI (Mental Health)",
+   "ck": "blueprinthealth",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "wk:fuku:B984EF5E56",
+   "title": "Data Engineer Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/B984EF5E56",
+   "posted": "2026-11-23",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "wk:fuku:28DE9E9A21",
+   "title": "Data Engineer Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/28DE9E9A21",
+   "posted": "2026-11-23",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -2008,6 +3148,20 @@
    "first_seen": "2026-11-20T00:00Z"
   },
   {
+   "id": "wk:genetec-inc:796B7C5211",
+   "title": "Intern, EMEA Content Marketing (All Genders)",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/796B7C5211",
+   "posted": "2026-11-20",
+   "posted_at": "",
+   "company": "Genetec",
+   "ck": "genetecinc",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-20T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5302147007",
    "title": "2027 Engineering Systems Intern",
    "location": "Costa Mesa, California, United States",
@@ -2191,6 +3345,20 @@
    "first_seen": "2026-11-19T00:00Z"
   },
   {
+   "id": "wk:healthcorpsorg:397BEF05E7",
+   "title": "Teens Make Health Happen Marketing & Communications Internship",
+   "location": "Flagstaff, Arizona, United States",
+   "url": "https://apply.workable.com/j/397BEF05E7",
+   "posted": "2026-11-19",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-19T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5300647007",
    "title": "2027 Business Systems Engineer Intern",
    "location": "Costa Mesa, California, United States",
@@ -2296,6 +3464,48 @@
    "first_seen": "2026-11-18T00:00Z"
   },
   {
+   "id": "ab:crusoe:8d1d162e-7bed-44fb-aff8-6af75b62937b",
+   "title": "AI Applied Research PhD Intern, Summer 2027",
+   "location": "San Francisco, CA - US",
+   "url": "https://jobs.ashbyhq.com/Crusoe/8d1d162e-7bed-44fb-aff8-6af75b62937b",
+   "posted": "2026-11-18",
+   "posted_at": "2026-11-18T21:34:53.152+00:00",
+   "company": "Crusoe",
+   "ck": "crusoe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-18T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:FD5D518250",
+   "title": "Summer 2027 Technical Marketing Internship",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/FD5D518250",
+   "posted": "2026-11-18",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-18T00:00Z"
+  },
+  {
+   "id": "wk:theshipyard:EC0F04B685",
+   "title": "Integrated Communications Intern",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/j/EC0F04B685",
+   "posted": "2026-11-18",
+   "posted_at": "",
+   "company": "The Shipyard",
+   "ck": "theshipyard",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-18T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5274037007",
    "title": "2027 Machine Learning Engineer Intern",
    "location": "Santa Ana, California, United States",
@@ -2345,6 +3555,332 @@
    "company": "Cloudflare",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:7D52D03235",
+   "title": "Sales Development Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/7D52D03235",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:B0DFD40A99",
+   "title": "Sales Strategy & Operations Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/B0DFD40A99",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "industrial",
+    "business"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F2B03DEBF2",
+   "title": "Solutions Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/F2B03DEBF2",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:falcomm:41F139E6F7",
+   "title": "AI/ML Software Engineer Graduate Intern - AI/CAD Integration",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://apply.workable.com/j/41F139E6F7",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Falcomm",
+   "ck": "falcomm",
+   "fields": [
+    "software",
+    "systems"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:falcomm:64D0E86EFE",
+   "title": "AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://apply.workable.com/j/64D0E86EFE",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Falcomm",
+   "ck": "falcomm",
+   "fields": [
+    "software",
+    "systems"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:A99615DCF8",
+   "title": "Summer 2027 Business Operations Internship",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/A99615DCF8",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "industrial",
+    "business"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:3E22166EFB",
+   "title": "Summer 2027 Engineering Internship",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/3E22166EFB",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:628DD709D1",
+   "title": "Summer 2027 Engineering Internship",
+   "location": "Sterling, Virginia, United States",
+   "url": "https://apply.workable.com/j/628DD709D1",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:FBC565F7AF",
+   "title": "Summer 2027 Information Technology Internship",
+   "location": "Jessup, Maryland, United States",
+   "url": "https://apply.workable.com/j/FBC565F7AF",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:29476312A1",
+   "title": "Summer 2027 Information Technology Internship",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/29476312A1",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:7F467FA95F",
+   "title": "Summer 2027 Internship",
+   "location": "Londonderry, New Hampshire, United States",
+   "url": "https://apply.workable.com/j/7F467FA95F",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:8818ED5F72",
+   "title": "Summer 2027 Internship",
+   "location": "Sparta, New Jersey, United States",
+   "url": "https://apply.workable.com/j/8818ED5F72",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:55C7223C91",
+   "title": "Summer 2027 Internship",
+   "location": "Marlboro, New Jersey, United States",
+   "url": "https://apply.workable.com/j/55C7223C91",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:7EF94FEF3C",
+   "title": "Summer 2027 Internship",
+   "location": "Ann Arbor, Michigan, United States",
+   "url": "https://apply.workable.com/j/7EF94FEF3C",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:0B2DF98FDB",
+   "title": "Summer 2027 Internship",
+   "location": "Rochester, New York, United States",
+   "url": "https://apply.workable.com/j/0B2DF98FDB",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:1763D35BAF",
+   "title": "Summer 2027 Internship",
+   "location": "Lafayette, Colorado, United States",
+   "url": "https://apply.workable.com/j/1763D35BAF",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:8F984E4FF9",
+   "title": "Summer 2027 Internship Human Resources",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/8F984E4FF9",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:39D8EFDC19",
+   "title": "Summer 2027 Laser Systems and Technology Internship",
+   "location": "Jessup, Maryland, United States",
+   "url": "https://apply.workable.com/j/39D8EFDC19",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:5D42612F30",
+   "title": "Summer 2027 Marketing Internship",
+   "location": "Newton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/5D42612F30",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:2987B69B0D",
+   "title": "Summer 2027 TQE Internship",
+   "location": "Jessup, Maryland, United States",
+   "url": "https://apply.workable.com/j/2987B69B0D",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:pgtek:95AF9B1C2C",
+   "title": "SkillBridge Internship - Service Delivery Engineer",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/j/95AF9B1C2C",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "PGTEK",
+   "ck": "pgtek",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:pgtek:95AF9B1C2C",
+   "title": "SkillBridge Internship - Service Delivery Engineer",
+   "location": "Philadelphia, Pennsylvania, United States",
+   "url": "https://apply.workable.com/j/95AF9B1C2C",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "PGTEK",
+   "ck": "pgtek",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-17T00:00Z"
+  },
+  {
+   "id": "wk:pgtek:95AF9B1C2C",
+   "title": "SkillBridge Internship - Service Delivery Engineer",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/95AF9B1C2C",
+   "posted": "2026-11-17",
+   "posted_at": "",
+   "company": "PGTEK",
+   "ck": "pgtek",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -2535,6 +4071,90 @@
    "first_seen": "2026-11-16T00:00Z"
   },
   {
+   "id": "wk:belmond-uk-ltd:A51C13DCD6",
+   "title": "Finance Intern, Season 2027 - Splendido a Belmond Hotel Portofino",
+   "location": "Portofino, Metropolitan City of Genoa, Italy",
+   "url": "https://apply.workable.com/j/A51C13DCD6",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:E396F4FF33",
+   "title": "Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/E396F4FF33",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:C74A0E887F",
+   "title": "Intern - Account Management",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://apply.workable.com/j/C74A0E887F",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:C91E4CDC56",
+   "title": "Intern - Design",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://apply.workable.com/j/C91E4CDC56",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:AA8757B7E4",
+   "title": "Intern - Social Media Management",
+   "location": "Amsterdam, North Holland, Netherlands",
+   "url": "https://apply.workable.com/j/AA8757B7E4",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
+   "id": "wk:pgtek:FB68E45E3D",
+   "title": "VCF Internship - DOD SkillBridge-eligible applicants only",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/FB68E45E3D",
+   "posted": "2026-11-16",
+   "posted_at": "",
+   "company": "PGTEK",
+   "ck": "pgtek",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-16T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5261731007",
    "title": "2027 Brand Marketing Intern",
    "location": "Costa Mesa, California, United States",
@@ -2622,6 +4242,188 @@
    "company": "Robinhood",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:rystad-energy:4EFB2E64E7",
+   "title": "Graduate Analyst - Summer 2027",
+   "location": "Jakarta, Jakarta, Indonesia",
+   "url": "https://apply.workable.com/j/4EFB2E64E7",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Rystad Energy",
+   "ck": "rystadenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F97DED6047",
+   "title": "Customer Success Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/F97DED6047",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:493E4563DE",
+   "title": "Go-to-Market Strategy Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/493E4563DE",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C8D5A5288",
+   "title": "Patient Experience Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/9C8D5A5288",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:483ECD15F6",
+   "title": "Product Marketing Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/483ECD15F6",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:63058F60EC",
+   "title": "Technical Product Marketing Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/63058F60EC",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:0F7C20F77C",
+   "title": "Technical Support Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/0F7C20F77C",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:fuku:A54E9DE23B",
+   "title": "HR & Admin Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/A54E9DE23B",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:0BE2892FC8",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky",
+   "location": "Chesterton, Indiana, United States",
+   "url": "https://apply.workable.com/j/0BE2892FC8",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:0BE2892FC8",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky",
+   "location": "Fort Wayne, Indiana, United States",
+   "url": "https://apply.workable.com/j/0BE2892FC8",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:0BE2892FC8",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky",
+   "location": "Jeffersonville, Indiana, United States",
+   "url": "https://apply.workable.com/j/0BE2892FC8",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:0BE2892FC8",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky",
+   "location": "Frankfort, Kentucky, United States",
+   "url": "https://apply.workable.com/j/0BE2892FC8",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:0BE2892FC8",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Indiana & Kentucky",
+   "location": "Louisville, Kentucky, United States",
+   "url": "https://apply.workable.com/j/0BE2892FC8",
+   "posted": "2026-11-13",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -2741,6 +4543,426 @@
    "company": "Pinterest",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:0762D25054",
+   "title": "Events Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/0762D25054",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:B070CD7352",
+   "title": "Finance Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/B070CD7352",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:40533A65BD",
+   "title": "Front Office Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/40533A65BD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:773FC06F7D",
+   "title": "Guest Relations Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/773FC06F7D",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:9B938ADD59",
+   "title": "Kitchen Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/9B938ADD59",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:8CD2F11016",
+   "title": "Restaurant Intern - Romazzino a Belmond Hotel Costa Smeralda",
+   "location": "Porto Cervo, Province of Gallura North-East Sardinia, Italy",
+   "url": "https://apply.workable.com/j/8CD2F11016",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:rystad-energy:FF05133D0E",
+   "title": "Graduate Management Consultant - Summer 2027",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/FF05133D0E",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Rystad Energy",
+   "ck": "rystadenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F0E122E877",
+   "title": "AI Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/F0E122E877",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F0E122E877",
+   "title": "AI Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/F0E122E877",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F0E122E877",
+   "title": "AI Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/F0E122E877",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:F0E122E877",
+   "title": "AI Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/F0E122E877",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:24DD93E3BA",
+   "title": "Creative Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/24DD93E3BA",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:24DD93E3BA",
+   "title": "Creative Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/24DD93E3BA",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:24DD93E3BA",
+   "title": "Creative Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/24DD93E3BA",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:24DD93E3BA",
+   "title": "Creative Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/24DD93E3BA",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:24DD93E3BA",
+   "title": "Creative Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/24DD93E3BA",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C2964C7CD",
+   "title": "Frontend Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C2964C7CD",
+   "title": "Frontend Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C2964C7CD",
+   "title": "Frontend Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C2964C7CD",
+   "title": "Frontend Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:9C2964C7CD",
+   "title": "Frontend Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/9C2964C7CD",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:71AEBBCADE",
+   "title": "Machine Learning Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:71AEBBCADE",
+   "title": "Machine Learning Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:71AEBBCADE",
+   "title": "Machine Learning Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:71AEBBCADE",
+   "title": "Machine Learning Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:71AEBBCADE",
+   "title": "Machine Learning Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/71AEBBCADE",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:3505AD4868",
+   "title": "Product Design Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/3505AD4868",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1F58DD2D0A",
+   "title": "UX Research Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/1F58DD2D0A",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E35FFA0BD1",
+   "title": "UX Writing Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/E35FFA0BD1",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-12T00:00Z"
+  },
+  {
+   "id": "wk:fuku:2A151AB9A2",
+   "title": "Dealer Intern FX & CFDs",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/2A151AB9A2",
+   "posted": "2026-11-12",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -2980,6 +5202,300 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
+   "id": "wk:bask-health-1:9D7E69054E",
+   "title": "AI Product Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/9D7E69054E",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:98DB106D88",
+   "title": "Backend Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:98DB106D88",
+   "title": "Backend Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:98DB106D88",
+   "title": "Backend Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:98DB106D88",
+   "title": "Backend Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:98DB106D88",
+   "title": "Backend Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/98DB106D88",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:62A0C615A5",
+   "title": "Merchant Experience Product Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/62A0C615A5",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:90535FE8AA",
+   "title": "Patient Experience Product Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/90535FE8AA",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:34C4378E0B",
+   "title": "Product Discovery Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/34C4378E0B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1C108B16E2",
+   "title": "Product Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1C108B16E2",
+   "title": "Product Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1C108B16E2",
+   "title": "Product Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1C108B16E2",
+   "title": "Product Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:1C108B16E2",
+   "title": "Product Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/1C108B16E2",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:AAE5145A49",
+   "title": "Product Management Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/AAE5145A49",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:69C7B282BF",
+   "title": "Product Operations Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/69C7B282BF",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E81C7F7D3B",
+   "title": "Software Engineering Intern",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E81C7F7D3B",
+   "title": "Software Engineering Intern",
+   "location": "Spain",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E81C7F7D3B",
+   "title": "Software Engineering Intern",
+   "location": "Argentina",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E81C7F7D3B",
+   "title": "Software Engineering Intern",
+   "location": "Brazil",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "wk:bask-health-1:E81C7F7D3B",
+   "title": "Software Engineering Intern",
+   "location": "Egypt",
+   "url": "https://apply.workable.com/j/E81C7F7D3B",
+   "posted": "2026-11-11",
+   "posted_at": "",
+   "company": "Bask Health",
+   "ck": "baskhealth1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5291546007",
    "title": "2027 Optical Payload Engineer Intern",
    "location": "Costa Mesa, California, United States",
@@ -3013,6 +5529,7 @@
    "posted": "2026-11-10",
    "posted_at": "2026-11-10T15:15:35-05:00",
    "company": "Samsara",
+   "ck": "samsara",
    "fields": [
     "electrical"
    ],
@@ -3084,6 +5601,76 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
+   "id": "wk:belmond-uk-ltd:AAEF1AEC09",
+   "title": "Executive Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/AAEF1AEC09",
+   "posted": "2026-11-10",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:706B2018F5",
+   "title": "F&B Office Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/706B2018F5",
+   "posted": "2026-11-10",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:C95E311563",
+   "title": "F&B Service Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/C95E311563",
+   "posted": "2026-11-10",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:7D97C1360F",
+   "title": "Public Relations Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/7D97C1360F",
+   "posted": "2026-11-10",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:2454985F27",
+   "title": "Receptionist Intern - La Residencia, a Belmond Hotel (Mallorca)",
+   "location": "Deià, Balearic Islands, Spain",
+   "url": "https://apply.workable.com/j/2454985F27",
+   "posted": "2026-11-10",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
    "id": "gh:brex:8935242002",
    "title": "Software Engineer, Internship - 2027",
    "location": "São Paulo, São Paulo, Brazil",
@@ -3093,6 +5680,48 @@
    "company": "Brex",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-11-09T00:00Z"
+  },
+  {
+   "id": "wk:reasonable:383AD7E2BA",
+   "title": "Student Researcher Program - Formal Reasoning, LLM Post-Training",
+   "location": "Budapest, Budapest, Hungary",
+   "url": "https://apply.workable.com/j/383AD7E2BA",
+   "posted": "2026-11-09",
+   "posted_at": "",
+   "company": "Reasonable AI",
+   "ck": "reasonable",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-09T00:00Z"
+  },
+  {
+   "id": "wk:reasonable:383AD7E2BA",
+   "title": "Student Researcher Program - Formal Reasoning, LLM Post-Training",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/383AD7E2BA",
+   "posted": "2026-11-09",
+   "posted_at": "",
+   "company": "Reasonable AI",
+   "ck": "reasonable",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-09T00:00Z"
+  },
+  {
+   "id": "wk:fuku:59379ED4AA",
+   "title": "Student Recruitment Executive",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/59379ED4AA",
+   "posted": "2026-11-09",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
@@ -3227,6 +5856,34 @@
    "first_seen": "2026-11-06T00:00Z"
   },
   {
+   "id": "wk:helical:88990169F9",
+   "title": "Machine Learning Intern",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/88990169F9",
+   "posted": "2026-11-06",
+   "posted_at": "",
+   "company": "Helical",
+   "ck": "helical",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-06T00:00Z"
+  },
+  {
+   "id": "wk:helical:88990169F9",
+   "title": "Machine Learning Intern",
+   "location": "Luxembourg, Luxembourg, Luxembourg",
+   "url": "https://apply.workable.com/j/88990169F9",
+   "posted": "2026-11-06",
+   "posted_at": "",
+   "company": "Helical",
+   "ck": "helical",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-06T00:00Z"
+  },
+  {
    "id": "gh:formlabs:8319365",
    "title": "Marketing Strategy MBA Intern (Summer 2027)",
    "location": "Somerville, MA",
@@ -3307,6 +5964,20 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
+   "id": "wk:belmond-uk-ltd:A1E17B02FB",
+   "title": "Human Resources Intern",
+   "location": "Venice, Metropolitan City of Venice, Italy",
+   "url": "https://apply.workable.com/j/A1E17B02FB",
+   "posted": "2026-11-05",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-05T00:00Z"
+  },
+  {
    "id": "lv:palantir:130ee501-bd22-4d44-b651-39581ef97743",
    "title": "Software Engineer, Internship - Connectivity Platform and Product",
    "location": "New York, NY",
@@ -3342,6 +6013,62 @@
    "company": "Figma",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "wk:datavisor-jobs:2FB6A93BF6",
+   "title": "Software Engineer Internship - Winter 2027",
+   "location": "Vancouver, British Columbia, Canada",
+   "url": "https://apply.workable.com/j/2FB6A93BF6",
+   "posted": "2026-11-04",
+   "posted_at": "",
+   "company": "DataVisor",
+   "ck": "datavisorjobs",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "wk:datavisor-jobs:2FB6A93BF6",
+   "title": "Software Engineer Internship - Winter 2027",
+   "location": "Calgary, Alberta, Canada",
+   "url": "https://apply.workable.com/j/2FB6A93BF6",
+   "posted": "2026-11-04",
+   "posted_at": "",
+   "company": "DataVisor",
+   "ck": "datavisorjobs",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "wk:datavisor-jobs:2FB6A93BF6",
+   "title": "Software Engineer Internship - Winter 2027",
+   "location": "Toronto, Ontario, Canada",
+   "url": "https://apply.workable.com/j/2FB6A93BF6",
+   "posted": "2026-11-04",
+   "posted_at": "",
+   "company": "DataVisor",
+   "ck": "datavisorjobs",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "wk:fuku:E70E12F1BA",
+   "title": "BI Analyst Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/E70E12F1BA",
+   "posted": "2026-11-04",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -3461,6 +6188,34 @@
    "posted": "2026-11-02",
    "posted_at": "2026-11-02T15:54:23-05:00",
    "company": "Divergent",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "wk:pacific-defense:63D9FC243E",
+   "title": "Pacific Defense Intern - Cedar Rapids",
+   "location": "Cedar Rapids, Iowa, United States",
+   "url": "https://apply.workable.com/j/63D9FC243E",
+   "posted": "2026-11-02",
+   "posted_at": "",
+   "company": "Pacific Defense",
+   "ck": "pacificdefense",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "wk:fuku:B11778DF6F",
+   "title": "Data Warehouse Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/B11778DF6F",
+   "posted": "2026-11-02",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
    "fields": [
     "software"
    ],
@@ -3639,6 +6394,20 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
+   "id": "wk:fuku:744B59C333",
+   "title": "DE Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/744B59C333",
+   "posted": "2026-10-30",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:8042031003",
    "title": "Quality Engineering Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -3717,6 +6486,48 @@
    "first_seen": "2026-10-29T00:00Z"
   },
   {
+   "id": "wk:sophinea:B392177653",
+   "title": "Mobile App Developer Intern",
+   "location": "Manassas, Virginia, United States",
+   "url": "https://apply.workable.com/j/B392177653",
+   "posted": "2026-10-29",
+   "posted_at": "",
+   "company": "Sophinea",
+   "ck": "sophinea",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-29T00:00Z"
+  },
+  {
+   "id": "wk:sophinea:1CDAAA0252",
+   "title": "UI/UX Design Intern",
+   "location": "Manassas, Virginia, United States",
+   "url": "https://apply.workable.com/j/1CDAAA0252",
+   "posted": "2026-10-29",
+   "posted_at": "",
+   "company": "Sophinea",
+   "ck": "sophinea",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-29T00:00Z"
+  },
+  {
+   "id": "wk:fuku:AADD21FB52",
+   "title": "MI Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/AADD21FB52",
+   "posted": "2026-10-29",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-29T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5278662007",
    "title": "2027 Library Science Intern",
    "location": "Santa Ana, California, United States",
@@ -3750,6 +6561,62 @@
    "posted": "2026-10-28",
    "posted_at": "2026-10-28T20:08:03-04:00",
    "company": "Figma",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:FF74193D4D",
+   "title": "F&B intern | season 2027 | Grand Hotel Timeo, a Belmond Hotel",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/FF74193D4D",
+   "posted": "2026-10-28",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "wk:javelin-global-commodities:CAF64E75BF",
+   "title": "Summer Intern: Software Engineering",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/CAF64E75BF",
+   "posted": "2026-10-28",
+   "posted_at": "",
+   "company": "Javelin Global Commodities",
+   "ck": "javelinglobalcommodities",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "wk:fuku:B1F526783F",
+   "title": "Account Intern",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/B1F526783F",
+   "posted": "2026-10-28",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "wk:fuku:6A17956209",
+   "title": "Accounts Intern",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/6A17956209",
+   "posted": "2026-10-28",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
    "fields": [
     "other"
    ],
@@ -3808,6 +6675,34 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
+   "id": "wk:zaber:6B2ACC0B13",
+   "title": "Zaberians Wanted (Co-op)",
+   "location": "Vancouver, British Columbia, Canada",
+   "url": "https://apply.workable.com/j/6B2ACC0B13",
+   "posted": "2026-10-27",
+   "posted_at": "",
+   "company": "Zaber Technologies",
+   "ck": "zaber",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-27T00:00Z"
+  },
+  {
+   "id": "wk:fuku:E61132D4E0",
+   "title": "Market Intelligence Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/E61132D4E0",
+   "posted": "2026-10-27",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-27T00:00Z"
+  },
+  {
    "id": "lv:cfsenergy:12638cfd-8bad-40b5-88b4-1fe3b21aec8f",
    "title": "Intern - Cryogenics Engineer - Spring 2027",
    "location": "Devens, MA",
@@ -3830,6 +6725,48 @@
    "company": "Commonwealth Fusion Systems",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-10-26T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:A8E47900DA",
+   "title": "East Region Development Intern - Spring 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/A8E47900DA",
+   "posted": "2026-10-26",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-26T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:30CCB1602D",
+   "title": "Resource Assessment Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/30CCB1602D",
+   "posted": "2026-10-26",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-26T00:00Z"
+  },
+  {
+   "id": "wk:utilisave-llc-1:6638DD2261",
+   "title": "Marketing Intern",
+   "location": "New York City, New York, United States",
+   "url": "https://apply.workable.com/j/6638DD2261",
+   "posted": "2026-10-26",
+   "posted_at": "",
+   "company": "UtiliSave",
+   "ck": "utilisavellc1",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -3977,6 +6914,20 @@
    "first_seen": "2026-10-22T00:00Z"
   },
   {
+   "id": "wk:fuku:6D076596B5",
+   "title": "Student Recruitment Executive",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/6D076596B5",
+   "posted": "2026-10-22",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-10-22T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5271672007",
    "title": "2027 Business Operations Engineer Intern",
    "location": "Ashville, Ohio, United States; Costa Mesa, California, United States",
@@ -4045,6 +6996,20 @@
    "first_seen": "2026-10-21T00:00Z"
   },
   {
+   "id": "wk:rmf-engineering-inc:BD5080C814",
+   "title": "Intern/Co-Op - PA",
+   "location": "York, Pennsylvania, United States",
+   "url": "https://apply.workable.com/j/BD5080C814",
+   "posted": "2026-10-21",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-21T00:00Z"
+  },
+  {
    "id": "gh:datadog:8287316",
    "title": "Sales Development Representative - Summer 2027 Graduates (Boston)",
    "location": "Boston, Massachusetts, USA",
@@ -4054,6 +7019,20 @@
    "company": "Datadog",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-10-20T00:00Z"
+  },
+  {
+   "id": "wk:fuku:BAA8BBC49F",
+   "title": "Talent Acquisition & Planning Governance Internship",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/BAA8BBC49F",
+   "posted": "2026-10-20",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-10-20T00:00Z"
   },
@@ -4268,6 +7247,20 @@
    "first_seen": "2026-10-19T00:00Z"
   },
   {
+   "id": "wk:nuovophotography:6C8DDB723A",
+   "title": "Human Resources Intern",
+   "location": "Montreal, Quebec, Canada",
+   "url": "https://apply.workable.com/j/6C8DDB723A",
+   "posted": "2026-10-19",
+   "posted_at": "",
+   "company": "Nuovo Photography",
+   "ck": "nuovophotography",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-19T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:7999237003",
    "title": "Supply Chain Intern Summer 2027",
    "location": "Silver Spring, MD",
@@ -4391,6 +7384,20 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
+   "id": "wk:alphax:A6E24D6052",
+   "title": "Student Housing Market & Feasibility Analyst",
+   "location": "United States",
+   "url": "https://apply.workable.com/j/A6E24D6052",
+   "posted": "2026-10-14",
+   "posted_at": "",
+   "company": "AlphaHire",
+   "ck": "alphax",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-14T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5265158007",
    "title": "2027 Firmware Engineer Intern",
    "location": "Costa Mesa, California, United States",
@@ -4471,6 +7478,20 @@
    "first_seen": "2026-10-13T00:00Z"
   },
   {
+   "id": "wk:fuku:E7EC403D4E",
+   "title": "IT Support Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/E7EC403D4E",
+   "posted": "2026-10-13",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:8013534003",
    "title": "Export Compliance Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -4480,6 +7501,62 @@
    "company": "Rocket Lab",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-10-12T00:00Z"
+  },
+  {
+   "id": "wk:capula-investment-management-ltd:96EBCF5617",
+   "title": "2027 Technology Internship",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/96EBCF5617",
+   "posted": "2026-10-12",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-12T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:E75C2C93CB",
+   "title": "East Region Development Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/E75C2C93CB",
+   "posted": "2026-10-12",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-12T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:56C8F2E503",
+   "title": "Geospatial Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/56C8F2E503",
+   "posted": "2026-10-12",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-12T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:EC27E34D20",
+   "title": "Real Estate Systems Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/EC27E34D20",
+   "posted": "2026-10-12",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "systems"
    ],
    "first_seen": "2026-10-12T00:00Z"
   },
@@ -4627,6 +7704,34 @@
    "first_seen": "2026-10-08T00:00Z"
   },
   {
+   "id": "wk:belmond-uk-ltd:69BE88C331",
+   "title": "Front Office Intern | season 2027 | Grand Hotel Timeo, a Belmond Hotel",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/69BE88C331",
+   "posted": "2026-10-08",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-08T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:6CCA6D5B19",
+   "title": "Guest Experience Intern | season 2027 | Grand Hotel Timeo, a Belmond Hotel",
+   "location": "Taormina, Metropolitan City of Messina, Italy",
+   "url": "https://apply.workable.com/j/6CCA6D5B19",
+   "posted": "2026-10-08",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-08T00:00Z"
+  },
+  {
    "id": "gh:waymo:8257801",
    "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
    "location": "Mountain View, CA, USA",
@@ -4634,6 +7739,20 @@
    "posted": "2026-10-07",
    "posted_at": "2026-10-07T00:37:15-04:00",
    "company": "Waymo",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-07T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:DFBEEB7A59",
+   "title": "Accounting Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/DFBEEB7A59",
+   "posted": "2026-10-07",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
    "fields": [
     "other"
    ],
@@ -4662,6 +7781,20 @@
    "company": "Lyft",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-10-06T00:00Z"
+  },
+  {
+   "id": "wk:capula-investment-management-ltd:41570BAEFB",
+   "title": "2027 Trading and Research Summer Internship (Tokyo)",
+   "location": "Tokyo, Tokyo, Japan",
+   "url": "https://apply.workable.com/j/41570BAEFB",
+   "posted": "2026-10-06",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-10-06T00:00Z"
   },
@@ -4783,6 +7916,34 @@
     "software"
    ],
    "first_seen": "2026-10-05T00:00Z"
+  },
+  {
+   "id": "wk:new-flyer:17723449F7",
+   "title": "Student Engineering Intern",
+   "location": "Winnipeg, Manitoba, Canada",
+   "url": "https://apply.workable.com/j/17723449F7",
+   "posted": "2026-10-05",
+   "posted_at": "",
+   "company": "New Flyer",
+   "ck": "newflyer",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-10-05T00:00Z"
+  },
+  {
+   "id": "wk:palona:7B3B722546",
+   "title": "PhD Research Intern - Robotics & Physical AI",
+   "location": "Los Altos, California, United States",
+   "url": "https://apply.workable.com/j/7B3B722546",
+   "posted": "2026-10-04",
+   "posted_at": "",
+   "company": "Palona AI",
+   "ck": "palona",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-04T00:00Z"
   },
   {
    "id": "gh:andurilindustries:5255593007",
@@ -4913,6 +8074,20 @@
    "company": "Affirm",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-10-02T00:00Z"
+  },
+  {
+   "id": "wk:scout-clean-energy:7BF0CEDF9F",
+   "title": "Operations Engineering Intern - Summer 2027",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/7BF0CEDF9F",
+   "posted": "2026-10-02",
+   "posted_at": "",
+   "company": "Scout Clean Energy",
+   "ck": "scoutcleanenergy",
+   "fields": [
+    "industrial"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },
@@ -5310,6 +8485,20 @@
    "first_seen": "2026-09-30T00:00Z"
   },
   {
+   "id": "wk:freshcutpaper:B4B7F734F7",
+   "title": "Industrial Design Intern/ Co-op (Fall 2026)",
+   "location": "Concord, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/B4B7F734F7",
+   "posted": "2026-09-30",
+   "posted_at": "",
+   "company": "FreshCut Paper",
+   "ck": "freshcutpaper",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-09-30T00:00Z"
+  },
+  {
    "id": "gh:muonspace:5252672007",
    "title": "Mission Architecture Intern (Summer 2027)",
    "location": "Woodbridge, VA",
@@ -5372,6 +8561,34 @@
    "company": "Lyft",
    "fields": [
     "industrial"
+   ],
+   "first_seen": "2026-09-28T00:00Z"
+  },
+  {
+   "id": "wk:hyperlight:4660E1BB17",
+   "title": "R&D Operations & Automation Engineer Intern",
+   "location": "Cambridge, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/4660E1BB17",
+   "posted": "2026-09-28",
+   "posted_at": "",
+   "company": "HyperLight",
+   "ck": "hyperlight",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-09-28T00:00Z"
+  },
+  {
+   "id": "wk:trexquant:C08D3575FF",
+   "title": "Quantitative Researcher Intern - Summer 2027 (CHINA)",
+   "location": "Beijing, Beijing, China",
+   "url": "https://apply.workable.com/j/C08D3575FF",
+   "posted": "2026-09-28",
+   "posted_at": "",
+   "company": "Trexquant",
+   "ck": "trexquant",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -5738,6 +8955,34 @@
    "first_seen": "2026-09-22T00:00Z"
   },
   {
+   "id": "wk:healthcorpsorg:94D4F311A7",
+   "title": "Teen Health and Wellness Mentor Internship",
+   "location": "Wilmington, Delaware, United States",
+   "url": "https://apply.workable.com/j/94D4F311A7",
+   "posted": "2026-09-22",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-22T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:94D4F311A7",
+   "title": "Teen Health and Wellness Mentor Internship",
+   "location": "Chester, Pennsylvania, United States",
+   "url": "https://apply.workable.com/j/94D4F311A7",
+   "posted": "2026-09-22",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-22T00:00Z"
+  },
+  {
    "id": "gh:flyzipline:7999929003",
    "title": "Flight Test Engineer Intern (Spring 2027)",
    "location": "South San Francisco, California, USA",
@@ -5880,6 +9125,20 @@
    "fields": [
     "aerospace",
     "mechanical"
+   ],
+   "first_seen": "2026-09-18T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:A12C2C9994",
+   "title": "Teens Make Health Happen Marketing & Communications Internship - Pittsburgh",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "url": "https://apply.workable.com/j/A12C2C9994",
+   "posted": "2026-09-18",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-09-18T00:00Z"
   },
@@ -6081,6 +9340,20 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
+   "id": "wk:geoprobe:D5CF54464C",
+   "title": "Welder-Fabricator Intern",
+   "location": "Salina, Kansas, United States",
+   "url": "https://apply.workable.com/j/D5CF54464C",
+   "posted": "2026-09-17",
+   "posted_at": "",
+   "company": "Geoprobe Systems",
+   "ck": "geoprobe",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -6261,6 +9534,20 @@
    "posted": "2026-09-15",
    "posted_at": "2026-09-15T13:30:59-04:00",
    "company": "Datadog",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
+   "id": "wk:q5-partners:A51639D4DB",
+   "title": "Research Analysts (UK) - Summer 2027 - UNDERGRADUATES ONLY",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/A51639D4DB",
+   "posted": "2026-09-15",
+   "posted_at": "",
+   "company": "Q5",
+   "ck": "q5partners",
    "fields": [
     "other"
    ],
@@ -6921,6 +10208,20 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
+   "id": "wk:coretek-services:8D69C6C871",
+   "title": "AI & Automation Development Intern",
+   "location": "Farmington Hills, Michigan, United States",
+   "url": "https://apply.workable.com/j/8D69C6C871",
+   "posted": "2026-09-08",
+   "posted_at": "",
+   "company": "Coretek Services",
+   "ck": "coretekservices",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-09-08T00:00Z"
+  },
+  {
    "id": "gh:stripe:8130883",
    "title": "Software Engineer, Intern",
    "location": "Singapore",
@@ -6930,6 +10231,20 @@
    "company": "Stripe",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-09-07T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:D330D55B19",
+   "title": "Client Service Internship",
+   "location": "Sydney, New South Wales, Australia",
+   "url": "https://apply.workable.com/j/D330D55B19",
+   "posted": "2026-09-07",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-09-07T00:00Z"
   },
@@ -6944,6 +10259,20 @@
    "fields": [
     "mechanical",
     "industrial"
+   ],
+   "first_seen": "2026-09-03T00:00Z"
+  },
+  {
+   "id": "wk:harlem-childrens-zone:A3062B266C",
+   "title": "Student Advocate",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/j/A3062B266C",
+   "posted": "2026-09-03",
+   "posted_at": "",
+   "company": "Harlem Children's Zone",
+   "ck": "harlemchildrenszone",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -7130,6 +10459,104 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
+   "id": "wk:ohm-advisors:D41C528D76",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida",
+   "location": "Nashville, Tennessee, United States",
+   "url": "https://apply.workable.com/j/D41C528D76",
+   "posted": "2026-08-25",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:D41C528D76",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida",
+   "location": "Knoxville, Tennessee, United States",
+   "url": "https://apply.workable.com/j/D41C528D76",
+   "posted": "2026-08-25",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:D41C528D76",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida",
+   "location": "Memphis, Tennessee, United States",
+   "url": "https://apply.workable.com/j/D41C528D76",
+   "posted": "2026-08-25",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:D41C528D76",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://apply.workable.com/j/D41C528D76",
+   "posted": "2026-08-25",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
+   "id": "wk:ohm-advisors:D41C528D76",
+   "title": "Civil Engineering Intern (Hiring for May 2027) - Tennessee, Alabama & Florida",
+   "location": "St. Petersburg, Florida, United States",
+   "url": "https://apply.workable.com/j/D41C528D76",
+   "posted": "2026-08-25",
+   "posted_at": "",
+   "company": "OHM Advisors",
+   "ck": "ohmadvisors",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:036A16A44F",
+   "title": "Teens Make Health Happen Internship School Year 2026-2027",
+   "location": "Houston, Texas, United States",
+   "url": "https://apply.workable.com/j/036A16A44F",
+   "posted": "2026-08-24",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "wk:fuku:84A5ACD200",
+   "title": "Assistant Manager, Student Recruitment Based in Singapore",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/84A5ACD200",
+   "posted": "2026-08-20",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-08-20T00:00Z"
+  },
+  {
    "id": "gh:flyzipline:7903889003",
    "title": "Controls Engineer Intern (Summer 2027)",
    "location": "South San Francisco, California, USA",
@@ -7139,6 +10566,20 @@
    "company": "Zipline",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-08-19T00:00Z"
+  },
+  {
+   "id": "wk:waggoner-financial:FA0B644142",
+   "title": "Software Engineer Internship",
+   "location": "Lansing, Michigan, United States",
+   "url": "https://apply.workable.com/j/FA0B644142",
+   "posted": "2026-08-19",
+   "posted_at": "",
+   "company": "Waggoner Financial",
+   "ck": "waggonerfinancial",
+   "fields": [
+    "software"
    ],
    "first_seen": "2026-08-19T00:00Z"
   },
@@ -7209,6 +10650,20 @@
    "first_seen": "2026-08-17T00:00Z"
   },
   {
+   "id": "wk:premium-merchant-funding-3:9F606EED93",
+   "title": "Part-Time Sales Intern ( Fintech/ Small Business Lending)",
+   "location": "Miami, Florida, United States",
+   "url": "https://apply.workable.com/j/9F606EED93",
+   "posted": "2026-08-17",
+   "posted_at": "",
+   "company": "Premium Merchant Funding",
+   "ck": "premiummerchantfunding3",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-08-17T00:00Z"
+  },
+  {
    "id": "gh:astranis:4704740006",
    "title": "CAD Engineer Intern (Spring 2027)",
    "location": "San Francisco",
@@ -7259,6 +10714,20 @@
     "other"
    ],
    "first_seen": "2026-08-12T00:00Z"
+  },
+  {
+   "id": "wk:waggoner-financial:4B05CCA828",
+   "title": "Equity Research Summer 2027 Internship",
+   "location": "Lansing, Michigan, United States",
+   "url": "https://apply.workable.com/j/4B05CCA828",
+   "posted": "2026-08-11",
+   "posted_at": "",
+   "company": "Waggoner Financial",
+   "ck": "waggonerfinancial",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-08-11T00:00Z"
   },
   {
    "id": "lv:palantir:2ad0ab10-34c3-410d-883b-8052864a95cd",
@@ -7505,6 +10974,7 @@
    "posted": "2026-08-03",
    "posted_at": "2026-08-03T12:00:00-04:00",
    "company": "Samsara",
+   "ck": "samsara",
    "fields": [
     "software"
    ],
@@ -7522,6 +10992,48 @@
     "other"
    ],
    "first_seen": "2026-07-31T00:00Z"
+  },
+  {
+   "id": "wk:eurostar:39B6FED17C",
+   "title": "Procurement & Transformation Intern",
+   "location": "Brussels, Brussels, Belgium",
+   "url": "https://apply.workable.com/j/39B6FED17C",
+   "posted": "2026-07-29",
+   "posted_at": "",
+   "company": "Eurostar International",
+   "ck": "eurostar",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-07-29T00:00Z"
+  },
+  {
+   "id": "wk:fuku:F147F99CD2",
+   "title": "Assistant Manager, Student Services",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/F147F99CD2",
+   "posted": "2026-07-28",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-07-28T00:00Z"
+  },
+  {
+   "id": "wk:fuku:938A879A4D",
+   "title": "Robotics Engineer Intern - Embodied AI",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/938A879A4D",
+   "posted": "2026-07-28",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-07-28T00:00Z"
   },
   {
    "id": "gh:kairospower:6123620004",
@@ -7591,6 +11103,90 @@
    "first_seen": "2026-07-22T00:00Z"
   },
   {
+   "id": "wk:weekday-1:59B92D4922",
+   "title": "Operations Associate Intern",
+   "location": "India",
+   "url": "https://apply.workable.com/j/59B92D4922",
+   "posted": "2026-07-17",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-07-17T00:00Z"
+  },
+  {
+   "id": "wk:fuku:4BC0AE7E80",
+   "title": "Marketing & Content Creation Intern Café Brand",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/4BC0AE7E80",
+   "posted": "2026-07-15",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-07-15T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:B98E38C3C9",
+   "title": "Marketing and Communications Intern",
+   "location": "Oklahoma City, Oklahoma, United States",
+   "url": "https://apply.workable.com/j/B98E38C3C9",
+   "posted": "2026-07-14",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-07-14T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:2DA4644B42",
+   "title": "Marketing and Communications Intern",
+   "location": "Portsmouth, Ohio, United States",
+   "url": "https://apply.workable.com/j/2DA4644B42",
+   "posted": "2026-07-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-07-13T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:712255E014",
+   "title": "Teens Make Health Happen Marketing & Communications Internship Palm Beach County",
+   "location": "West Palm Beach, Florida, United States",
+   "url": "https://apply.workable.com/j/712255E014",
+   "posted": "2026-07-09",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-07-09T00:00Z"
+  },
+  {
+   "id": "wk:fuku:C1F724018B",
+   "title": "IT & Digital Internship",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/C1F724018B",
+   "posted": "2026-07-08",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-07-08T00:00Z"
+  },
+  {
    "id": "gh:figureai:4694889006",
    "title": "Special Projects Intern [Winter 2027]",
    "location": "San Jose, CA",
@@ -7617,6 +11213,48 @@
    "first_seen": "2026-06-30T00:00Z"
   },
   {
+   "id": "wk:sorting-robotics:05B01A3981",
+   "title": "Robotics Engineering Co-Op Internship",
+   "location": "Los Angeles, California, United States",
+   "url": "https://apply.workable.com/j/05B01A3981",
+   "posted": "2026-06-26",
+   "posted_at": "",
+   "company": "Sorting Robotics",
+   "ck": "sortingrobotics",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-06-26T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:683E3926CE",
+   "title": "Teen Health Education Internship",
+   "location": "Oklahoma City, Oklahoma, United States",
+   "url": "https://apply.workable.com/j/683E3926CE",
+   "posted": "2026-06-25",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-06-25T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:5A596E99AE",
+   "title": "Teen Health Education Internship",
+   "location": "Ada, Oklahoma, United States",
+   "url": "https://apply.workable.com/j/5A596E99AE",
+   "posted": "2026-06-25",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-06-25T00:00Z"
+  },
+  {
    "id": "lv:palantir:75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
    "location": "Chicago, IL",
@@ -7641,6 +11279,20 @@
     "other"
    ],
    "first_seen": "2026-06-23T00:00Z"
+  },
+  {
+   "id": "wk:oceancomm:78353F7951",
+   "title": "Engineering Intern / Co-op",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://apply.workable.com/j/78353F7951",
+   "posted": "2026-06-16",
+   "posted_at": "",
+   "company": "OceanComm",
+   "ck": "oceancomm",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-06-16T00:00Z"
   },
   {
    "id": "gh:andurilindustries:5148101007",
@@ -7696,6 +11348,34 @@
    "first_seen": "2026-06-10T00:00Z"
   },
   {
+   "id": "wk:costello-medical:6B6716FCAB",
+   "title": "Statistician Intern",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/6B6716FCAB",
+   "posted": "2026-05-27",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-05-27T00:00Z"
+  },
+  {
+   "id": "wk:fuku:CDE674A4A8",
+   "title": "Intern - Operations Executive",
+   "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+   "url": "https://apply.workable.com/j/CDE674A4A8",
+   "posted": "2026-05-22",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-05-22T00:00Z"
+  },
+  {
    "id": "lv:palantir:774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0",
    "title": "Deployment Strategist, Internship",
    "location": "Paris, France",
@@ -7707,6 +11387,20 @@
     "other"
    ],
    "first_seen": "2026-05-11T00:00Z"
+  },
+  {
+   "id": "wk:eluvio:F70F3473E7",
+   "title": "Last Minute AI-Machine Learning Summer Internship (Gen AI - Multimodal)",
+   "location": "Berkeley, California, United States",
+   "url": "https://apply.workable.com/j/F70F3473E7",
+   "posted": "2026-05-09",
+   "posted_at": "",
+   "company": "Eluvio",
+   "ck": "eluvio",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-05-09T00:00Z"
   },
   {
    "id": "lv:palantir:1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a",
@@ -7722,6 +11416,62 @@
    "first_seen": "2026-05-06T00:00Z"
   },
   {
+   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
+   "title": "2027 Trading and Research Summer Internship",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/A15A62A8BE",
+   "posted": "2026-04-30",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-30T00:00Z"
+  },
+  {
+   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
+   "title": "2027 Trading and Research Summer Internship",
+   "location": "New York, New York, United States",
+   "url": "https://apply.workable.com/j/A15A62A8BE",
+   "posted": "2026-04-30",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-30T00:00Z"
+  },
+  {
+   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
+   "title": "2027 Trading and Research Summer Internship",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/A15A62A8BE",
+   "posted": "2026-04-30",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-30T00:00Z"
+  },
+  {
+   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
+   "title": "2027 Trading and Research Summer Internship",
+   "location": "Hong Kong, Hong Kong, Hong Kong",
+   "url": "https://apply.workable.com/j/A15A62A8BE",
+   "posted": "2026-04-30",
+   "posted_at": "",
+   "company": "Capula",
+   "ck": "capulainvestmentmanagementltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-30T00:00Z"
+  },
+  {
    "id": "lv:palantir:5c4c65c5-77da-4d36-856c-4ade87631019",
    "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
    "location": "Washington, D.C.",
@@ -7733,6 +11483,34 @@
     "software"
    ],
    "first_seen": "2026-04-23T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:A58A5C2577",
+   "title": "Executive Assistant Intern to the Deputy General Manager",
+   "location": "Venice, Metropolitan City of Venice, Italy",
+   "url": "https://apply.workable.com/j/A58A5C2577",
+   "posted": "2026-04-23",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-23T00:00Z"
+  },
+  {
+   "id": "wk:fuku:B755684355",
+   "title": "Finance Intern",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/B755684355",
+   "posted": "2026-04-22",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-04-22T00:00Z"
   },
   {
    "id": "gh:neuralink:7702527003",
@@ -7761,6 +11539,62 @@
     "other"
    ],
    "first_seen": "2026-04-15T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:1C1729A307",
+   "title": "Internship for Train Operations - Kitchen (Malaysian Students Only)",
+   "location": "Johor Bahru, Johor, Malaysia",
+   "url": "https://apply.workable.com/j/1C1729A307",
+   "posted": "2026-04-07",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-04-07T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:9632416D44",
+   "title": "Teens Make Health Happen Internship",
+   "location": "Phoenix, Arizona, United States",
+   "url": "https://apply.workable.com/j/9632416D44",
+   "posted": "2026-04-07",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-07T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:9632416D44",
+   "title": "Teens Make Health Happen Internship",
+   "location": "Tolleson, Arizona, United States",
+   "url": "https://apply.workable.com/j/9632416D44",
+   "posted": "2026-04-07",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-07T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:9632416D44",
+   "title": "Teens Make Health Happen Internship",
+   "location": "Chandler, Arizona, United States",
+   "url": "https://apply.workable.com/j/9632416D44",
+   "posted": "2026-04-07",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-04-07T00:00Z"
   },
   {
    "id": "lv:palantir:e6789b17-62fb-4226-a079-f8c17ff19e2d",
@@ -7816,6 +11650,76 @@
    "first_seen": "2026-03-19T00:00Z"
   },
   {
+   "id": "wk:healthcorpsorg:48224C0313",
+   "title": "Teen Health Education Internship",
+   "location": "Portsmouth, Ohio, United States",
+   "url": "https://apply.workable.com/j/48224C0313",
+   "posted": "2026-03-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:48224C0313",
+   "title": "Teen Health Education Internship",
+   "location": "Gallipolis, Ohio, United States",
+   "url": "https://apply.workable.com/j/48224C0313",
+   "posted": "2026-03-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:48224C0313",
+   "title": "Teen Health Education Internship",
+   "location": "Goshen, Ohio, United States",
+   "url": "https://apply.workable.com/j/48224C0313",
+   "posted": "2026-03-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:48224C0313",
+   "title": "Teen Health Education Internship",
+   "location": "Peebles, Ohio, United States",
+   "url": "https://apply.workable.com/j/48224C0313",
+   "posted": "2026-03-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "wk:healthcorpsorg:48224C0313",
+   "title": "Teen Health Education Internship",
+   "location": "Fayetteville, Ohio, United States",
+   "url": "https://apply.workable.com/j/48224C0313",
+   "posted": "2026-03-13",
+   "posted_at": "",
+   "company": "HealthCorps",
+   "ck": "healthcorpsorg",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
    "id": "lv:palantir:ac0dc094-2480-43c2-8495-26ade227ff4f",
    "title": "Forward Deployed Software Engineer, Internship - France",
    "location": "New York, NY",
@@ -7829,6 +11733,34 @@
    "first_seen": "2026-03-10T00:00Z"
   },
   {
+   "id": "wk:oceancomm:AB7EE4F02B",
+   "title": "Electronics Technician Intern",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://apply.workable.com/j/AB7EE4F02B",
+   "posted": "2026-03-10",
+   "posted_at": "",
+   "company": "OceanComm",
+   "ck": "oceancomm",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-03-10T00:00Z"
+  },
+  {
+   "id": "wk:fuku:3162187A8A",
+   "title": "Student Services Executive",
+   "location": "Singapore, Singapore, Singapore",
+   "url": "https://apply.workable.com/j/3162187A8A",
+   "posted": "2026-03-03",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-03-03T00:00Z"
+  },
+  {
    "id": "gh:neuralink:7565469003",
    "title": "Analog and Mixed-Signal IC Design Engineer Intern",
    "location": "South San Francisco, California, United States",
@@ -7840,6 +11772,34 @@
     "mechanical"
    ],
    "first_seen": "2026-02-18T00:00Z"
+  },
+  {
+   "id": "wk:costello-medical:83B11D802D",
+   "title": "Analyst/Medical Writer Internship",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/83B11D802D",
+   "posted": "2026-01-29",
+   "posted_at": "",
+   "company": "Costello Medical",
+   "ck": "costellomedical",
+   "fields": [
+    "biomedical"
+   ],
+   "first_seen": "2026-01-29T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:6244BD2381",
+   "title": "Internship in Accounting & Finance",
+   "location": "Fiesole, Metropolitan City of Florence, Italy",
+   "url": "https://apply.workable.com/j/6244BD2381",
+   "posted": "2026-01-27",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-01-27T00:00Z"
   },
   {
    "id": "gh:motional:7600024003",
@@ -7866,6 +11826,118 @@
     "software"
    ],
    "first_seen": "2026-01-14T00:00Z"
+  },
+  {
+   "id": "wk:scitec:3650732037",
+   "title": "DoD Skillbridge Internship for Transitioning Military Service Members",
+   "location": "Princeton, New Jersey, United States",
+   "url": "https://apply.workable.com/j/3650732037",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "SciTec",
+   "ck": "scitec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:scitec:3650732037",
+   "title": "DoD Skillbridge Internship for Transitioning Military Service Members",
+   "location": "Boulder, Colorado, United States",
+   "url": "https://apply.workable.com/j/3650732037",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "SciTec",
+   "ck": "scitec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:scitec:3650732037",
+   "title": "DoD Skillbridge Internship for Transitioning Military Service Members",
+   "location": "Fairborn, Ohio, United States",
+   "url": "https://apply.workable.com/j/3650732037",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "SciTec",
+   "ck": "scitec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:scitec:3650732037",
+   "title": "DoD Skillbridge Internship for Transitioning Military Service Members",
+   "location": "Huntsville, Alabama, United States",
+   "url": "https://apply.workable.com/j/3650732037",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "SciTec",
+   "ck": "scitec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:scitec:3650732037",
+   "title": "DoD Skillbridge Internship for Transitioning Military Service Members",
+   "location": "El Segundo, California, United States",
+   "url": "https://apply.workable.com/j/3650732037",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "SciTec",
+   "ck": "scitec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:865B1AB341",
+   "title": "Account Manager Intern",
+   "location": "India",
+   "url": "https://apply.workable.com/j/865B1AB341",
+   "posted": "2026-01-08",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-01-08T00:00Z"
+  },
+  {
+   "id": "wk:flexion-robotics:BC921EFCF7",
+   "title": "Internship - Humanoid Motion Generation (Diffusion or Flow Matching)",
+   "location": "Zürich, Zurich, Switzerland",
+   "url": "https://apply.workable.com/j/BC921EFCF7",
+   "posted": "2025-12-23",
+   "posted_at": "",
+   "company": "Flexion Robotics",
+   "ck": "flexionrobotics",
+   "fields": [
+    "nuclear"
+   ],
+   "first_seen": "2025-12-23T00:00Z"
+  },
+  {
+   "id": "wk:belmond-uk-ltd:9BA49C81CD",
+   "title": "Internship for Train Operations - F&B (Malaysian Students Only)",
+   "location": "Johor Bahru, Johor, Malaysia",
+   "url": "https://apply.workable.com/j/9BA49C81CD",
+   "posted": "2025-12-12",
+   "posted_at": "",
+   "company": "Belmond",
+   "ck": "belmondukltd",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2025-12-12T00:00Z"
   },
   {
    "id": "lv:palantir:a49d4181-a289-435a-b581-7f5af0497c8e",
@@ -7920,6 +11992,20 @@
    "first_seen": "2025-11-05T00:00Z"
   },
   {
+   "id": "wk:rmf-engineering-inc:D46FEB915A",
+   "title": "Intern/Co-Op - SC",
+   "location": "Charleston, South Carolina, United States",
+   "url": "https://apply.workable.com/j/D46FEB915A",
+   "posted": "2025-10-30",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-10-30T00:00Z"
+  },
+  {
    "id": "gh:neuralink:7090489003",
    "title": "Digital IC Design Engineer Intern",
    "location": "South San Francisco, California, United States",
@@ -7929,6 +12015,20 @@
    "company": "Neuralink",
    "fields": [
     "mechanical"
+   ],
+   "first_seen": "2025-10-27T00:00Z"
+  },
+  {
+   "id": "wk:rmf-engineering-inc:0FC4507FED",
+   "title": "Intern/Co-Op - Boston",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://apply.workable.com/j/0FC4507FED",
+   "posted": "2025-10-27",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
    ],
    "first_seen": "2025-10-27T00:00Z"
   },
@@ -8052,6 +12152,62 @@
    "first_seen": "2025-08-12T00:00Z"
   },
   {
+   "id": "wk:rmf-engineering-inc:6A91B6ACB7",
+   "title": "Intern/Co-Op - Baltimore",
+   "location": "Baltimore, Maryland, United States",
+   "url": "https://apply.workable.com/j/6A91B6ACB7",
+   "posted": "2025-08-01",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-08-01T00:00Z"
+  },
+  {
+   "id": "wk:rmf-engineering-inc:A57E9C8BAE",
+   "title": "Intern/Co-Op - Charlotte",
+   "location": "Charlotte, North Carolina, United States",
+   "url": "https://apply.workable.com/j/A57E9C8BAE",
+   "posted": "2025-08-01",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-08-01T00:00Z"
+  },
+  {
+   "id": "wk:falcomm:156AD9A12B",
+   "title": "Operations Intern",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://apply.workable.com/j/156AD9A12B",
+   "posted": "2025-07-28",
+   "posted_at": "",
+   "company": "Falcomm",
+   "ck": "falcomm",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2025-07-28T00:00Z"
+  },
+  {
+   "id": "wk:red-rabbit-robotics:5B8938477D",
+   "title": "Mechatronics Engineer Intern",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://apply.workable.com/j/5B8938477D",
+   "posted": "2025-07-23",
+   "posted_at": "",
+   "company": "Red Rabbit Robotics",
+   "ck": "redrabbitrobotics",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-07-23T00:00Z"
+  },
+  {
    "id": "gh:neuralink:6648992003",
    "title": "Firmware Engineer Intern, Robotics and Surgery Engineering",
    "location": "South San Francisco, California, United States",
@@ -8063,6 +12219,48 @@
     "software"
    ],
    "first_seen": "2025-07-15T00:00Z"
+  },
+  {
+   "id": "wk:arena-investors-lp:CC22831238",
+   "title": "Internship - Accounts Receivable",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://apply.workable.com/j/CC22831238",
+   "posted": "2025-07-03",
+   "posted_at": "",
+   "company": "Arena Investors I Quaestor Advisors",
+   "ck": "arenainvestorslp",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-07-03T00:00Z"
+  },
+  {
+   "id": "wk:arena-investors-lp:DEBC9F0689",
+   "title": "Internship - Analytics",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://apply.workable.com/j/DEBC9F0689",
+   "posted": "2025-07-03",
+   "posted_at": "",
+   "company": "Arena Investors I Quaestor Advisors",
+   "ck": "arenainvestorslp",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2025-07-03T00:00Z"
+  },
+  {
+   "id": "wk:arena-investors-lp:4D388DE579",
+   "title": "Internship - Business Development",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://apply.workable.com/j/4D388DE579",
+   "posted": "2025-07-03",
+   "posted_at": "",
+   "company": "Arena Investors I Quaestor Advisors",
+   "ck": "arenainvestorslp",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2025-07-03T00:00Z"
   },
   {
    "id": "lv:palantir:b229baac-494b-4a0d-9a13-2e38806e06f3",
@@ -8132,6 +12330,20 @@
     "electrical"
    ],
    "first_seen": "2025-06-13T00:00Z"
+  },
+  {
+   "id": "wk:luminance-1:E045EF5A7A",
+   "title": "AI Engineering Intern",
+   "location": "Cambridge, England, United Kingdom",
+   "url": "https://apply.workable.com/j/E045EF5A7A",
+   "posted": "2025-06-06",
+   "posted_at": "",
+   "company": "Luminance",
+   "ck": "luminance1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2025-06-06T00:00Z"
   },
   {
    "id": "gh:neuralink:6594261003",
@@ -8223,6 +12435,20 @@
     "mechanical"
    ],
    "first_seen": "2025-03-28T00:00Z"
+  },
+  {
+   "id": "wk:weekday-1:5E88A31664",
+   "title": "Data Entry Intern",
+   "location": "India",
+   "url": "https://apply.workable.com/j/5E88A31664",
+   "posted": "2025-03-12",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2025-03-12T00:00Z"
   },
   {
    "id": "gh:neuralink:5469305003",
@@ -8341,6 +12567,34 @@
     "software"
    ],
    "first_seen": "2024-08-05T00:00Z"
+  },
+  {
+   "id": "wk:rmf-engineering-inc:E8159624C8",
+   "title": "Intern/Co-Op",
+   "location": "Raleigh, North Carolina, United States",
+   "url": "https://apply.workable.com/j/E8159624C8",
+   "posted": "2024-07-19",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2024-07-19T00:00Z"
+  },
+  {
+   "id": "wk:rmf-engineering-inc:A471A7B30A",
+   "title": "Intern/Co-op - Mechanical",
+   "location": "Columbus, Ohio, United States",
+   "url": "https://apply.workable.com/j/A471A7B30A",
+   "posted": "2024-07-19",
+   "posted_at": "",
+   "company": "RMF Engineering",
+   "ck": "rmfengineeringinc",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2024-07-19T00:00Z"
   },
   {
    "id": "gh:neuralink:5469298003",
