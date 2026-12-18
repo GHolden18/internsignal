@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 76,
+ "postings_measured": 77,
  "median_min": 4,
  "p90_min": 238,
  "within_60_min_pct": 71,
@@ -19,6 +19,7 @@
   "Crystal Dynamics": 1,
   "Eulerity": 5,
   "Eurofins": 116,
+  "Forward Networks": 4,
   "GoFundMe": 1,
   "Hudson Pacific Properties": 2,
   "Kira": 2,
@@ -43,5 +44,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-18T22:32Z"
+ "updated": "2026-12-18T22:33Z"
 }
