@@ -2620,7 +2620,6 @@ gh:world4822stri986des:5466202008
 gh:worldquant:4069460006
 gh:worldquant:4084570006
 gh:wppmedia:4909962008
-gh:wppmedia:4914736008
 gh:wppmedia:5480137008
 gh:wppmedia:5493389008
 gh:wppmedia:5509664008
