@@ -452,7 +452,6 @@ ab:parspec:8fdc1258-a3f7-44d5-8249-4576878b1fb0
 ab:parspec:aa7b7f63-b31f-47fa-a711-b76d93028e56
 ab:parspec:abbea999-9113-4e40-9f07-f462f2cd0edc
 ab:parspec:afbe4cdd-4b98-43c0-a636-c286ae8f2244
-ab:patreon:b492a008-4218-4ec8-91dc-0fb512027849
 ab:pebl:10c7b7d7-835c-46a9-b107-81577ed3c4a0
 ab:periodic-labs:2cfb099d-42f1-4dff-93f4-1862b13f914a
 ab:philolabs:1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:07Z",
+ "updated": "2026-12-18T20:13Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -22,7 +22,7 @@
    "location": "Denver, CO - US",
    "url": "https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e",
    "posted": "2026-12-18",
-   "posted_at": "2026-12-18T19:59:46.913+00:00",
+   "posted_at": "2026-12-18T20:12:41.400+00:00",
    "company": "Crusoe",
    "ck": "crusoe",
    "fields": [
@@ -38203,20 +38203,6 @@
    "posted_at": "2026-10-20T11:57:57-04:00",
    "company": "OneEthos",
    "ck": "oneethos",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-20T00:00Z"
-  },
-  {
-   "id": "ab:patreon:b492a008-4218-4ec8-91dc-0fb512027849",
-   "title": "Product Design Intern - Summer 2027",
-   "location": "New York",
-   "url": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849",
-   "posted": "2026-10-20",
-   "posted_at": "2026-10-20T16:13:24.994+00:00",
-   "company": "Patreon",
-   "ck": "patreon",
    "fields": [
     "other"
    ],
