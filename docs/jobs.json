@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-18T20:40Z",
+ "updated": "2026-12-18T20:44Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:apex-technology-inc:67d59485-3586-43cf-9889-65e0b7615064",
+   "title": "Software Engineering (FPGA) Internship (Summer 2027)",
+   "location": "Los Angeles",
+   "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:42:39.105+00:00",
+   "company": "Apex",
+   "ck": "apextechnologyinc",
+   "fields": [
+    "electrical",
+    "software"
+   ],
+   "first_seen": "2026-12-18T20:44Z"
+  },
   {
    "id": "gh:bgeinc:5515642008",
    "title": "HOUSTON - Construction Management, Internship",

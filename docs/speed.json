@@ -1,13 +1,14 @@
 {
  "window_days": 30,
- "postings_measured": 74,
+ "postings_measured": 75,
  "median_min": 4,
  "p90_min": 238,
- "within_60_min_pct": 70,
+ "within_60_min_pct": 71,
  "by_company_median_min": {
   "AECOM": 342,
   "Ambiq": 3,
   "Antares Nuclear": 2,
+  "Apex": 1,
   "Astranis": 0,
   "BGE": 3,
   "Bertelsmann": 414,
@@ -41,5 +42,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-18T20:40Z"
+ "updated": "2026-12-18T20:44Z"
 }
