@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:10Z",
+ "updated": "2026-12-18T09:38Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -31612,20 +31612,6 @@
    "ck": "altaares",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-03T00:00Z"
-  },
-  {
-   "id": "gh:celonis:8156996003",
-   "title": "Intern Strategic Program Management",
-   "location": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003",
-   "posted": "2026-11-03",
-   "posted_at": "2026-11-03T07:53:38-05:00",
-   "company": "Celonis",
-   "ck": "celonis",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
