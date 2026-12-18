@@ -11,6 +11,9 @@ import json, os, sys, urllib.request
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
 new = json.load(open(os.path.join(root, "out", "new.json")))
+# Paid alerts are for engineering roles: skip postings tagged only "other" or "business"
+# (the big company list also carries accounting, sales, HR and similar internships).
+new = [p for p in new if set(p.get("fields") or ["other"]) - {"other", "business"}]
 # Mode: alerts.json in the repo (so every scanner picks it up on its next pull), else ALERT_MODE.
 try:
     MODE = json.load(open(os.path.join(root, "alerts.json"))).get("mode", "draft")
