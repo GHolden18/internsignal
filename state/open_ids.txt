@@ -363,6 +363,7 @@ ab:keyrock:c29f8615-0846-4a81-83eb-56dc46522dd1
 ab:keyrock:d2d0a311-b102-4fda-b537-1a8e926b55c7
 ab:kineticsystems:209873f8-541e-4afe-9782-78487dffb734
 ab:kira:9d275e39-e62b-4ee6-9625-97a3ca6b88fe
+ab:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e
 ab:kirin:f3ee27f7-aa1c-4645-b367-62c5c6c7b664
 ab:kos.ai:efab6ffb-9658-47f7-8b5f-a295c55957d3
 ab:lambda:28fe6ae2-c6f7-4097-bded-b0fa291d783a
@@ -893,6 +894,7 @@ gh:bgeinc:5514085008
 gh:bgeinc:5514098008
 gh:bgeinc:5514966008
 gh:bgeinc:5515283008
+gh:bgeinc:5515325008
 gh:billiontoone:4747865005
 gh:biohub:8400682
 gh:blueskyinnovators:5509134008

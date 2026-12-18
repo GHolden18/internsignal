@@ -1,16 +1,17 @@
 {
  "window_days": 30,
- "postings_measured": 27,
+ "postings_measured": 29,
  "median_min": 4,
  "p90_min": 238,
- "within_60_min_pct": 56,
+ "within_60_min_pct": 59,
  "by_company_median_min": {
-  "BGE": 4,
+  "BGE": 1,
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
   "Eurofins": 116,
   "GoFundMe": 1,
+  "Kira": 2,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
   "Pacific Fusion": 0,
@@ -21,5 +22,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T18:42Z"
+ "updated": "2026-12-18T18:44Z"
 }
