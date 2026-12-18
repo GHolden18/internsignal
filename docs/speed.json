@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 33,
+ "postings_measured": 34,
  "median_min": 3,
  "p90_min": 237,
- "within_60_min_pct": 64,
+ "within_60_min_pct": 65,
  "by_company_median_min": {
   "Astranis": 0,
   "BGE": 2,
@@ -18,11 +18,12 @@
   "Pacific Fusion": 0,
   "Ramboll": 1,
   "Red Bull": 237,
+  "Renaissance": 0,
   "Robert Bosch Venture Capital": 173,
   "SPLC": 1,
   "Superhuman": 2,
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:19Z"
+ "updated": "2026-12-18T19:20Z"
 }
