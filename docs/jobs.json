@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:48Z",
+ "updated": "2026-12-18T16:00Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -25192,20 +25192,6 @@
    "ck": "zoox",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
-   "id": "gh:ursamajor:4754182005",
-   "title": "2027 Summer Ballistics Analyst Intern",
-   "location": "Berthoud, Colorado",
-   "url": "https://ursamajor.com/careers/?gh_jid=4754182005",
-   "posted": "2026-11-13",
-   "posted_at": "2026-11-13T14:45:15-05:00",
-   "company": "Ursa Major",
-   "ck": "ursamajor",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
