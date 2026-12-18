@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 77,
+ "postings_measured": 78,
  "median_min": 4,
  "p90_min": 238,
- "within_60_min_pct": 71,
+ "within_60_min_pct": 72,
  "by_company_median_min": {
   "AECOM": 342,
   "Ambiq": 3,
@@ -27,6 +27,7 @@
   "Lucid Motors": 0,
   "McWane": 125,
   "NielsenIQ": 703,
+  "OpusClip": 3,
   "Pacific Fusion": 0,
   "Planet": 1,
   "Ramboll": 1,
@@ -44,5 +45,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-18T22:39Z"
+ "updated": "2026-12-18T22:50Z"
 }

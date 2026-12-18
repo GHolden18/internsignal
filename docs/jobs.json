@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T22:39Z",
+ "updated": "2026-12-18T22:50Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:opusclip:26ae2e7c-2a11-453f-a661-96431051a939",
+   "title": "Product Manager Intern",
+   "location": "Mountain View",
+   "url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T22:47:26.471+00:00",
+   "company": "OpusClip",
+   "ck": "opusclip",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T22:50Z"
+  },
   {
    "id": "gh:forwardnetworks:8228749003",
    "title": "UI Engineer Intern",
