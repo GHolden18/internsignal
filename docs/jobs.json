@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:04Z",
+ "updated": "2026-12-18T16:06Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -52028,16 +52028,16 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:datadog:8181440",
-   "title": "Applied Science Intern",
+   "id": "gh:datadog:8114186",
+   "title": "Software Engineering Intern",
    "location": "Paris, France",
-   "url": "https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440",
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T10:09:29-04:00",
+   "posted_at": "2026-09-08T10:06:46-04:00",
    "company": "Datadog",
    "ck": "datadog",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52048,20 +52048,6 @@
    "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
    "posted": "2026-09-08",
    "posted_at": "2026-09-08T10:04:29-04:00",
-   "company": "Datadog",
-   "ck": "datadog",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
-   "id": "gh:datadog:8114186",
-   "title": "Software Engineering Intern",
-   "location": "Paris, France",
-   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T10:06:46-04:00",
    "company": "Datadog",
    "ck": "datadog",
    "fields": [
