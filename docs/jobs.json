@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:38Z",
+ "updated": "2026-12-18T10:03Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -32122,20 +32122,6 @@
    "posted_at": "2026-11-02T15:54:23-05:00",
    "company": "Divergent",
    "ck": "divergent",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-02T00:00Z"
-  },
-  {
-   "id": "ab:ariesglobal:669ab0e1-cbbf-49e4-9136-accbff724f54",
-   "title": "Data Intern",
-   "location": "London ",
-   "url": "https://jobs.ashbyhq.com/ariesglobal/669ab0e1-cbbf-49e4-9136-accbff724f54",
-   "posted": "2026-11-02",
-   "posted_at": "2026-11-02T19:30:04.678+00:00",
-   "company": "Aries Global",
-   "ck": "ariesglobal",
    "fields": [
     "software"
    ],
