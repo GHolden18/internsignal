@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:59Z",
+ "updated": "2026-12-18T22:03Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -23126,6 +23126,20 @@
    "url": "https://careers.formlabs.com/job/8400491/apply/?gh_jid=8400491",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T15:05:07-05:00",
+   "company": "Formlabs",
+   "ck": "formlabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-18T00:00Z"
+  },
+  {
+   "id": "gh:formlabs:8395549",
+   "title": "Video Content Creator Intern (Summer 2027)",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8395549/apply/?gh_jid=8395549",
+   "posted": "2026-11-18",
+   "posted_at": "2026-11-18T17:04:21-05:00",
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
