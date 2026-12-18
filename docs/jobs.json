@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:47Z",
+ "updated": "2026-12-18T19:54Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515493008",
+   "title": "FRISCO - Land Development, Internship",
+   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515493008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:50:58-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:54Z"
+  },
   {
    "id": "gh:planetlabs:8458771",
    "title": "Intern, Engineering Program Management",
@@ -47673,20 +47687,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
-   "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
    "location": "Tucson, AZ",
@@ -47701,12 +47701,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984568003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+   "id": "gh:rocketlab:7990069003",
+   "title": "Supply Chain Intern Spring 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:51-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47729,16 +47729,16 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990138003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+   "id": "gh:rocketlab:7984568003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T14:15:29-04:00",
+   "posted_at": "2026-09-17T16:57:51-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "systems"
+    "industrial"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47749,6 +47749,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:59:30-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990138003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T14:15:29-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -48211,12 +48225,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
+   "id": "gh:rocketlab:7987020003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
+   "posted_at": "2026-09-16T15:02:20-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -48226,12 +48240,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7987020003",
+   "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
+   "posted_at": "2026-09-16T15:02:01-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -53370,20 +53384,6 @@
    "posted_at": "2026-09-03T14:32:35-04:00",
    "company": "AXQ Capital",
    "ck": "axq",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5397045008",
-   "title": "FRISCO - Land Development, Internship",
-   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5397045008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T21:21:26-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
    "fields": [
     "other"
    ],
