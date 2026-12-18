@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:41Z",
+ "updated": "2026-12-18T18:42Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -12868,20 +12868,6 @@
    "ck": "starfishspaceinc",
    "fields": [
     "aerospace"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "ab:superlinear:a2277c69-4c9c-4786-bddc-b8f682473ffc",
-   "title": "Student Research Assistant, Quantum Hardware",
-   "location": "Chicago",
-   "url": "https://jobs.ashbyhq.com/superlinear/a2277c69-4c9c-4786-bddc-b8f682473ffc",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T18:53:22.280+00:00",
-   "company": "Superlinear",
-   "ck": "superlinear",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
