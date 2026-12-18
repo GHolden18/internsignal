@@ -45,6 +45,11 @@ async function turnOnAlerts(email: string): Promise<string> {
     r = await fetch(url, { method: "PATCH", headers: h, body: JSON.stringify(patch) });
   } else {
     r = await fetch("https://api.buttondown.com/v1/subscribers", { method: "POST", headers: h, body: JSON.stringify({ email_address: email, type: "regular", tags: ["paid-season"] }) });
+    // The spam firewall may accept a new address but mark it "blocked". A paying buyer is real: unblock.
+    if (r.ok) {
+      const made = await r.clone().json().catch(() => ({}));
+      if (made.type && made.type !== "regular") r = await fetch(url, { method: "PATCH", headers: h, body: JSON.stringify({ type: "regular" }) });
+    }
   }
   if (!r.ok) { console.error("buttondown failed", r.status, await r.text()); return "failed"; }
   return "on";
