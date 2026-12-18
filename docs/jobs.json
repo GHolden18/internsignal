@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:11Z",
+ "updated": "2026-12-18T17:13Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -35491,20 +35491,6 @@
    "ck": "hivefinancialsystems",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:hpiq:6116396004",
-   "title": "Electrical Engineering Intern, Hardware (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/hpiq/jobs/6116396004",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T23:33:19-04:00",
-   "company": "HP IQ",
-   "ck": "hpiq",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
