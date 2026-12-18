@@ -1,12 +1,12 @@
 {
  "window_days": 30,
- "postings_measured": 32,
- "median_min": 4,
+ "postings_measured": 33,
+ "median_min": 3,
  "p90_min": 237,
- "within_60_min_pct": 62,
+ "within_60_min_pct": 64,
  "by_company_median_min": {
   "Astranis": 0,
-  "BGE": 4,
+  "BGE": 2,
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
@@ -24,5 +24,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:06Z"
+ "updated": "2026-12-18T19:12Z"
 }

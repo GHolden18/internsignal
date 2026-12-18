@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:06Z",
+ "updated": "2026-12-18T19:12Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5515399008",
+   "title": "DALLAS - Transportation, Internship",
+   "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515399008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:09:46-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-18T19:12Z"
+  },
   {
    "id": "gh:bgeinc:5515349008",
    "title": "FORT WORTH - Survey, Internship",
