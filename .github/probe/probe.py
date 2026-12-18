@@ -22,3 +22,4 @@ with cf.ThreadPoolExecutor(6) as ex: res=list(ex.map(one,cands))
 print("ELAPSED",time.time()-start)
 print("COUNTS",collections.Counter((r['ats'],r['status']) for r in res))
 print("RESULTS_JSON_START");print(json.dumps([{k:r.get(k) for k in('ats','slug','host','tenant','site','status','total','interns')} for r in res]));print("RESULTS_JSON_END")
+# rerun
