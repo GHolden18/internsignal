@@ -61,6 +61,7 @@ class NotModified(Exception):
 ETAGS = {}
 _host_locks, _host_last = {}, {}
 _host_guard = threading.Lock()
+_local = threading.local()  # _local.full: skip the ETag for this thread's current company
 
 
 def host_wait(host, gap):
@@ -80,7 +81,7 @@ def http_json(url, body=None, timeout=30, gap=0):
     if body is not None:
         data = json.dumps(body).encode()
         headers["Content-Type"] = "application/json"
-    elif url in ETAGS:
+    elif url in ETAGS and not getattr(_local, "full", False):
         headers["If-None-Match"] = ETAGS[url]
     host = url.split("/")[2]
     for attempt in range(2):
@@ -327,7 +328,8 @@ def main():
     # Last run's open postings, by company: kept as they were for any company that isn't
     # checked this run (not due yet, unchanged since last check, or its board failed),
     # so one flaky board never makes its postings look closed.
-    prev_jobs = load(os.path.join(ROOT, "docs", "jobs.json"), {}).get("jobs", [])
+    prev = load(os.path.join(ROOT, "docs", "jobs.json"), {})
+    prev_jobs = prev.get("jobs", [])
     name_to_key = {c["name"]: c["key"] for c in companies}
     carried = {}
     for p in prev_jobs:
@@ -337,6 +339,18 @@ def main():
     # missing cache just means everything is checked once.
     cache_path = os.path.join(ROOT, "cache", "checks.json")
     cache = {} if args.only else load(cache_path, {})
+    # The cache only describes the run that wrote it. If that run's results never reached
+    # git (a failed push, then a reset to GitHub's copy), "unchanged since last check" would
+    # be measured against postings we no longer have, so start fresh instead.
+    # Fingerprint: the open postings list as this run starts. It matches the cache whenever
+    # the last run's results are what we have now (saved, or nothing changed).
+    try:
+        with open(os.path.join(ROOT, "state", "open_ids.txt"), "rb") as f:
+            start_fp = hashlib.md5(f.read()).hexdigest()
+    except FileNotFoundError:
+        start_fp = ""
+    if cache.get("fp") != start_fp:
+        cache = {}
     ETAGS.update(cache.get("etags", {}))
     last_at = cache.get("last", {})
     # Companies whose board said "429 slow down" even after a wait rest for 30 minutes.
@@ -358,6 +372,8 @@ def main():
         return elapsed >= (every + 1) * 60 or (minute % every == slot and elapsed >= (every - 1) * 60)
 
     def check(c):
+        # A never-scanned company: we hold none of its postings, so always download in full.
+        _local.full = c["key"] not in scanned
         try:
             return c, list(FETCHERS[c["ats"]](c)), None
         except NotModified:
@@ -428,7 +444,8 @@ def main():
 
     if not args.only:
         live = {c["key"] for c in companies}
-        save(cache_path, {"last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
+        end_fp = hashlib.md5(("\n".join(sorted(p["id"] for p in open_now)) + "\n").encode()).hexdigest()
+        save(cache_path, {"fp": end_fp, "last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
 
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
