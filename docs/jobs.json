@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T20:26Z",
+ "updated": "2026-12-18T20:28Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "ab:Antares:7f0f42b2-22f7-40aa-83ed-98a3a50216da",
+   "title": "Communications Intern - Summer 2027",
+   "location": "DC",
+   "url": "https://jobs.ashbyhq.com/Antares/7f0f42b2-22f7-40aa-83ed-98a3a50216da",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:25:35.524+00:00",
+   "company": "Antares Nuclear",
+   "ck": "antares",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T20:28Z"
+  },
   {
    "id": "gh:virtu:6440066002",
    "title": "Internship – Site Reliability Engineer",

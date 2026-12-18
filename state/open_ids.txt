@@ -7,6 +7,7 @@ ab:AfterQuery:83ca470d-b1f7-41d6-935f-c1f2b8243e4b
 ab:Antares:08f923d7-9989-4e4e-8e45-81dbfb95e483
 ab:Antares:0ba5a72f-35b5-451e-b05a-8f96c9d3101e
 ab:Antares:749bf6f3-b376-4a5c-84d6-949691d194f8
+ab:Antares:7f0f42b2-22f7-40aa-83ed-98a3a50216da
 ab:Blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374
 ab:Commure:10000d9e-8635-4c47-8389-3ea52c8de6c7
 ab:Etched:05d67dff-a7a4-4ece-a809-3200d95e7440
