@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:28Z",
+ "updated": "2026-12-18T20:29Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -11442,20 +11442,6 @@
    "ck": "samsungresearchamericainternship",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "gh:smartsheetur:8457811",
-   "title": "Software Engineering Internship - Subscriptions Team",
-   "location": "Bellevue, WA USA",
-   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T14:27:51-05:00",
-   "company": "Smartsheet",
-   "ck": "smartsheetur",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
