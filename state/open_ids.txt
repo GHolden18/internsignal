@@ -319,7 +319,6 @@ ab:heron-power:5dbf22e3-41ba-40de-b428-6fab9934d6da
 ab:heron-power:7c3f30a6-f806-4bf5-a94c-cb4dece20cb2
 ab:heron-power:93dd15fe-6c82-412b-a662-c14c75360f36
 ab:heron-power:b220d7a4-19a9-416b-85cf-9dc8f9f46f40
-ab:heron-power:bae114cc-1b1c-41f8-a391-eb8cb21aed3f
 ab:heron-power:bae1ec8f-af0b-4f8e-b009-4e459b92e769
 ab:heron-power:e13ac866-4623-47e9-8a84-d809fa9a4044
 ab:hex:45022740-b0ca-4a54-a98b-b90f9b4a9a30
@@ -1188,7 +1187,6 @@ gh:enova:8366036
 gh:eqtcorporation:5423502008
 gh:eqtcorporation:5424754008
 gh:eqtcorporation:5445051008
-gh:eqtcorporation:5446991008
 gh:eqtcorporation:5448034008
 gh:eqtcorporation:5448044008
 gh:eqtcorporation:5450028008

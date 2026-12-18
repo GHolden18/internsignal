@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:14Z",
+ "updated": "2026-12-18T21:26Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -41059,20 +41059,6 @@
    "first_seen": "2026-10-09T00:00Z"
   },
   {
-   "id": "gh:eqtcorporation:5446991008",
-   "title": "Strategic Execution Intern",
-   "location": "Houston, Texas",
-   "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5446991008",
-   "posted": "2026-10-09",
-   "posted_at": "2026-10-09T09:19:02-04:00",
-   "company": "EQT Corporation",
-   "ck": "eqtcorporation",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-09T00:00Z"
-  },
-  {
    "id": "ab:rivianvw.tech:526c87f2-fba4-4744-8b87-1cb949b5cdfc",
    "title": "Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027)",
    "location": "Champaign, Illinois",
@@ -42320,20 +42306,6 @@
    "posted_at": "2026-10-05T17:08:21-04:00",
    "company": "General Matter",
    "ck": "generalmatter",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "ab:heron-power:bae114cc-1b1c-41f8-a391-eb8cb21aed3f",
-   "title": "Intern, Graphic Design",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/bae114cc-1b1c-41f8-a391-eb8cb21aed3f",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T21:38:56.593+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
    "fields": [
     "other"
    ],
