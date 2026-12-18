@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-18T10:27Z",
+ "updated": "2026-12-18T10:30Z",
  "tracked": 2155,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000167843212",
+   "title": "Extracurricular Internship: Hardware Test Intern (f/m/div.)",
+   "location": "Ovar, PT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167843212",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T10:04:01.632Z",
+   "company": "Robert Bosch Venture Capital",
+   "ck": "boschgroup",
+   "fields": [
+    "electrical",
+    "systems"
+   ],
+   "first_seen": "2026-12-18T10:30Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000167816541",
+   "title": "[Bosch R&D – Internship] Mechanical Design Engineering Intern",
+   "location": "Ho Chi Minh City, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167816541",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T07:37:25.374Z",
+   "company": "Robert Bosch Venture Capital",
+   "ck": "boschgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-18T10:30Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000162502960",
+   "title": "Digital Training & Customer Engagement Internship (f/m/div.)",
+   "location": "São João, Aveiro, PT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162502960",
+   "posted": "2026-11-19",
+   "posted_at": "2026-11-19T12:22:12.644Z",
+   "company": "Robert Bosch Venture Capital",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T10:30Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000162480485",
+   "title": "Internship International Event Marketing",
+   "location": "Leinfelden-Echterdingen, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162480485",
+   "posted": "2026-11-19",
+   "posted_at": "2026-11-19T10:28:08.492Z",
+   "company": "Robert Bosch Venture Capital",
+   "ck": "boschgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T10:30Z"
+  },
   {
    "id": "ab:pika:07a2b29b-2b3e-49ab-8faf-83a63b796153",
    "title": "Growth Analytics Intern, Applied AI",
@@ -12715,21 +12772,6 @@
    "first_seen": "2026-12-03T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000165066730",
-   "title": "Working Student - Operations Master Data",
-   "location": "Timișoara, TM, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165066730",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T15:10:07.810Z",
-   "company": "Robert Bosch Venture Capital",
-   "ck": "boschgroup",
-   "fields": [
-    "software",
-    "industrial"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000165047429",
    "title": "Undergraduate Placement Year 2027 – Product Reliability Intern",
    "location": "Worcester, England, GB",
@@ -12796,22 +12838,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000164983569",
-   "title": "[BSV] Embedded Test Engineer Intern (Matlab/Simulink)",
-   "location": "Ho Chi Minh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164983569",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T09:07:32.510Z",
-   "company": "Robert Bosch Venture Capital",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical",
-    "software",
-    "systems"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -18087,21 +18113,6 @@
    "ck": "nbcuniversal3",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163673129",
-   "title": "Mandatory Internship Development of Manufacturing Processes for MEMS Environmental Sensors",
-   "location": "Reutlingen, BW, DE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163673129",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T12:20:08.350Z",
-   "company": "Robert Bosch Venture Capital",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical",
-    "civil"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -42820,20 +42831,6 @@
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153189200",
    "posted": "2026-10-02",
    "posted_at": "2026-10-02T13:49:45.252Z",
-   "company": "Robert Bosch Venture Capital",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-02T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000153162465",
-   "title": "Internship in Human Resources",
-   "location": "Tienen, Vlaanderen, BE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000153162465",
-   "posted": "2026-10-02",
-   "posted_at": "2026-10-02T11:58:52.322Z",
    "company": "Robert Bosch Venture Capital",
    "ck": "boschgroup",
    "fields": [

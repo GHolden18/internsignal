@@ -1,9 +1,11 @@
 {
  "window_days": 30,
- "postings_measured": 0,
- "median_min": null,
- "p90_min": null,
- "within_60_min_pct": null,
- "by_company_median_min": {},
- "updated": "2026-12-18T10:27Z"
+ "postings_measured": 2,
+ "median_min": 173,
+ "p90_min": 173,
+ "within_60_min_pct": 50,
+ "by_company_median_min": {
+  "Robert Bosch Venture Capital": 173
+ },
+ "updated": "2026-12-18T10:30Z"
 }
