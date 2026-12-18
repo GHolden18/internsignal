@@ -277,7 +277,7 @@ def main():
 
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
-    save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "jobs": open_now})
+    save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "tracked": len(companies), "jobs": open_now})
     save(os.path.join(ROOT, "out", "new.json"), new)
     save(os.path.join(ROOT, "state", "companies_scanned.json"), sorted(scanned))
     # Plain list of open posting ids: the workflow saves a run only when this or seen.json changes.
