@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T16:41Z",
+ "updated": "2026-12-18T16:44Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:lucidmotors:5290822007",
+   "title": "AME Intern - Powertrain",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:43:39-05:00",
+   "company": "Lucid Motors",
+   "ck": "lucid",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-18T16:44Z"
+  },
   {
    "id": "ab:Superhuman%20Platform%20Inc:e981057f-bde5-46fb-b86e-8654e8379e56",
    "title": "Software Engineer, Intern, Summer 2027",
