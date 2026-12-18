@@ -14,8 +14,8 @@ Deno.serve(async (req) => {
   const t = new URL(req.url).searchParams.get("t");
   if (!t || t.length < 20) return page("That link isn't valid", "The download link looks incomplete.", 400);
   const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
-  const { data: o } = await db.from("playbook_orders").select("id, email, expires_at, downloads, max_downloads, stripe_session").eq("token_hash", await sha256Hex(t)).maybeSingle();
-  if (!o) return page("That link isn't valid", "We couldn't find this download.", 404);
+  const { data: o } = await db.from("playbook_orders").select("id, email, product, expires_at, downloads, max_downloads, stripe_session").eq("token_hash", await sha256Hex(t)).maybeSingle();
+  if (!o || o.product === "season") return page("That link isn't valid", "We couldn't find this download.", 404);
   if (new Date(o.expires_at) < new Date()) return page("This link has expired", "Download links last 7 days.", 410);
   if (o.downloads >= o.max_downloads) return page("Download limit reached", "This link has been used the maximum number of times.", 429);
 

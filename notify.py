@@ -4,7 +4,7 @@
 By default it saves a DRAFT, so a person approves each send. Set
 ALERT_MODE=send once the alerts look right to send automatically.
 Needs the BUTTONDOWN_API_KEY secret; does nothing without it.
-Not yet tested against a live Buttondown account.
+Sends only to subscribers tagged paid-season.
 """
 import json, os, sys, urllib.request
 
@@ -15,7 +15,7 @@ if not key or not new:
     print("nothing to send" if key else "no BUTTONDOWN_API_KEY set; skipping")
     sys.exit(0)
 
-lines = [f"{len(new)} new engineering internship{'s' if len(new) != 1 else ''} just opened. The earliest applicants get read first.", ""]
+lines = [f"{len(new)} new engineering internship{'s' if len(new) != 1 else ''} or co-op{'s' if len(new) != 1 else ''} just opened.", ""]
 for p in new:
     lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
 body = "\n".join(lines)
@@ -25,7 +25,10 @@ subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) 
 status = "about_to_send" if os.environ.get("ALERT_MODE") == "send" else "draft"
 req = urllib.request.Request(
     "https://api.buttondown.com/v1/emails",
-    data=json.dumps({"subject": subject[:140], "body": body, "status": status}).encode(),
+    # Instant alerts go only to paying buyers (season pass or bundle), tagged by the playbook webhook.
+    data=json.dumps({"subject": subject[:140], "body": body, "status": status,
+                     "filters": {"predicate": "and", "groups": [], "filters": [
+                         {"field": "subscriber.tags", "operator": "contains", "value": "paid-season"}]}}).encode(),
     headers={"Authorization": f"Token {key}", "Content-Type": "application/json"},
 )
 with urllib.request.urlopen(req, timeout=30) as r:
