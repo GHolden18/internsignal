@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InternSignal: engineering internships the hour they open</title>
-<meta name="description" content="Get an alert the moment engineering internships open. Early applicants get read first.">
+<title>InternSignal: find engineering internships first, land them with the playbook</title>
+<meta name="description" content="New engineering internships from top companies, checked every few minutes, plus a step-by-step playbook for landing them.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="InternSignal: engineering internships, the hour they open">
-<meta property="og:description" content="Free alerts when engineering internships open.">
+<meta property="og:title" content="InternSignal: Find it first. Land it with the playbook.">
+<meta property="og:description" content="Free alerts when engineering internships open, plus the playbook for landing them.">
 <meta property="og:image" content="https://internsignal.com/og.png">
 <meta property="og:url" content="https://internsignal.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -44,7 +44,10 @@
   .card:hover { outline:2px solid var(--accent2); }
   .card b { display:block; font-size:16px; line-height:1.3; }
   .card small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
-  .stats { display:flex; flex-wrap:wrap; gap:12px 40px; padding:26px 0; border-bottom:1px solid var(--line); }
+  .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; padding:32px 0; border-bottom:1px solid var(--line); text-align:center; }
+  .stat + .stat { border-left:1px solid var(--line); }
+  .pick { display:flex; flex-direction:column; gap:10px; align-items:flex-end; }
+  .pick select { font:inherit; font-size:14px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; color:var(--ink); min-height:38px; max-width:260px; }
   .stat b { font-size:32px; letter-spacing:-.02em; display:block; line-height:1.1; }
   .stat span { color:var(--muted); font-size:14px; }
   .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
@@ -78,7 +81,7 @@
   .playbook .soon { font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent2); }
   footer { padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
   @media (max-width:820px) { .hero { grid-template-columns:1fr; gap:32px; padding-bottom:48px; } .why { grid-template-columns:1fr; } .playbook { grid-template-columns:1fr; } }
-  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } }
+  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } }
 </style>
 </head>
 <body>
@@ -88,8 +91,8 @@
     <div class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="#5b9bff" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="#5b9bff" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="#5b9bff"/></svg> InternSignal</div>
     <section class="hero">
       <div>
-        <h1>Engineering internships, <em>the hour they open.</em></h1>
-        <p class="lede">We check every 5 minutes. You apply first.</p>
+        <h1>Find it first.<br><em>Land it with the playbook.</em></h1>
+        <p class="lede">New engineering internships, checked every few minutes. Plus the step-by-step playbook for landing them.</p>
         <!-- Signup: Buttondown newsletter "internsignal". -->
         <form action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
           <input type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
@@ -110,15 +113,14 @@
   <section class="stats" aria-label="Live numbers">
     <div class="stat"><b id="s-roles">–</b><span>open internships</span></div>
     <div class="stat"><b id="s-cos">–</b><span>companies tracked</span></div>
-    <div class="stat"><b>Every 5 min</b><span>new check</span></div>
+    <div class="stat"><b>24/7</b><span>checked every few minutes</span></div>
     <div class="stat"><b id="s-week">–</b><span>opened this week</span></div>
   </section>
-  <p class="companies" id="companies"></p>
 
   <section class="why">
-    <div><h3>Apply first</h3><p>Early applicants get read before the pile gets deep. Our founder landed a defense-industry interview that way.</p></div>
-    <div><h3>Every engineer</h3><p>Mechanical, electrical, aerospace, software, systems and more. Filter to your field.</p></div>
-    <div><h3>Straight from the source</h3><p>Pulled from each company's own job board, with a direct link to apply.</p></div>
+    <div><h3>Find it first</h3><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
+    <div><h3>Land it</h3><p>The playbook covers what the application can't: who to reach, what to send, and how to turn a short call into a referral.</p></div>
+    <div><h3>Every engineer</h3><p>Mechanical, electrical, aerospace, software, systems and more. Filter by field or company.</p></div>
   </section>
 
   <section class="playbook">
@@ -133,7 +135,7 @@
   <section>
     <div class="bar">
       <div><h2>Open right now</h2><div id="updated">Loading…</div></div>
-      <div class="filters" id="filters" role="group" aria-label="Filter by field"></div>
+      <div class="pick"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="btn" id="moreBtn" type="button" hidden>Show more</button></p>
@@ -146,7 +148,7 @@
 <script>
 const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"]];
 const LABEL = Object.fromEntries(FIELDS);
-let jobs = [], field = "all", shown = 25;
+let jobs = [], field = "all", company = "", shown = 25;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const seenAt = j => Date.parse(String(j.first_seen).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
 function ago(t) {
@@ -160,11 +162,11 @@ function ago(t) {
 const tags = j => (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
 function render() {
-  const list = field === "all" ? jobs : jobs.filter(j => (j.fields || []).includes(field));
+  const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company));
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
     return `<a class="row" href="${esc(j.url)}" target="_blank" rel="noopener"><div><b>${esc(j.title)}</b><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></a>`;
-  }).join("") || `<div class="row">Nothing open in this field right now. Check back soon.</div>`;
+  }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
 }
 
@@ -184,7 +186,9 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   document.getElementById("s-roles").textContent = jobs.length;
   document.getElementById("s-cos").textContent = cos.length;
   document.getElementById("s-week").textContent = jobs.filter(j => seenAt(j) > weekAgo).length;
-  document.getElementById("companies").innerHTML = "Tracking <strong>" + cos.map(esc).join("</strong> · <strong>") + "</strong>";
+  const sel = document.getElementById("co");
+  sel.innerHTML += cos.map(c => `<option value="${esc(c)}">${esc(c)} (${jobs.filter(j => j.company === c).length})</option>`).join("");
+  sel.onchange = () => { company = sel.value; shown = 25; render(); };
   document.getElementById("feed").innerHTML = jobs.slice(0, 3).map(j =>
     `<a class="card" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b><small>${esc(j.company)} · ${ago(seenAt(j))}</small></a>`).join("");
   document.getElementById("feed").style.cssText = "display:flex;flex-direction:column;gap:12px";
