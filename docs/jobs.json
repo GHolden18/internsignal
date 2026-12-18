@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:40Z",
+ "updated": "2026-12-18T16:41Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -44224,21 +44224,6 @@
    "ck": "hermeus",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "ab:heron-power:46097ca0-4093-4a56-9c44-8ec41617bbc0",
-   "title": "Intern, Medium Voltage Test Engineering",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/46097ca0-4093-4a56-9c44-8ec41617bbc0",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T15:55:06.262+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "mechanical",
-    "systems"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },

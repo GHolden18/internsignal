@@ -313,7 +313,6 @@ ab:heliux:c71c0650-b6f7-491f-b291-6b280f58ee9c
 ab:heliux:ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
 ab:heron-power:225d25cd-4b1a-4025-92bf-0624f2261862
 ab:heron-power:3960bba4-6f5b-438a-bb84-10e6e370d0b1
-ab:heron-power:46097ca0-4093-4a56-9c44-8ec41617bbc0
 ab:heron-power:5dbf22e3-41ba-40de-b428-6fab9934d6da
 ab:heron-power:7c3f30a6-f806-4bf5-a94c-cb4dece20cb2
 ab:heron-power:93dd15fe-6c82-412b-a662-c14c75360f36
