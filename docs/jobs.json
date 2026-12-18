@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T14:13Z",
+ "updated": "2026-12-18T14:24Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5514966008",
+   "title": "TAMPA - Transportation, Internship",
+   "location": "5426 Bay Center Dr., Suite 100, Tampa, Florida 33609",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5514966008",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T09:24:02-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-18T14:24Z"
+  },
   {
    "id": "sr:Ramboll3:744000167883499",
    "title": "Student Assistant for Global Sales - Thermal Energy & Carbon Solutions",
