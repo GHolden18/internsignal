@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 16,
- "median_min": 2,
+ "postings_measured": 17,
+ "median_min": 1,
  "p90_min": 173,
- "within_60_min_pct": 75,
+ "within_60_min_pct": 76,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
@@ -19,5 +19,5 @@
   "Superhuman": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T17:56Z"
+ "updated": "2026-12-18T18:01Z"
 }
