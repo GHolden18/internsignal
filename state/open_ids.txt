@@ -377,7 +377,6 @@ ab:kira:9d275e39-e62b-4ee6-9625-97a3ca6b88fe
 ab:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e
 ab:kirin:f3ee27f7-aa1c-4645-b367-62c5c6c7b664
 ab:kos.ai:efab6ffb-9658-47f7-8b5f-a295c55957d3
-ab:lambda:28fe6ae2-c6f7-4097-bded-b0fa291d783a
 ab:leland:23c6dd75-cc1e-457b-a666-2fbf944540e1
 ab:leland:2e275d33-31df-4e75-915d-d393b8815773
 ab:leland:94347c0b-273b-4c17-9987-563912629633

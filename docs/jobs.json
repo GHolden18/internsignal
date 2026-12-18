@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:37Z",
+ "updated": "2026-12-18T21:53Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -39930,12 +39930,12 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8034168003",
+   "id": "gh:sigmacomputing:8034205003",
    "title": "Technical Writer Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
    "posted": "2026-10-14",
-   "posted_at": "2026-10-14T18:38:59-04:00",
+   "posted_at": "2026-10-14T18:39:02-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -39944,12 +39944,12 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8034205003",
+   "id": "gh:sigmacomputing:8034168003",
    "title": "Technical Writer Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
    "posted": "2026-10-14",
-   "posted_at": "2026-10-14T18:39:02-04:00",
+   "posted_at": "2026-10-14T18:38:59-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -47603,20 +47603,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
-   "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
    "location": "Middle River, MD",
@@ -47631,12 +47617,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990063003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "id": "gh:rocketlab:7990378003",
+   "title": "Supply Chain Intern Spring 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:41-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47659,16 +47645,16 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "id": "gh:rocketlab:7990063003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T12:04:41-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "systems"
+    "industrial"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47679,6 +47665,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T14:15:29-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990270003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -55638,20 +55638,6 @@
    "fields": [
     "mechanical",
     "industrial"
-   ],
-   "first_seen": "2026-08-20T00:00Z"
-  },
-  {
-   "id": "ab:lambda:28fe6ae2-c6f7-4097-bded-b0fa291d783a",
-   "title": "Legal Intern - Fall 2026",
-   "location": "San Francisco Office (Second St)",
-   "url": "https://jobs.ashbyhq.com/Lambda/28fe6ae2-c6f7-4097-bded-b0fa291d783a",
-   "posted": "2026-08-20",
-   "posted_at": "2026-08-20T17:51:30.513+00:00",
-   "company": "Lambda",
-   "ck": "lambda",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-08-20T00:00Z"
   },
