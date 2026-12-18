@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:12Z",
+ "updated": "2026-12-18T19:18Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -52065,20 +52065,6 @@
    "ck": "coinbase",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
-   "id": "gh:coinbase:8168315",
-   "title": "Software Engineer Intern",
-   "location": "Hybrid - San Francisco, CA",
-   "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T18:12:20-04:00",
-   "company": "Coinbase",
-   "ck": "coinbase",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
