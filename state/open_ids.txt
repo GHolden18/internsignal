@@ -60,7 +60,6 @@ ab:adaptivesecurity:65a632db-db1a-47ae-9d10-1057c5640c24
 ab:aevius:717a22c0-0e2b-4427-8928-0c580ab85968
 ab:ai-bio:e85f3854-4244-4de3-a8a1-8c8ef553f767
 ab:airspace-intelligence.com:210a7893-d9e1-4f75-9efb-cbe7879ed018
-ab:allen-control-systems:476bf9ef-17f2-41fd-ae07-ba1090668677
 ab:allen-control-systems:9945f76d-6d03-45f0-b431-fc69d31f5476
 ab:allen-control-systems:a7831fef-7125-4c03-b828-5f0472989037
 ab:alta-ares:1b5bbaef-5f12-4844-b9a3-e4ee826fa454

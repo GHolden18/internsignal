@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:39Z",
+ "updated": "2026-12-18T20:40Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -40281,20 +40281,6 @@
    "first_seen": "2026-10-13T00:00Z"
   },
   {
-   "id": "ab:allen-control-systems:476bf9ef-17f2-41fd-ae07-ba1090668677",
-   "title": "Technical Design Artist, Intern 2027",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/allen-control-systems/476bf9ef-17f2-41fd-ae07-ba1090668677",
-   "posted": "2026-10-13",
-   "posted_at": "2026-10-13T12:36:33.639+00:00",
-   "company": "Allen Control Systems",
-   "ck": "allencontrolsystems",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-13T00:00Z"
-  },
-  {
    "id": "ab:apex-technology-inc:be3c0535-d2e8-4129-855d-c79b23c0c68e",
    "title": "Mission Integration Engineer Internship (Spring or Summer 2027)",
    "location": "Los Angeles",
@@ -52658,12 +52644,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177291",
+   "id": "gh:syskahennessy:8177987",
    "title": "Electrical Engineer Summer Intern",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177291",
+   "location": "Charlotte, NC",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177987",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T12:11:28-04:00",
+   "posted_at": "2026-09-08T11:42:38-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
@@ -52686,30 +52672,16 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177987",
+   "id": "gh:syskahennessy:8177291",
    "title": "Electrical Engineer Summer Intern",
-   "location": "Charlotte, NC",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177987",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177291",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:42:38-04:00",
+   "posted_at": "2026-09-08T12:11:28-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
     "electrical"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
-   "id": "gh:syskahennessy:8175613",
-   "title": "ICT Summer Intern",
-   "location": "Los Angeles, CA",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175613",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:52:41-04:00",
-   "company": "Syska Hennessy Group",
-   "ck": "syskahennessy",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52720,6 +52692,20 @@
    "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8178032",
    "posted": "2026-09-08",
    "posted_at": "2026-09-08T11:42:51-04:00",
+   "company": "Syska Hennessy Group",
+   "ck": "syskahennessy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-08T00:00Z"
+  },
+  {
+   "id": "gh:syskahennessy:8175613",
+   "title": "ICT Summer Intern",
+   "location": "Los Angeles, CA",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175613",
+   "posted": "2026-09-08",
+   "posted_at": "2026-09-08T11:52:41-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
