@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:45Z",
+ "updated": "2026-12-18T12:48Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -12156,20 +12156,6 @@
    "url": "https://jobs.smartrecruiters.com/AECOM2/744000165338849",
    "posted": "2026-12-04",
    "posted_at": "2026-12-04T22:20:18.651Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000165301154",
-   "title": "Transportation Engineering Intern",
-   "location": "Winnipeg, MB, CA",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000165301154",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T17:39:57.496Z",
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
@@ -49198,20 +49184,6 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "sr:AECOM2:744000149605219",
-   "title": "Industrial or Summer Placement Student - Ground Engineering - St Albans (FY27)",
-   "location": "St Albans, England, GB",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000149605219",
-   "posted": "2026-09-15",
-   "posted_at": "2026-09-15T13:25:57.502Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-15T00:00Z"
-  },
-  {
    "id": "sr:Wabtec:3743990015266142",
    "title": "Summer 2027 Field Services Internship",
    "location": "Kansas City, PA, US",
@@ -53434,7 +53406,7 @@
   {
    "id": "gh:doordashusa:8176863",
    "title": "Product Design, Intern (Summer 2027)",
-   "location": "San Francisco, CA; New York, NY",
+   "location": "New York City, NY; San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8176863",
    "posted": "2026-09-03",
    "posted_at": "2026-09-03T11:58:00-04:00",
