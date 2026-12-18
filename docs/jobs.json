@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:08Z",
+ "updated": "2026-12-18T06:22Z",
  "tracked": 2155,
  "jobs": [
   {
@@ -33105,20 +33105,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "ab:composio:cceb9883-7967-45a9-8e37-ed72cec3deff",
-   "title": "Product  Ops Intern",
-   "location": "Bangalore",
-   "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T10:20:45.898+00:00",
-   "company": "Composio",
-   "ck": "composio",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:fccincinnati:8107647003",
    "title": "First Team Sports Science Intern",
    "location": "Cincinnati, OH",
@@ -56542,34 +56528,6 @@
    "ck": "astranis",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-08-14T00:00Z"
-  },
-  {
-   "id": "ab:composio:eea3c0be-8589-4e3d-a684-de29a9eada0d",
-   "title": "Fullstack Engineering Internship, Product Team (Fall 2026 & Winter 2027)",
-   "location": "sf",
-   "url": "https://jobs.ashbyhq.com/composio/eea3c0be-8589-4e3d-a684-de29a9eada0d",
-   "posted": "2026-08-14",
-   "posted_at": "2026-08-14T02:59:03.939+00:00",
-   "company": "Composio",
-   "ck": "composio",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-08-14T00:00Z"
-  },
-  {
-   "id": "ab:composio:6b742321-a1e6-46d7-88d1-103bae44df23",
-   "title": "Forward Deployed Engineering Internship (Fall 2026 & Winter 2027)",
-   "location": "sf",
-   "url": "https://jobs.ashbyhq.com/composio/6b742321-a1e6-46d7-88d1-103bae44df23",
-   "posted": "2026-08-14",
-   "posted_at": "2026-08-14T03:11:20.887+00:00",
-   "company": "Composio",
-   "ck": "composio",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-08-14T00:00Z"
   },
