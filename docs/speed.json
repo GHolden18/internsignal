@@ -1,14 +1,15 @@
 {
  "window_days": 30,
- "postings_measured": 15,
- "median_min": 1,
+ "postings_measured": 16,
+ "median_min": 2,
  "p90_min": 173,
- "within_60_min_pct": 80,
+ "within_60_min_pct": 75,
  "by_company_median_min": {
   "BGE": 0,
   "Bertelsmann": 210,
   "Bosch": 85,
   "Braze": 4,
+  "Eurofins": 116,
   "GoFundMe": 1,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
@@ -18,5 +19,5 @@
   "Superhuman": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T17:53Z"
+ "updated": "2026-12-18T17:56Z"
 }

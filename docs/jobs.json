@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T17:53Z",
+ "updated": "2026-12-18T17:56Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "sr:Eurofins:744000167918906",
+   "title": "Working Student (m/f/d) Data Management & International Project Support",
+   "location": "Hamburg, HH, DE",
+   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167918906",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T15:59:40.759Z",
+   "company": "Eurofins",
+   "ck": "eurofins",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-18T17:56Z"
+  },
   {
    "id": "gh:lucidmotors:5290815007",
    "title": "AME Intern - Tech Developmnent",
@@ -1259,20 +1273,6 @@
    "fields": [
     "mechanical",
     "systems"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000167734712",
-   "title": "Working Student (m/f/d) Data Management & International Project Support",
-   "location": "Hamburg, HH, DE",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167734712",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T17:56:27.498Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
