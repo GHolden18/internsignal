@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 49,
+ "postings_measured": 50,
  "median_min": 3,
  "p90_min": 210,
  "within_60_min_pct": 76,
@@ -28,5 +28,5 @@
   "Tanium": 2,
   "Verkada": 0
  },
- "updated": "2026-12-18T19:54Z"
+ "updated": "2026-12-18T19:55Z"
 }

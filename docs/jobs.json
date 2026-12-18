@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T19:54Z",
+ "updated": "2026-12-18T19:55Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:southernpovertylawcenter:8993331002",
+   "title": "Intern, Intelligence Project (Summer 2027)",
+   "location": "Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC",
+   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993331002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:50:05-05:00",
+   "company": "SPLC",
+   "ck": "southernpovertylawcenter",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-18T19:55Z"
+  },
   {
    "id": "gh:bgeinc:5515493008",
    "title": "FRISCO - Land Development, Internship",
@@ -172,7 +186,7 @@
   },
   {
    "id": "gh:southernpovertylawcenter:8993279002",
-   "title": "Intern, Major Gifts and Institutional Giving (Summer 2027)",
+   "title": "Intern, Development - Major Gifts and Institutional Giving (Summer 2027)",
    "location": "Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C.",
    "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002",
    "posted": "2026-12-18",
@@ -20947,20 +20961,6 @@
    "first_seen": "2026-11-20T00:00Z"
   },
   {
-   "id": "gh:crystaldynamics:4757465005",
-   "title": "Cinematic Presentation Design Intern [Spring 2027]",
-   "location": "Remote/Flexible - United States",
-   "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4757465005",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T16:44:16-05:00",
-   "company": "Crystal Dynamics",
-   "ck": "crystaldynamics",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
    "id": "gh:fanaticscollectibles:4515586009",
    "title": "Summer 2027 Intern - Accounting & Finance Automation Intern",
    "location": "Los Angeles, CA, United States",
@@ -35114,20 +35114,6 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:crystaldynamics:4746883005",
-   "title": "Cinematic Presentation Animation Intern [Spring 2027]",
-   "location": "Remote/Flexible - United States",
-   "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4746883005",
-   "posted": "2026-10-27",
-   "posted_at": "2026-10-27T17:14:20-04:00",
-   "company": "Crystal Dynamics",
-   "ck": "crystaldynamics",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-27T00:00Z"
-  },
-  {
    "id": "gh:hivefinancialsystems:5277475007",
    "title": "Analytics Internship 2027",
    "location": "Atlanta, Georgia",
@@ -35669,20 +35655,6 @@
    "posted_at": "2026-10-26T11:10:43-04:00",
    "company": "Center for Strategic and International Studies",
    "ck": "centerforstrategicandinternationalstudiesinc",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:crystaldynamics:4747682005",
-   "title": "Game Design Intern [Spring 2027]",
-   "location": "Remote/Flexible - United States",
-   "url": "https://job-boards.greenhouse.io/crystaldynamics/jobs/4747682005",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T14:46:28-04:00",
-   "company": "Crystal Dynamics",
-   "ck": "crystaldynamics",
    "fields": [
     "other"
    ],

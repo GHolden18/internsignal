@@ -52,3 +52,4 @@
 {"id": "ab:hudson-pacific-properties:5eb39cf1-f3d5-42d0-bba0-492e212cc4c2", "company": "Hudson Pacific Properties", "title": "2027 NextGen Summer Internship - People and Culture", "posted_at": "2026-12-18T19:42:29.125+00:00", "first_seen": "2026-12-18T19:46Z", "lag_min": 4, "suspect": false}
 {"id": "gh:planetlabs:8458771", "company": "Planet", "title": "Intern, Engineering Program Management", "posted_at": "2026-12-08T17:53:20-05:00", "first_seen": "2026-12-18T19:47Z", "lag_min": 14214, "suspect": true}
 {"id": "gh:bgeinc:5515493008", "company": "BGE", "title": "FRISCO - Land Development, Internship", "posted_at": "2026-12-18T14:50:58-05:00", "first_seen": "2026-12-18T19:54Z", "lag_min": 3, "suspect": false}
+{"id": "gh:southernpovertylawcenter:8993331002", "company": "SPLC", "title": "Intern, Intelligence Project (Summer 2027)", "posted_at": "2026-12-18T14:50:05-05:00", "first_seen": "2026-12-18T19:55Z", "lag_min": 5, "suspect": false}
