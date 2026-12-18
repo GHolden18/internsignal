@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T11:17Z",
- "tracked": 2155,
+ "updated": "2026-12-18T11:28Z",
+ "tracked": 2158,
  "jobs": [
   {
    "id": "sr:Bertelsmann-Jobs:744000167817879",
@@ -19239,6 +19239,20 @@
    "posted_at": "",
    "company": "Fuku",
    "ck": "fuku",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-24T00:00Z"
+  },
+  {
+   "id": "gh:indiesemiconductor:5291418007",
+   "title": "Camera Host Tools Intern",
+   "location": "San Jose, CA",
+   "url": "https://www.indie.inc/careers/job-opportunities/?gh_jid=5291418007",
+   "posted": "2026-11-24",
+   "posted_at": "2026-11-24T17:24:49-05:00",
+   "company": "indie Semiconductor",
+   "ck": "indiesemiconductor",
    "fields": [
     "other"
    ],
@@ -46985,6 +46999,20 @@
    "first_seen": "2026-09-21T00:00Z"
   },
   {
+   "id": "gh:hawkeye360:4413158009",
+   "title": "Space Team Intern",
+   "location": "Herndon, VA",
+   "url": "https://job-boards.greenhouse.io/hawkeye360/jobs/4413158009",
+   "posted": "2026-09-21",
+   "posted_at": "2026-09-21T13:08:35-04:00",
+   "company": "HawkEye 360",
+   "ck": "hawkeye360",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-09-21T00:00Z"
+  },
+  {
    "id": "gh:astranis:4705260006",
    "title": "Harness Manufacturing Associate (Summer 2027)",
    "location": "San Francisco",
@@ -62302,6 +62330,34 @@
     "mechanical"
    ],
    "first_seen": "2026-02-18T00:00Z"
+  },
+  {
+   "id": "gh:formic:4655166006",
+   "title": "Internship",
+   "location": "San Francisco || Oakland, CA",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4655166006",
+   "posted": "2026-02-17",
+   "posted_at": "2026-02-17T14:20:15-05:00",
+   "company": "Formic",
+   "ck": "formic",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-02-17T00:00Z"
+  },
+  {
+   "id": "gh:formic:4649249006",
+   "title": "Internship",
+   "location": "Chicago || Bolingbrook, IL",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4649249006",
+   "posted": "2026-02-17",
+   "posted_at": "2026-02-17T14:18:53-05:00",
+   "company": "Formic",
+   "ck": "formic",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-02-17T00:00Z"
   },
   {
    "id": "sr:AnalysysMason1:744000109526304",

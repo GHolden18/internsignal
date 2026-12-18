@@ -1273,6 +1273,8 @@ gh:flyzipline:7903889003
 gh:flyzipline:7985004003
 gh:flyzipline:7999929003
 gh:flyzipline:8020865003
+gh:formic:4649249006
+gh:formic:4655166006
 gh:formlabs:8148251
 gh:formlabs:8161800
 gh:formlabs:8161817
@@ -1397,6 +1399,7 @@ gh:groupon:5036623101
 gh:grvty:4404766009
 gh:gsacapital:8570661002
 gh:gsacapital:8570668002
+gh:hawkeye360:4413158009
 gh:hearst:4466174009
 gh:hearst:4466175009
 gh:hearst:4466180009
@@ -1483,6 +1486,7 @@ gh:imc:4912874101
 gh:imc:4956547101
 gh:imc:4962456101
 gh:impiricus:5324077008
+gh:indiesemiconductor:5291418007
 gh:industrialelectricmanufacturing:4411786009
 gh:instacart:8487902
 gh:instacart:8487972
