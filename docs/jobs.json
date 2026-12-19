@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:44Z",
+ "updated": "2026-12-19T08:49Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -20043,20 +20043,6 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
-   "id": "wk:fuku:ADE76BEEA1",
-   "title": "Human Resources Intern",
-   "location": "Singapore, Singapore, Singapore",
-   "url": "https://apply.workable.com/j/ADE76BEEA1",
-   "posted": "2026-11-24",
-   "posted_at": "",
-   "company": "Fuku",
-   "ck": "fuku",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
    "id": "gh:indiesemiconductor:5291418007",
    "title": "Camera Host Tools Intern",
    "location": "San Jose, CA",
@@ -26566,20 +26552,6 @@
    "posted_at": "",
    "company": "Bask Health",
    "ck": "baskhealth1",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
-   "id": "wk:fuku:A54E9DE23B",
-   "title": "HR & Admin Intern",
-   "location": "Singapore, Singapore, Singapore",
-   "url": "https://apply.workable.com/j/A54E9DE23B",
-   "posted": "2026-11-13",
-   "posted_at": "",
-   "company": "Fuku",
-   "ck": "fuku",
    "fields": [
     "other"
    ],
