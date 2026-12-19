@@ -143,7 +143,7 @@
     <div class="hstats" aria-label="Live numbers">
       <div><b id="s-roles">–</b><span>Open internships and co-ops</span></div>
       <div><b id="s-cos">–</b><span>Companies tracked</span></div>
-      <div><b>24/7</b><span>Checked every few min</span></div>
+      <div><b id="s-speed">24/7</b><span id="s-speed-l">Checked every few min</span></div>
       <div><b id="s-week">–</b><span>Opened this week</span></div>
     </div>
   </div>
@@ -271,10 +271,10 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   jobs.sort((a, b) => seenAt(b) - seenAt(a));
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;
-  document.getElementById("s-roles").textContent = jobs.length;
+  document.getElementById("s-roles").textContent = jobs.length.toLocaleString("en-US");
   const tracked = d.tracked ? Number(d.tracked).toLocaleString("en-US") : "2,000+";
   document.getElementById("s-cos").textContent = tracked;
-  document.getElementById("s-week").textContent = jobs.filter(j => seenAt(j) > weekAgo).length;
+  document.getElementById("s-week").textContent = jobs.filter(j => seenAt(j) > weekAgo).length.toLocaleString("en-US");
   const sel = document.getElementById("co");
   sel.innerHTML += cos.map(c => `<option value="${esc(c)}">${esc(c)} (${jobs.filter(j => j.company === c).length})</option>`).join("");
   sel.onchange = () => { company = sel.value; shown = 25; render(); };
@@ -284,6 +284,12 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   document.getElementById("updated").textContent = "Checked " + (isNaN(when) ? d.updated : when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }));
   filters(); render();
 }).catch(() => { document.getElementById("rows").innerHTML = '<div class="row">Could not load listings. Try refreshing.</div>'; });
+// Median minutes from a company posting a role to it showing here (docs/speed.json, last 30 days).
+fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
+  if (!(s.postings_measured >= 20) || s.median_min == null) return;
+  document.getElementById("s-speed").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
+  document.getElementById("s-speed-l").textContent = "Median catch time";
+}).catch(() => {});
 </script>
 </body>
 </html>

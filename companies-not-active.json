@@ -197,5 +197,15 @@
    "petroleum"
   ],
   "note": "Not active: this hiring system refused automated requests (Workday 429, Ashby 403) on Dec 17, 2026. Needs an official source instead."
+ },
+ {
+  "key": "bridger",
+  "name": "Bridger",
+  "ats": "ashby",
+  "slug": "bridger",
+  "fields": [
+   "software"
+  ],
+  "note": "Not active: Ashby board 404 on Dec 19, 2026 and no Greenhouse/Lever/Ashby board found under bridger/bridgerphotonics/bridgeraerospace."
  }
 ]

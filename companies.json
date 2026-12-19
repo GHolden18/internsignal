@@ -3242,16 +3242,6 @@
   "every": 5
  },
  {
-  "key": "bridger",
-  "name": "Bridger",
-  "ats": "ashby",
-  "slug": "bridger",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "bwaltpostings",
   "name": "Bridgewater Associates",
   "ats": "greenhouse",
@@ -4415,8 +4405,8 @@
  {
   "key": "corvusrobotics",
   "name": "Corvus Robotics",
-  "ats": "ashby",
-  "slug": "corvus-robotics",
+  "ats": "greenhouse",
+  "slug": "corvusrobotics",
   "fields": [
    "electrical",
    "mechanical"
@@ -22134,6 +22124,27 @@
    "mechanical",
    "electrical",
    "industrial"
+  ]
+ },
+ {
+  "key": "auterion",
+  "name": "Auterion",
+  "ats": "greenhouse",
+  "slug": "auterion",
+  "fields": [
+   "aerospace",
+   "software",
+   "electrical"
+  ]
+ },
+ {
+  "key": "helsing",
+  "name": "Helsing",
+  "ats": "greenhouse",
+  "slug": "helsing",
+  "fields": [
+   "software",
+   "aerospace"
   ]
  }
 ]
