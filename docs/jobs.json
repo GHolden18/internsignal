@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:01Z",
+ "updated": "2026-12-19T00:09Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -59921,20 +59921,6 @@
    "ck": "clera",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-06-03T00:00Z"
-  },
-  {
-   "id": "ab:phonic:a6c8c3d2-250a-4c2f-8a20-e4667ca38e41",
-   "title": "Machine Learning Research Intern 2027",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/phonic/a6c8c3d2-250a-4c2f-8a20-e4667ca38e41",
-   "posted": "2026-06-03",
-   "posted_at": "2026-06-03T01:48:32.013+00:00",
-   "company": "Phonic",
-   "ck": "phonic",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-06-03T00:00Z"
   },
