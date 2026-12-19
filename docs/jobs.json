@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T00:35Z",
+ "updated": "2026-12-19T01:01Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:cloudflare:8502397",
+   "title": "Intern Program Manager (12 month contract)",
+   "location": "Hybrid",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T20:01:22-05:00",
+   "company": "Cloudflare",
+   "ck": "cloudflare",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-19T01:01Z"
+  },
   {
    "id": "gh:southernpovertylawcenter:8994266002",
    "title": "Intern, State Community Organizer, Georgia State Office (Summer 2027)",
