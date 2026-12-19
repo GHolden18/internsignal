@@ -3,6 +3,6 @@
  "note": "Gabe OK'd automatic instant alerts to paying buyers (tag paid-season) on Dec 18, 2026, and upgraded Buttondown to Basic so tag filters work (checked: filter picks only paid-season subscribers). Set to draft to pause.",
  "weekly_mode": "send",
  "weekly_note": "Gabe OK'd (Dec 18) the free weekly roundup sending automatically, Mondays 7 AM Central (weekly.py). Set weekly_mode to draft to pause.",
- "referrals": false,
- "referrals_note": "Invite program (3 friends with a school email = 1 free month of instant alerts). true adds each reader's invite link to the weekly roundup. The site and the referral function follow the switch in Supabase table referral_settings."
+ "referrals": true,
+ "referrals_note": "Invite program ON (Gabe, Dec 19). Adds each reader's invite link to the weekly roundup. Set false to drop it. The site and the referral function follow Supabase table referral_settings (enabled, emails_on)."
 }
