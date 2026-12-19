@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your invites · InternSignal</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:#0f172a; background:#f7f8fa; }
+  header { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; }
+  .bg { position:absolute; inset:-60px; background:radial-gradient(55% 70% at 80% 20%,rgba(59,130,246,.6) 0%,transparent 62%),radial-gradient(40% 60% at 10% 100%,rgba(30,64,175,.7) 0%,transparent 70%); filter:blur(6px); }
+  .hin { position:relative; max-width:760px; margin:0 auto; padding:22px 24px 44px; }
+  .brand { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
+  .lab { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#cfe0ff; margin:48px 0 0; }
+  h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(38px,7vw,64px); letter-spacing:-.045em; line-height:.98; margin:12px 0 0; }
+  main { max-width:760px; margin:0 auto; padding:28px 24px 80px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:24px; margin-bottom:16px; }
+  .k { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#475569; text-transform:uppercase; margin:0 0 10px; }
+  .link { display:flex; gap:8px; flex-wrap:wrap; }
+  .link input { flex:1 1 260px; font:15px "JetBrains Mono",monospace; padding:12px 14px; border:1px solid #cbd5e1; border-radius:8px; background:#f8fafc; color:#0f172a; min-width:0; }
+  .btn { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; padding:12px 16px; border-radius:8px; border:1px solid #0f172a; background:#0f172a; color:#fff; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
+  .btn.ghost { background:transparent; color:#0f172a; }
+  .slots { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+  .slot { border:1.5px dashed #cbd5e1; border-radius:12px; padding:16px 14px; min-height:92px; }
+  .slot b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:28px; letter-spacing:-.03em; line-height:1; color:#94a3b8; }
+  .slot span { display:block; font-size:13px; color:#64748b; margin-top:8px; }
+  .slot.done { border:1.5px solid #1f6feb; background:#eef4ff; } .slot.done b { color:#1f6feb; }
+  .slot.wait { border-style:solid; border-color:#94a3b8; } .slot.wait b { color:#475569; }
+  .status { font-size:17px; margin:16px 0 0; } .status b { font-weight:600; }
+  .won { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 90% at 100% 0%,rgba(59,130,246,.55),transparent 70%); }
+  .won p { margin:0; } .won .big { font-family:"Inter Tight",Inter,sans-serif; font-size:26px; font-weight:700; letter-spacing:-.02em; margin-bottom:6px; }
+  .fine { font-size:14px; color:#64748b; } .fine li { margin:4px 0; }
+  a { color:#1f6feb; }
+  #note { display:none; }
+  @media (max-width:560px) { .slots { grid-template-columns:1fr; } .slot { min-height:0; } }
+</style>
+</head>
+<body>
+<header><div class="bg" aria-hidden="true"></div><div class="hin">
+  <a class="brand" href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
+  <p class="lab">• [INVITE FRIENDS]</p>
+  <h1>Invite 3 friends.<br>Get a month of instant alerts free.</h1>
+</div></header>
+<main>
+  <div class="card" id="note"><p id="note-text" style="margin:0"></p></div>
+  <div id="app" hidden>
+    <div class="card won" id="won" hidden><p class="big" id="won-h"></p><p id="won-p"></p></div>
+    <div class="card">
+      <p class="k">Your invite link</p>
+      <div class="link"><input id="link" readonly aria-label="Your invite link"><button class="btn" id="copy" type="button">Copy</button><a class="btn ghost" id="text" href="#">Text it</a></div>
+    </div>
+    <div class="card">
+      <p class="k">Friends who joined</p>
+      <div class="slots" id="slots"></div>
+      <p class="status" id="status"></p>
+    </div>
+    <ul class="fine">
+      <li>A friend counts when they sign up through your link with a school email (ending in .edu) and click the confirm link we email them.</li>
+      <li>Friends who were already on the list don't count. Each email counts once.</li>
+      <li>Your free month of instant alerts starts on its own when the third friend confirms. One free month per person. Nothing to cancel.</li>
+      <li>Want alerts for the whole season? <a href="/#pricing">The season pass is $19.</a></li>
+    </ul>
+  </div>
+</main>
+<script>
+const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral";
+const code = (new URLSearchParams(location.search).get("ref") || "").trim().toLowerCase();
+const $ = id => document.getElementById(id);
+function note(t) { $("note-text").innerHTML = t; $("note").style.display = "block"; }
+const day = iso => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric" });
+function show(d) {
+  const url = "https://internsignal.com/?ref=" + code;
+  $("link").value = url;
+  $("copy").onclick = () => navigator.clipboard.writeText(url).then(() => { $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy", 1600); });
+  $("text").href = "sms:?&body=" + encodeURIComponent("New engineering internships and co-ops from 2,000+ company job boards, checked every few minutes. Free weekly roundup: " + url);
+  const n = Math.min(d.counted, d.needed), p = d.pending;
+  $("slots").innerHTML = Array.from({ length: d.needed }, (_, i) => {
+    if (i < n) return `<div class="slot done"><b>0${i + 1}</b><span>Joined and confirmed</span></div>`;
+    if (i < n + p) return `<div class="slot wait"><b>0${i + 1}</b><span>Signed up, waiting for them to confirm their email</span></div>`;
+    return `<div class="slot"><b>0${i + 1}</b><span>Open</span></div>`;
+  }).join("");
+  if (d.reward) {
+    $("won").hidden = false;
+    $("won-h").textContent = d.reward.active ? "Your free month is on." : "You used your free month.";
+    $("won-p").textContent = d.reward.active ? `Instant alerts are on for you until ${day(d.reward.ends_at)}.` : "Thanks for spreading the word. Keep sharing your link: your friends still get the free roundup.";
+    $("status").textContent = "";
+  } else {
+    const left = d.needed - n;
+    $("status").innerHTML = `<b>${n} of ${d.needed}</b> friends joined. ${left === 1 ? "One more" : left + " more"} and your free month starts.` + (p ? ` ${p} waiting to confirm.` : "");
+  }
+  $("app").hidden = false;
+}
+if (!/^[a-z0-9]{4,16}$/.test(code)) {
+  note("Your personal invite link is at the bottom of every weekly roundup email. Open it from there to see your progress. Not subscribed yet? <a href=\"/#signup\">Get the free weekly roundup</a>.");
+} else {
+  fetch(API + "?ref=" + encodeURIComponent(code), { cache: "no-store" }).then(r => r.json()).then(d => {
+    if (!d.enabled) return note("Invites aren't open yet. Check back soon.");
+    show(d);
+  }).catch(() => note("Couldn't load your invites. Try refreshing."));
+}
+</script>
+</body>
+</html>

@@ -71,6 +71,19 @@ lines += [
     "",
     "[See the plans](https://internsignal.com/#pricing)",
 ]
+if cfg.get("referrals"):
+    # {{ subscriber.referral_code }} is filled in by Buttondown, so every reader gets their own link.
+    lines += [
+        "",
+        "---",
+        "",
+        "**Get a month of instant alerts free.** Invite 3 friends. When they join with their school email, "
+        "your free month starts on its own.",
+        "",
+        "Your invite link: https://internsignal.com/?ref={{ subscriber.referral_code }}",
+        "",
+        "[See your progress](https://internsignal.com/invite.html?ref={{ subscriber.referral_code }})",
+    ]
 body = "\n".join(lines)
 subject = f"This week: {len(week)} new engineering internships and co-ops"
 print(subject)

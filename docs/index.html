@@ -115,6 +115,16 @@
   @media (max-width:560px) { .pr-grid { grid-template-columns:1fr; } }
   .pr-sub { color:var(--muted); margin:-12px 0 22px; }
   .more .btn { background:var(--ink); }
+  .invited { display:none; margin:0 0 14px; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; color:#cfe0ff; background:rgba(31,111,235,.22); border:1px solid rgba(91,155,255,.45); border-radius:6px; padding:9px 12px; max-width:560px; }
+  .invited b { color:#fff; font-weight:500; }
+  #signup-msg { flex-basis:100%; font-size:14px; color:#fecaca; min-height:0; margin:0; }
+  .refer { display:none; margin:-28px 0 56px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 24px; grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr); gap:28px; align-items:center; }
+  .refer h3 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:0; line-height:1.15; }
+  .refer ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:var(--muted); }
+  .refer li { counter-increment:s; border-top:2px solid var(--accent); padding-top:10px; }
+  .refer li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--accent); margin-bottom:4px; }
+  .refer li b { color:var(--ink); font-weight:600; }
+  @media (max-width:820px) { .refer { grid-template-columns:1fr; } .refer ol { grid-template-columns:1fr; } }
   footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
   @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
   @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
@@ -130,6 +140,7 @@
     </nav>
     <h1>Find it first.<br>Land it with the playbook.</h1>
     <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Then the playbook that turns an application into an offer.</p>
+    <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Join with your school email (.edu)</b> so it counts for them.</p>
     <div class="hbot">
       <!-- Signup: Buttondown newsletter "internsignal". -->
       <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
@@ -138,6 +149,7 @@
         <input type="hidden" name="tag" id="extra-tag" value="" disabled>
         <button class="pill solid" type="submit">FREE WEEKLY ROUNDUP ↗</button>
         <a class="pill" href="#playbook">THE PLAYBOOK</a>
+        <p id="signup-msg" role="status"></p>
       </form>
     </div>
     <div class="hstats" aria-label="Live numbers">
@@ -207,6 +219,16 @@
       </div>
     </div>
     <p class="pr-fine">InternSignal by Calstead Studios · Secure checkout by Stripe · All sales final · No auto-renewal · <a href="terms.html">Terms</a></p>
+  </section>
+
+  <!-- Invite program: hidden until it's switched on (Supabase referral_settings.enabled). -->
+  <section class="refer" id="refer" aria-label="Invite friends">
+    <h3>Invite 3 friends.<br>Get a month of instant alerts free.</h3>
+    <ol>
+      <li><b>Grab your link.</b> It's at the bottom of every weekly roundup email.</li>
+      <li><b>Send it to friends.</b> They join free with their school email.</li>
+      <li><b>Three confirm, you're in.</b> A month of instant alerts starts on its own. Nothing to cancel.</li>
+    </ol>
   </section>
 
   <section id="openings">
@@ -290,6 +312,35 @@ fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
   document.getElementById("s-speed").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
   document.getElementById("s-speed-l").textContent = "Median catch time";
 }).catch(() => {});
+</script>
+<script>
+// Invite program. Friend links look like internsignal.com/?ref=CODE (each subscriber's Buttondown code).
+// Everything here stays hidden unless the referral function says the program is on.
+const REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral";
+(function () {
+  const q = (new URLSearchParams(location.search).get("ref") || "").trim().toLowerCase();
+  if (/^[a-z0-9]{4,16}$/.test(q)) localStorage.setItem("is-ref", JSON.stringify({ code: q, t: Date.now() }));
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem("is-ref") || "null"); } catch (e) {}
+  const code = saved && Date.now() - saved.t < 30 * 864e5 ? saved.code : "";
+  fetch(REF_API, { cache: "no-store" }).then(r => r.json()).then(st => {
+    if (!st.enabled) return;
+    document.getElementById("refer").style.display = "grid";
+    if (!code) return;
+    document.getElementById("invited").style.display = "block";
+    const form = document.getElementById("signup"), msg = document.getElementById("signup-msg");
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      msg.textContent = "";
+      const btn = form.querySelector("button"); btn.disabled = true;
+      fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: document.getElementById("email").value, ref: code }) })
+        .then(r => r.json()).then(d => {
+          if (d.ok) { location.href = d.already ? "confirmed.html" : "subscribed.html"; return; }
+          msg.textContent = d.error || "Something went wrong. Try again in a minute."; btn.disabled = false;
+        }).catch(() => { msg.textContent = "Something went wrong. Try again in a minute."; btn.disabled = false; });
+    });
+  }).catch(() => {});
+})();
 </script>
 </body>
 </html>

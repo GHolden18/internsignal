@@ -1,0 +1,19 @@
+name: Invite program sweep
+
+# Counts friends who confirmed, starts and ends free months, sends reward emails.
+# Does nothing while the program is switched off (Supabase referral_settings.enabled = false).
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly
+  workflow_dispatch: {}
+
+permissions: {}
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          curl -sS -X POST https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral \
+            -H "Content-Type: application/json" -d '{"action":"sweep"}'

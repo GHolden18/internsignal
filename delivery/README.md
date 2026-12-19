@@ -21,3 +21,23 @@ Function secrets (Supabase dashboard > Edge Functions > Secrets):
 
 To update the guide: upload a new PDF over `playbook/master.pdf`. Future downloads use it.
 To resend a link: clear `emailed_at` for the order and resend the event from the Stripe dashboard.
+
+## Invite program (`referral` function)
+
+Invite 3 friends, get one free month of instant alerts. Rules Gabe agreed (Dec 19, 2026): a friend counts
+only if they sign up through the inviter's link with a school email (`.edu`), are new to the list, and
+confirm their email. One free month per person, ever.
+
+- Invite link: `https://internsignal.com/?ref=CODE`, where CODE is Buttondown's own per-subscriber
+  `referral_code` (Buttondown > Settings > General > Referrals must be on). The weekly roundup prints each
+  reader's link with `{{ subscriber.referral_code }}` when `alerts.json` has `"referrals": true`.
+  Progress page: `https://internsignal.com/invite.html?ref=CODE`.
+- `referral` (verify_jwt off; deployed copy inlines `_shared/referral-rules.ts`):
+  `GET ?ref=` progress, `POST {action:"join"}` subscribes the friend through the Buttondown API
+  (double opt-in, tags `weekly` + `invited`, `referring_subscriber_id`) and records it,
+  `POST {action:"sweep"}` (hourly, `.github/workflows/referrals.yml`) marks confirmed friends as counted,
+  starts free months (Buttondown tag `referral-month`, 30 days), ends them, and sends the two reward emails
+  through Resend (unlocked; ending in 3 days with the $19 season link).
+- Tables: `referrals`, `referral_rewards`, `referral_settings` (RLS on, no public access).
+- Switches, in `referral_settings`: `enabled` (site sections, joins, sweep), `emails_on` (reward emails).
+  Both start false. `notify.py` sends instant alerts to `paid-season` OR `referral-month`.
