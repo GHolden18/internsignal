@@ -4700,7 +4700,6 @@ wk:fuku:4BC0AE7E80
 wk:fuku:59379ED4AA
 wk:fuku:6A17956209
 wk:fuku:6D076596B5
-wk:fuku:744B59C333
 wk:fuku:84A5ACD200
 wk:fuku:938A879A4D
 wk:fuku:A10008A52F
@@ -4714,7 +4713,6 @@ wk:fuku:B984EF5E56
 wk:fuku:BAA8BBC49F
 wk:fuku:C1F724018B
 wk:fuku:CDE674A4A8
-wk:fuku:D2C527754E
 wk:fuku:DC2511C0E8
 wk:fuku:E61132D4E0
 wk:fuku:E70E12F1BA
