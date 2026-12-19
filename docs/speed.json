@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 86,
+ "postings_measured": 87,
  "median_min": 4,
  "p90_min": 237,
- "within_60_min_pct": 66,
+ "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 342,
   "Ambiq": 3,
@@ -36,7 +36,7 @@
   "Renesas Electronics": 30,
   "Robert Bosch Venture Capital": 173,
   "SOCOTEC Global": 104,
-  "SPLC": 5,
+  "SPLC": 4,
   "Strava": 1,
   "Superhuman": 2,
   "Tanium": 2,
@@ -45,5 +45,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-19T00:09Z"
+ "updated": "2026-12-19T00:35Z"
 }

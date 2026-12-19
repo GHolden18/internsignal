@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T00:09Z",
+ "updated": "2026-12-19T00:35Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "gh:southernpovertylawcenter:8994266002",
+   "title": "Intern, State Community Organizer, Georgia State Office (Summer 2027)",
+   "location": "Atlanta, GA",
+   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:33:05-05:00",
+   "company": "SPLC",
+   "ck": "southernpovertylawcenter",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-19T00:35Z"
+  },
   {
    "id": "sr:BoschGroup:744000167960469",
    "title": "Video Production Intern - Summer 2027 - Diablo Tools",
@@ -40992,20 +41006,6 @@
    "posted_at": "2026-10-08T15:53:38-04:00",
    "company": "Waymo",
    "ck": "waymo",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-08T00:00Z"
-  },
-  {
-   "id": "gh:pinterest:8214788",
-   "title": "Solutions Engineer Intern 2027 (USA)",
-   "location": "San Francisco, CA, US; Remote, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8214788",
-   "posted": "2026-10-08",
-   "posted_at": "2026-10-08T16:06:23-04:00",
-   "company": "Pinterest",
-   "ck": "pinterest",
    "fields": [
     "other"
    ],
