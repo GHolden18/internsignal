@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:08Z",
+ "updated": "2026-12-19T00:01Z",
  "tracked": 2158,
  "jobs": [
   {
@@ -23576,20 +23576,6 @@
    "ck": "trace3",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-18T00:00Z"
-  },
-  {
-   "id": "ab:trainline:b0174860-8a94-4bd3-a307-373eeab586dd",
-   "title": "Intern Engineer",
-   "location": "London",
-   "url": "https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd",
-   "posted": "2026-11-18",
-   "posted_at": "2026-11-18T11:48:10.269+00:00",
-   "company": "Trainline",
-   "ck": "trainline",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
