@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:54Z",
- "tracked": 2158,
+ "updated": "2026-12-19T11:31Z",
+ "tracked": 2159,
  "jobs": [
   {
    "id": "wk:digital-control:0E21848D61",
@@ -17685,6 +17685,20 @@
    "first_seen": "2026-11-27T00:00Z"
   },
   {
+   "id": "gh:auterion:8963913002",
+   "title": "GNC Intern",
+   "location": "Munich, Germany",
+   "url": "https://auterion.com/company/careers-open-position/8963913002?gh_jid=8963913002",
+   "posted": "2026-11-27",
+   "posted_at": "2026-11-27T06:30:11-05:00",
+   "company": "Auterion",
+   "ck": "auterion",
+   "fields": [
+    "aerospace"
+   ],
+   "first_seen": "2026-11-27T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5306854007",
    "title": "Business Analyst Intern",
    "location": "Amsterdam, NH",
@@ -32450,6 +32464,20 @@
    "ck": "frasersgroup",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-11-03T00:00Z"
+  },
+  {
+   "id": "gh:auterion:8928210002",
+   "title": "Flight Control Intern",
+   "location": "Zurich, Switzerland",
+   "url": "https://auterion.com/company/careers-open-position/8928210002?gh_jid=8928210002",
+   "posted": "2026-11-03",
+   "posted_at": "2026-11-03T10:11:51-05:00",
+   "company": "Auterion",
+   "ck": "auterion",
+   "fields": [
+    "aerospace"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -57566,6 +57594,20 @@
    "first_seen": "2026-07-30T00:00Z"
   },
   {
+   "id": "gh:helsing:4941957101",
+   "title": "AI Research Intern (PhD) – 3D Computer Vision",
+   "location": "Barcelona; Berlin; London; Munich; Paris",
+   "url": "https://helsing.ai/jobs/4941957101?gh_jid=4941957101",
+   "posted": "2026-07-30",
+   "posted_at": "2026-07-30T13:19:19-04:00",
+   "company": "Helsing",
+   "ck": "helsing",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-07-30T00:00Z"
+  },
+  {
    "id": "gh:uvimco:5300713008",
    "title": "Investment Analyst - Summer 2027",
    "location": "Charlottesville, Virginia, United States",
@@ -60272,6 +60314,20 @@
    "posted_at": "2026-05-13T13:00:48.621+00:00",
    "company": "Helsing",
    "ck": "282fac215bf24821b2e2c3b80daa375d",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-05-13T00:00Z"
+  },
+  {
+   "id": "gh:helsing:4865788101",
+   "title": "Helsing – Formula Student Programme",
+   "location": "Munich",
+   "url": "https://helsing.ai/jobs/4865788101?gh_jid=4865788101",
+   "posted": "2026-05-13",
+   "posted_at": "2026-05-13T09:00:48-04:00",
+   "company": "Helsing",
+   "ck": "helsing",
    "fields": [
     "other"
    ],

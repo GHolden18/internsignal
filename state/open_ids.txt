@@ -861,6 +861,8 @@ gh:astronicscorporation:4458283009
 gh:astronicscorporation:4508864009
 gh:attainpartners:5485402008
 gh:attainpartners:5485427008
+gh:auterion:8928210002
+gh:auterion:8963913002
 gh:axontalentcommunity:7978840003
 gh:axq:5562433004
 gh:axq:6181069004
@@ -1414,6 +1416,8 @@ gh:heartflowinc:6263395004
 gh:heartflowinc:6279609004
 gh:heartflowinc:6279613004
 gh:heartflowinc:6282222004
+gh:helsing:4865788101
+gh:helsing:4941957101
 gh:hevenaerotech:4409940009
 gh:heygen:5309913007
 gh:hivefinancialsystems:5274887007
