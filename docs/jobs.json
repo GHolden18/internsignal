@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T07:03Z",
+ "updated": "2026-12-19T07:37Z",
  "tracked": 2158,
  "jobs": [
+  {
+   "id": "wk:digital-control:0E21848D61",
+   "title": "Accounting Intern",
+   "location": "Kent, Washington, United States",
+   "url": "https://apply.workable.com/j/0E21848D61",
+   "posted": "2026-12-19",
+   "posted_at": "",
+   "company": "Digital Control",
+   "ck": "digitalcontrol",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-19T07:37Z"
+  },
   {
    "id": "gh:cloudflare:8502417",
    "title": "Intern Program Manager (12 month contract)",
