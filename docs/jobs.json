@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-19T17:06Z",
+ "updated": "2026-12-19T17:16Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "ab:clera:75aac028-a5c2-4947-bf89-65da8818b96f",
+   "title": "Product Engineer Intern, Mobile",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T17:13:38.283+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-19T17:16Z"
+  },
   {
    "id": "lv:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e",
    "title": "Physical Systems & AI Spring Intern",

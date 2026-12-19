@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 90,
+ "postings_measured": 91,
  "median_min": 4,
- "p90_min": 237,
+ "p90_min": 210,
  "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 342,
@@ -14,6 +14,7 @@
   "Bertelsmann": 414,
   "Bosch": 85,
   "Braze": 4,
+  "Clera": 2,
   "Cloudflare": 0,
   "Continental": 678,
   "Crusoe": 7,
@@ -47,5 +48,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-19T17:06Z"
+ "updated": "2026-12-19T17:16Z"
 }
