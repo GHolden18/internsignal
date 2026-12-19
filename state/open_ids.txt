@@ -4697,7 +4697,6 @@ wk:fuku:2A151AB9A2
 wk:fuku:3162187A8A
 wk:fuku:3F0CCF3BC9
 wk:fuku:4BC0AE7E80
-wk:fuku:59379ED4AA
 wk:fuku:6A17956209
 wk:fuku:6D076596B5
 wk:fuku:84A5ACD200
