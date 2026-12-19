@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 89,
+ "postings_measured": 90,
  "median_min": 4,
  "p90_min": 237,
- "within_60_min_pct": 67,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 342,
   "Ambiq": 3,
@@ -20,6 +20,7 @@
   "Crystal Dynamics": 1,
   "Eulerity": 5,
   "Eurofins": 116,
+  "Exowatt": 1,
   "Forward Networks": 4,
   "GoFundMe": 1,
   "Hudson Pacific Properties": 2,
@@ -46,5 +47,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-19T11:31Z"
+ "updated": "2026-12-19T11:44Z"
 }

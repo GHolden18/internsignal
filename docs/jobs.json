@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-19T11:31Z",
+ "updated": "2026-12-19T11:44Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "lv:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+   "title": "Physical Systems & AI Spring Intern",
+   "location": "Austin, TX",
+   "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T11:43:28.120000+00:00",
+   "company": "Exowatt",
+   "ck": "exowatt",
+   "fields": [
+    "software",
+    "systems"
+   ],
+   "first_seen": "2026-12-19T11:44Z"
+  },
   {
    "id": "wk:digital-control:0E21848D61",
    "title": "Accounting Intern",
