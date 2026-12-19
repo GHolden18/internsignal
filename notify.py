@@ -4,7 +4,8 @@
 By default it saves a DRAFT, so a person approves each send. Set
 ALERT_MODE=send once the alerts look right to send automatically.
 Needs the BUTTONDOWN_API_KEY secret; does nothing without it.
-Sends only to subscribers tagged paid-season.
+Sends only to subscribers tagged paid-season (bought alerts) or referral-month
+(a free month earned by inviting 3 friends; see delivery/referral).
 """
 import json, os, sys, urllib.request
 
@@ -36,30 +37,31 @@ subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) 
 
 H = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
 
-def paid_tag_id():
-    """Buttondown filters need the tag's id, not its name."""
-    url = "https://api.buttondown.com/v1/tags"
+def tag_ids():
+    """Buttondown filters need tag ids, not names."""
+    ids, url = {}, "https://api.buttondown.com/v1/tags"
     while url:
         with urllib.request.urlopen(urllib.request.Request(url, headers=H), timeout=30) as r:
             page = json.load(r)
         for t in page.get("results", []):
-            if t.get("name") == "paid-season":
-                return t["id"]
+            ids[t.get("name")] = t["id"]
         url = page.get("next")
-    return None
+    return ids
 
-tag_id = paid_tag_id()
-if not tag_id:
-    print("no paid-season tag yet (no paying buyers); skipping")
+ids = tag_ids()
+alert_tags = [ids[n] for n in ("paid-season", "referral-month") if n in ids]
+if not alert_tags:
+    print("no paid-season or referral-month tag yet (nobody has alerts); skipping")
     sys.exit(0)
 
 status = "about_to_send" if MODE == "send" else "draft"
 req = urllib.request.Request(
     "https://api.buttondown.com/v1/emails",
-    # Instant alerts go only to paying buyers (season pass or bundle), tagged by the playbook webhook.
+    # Instant alerts go only to paying buyers (season pass or bundle, tagged by the playbook webhook)
+    # and to anyone in a free month earned through invites (tagged by the referral function).
     data=json.dumps({"subject": subject[:140], "body": body, "status": status,
-                     "filters": {"predicate": "and", "groups": [], "filters": [
-                         {"field": "subscriber.tags", "operator": "contains", "value": tag_id}]}}).encode(),
+                     "filters": {"predicate": "or", "groups": [], "filters": [
+                         {"field": "subscriber.tags", "operator": "contains", "value": t} for t in alert_tags]}}).encode(),
     headers=H,
 )
 with urllib.request.urlopen(req, timeout=30) as r:
