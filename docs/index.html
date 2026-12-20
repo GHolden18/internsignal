@@ -303,8 +303,9 @@ function filters() {
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
 fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  // Engineering roles only: drop postings tagged purely as business roles.
-  jobs = (d.jobs || []).filter(j => !(j.fields || []).every(f => f === "business"));
+  // Engineering roles only (same rule as paid alerts and the weekly roundup): drop postings
+  // tagged only "other" or "business" (accounting, marketing, HR and similar internships).
+  jobs = (d.jobs || []).filter(j => (j.fields || []).some(f => f !== "other" && f !== "business"));
   jobs.sort((a, b) => seenAt(b) - seenAt(a));
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;

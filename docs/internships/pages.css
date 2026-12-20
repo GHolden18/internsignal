@@ -28,7 +28,7 @@ h3 { font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--muted);
 .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
 .tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
 .t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
-.t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; }
+.t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-engineering { background:#e8edf5; color:#0f172a; }
 .rel { display:flex; flex-wrap:wrap; gap:8px; }
 .rel a { background:#fff; border:1px solid var(--line); border-radius:8px; padding:7px 12px; text-decoration:none; color:var(--ink); font-size:14px; }
 .rel a:hover { border-color:var(--accent); }

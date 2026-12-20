@@ -29,11 +29,12 @@ FIELDS = {
     "aerospace": "Aerospace", "mechanical": "Mechanical", "electrical": "Electrical",
     "software": "Software", "systems": "Systems and test", "industrial": "Industrial",
     "civil": "Civil", "chemical": "Chemical", "biomedical": "Biomedical", "nuclear": "Nuclear",
+    "engineering": "General engineering",
 }
 FIELD_NOUN = {  # "Mechanical engineering internships"
-    "systems": "Systems and test engineering", "software": "Software engineering",
+    "systems": "Systems and test engineering", "software": "Software engineering", "engineering": "General engineering",
 }
-TAGGED = {"aerospace", "mechanical", "electrical", "software", "systems", "industrial", "civil"}  # have tag colours
+TAGGED = {"aerospace", "mechanical", "electrical", "software", "systems", "industrial", "civil", "engineering"}  # have tag colours
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
