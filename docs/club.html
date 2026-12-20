@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club code · InternSignal</title>
+<meta name="description" content="Free instant internship alerts for your engineering club's first 10 members.">
+<meta property="og:title" content="Free instant alerts for your club">
+<meta property="og:description" content="The first 10 members to join with their school email get a month of instant engineering internship alerts, free.">
+<meta property="og:image" content="https://internsignal.com/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:#0f172a; background:#f7f8fa; }
+  header { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; }
+  .bg { position:absolute; inset:-60px; background:radial-gradient(55% 70% at 80% 20%,rgba(59,130,246,.6) 0%,transparent 62%),radial-gradient(40% 60% at 10% 100%,rgba(30,64,175,.7) 0%,transparent 70%); filter:blur(6px); }
+  .hin { position:relative; max-width:760px; margin:0 auto; padding:22px 24px 44px; }
+  .brand { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
+  .lab { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#cfe0ff; margin:48px 0 0; text-transform:uppercase; }
+  h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(38px,7vw,64px); letter-spacing:-.045em; line-height:.98; margin:12px 0 0; }
+  .sub { color:#cbd5e1; font-size:18px; margin:16px 0 0; max-width:560px; }
+  main { max-width:760px; margin:0 auto; padding:28px 24px 80px; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:24px; margin-bottom:16px; }
+  .k { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#475569; text-transform:uppercase; margin:0 0 10px; }
+  form { display:flex; gap:8px; flex-wrap:wrap; }
+  input { flex:1 1 220px; font:15px Inter,sans-serif; padding:12px 14px; border:1px solid #cbd5e1; border-radius:8px; background:#f8fafc; color:#0f172a; min-width:0; }
+  input.code { font-family:"JetBrains Mono",monospace; flex:0 1 200px; }
+  .btn { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; padding:12px 16px; border-radius:8px; border:1px solid #1f6feb; background:#1f6feb; color:#fff; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
+  .btn:disabled { opacity:.6; cursor:default; }
+  .btn.ghost { background:transparent; color:#0f172a; border-color:#0f172a; }
+  #msg { flex-basis:100%; margin:4px 0 0; font-size:14px; color:#b91c1c; min-height:1em; }
+  .seats { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:6px; margin:6px 0 10px; }
+  .seat { height:12px; border-radius:3px; background:#1f6feb; } .seat.gone { background:#e2e8f0; }
+  .left { font-size:17px; margin:0; } .left b { font-weight:600; }
+  .steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:#475569; }
+  .steps li { counter-increment:s; border-top:2px solid #1f6feb; padding-top:10px; }
+  .steps li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:#1f6feb; margin-bottom:4px; }
+  .steps b { color:#0f172a; font-weight:600; }
+  .done { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 90% at 100% 0%,rgba(59,130,246,.55),transparent 70%); }
+  .done .big { font-family:"Inter Tight",Inter,sans-serif; font-size:26px; font-weight:700; letter-spacing:-.02em; margin:0 0 6px; }
+  .done p { margin:0 0 12px; color:#cbd5e1; } .done a.btn { border-color:#eef2f8; background:#eef2f8; color:#07090d; }
+  .fine { font-size:14px; color:#64748b; } .fine li { margin:4px 0; }
+  a { color:#1f6feb; }
+  [hidden] { display:none !important; }
+  @media (max-width:560px) { .steps { grid-template-columns:1fr; } input.code { flex:1 1 100%; } }
+</style>
+</head>
+<body>
+<header><div class="bg"></div><div class="hin">
+  <a class="brand" href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
+  <p class="lab" id="lab">Club code</p>
+  <h1 id="title">A free month of instant alerts for your club.</h1>
+  <p class="sub" id="sub">The first 10 members to join with their school email get instant engineering internship alerts free for a month.</p>
+</div></header>
+<main>
+  <div class="card" id="closed" hidden><p class="k">Not open yet</p><p style="margin:0">Club codes aren't open yet. You can still <a href="./#signup">get the free weekly roundup</a>.</p></div>
+
+  <div class="card" id="joinCard" hidden>
+    <div id="seatBox" hidden>
+      <p class="k">Free months left</p>
+      <div class="seats" id="seats"></div>
+      <p class="left" id="left"></p>
+    </div>
+    <p class="k" style="margin-top:20px">Join</p>
+    <form id="f">
+      <input id="email" type="email" required placeholder="you@school.edu" aria-label="School email">
+      <input id="code" class="code" required placeholder="club code" aria-label="Club code" autocapitalize="off" spellcheck="false">
+      <button class="btn" id="go" type="submit">Claim my month</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+
+  <div class="card done" id="confirm" hidden>
+    <p class="big">Check your inbox.</p>
+    <p>We sent a confirmation email. Click it and your free month starts within the hour, if your club still has a spot. Seats go to the first 10 who confirm.</p>
+    <p>One small ask: if InternSignal is useful, a follow on LinkedIn helps a student-built project a lot.</p>
+    <a class="btn" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+  </div>
+  <div class="card done" id="active" hidden>
+    <p class="big">Your free month is on.</p>
+    <p>You were already on the list, so instant alerts start now. Nothing to cancel: it just ends after 30 days.</p>
+    <p>One small ask: if InternSignal is useful, a follow on LinkedIn helps a student-built project a lot.</p>
+    <a class="btn" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+  </div>
+
+  <div class="card">
+    <p class="k">How it works</p>
+    <ol class="steps">
+      <li><b>Use your school email.</b> It has to match your club's school.</li>
+      <li><b>Confirm it.</b> The first 10 members who confirm get the month.</li>
+      <li><b>Get alerts.</b> An email minutes after a new engineering internship or co-op opens. Nothing to cancel.</li>
+    </ol>
+  </div>
+  <ul class="fine">
+    <li>One free month per person. After it ends you keep the free weekly roundup, or keep instant alerts with the $19 season pass.</li>
+    <li>Instant alerts cover 2,000+ company job boards, checked every few minutes. <a href="./">See what's open now</a>.</li>
+    <li>InternSignal by Calstead Studios · <a href="terms.html">Terms</a></li>
+  </ul>
+</main>
+<script>
+const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/club";
+const $ = id => document.getElementById(id);
+const code0 = (new URLSearchParams(location.search).get("c") || "").trim().toLowerCase();
+$("code").value = code0;
+
+function show(info) {
+  if (!info.found) return;
+  $("lab").textContent = info.club + " · " + info.school;
+  $("title").textContent = "Free instant alerts for " + info.club + ".";
+  $("sub").textContent = "The first " + info.seats + " members to join with their @" + info.domain + " email get instant engineering internship alerts free for a month.";
+  $("email").placeholder = "you@" + info.domain;
+  const box = $("seats"); box.innerHTML = "";
+  for (let i = 0; i < info.seats; i++) { const d = document.createElement("div"); d.className = "seat" + (i >= info.left ? " gone" : ""); box.appendChild(d); }
+  $("left").innerHTML = info.left ? "<b>" + info.left + " of " + info.seats + "</b> left for " + info.club + "." : "<b>All " + info.seats + " are taken.</b> You can still get the free weekly roundup on the <a href='./'>home page</a>.";
+  $("seatBox").hidden = false;
+  if (!info.left) $("go").disabled = true;
+}
+
+fetch(API + (code0 ? "?c=" + encodeURIComponent(code0) : ""), { cache: "no-store" }).then(r => r.json()).then(st => {
+  if (!st.enabled) { $("closed").hidden = false; return; }
+  $("joinCard").hidden = false;
+  show(st);
+}).catch(() => { $("closed").hidden = false; });
+
+$("f").addEventListener("submit", e => {
+  e.preventDefault();
+  $("msg").textContent = ""; $("go").disabled = true;
+  fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: $("email").value, code: $("code").value }) })
+    .then(r => r.json()).then(d => {
+      if (d.ok && d.already) { $("msg").textContent = "That email already used a club code. One free month per person."; $("go").disabled = false; return; }
+      if (d.ok) { $("joinCard").hidden = true; $(d.active ? "active" : "confirm").hidden = false; return; }
+      $("msg").textContent = d.error || "Something went wrong. Try again in a minute."; $("go").disabled = !!d.full;
+    }).catch(() => { $("msg").textContent = "Something went wrong. Try again in a minute."; $("go").disabled = false; });
+});
+</script>
+</body>
+</html>

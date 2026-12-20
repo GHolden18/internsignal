@@ -31,5 +31,9 @@
   <p><a href="/#pricing">See the playbook</a></p>
   <p><a href="/">Back to the openings</a></p>
 </main>
+<script>
+// Club codes: a confirmed member's free month starts on the next sweep; nudge it now (harmless, rate-limited).
+fetch("https://zlndifxflsisksppjnso.supabase.co/functions/v1/club", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "sweep" }) }).catch(() => {});
+</script>
 </body>
 </html>

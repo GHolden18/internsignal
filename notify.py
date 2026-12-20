@@ -5,7 +5,8 @@ By default it saves a DRAFT, so a person approves each send. Set
 ALERT_MODE=send once the alerts look right to send automatically.
 Needs the BUTTONDOWN_API_KEY secret; does nothing without it.
 Sends only to subscribers tagged paid-season (bought alerts) or referral-month
-(a free month earned by inviting 3 friends; see delivery/referral).
+(a free month earned by inviting 3 friends; see delivery/referral) or club-month
+(a free month from a student club code; see delivery/club).
 """
 import json, os, sys, urllib.request
 
@@ -49,9 +50,9 @@ def tag_ids():
     return ids
 
 ids = tag_ids()
-alert_tags = [ids[n] for n in ("paid-season", "referral-month") if n in ids]
+alert_tags = [ids[n] for n in ("paid-season", "referral-month", "club-month") if n in ids]
 if not alert_tags:
-    print("no paid-season or referral-month tag yet (nobody has alerts); skipping")
+    print("no paid-season, referral-month or club-month tag yet (nobody has alerts); skipping")
     sys.exit(0)
 
 status = "about_to_send" if MODE == "send" else "draft"

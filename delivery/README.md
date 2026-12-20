@@ -41,3 +41,28 @@ confirm their email. One free month per person, ever.
 - Tables: `referrals`, `referral_rewards`, `referral_settings` (RLS on, no public access).
 - Switches, in `referral_settings`: `enabled` (site sections, joins, sweep), `emails_on` (reward emails).
   Both start false. `notify.py` sends instant alerts to `paid-season` OR `referral-month`.
+
+## Club codes (`club` function)
+
+Student clubs get a code. The first 10 members (per code, `club_codes.seats`) who sign up at
+`internsignal.com/club.html?c=CODE` with that school's email (`club_codes.email_domain`, subdomains ok)
+and confirm it get one free month of instant alerts (Gabe chose one month, Dec 20, 2026). Seats go to
+whoever confirms first. One club perk per person, ever. Members already on the list start at once.
+The confirmation page asks for a LinkedIn Page follow; it is not required (LinkedIn can't tell us who followed).
+
+- Tables: `club_settings` (one row: `enabled`, `emails_on`, `last_sweep`), `club_codes`, `club_redemptions`
+  (RLS on, no public access).
+- Reward: Buttondown tag `club-month`; `notify.py` sends alerts to `paid-season`, `referral-month` or `club-month`.
+- Sweep: hourly in `.github/workflows/referrals.yml`, and `confirmed.html` nudges it after each confirmation.
+- Emails (Resend): "free month is on" (asks for a LinkedIn follow) and a 3-day "ending" note with the $19 season link.
+
+Add a club:
+
+```sql
+insert into club_codes (code, club, school, email_domain, contact_email)
+values ('aiaa-purdue', 'AIAA Purdue', 'Purdue University', 'purdue.edu', 'officer@purdue.edu');
+```
+
+Switch on: `update club_settings set enabled = true, emails_on = true where id = 1;`
+Pause one club: `update club_codes set active = false where code = '...';`
+Who claimed: `select code, status, count(*) from club_redemptions group by 1, 2 order by 1;`
