@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:27Z",
+ "updated": "2026-12-20T22:18Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -54233,20 +54233,6 @@
    "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114781004",
    "posted": "2026-08-31",
    "posted_at": "2026-08-31T15:21:18-04:00",
-   "company": "HP IQ",
-   "ck": "hpiq",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-31T00:00Z"
-  },
-  {
-   "id": "gh:hpiq:6114890004",
-   "title": "Software Engineering Intern, Product & Developer Productivity  (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114890004",
-   "posted": "2026-08-31",
-   "posted_at": "2026-08-31T15:24:03-04:00",
    "company": "HP IQ",
    "ck": "hpiq",
    "fields": [
