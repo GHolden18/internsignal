@@ -109,7 +109,7 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="tag" value="weekly">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
-  <p class="more">Want them the minute they open, or help landing one? <a href="/#pricing">See instant alerts and the playbook</a>.</p>
+  <p class="more">Want them the minute they open? <a href="/#pricing">Get instant alerts</a>. Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
 </section>
 <footer><a href="/terms.html">Terms and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </main>
@@ -197,7 +197,7 @@ def main():
     co_fields = {k: {f for j in v for f in eng_fields(j)} for k, v in by_co.items()}
     ranked = sorted(by_co, key=lambda k: (-len(by_co[k]), names[k].lower()))
 
-    sitemap = [(f"{SITE}/", today), (f"{SITE}/internships/", today)]
+    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/internships/", today)]
 
     # ---- company pages ----
     for k in ranked:
@@ -314,7 +314,8 @@ def main():
         "",
         "> InternSignal lists engineering internships and co-ops the moment they open on company job boards. "
         f"It checks {int(tracked):,} company job boards every few minutes and sends a free weekly roundup by email. "
-        "Paid options: instant alerts for a season and The Internship Playbook, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer.",
+        "It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. "
+        "Paid option: instant email alerts for a season ($19).",
         "",
         f"As of {as_of}: {len(jobs):,} engineering internships and co-ops open at {len(by_co):,} companies.",
         "",
@@ -325,6 +326,7 @@ def main():
         *[f"- [{names[k]}]({SITE}/internships/{k}/): {len(by_co[k])} open" for k in top_cos],
         "",
         "## More",
+        f"- [The Internship Playbook (free): how to land an engineering internship]({SITE}/playbook/)",
         f"- [Every company hiring engineering interns now]({SITE}/internships/)",
         f"- [Live feed and free weekly roundup signup]({SITE}/)",
         f"- [Raw feed of open postings (JSON)]({SITE}/jobs.json)",

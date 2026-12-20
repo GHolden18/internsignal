@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://internsignal.com/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://internsignal.com/playbook/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://internsignal.com/internships/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://internsignal.com/internships/langan-engineering-environmental-services/</loc><lastmod>2026-12-08</lastmod></url>
 <url><loc>https://internsignal.com/internships/bosch/</loc><lastmod>2026-12-18</lastmod></url>
@@ -135,7 +136,6 @@
 <url><loc>https://internsignal.com/internships/general-matter/</loc><lastmod>2026-09-02</lastmod></url>
 <url><loc>https://internsignal.com/internships/geocomply/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://internsignal.com/internships/gofundme/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://internsignal.com/internships/hp-iq/</loc><lastmod>2026-10-26</lastmod></url>
 <url><loc>https://internsignal.com/internships/integra-fec/</loc><lastmod>2026-08-31</lastmod></url>
 <url><loc>https://internsignal.com/internships/matic/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://internsignal.com/internships/mistral-ai/</loc><lastmod>2026-11-24</lastmod></url>
@@ -179,6 +179,7 @@
 <url><loc>https://internsignal.com/internships/galaxy/</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://internsignal.com/internships/gritt/</loc><lastmod>2026-08-24</lastmod></url>
 <url><loc>https://internsignal.com/internships/hadrian/</loc><lastmod>2026-09-02</lastmod></url>
+<url><loc>https://internsignal.com/internships/hp-iq/</loc><lastmod>2026-10-26</lastmod></url>
 <url><loc>https://internsignal.com/internships/instacart/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://internsignal.com/internships/institute-of-foundation-models/</loc><lastmod>2026-09-09</lastmod></url>
 <url><loc>https://internsignal.com/internships/iso-new-england/</loc><lastmod>2026-10-20</lastmod></url>

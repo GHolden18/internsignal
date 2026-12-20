@@ -65,11 +65,11 @@ lines += [
     "",
     "---",
     "",
-    "**Want these as soon as we spot them?** The season pass sends instant alerts all season for $19, one payment. "
-    "[The Internship Playbook](https://internsignal.com/#pricing) ($29) shows how I landed two NASA internships "
-    "and a defense-industry internship by networking first.",
+    "**Want these as soon as we spot them?** Instant alerts email you minutes after a role opens, "
+    "all season for $19, one payment. [Get the alerts](https://internsignal.com/#pricing)",
     "",
-    "[See the plans](https://internsignal.com/#pricing)",
+    "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
+    "by networking first. [Read it free](https://internsignal.com/playbook/)",
 ]
 if cfg.get("referrals"):
     # {{ subscriber.referral_code }} is filled in by Buttondown, so every reader gets their own link.
