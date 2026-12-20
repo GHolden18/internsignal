@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:24Z",
+ "updated": "2026-12-20T23:16Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -14631,20 +14631,6 @@
    "ck": "minitab",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
-   "id": "ab:MUBI:bd6c6675-608a-4240-b0c6-bb201c437e3f",
-   "title": "Communications Intern, US",
-   "location": "New York City",
-   "url": "https://jobs.ashbyhq.com/MUBI/bd6c6675-608a-4240-b0c6-bb201c437e3f",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T14:15:49.352+00:00",
-   "company": "MUBI",
-   "ck": "mubi",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
