@@ -1,0 +1,38 @@
+name: Build search pages
+
+# Rebuilds the /internships/ company and field pages, sitemap.xml and llms.txt from docs/jobs.json.
+on:
+  schedule:
+    - cron: "41 */6 * * *"   # every 6 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python pages.py
+      - name: Save
+        run: |
+          git config user.name "internsignal-pages"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/internships docs/sitemap.xml docs/robots.txt docs/llms.txt
+          git diff --cached --quiet && { echo "No page changes."; exit 0; }
+          git commit -q -m "Search pages $(date -u +%Y-%m-%dT%H:%MZ)"
+          # The Orgo scanner pushes often; rebase onto it and retry.
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

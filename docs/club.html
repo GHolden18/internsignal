@@ -139,10 +139,11 @@ $("f").addEventListener("submit", e => {
   fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: $("email").value, code: $("code").value }) })
     .then(r => r.json()).then(d => {
       if (d.ok && d.already) { $("msg").textContent = "That email already used a club code. One free month per person."; $("go").disabled = false; return; }
-      if (d.ok) { $("joinCard").hidden = true; $(d.active ? "active" : "confirm").hidden = false; return; }
+      if (d.ok) { if (window.isTrack) isTrack("signup", ""); $("joinCard").hidden = true; $(d.active ? "active" : "confirm").hidden = false; return; }
       $("msg").textContent = d.error || "Something went wrong. Try again in a minute."; $("go").disabled = !!d.full;
     }).catch(() => { $("msg").textContent = "Something went wrong. Try again in a minute."; $("go").disabled = false; });
 });
 </script>
+<script src="/t.js" defer></script>
 </body>
 </html>

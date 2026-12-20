@@ -1,0 +1,45 @@
+/* Shared look for the generated /internships/ pages (pages.py). Matches the home page. */
+:root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1f6feb; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:var(--ink); background:var(--bg); }
+a { color:var(--accent); }
+.top { background:#07090d; color:#eef2f8; }
+.top .in { max-width:1040px; margin:0 auto; padding:22px 24px 44px; }
+.top nav { display:flex; justify-content:space-between; align-items:center; }
+.brand { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
+.brand svg { width:24px; height:24px; }
+.all { color:#c8d3e3; text-decoration:none; font-size:12px; letter-spacing:.12em; }
+.all:hover { color:#fff; }
+.lab { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#5b9bff; margin:48px 0 10px; }
+h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(34px,5.4vw,60px); line-height:1.02; letter-spacing:-.035em; margin:0; max-width:900px; }
+main { max-width:1040px; margin:0 auto; padding:36px 24px 64px; }
+.lead { font-size:19px; color:#1e293b; max-width:780px; }
+.facts { padding-left:20px; color:#334155; }
+h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:40px 0 14px; }
+h3 { font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--muted); margin:22px 0 8px; }
+.list { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+.row { display:grid; grid-template-columns:minmax(0,1fr) 200px 140px; gap:16px; align-items:center; padding:14px 18px; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
+.row:last-child { border-bottom:0; } .row:hover { background:#f5f8ff; }
+.row b { font-weight:600; font-size:15px; display:block; }
+.loc { font-size:14px; color:var(--muted); } .age { font-size:13px; color:var(--muted); text-align:right; }
+.tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
+.tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
+.t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
+.t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; }
+.rel { display:flex; flex-wrap:wrap; gap:8px; }
+.rel a { background:#fff; border:1px solid var(--line); border-radius:8px; padding:7px 12px; text-decoration:none; color:var(--ink); font-size:14px; }
+.rel a:hover { border-color:var(--accent); }
+.rel a span { color:var(--muted); font-family:"JetBrains Mono",monospace; font-size:12px; margin-left:4px; }
+.note { color:var(--muted); font-size:14px; }
+.cta { margin-top:56px; background:#07090d; color:#eef2f8; border-radius:12px; padding:32px; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
+.cta h2 { margin:0 0 6px; color:#fff; } .cta p { margin:0; color:#b6c4d9; }
+.cta form { display:flex; gap:8px; flex-wrap:wrap; }
+.cta input { padding:11px 12px; border-radius:6px; border:1px solid #334155; background:#0f172a; color:#fff; font:inherit; width:240px; }
+.cta button { padding:11px 16px; border-radius:6px; border:0; background:#eef2f8; color:#07090d; font:600 12px Inter,sans-serif; letter-spacing:.1em; cursor:pointer; }
+.cta .more { grid-column:1 / -1; font-size:14px; } .cta .more a { color:#8fb8ff; }
+footer { margin-top:40px; font-size:13px; color:var(--muted); }
+@media (max-width:720px) {
+  .row { grid-template-columns:minmax(0,1fr) auto; } .loc { grid-column:1; grid-row:2; } .age { grid-row:1 / span 2; grid-column:2; }
+  .cta { grid-template-columns:1fr; } .cta input { flex:1 1 100%; width:auto; }
+}
