@@ -18,7 +18,6 @@ import html
 import json
 import os
 import re
-import urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
@@ -146,11 +145,6 @@ def state_slug(code):
     return re.sub(r"[^a-z0-9]+", "-", STATES[code].lower()).strip("-")
 
 
-def who_url(company):
-    """'Who to message': LinkedIn people search for the company's university recruiters (playbook chapter 2)."""
-    return "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(f"{company} university recruiter")
-
-
 def eng_fields(j):
     return [f for f in j.get("fields", []) if f in FIELDS]
 
@@ -165,6 +159,13 @@ LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1
 def page(path, title, desc, h1, lab, body, index=True):
     canon = f"{SITE}{path}"
     robots = "" if index else '<meta name="robots" content="noindex,follow">\n'
+    # Breadcrumbs for search results: Home > Internships > this page.
+    crumbs = [("InternSignal", f"{SITE}/"), ("Internships", f"{SITE}/internships/")]
+    if path != "/internships/":
+        crumbs.append((h1, canon))
+    ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
+        separators=(",", ":")).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -173,6 +174,7 @@ def page(path, title, desc, h1, lab, body, index=True):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {robots}<link rel="canonical" href="{e(canon)}">
+<script type="application/ld+json">{ld}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -224,11 +226,10 @@ def rows(jobs):
         for f in eng_fields(j):
             cls = f" t-{f}" if f in TAGGED else ""
             tags.append(f'<span class="tag{cls}">{e(FIELDS[f])}</span>')
-        co = j.get("company") or ""
         out.append(
             f'<div class="row"><div><a class="go" href="{e(j.get("url"))}" target="_blank" rel="noopener nofollow">'
             f'<b>{e(j.get("title"))}</b></a><div class="tags">{"".join(tags)}</div>'
-            f'<a class="who" href="{e(who_url(co))}" target="_blank" rel="noopener nofollow">Who to message at {e(co)} ↗</a></div>'
+            f'</div>'
             f'<div class="loc">{e(j.get("location"))}</div>'
             f'<div class="age">Opened {e(day(seen(j)))}</div></div>'
         )

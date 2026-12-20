@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InternSignal: know the second an engineering internship opens</title>
-<meta name="description" content="New engineering internships and co-ops from top companies, checked every few minutes, plus a free step-by-step playbook for landing them.">
+<title>Engineering internships and co-ops, the second they open · InternSignal</title>
+<meta name="description" content="Summer 2027 engineering internships and co-ops from 2,000+ company job boards, checked every few minutes. Aerospace, mechanical, electrical, software and more, plus a free playbook for landing them.">
+<link rel="canonical" href="https://internsignal.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="InternSignal: Know the second it opens.">
 <meta property="og:description" content="New engineering internships the moment they open, a free weekly roundup, and a free playbook for landing them.">
@@ -13,6 +14,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"InternSignal","url":"https://internsignal.com/","logo":"https://internsignal.com/favicon.svg","sameAs":["https://www.linkedin.com/company/internsignal"],"parentOrganization":{"@type":"Organization","name":"Calstead Studios"}},{"@context":"https://schema.org","@type":"WebSite","name":"InternSignal","url":"https://internsignal.com/","description":"Engineering internships and co-ops the second they open on company job boards."}]</script>
 <style>
   :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1f6feb; --accent2:#5b9bff; --navy-text:#b6c4d9; }
   * { box-sizing:border-box; }
@@ -54,13 +56,6 @@
   .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
   .companies strong { color:var(--ink); font-weight:600; }
   .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
-  .speed { display:grid; grid-template-columns:auto minmax(0,1fr); gap:32px; align-items:center; margin:16px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px 28px; }
-  .speed[hidden] { display:none; }
-  .sp-num { padding-right:32px; border-right:1px solid var(--line); }
-  .sp-num b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:44px; line-height:1; letter-spacing:-.03em; color:var(--accent); }
-  .sp-num span { display:block; margin-top:6px; color:var(--muted); font-size:14px; }
-  .sp-txt h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; } .sp-txt p { margin:0; color:var(--muted); font-size:15px; }
-  @media (max-width:640px) { .speed { grid-template-columns:1fr; gap:12px; padding:22px; } .sp-num { padding:0 0 12px; border-right:0; border-bottom:1px solid var(--line); } }
   .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
   .why h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
   .why p { margin:0; color:var(--muted); font-size:15px; }
@@ -75,7 +70,6 @@
   .row:last-child { border-bottom:0; }
   .row:hover { background:#f5f8ff; }
   .row { position:relative; } .row a.go { color:inherit; text-decoration:none; } .row a.go::after { content:""; position:absolute; inset:0; }
-  .who { position:relative; z-index:1; display:inline-block; margin-top:6px; font-size:12.5px; font-weight:600; color:#1f6feb; text-decoration:none; } .who:hover { text-decoration:underline; }
   .row b { font-weight:600; font-size:15px; display:block; }
   .tags { display:flex; gap:6px; flex-wrap:wrap; margin-top:5px; }
   .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
@@ -138,6 +132,11 @@
   .refer li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--accent); margin-bottom:4px; }
   .refer li b { color:var(--ink); font-weight:600; }
   @media (max-width:820px) { .refer { grid-template-columns:1fr; } .refer ol { grid-template-columns:1fr; } }
+  .browse { margin:8px 0 0; padding:28px 0 8px; border-top:1px solid var(--line); }
+  .browse h2 { font-size:22px; margin:0 0 4px; }
+  .browse h3 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:18px 0 6px; font-family:"JetBrains Mono",ui-monospace,monospace; font-weight:500; }
+  .browse p { margin:0; font-size:14px; line-height:1.9; color:var(--muted); }
+  .browse a { color:var(--ink); text-decoration:none; } .browse a:hover { color:var(--accent); text-decoration:underline; }
   footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
   @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
   @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick select { flex:1 1 100%; width:100%; min-width:0; max-width:none; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
@@ -182,13 +181,6 @@
     <div><h3>Every engineer</h3><p>Mechanical, electrical, aerospace, software, systems and more. Filter by field or company.</p></div>
   </section>
 
-  <section class="speed" id="speed" hidden>
-    <div class="sp-num"><b id="sp-med">–</b><span>median catch time</span></div>
-    <div class="sp-txt">
-      <h3>Measured, not promised.</h3>
-      <p>Other internship boards say they check company sites every 15 minutes. We time ours, from the moment a company posts a role to the moment it shows up here, across the last <span id="sp-n">–</span> postings we timed in the past 30 days.</p>
-    </div>
-  </section>
 
   <section class="playbook" id="playbook">
     <div class="pb-bg" aria-hidden="true"></div>
@@ -252,6 +244,14 @@
   </section>
 
 
+  <section class="browse" aria-label="Browse internships">
+    <h2>Browse engineering internships</h2>
+    <div><h3>By field</h3><p><a href="/internships/field/aerospace/">Aerospace engineering internships</a> · <a href="/internships/field/mechanical/">Mechanical engineering internships</a> · <a href="/internships/field/electrical/">Electrical engineering internships</a> · <a href="/internships/field/software/">Software engineering internships</a> · <a href="/internships/field/systems/">Systems and test engineering internships</a> · <a href="/internships/field/industrial/">Industrial engineering internships</a> · <a href="/internships/field/civil/">Civil engineering internships</a> · <a href="/internships/field/chemical/">Chemical engineering internships</a> · <a href="/internships/field/biomedical/">Biomedical engineering internships</a> · <a href="/internships/field/engineering/">General engineering internships</a></p></div>
+    <div><h3>By term</h3><p><a href="/internships/summer-2027/">Summer 2027 engineering internships</a> · <a href="/internships/spring-2027/">Spring 2027 engineering internships</a> · <a href="/internships/field/aerospace/summer-2027/">Aerospace internships, Summer 2027</a> · <a href="/internships/field/mechanical/summer-2027/">Mechanical internships, Summer 2027</a> · <a href="/internships/field/electrical/summer-2027/">Electrical internships, Summer 2027</a> · <a href="/internships/field/software/summer-2027/">Software internships, Summer 2027</a></p></div>
+    <div><h3>By state</h3><p><a href="/internships/state/california/">Engineering internships in California</a> · <a href="/internships/state/texas/">Engineering internships in Texas</a> · <a href="/internships/state/new-york/">Engineering internships in New York</a> · <a href="/internships/state/massachusetts/">Engineering internships in Massachusetts</a> · <a href="/internships/state/washington/">Engineering internships in Washington</a> · <a href="/internships/state/colorado/">Engineering internships in Colorado</a> · <a href="/internships/state/florida/">Engineering internships in Florida</a> · <a href="/internships/state/pennsylvania/">Engineering internships in Pennsylvania</a> · <a href="/internships/state/illinois/">Engineering internships in Illinois</a> · <a href="/internships/state/georgia/">Engineering internships in Georgia</a> · <a href="/internships/state/ohio/">Engineering internships in Ohio</a> · <a href="/internships/state/michigan/">Engineering internships in Michigan</a></p></div>
+    <div><h3>By company</h3><p><a href="/internships/">Every company hiring engineering interns right now</a></p></div>
+  </section>
+
   <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </div>
 
@@ -282,14 +282,11 @@ function ago(t) {
 }
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
-// "Who to message": LinkedIn people search for the company's university recruiters (playbook ch. 2 explains the rest).
-const who = c => "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(`${c} university recruiter`);
-
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
-    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div><a class="who" href="${who(j.company)}" target="_blank" rel="noopener nofollow" title="Find recruiters and engineers at ${esc(j.company)} on LinkedIn">Who to message ↗</a></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
+    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
   }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
 }
@@ -326,9 +323,6 @@ fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
   if (!(s.postings_measured >= 20) || s.median_min == null) return;
   document.getElementById("s-speed").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
   document.getElementById("s-speed-l").textContent = "Median catch time";
-  document.getElementById("sp-med").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
-  document.getElementById("sp-n").textContent = Number(s.postings_measured).toLocaleString("en-US");
-  document.getElementById("speed").hidden = false;
 }).catch(() => {});
 </script>
 <script>
