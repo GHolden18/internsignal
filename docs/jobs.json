@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-20T22:18Z",
+ "updated": "2026-12-20T22:24Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "sr:AbbVie:3743990017553036",
+   "title": "2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)",
+   "location": "North Chicago, IL, US",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
+   "posted": "2026-12-20",
+   "posted_at": "2026-12-20T21:33:57.268Z",
+   "company": "AbbVie",
+   "ck": "abbvie",
+   "fields": [
+    "software",
+    "business"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:Intuitive:744000168004689",
+   "title": "Brand and Creative Studio Editor Intern",
+   "location": "Sunnyvale, CA, US",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168004689",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T19:51:59.225Z",
+   "company": "Intuitive Surgical",
+   "ck": "intuitive",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:Intuitive:744000168004679",
+   "title": "Brand and Content Strategy Intern",
+   "location": "Sunnyvale, CA, US",
+   "url": "https://jobs.smartrecruiters.com/Intuitive/744000168004679",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T19:51:56.967Z",
+   "company": "Intuitive Surgical",
+   "ck": "intuitive",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:RedBull:744000168031209",
+   "title": "Student Marketeer - University of San Francisco",
+   "location": "San Francisco, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168031209",
+   "posted": "2026-12-20",
+   "posted_at": "2026-12-20T04:04:18.203Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:RedBull:744000168031199",
+   "title": "Student Marketeer - City College of San Francisco",
+   "location": "San Francisco, CA, US",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168031199",
+   "posted": "2026-12-20",
+   "posted_at": "2026-12-20T04:03:56.860Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:RedBull:744000167998789",
+   "title": "Red Bull Student Marketeer - Católica Joinville",
+   "location": "Joinville, SC, BR",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000167998789",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T11:34:29.013Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
+  {
+   "id": "sr:AccorCorpo:744000168037989",
+   "title": "F&B Intern – Fairmont & Raffles Global",
+   "location": "Dubai, Dubai, AE",
+   "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000168037989",
+   "posted": "2026-12-20",
+   "posted_at": "2026-12-20T09:17:49.685Z",
+   "company": "Accor",
+   "ck": "accorcorpo",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-20T22:24Z"
+  },
   {
    "id": "ab:clera:ceaba429-a14d-40e4-ab77-ec766a4c783a",
    "title": "Operations Intern",
@@ -46,7 +145,7 @@
   },
   {
    "id": "lv:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e",
-   "title": "Physical Systems & AI Spring Intern",
+   "title": "Physical Systems & AI Spring Intern (Austin)",
    "location": "Austin, TX",
    "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
    "posted": "2026-12-19",
@@ -1460,20 +1559,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-18T00:00Z"
-  },
-  {
-   "id": "sr:Bertelsmann-Jobs:744000167795488",
-   "title": "Finance (Controlling) Intern",
-   "location": "Kuala Lumpur, MY",
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167795488",
-   "posted": "2026-12-18",
-   "posted_at": "2026-12-18T01:40:07.853Z",
-   "company": "Bertelsmann",
-   "ck": "bertelsmannjobs",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-18T00:00Z"
   },
@@ -6166,20 +6251,6 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
-   "id": "sr:SmithsGroup2:744000167001454",
-   "title": "HR Intern",
-   "location": "Garín, Buenos Aires Province, AR",
-   "url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000167001454",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T16:56:40.716Z",
-   "company": "Smiths Detection Group",
-   "ck": "smithsgroup2",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
    "id": "sr:Eurofins:744000167043184",
    "title": "Laboratory Intern",
    "location": "Lancaster, PA, US",
@@ -6992,12 +7063,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -7006,12 +7077,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -11678,20 +11749,6 @@
    "first_seen": "2026-12-07T00:00Z"
   },
   {
-   "id": "sr:NBCUniversal3:744000165859829",
-   "title": "Universal Studios Hollywood, Universal Creative, Placemaking Design Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165859829",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T23:57:28.359Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
    "id": "sr:NBCUniversal3:744000165801504",
    "title": "NBC Connecticut Reporter Intern - Summer 2027",
    "location": "Hartford, Connecticut, US",
@@ -12065,20 +12122,6 @@
    "posted_at": "2026-12-07T11:33:46.631Z",
    "company": "Netcompany",
    "ck": "netcompany1",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "sr:PilotCompany:744000165790216",
-   "title": "Program Intern, Leadership Development",
-   "location": "Knoxville, TN, US",
-   "url": "https://jobs.smartrecruiters.com/PilotCompany/744000165790216",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T16:02:20.854Z",
-   "company": "Pilot Company",
-   "ck": "pilotcompany",
    "fields": [
     "other"
    ],
@@ -18791,134 +18834,6 @@
    "first_seen": "2026-11-25T00:00Z"
   },
   {
-   "id": "sr:NBCUniversal3:744000163605409",
-   "title": "Universal Studios Hollywood, Entertainment Creative Development, Audio & Video Design Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163605409",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T04:01:29.661Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163604904",
-   "title": "Universal Studios Hollywood, Entertainment Creative Development, Production Design Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163604904",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T03:50:50.908Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163604659",
-   "title": "Universal Studios Hollywood, Operations, Environmental Health & Safety Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163604659",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T03:43:57.141Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "civil",
-    "industrial"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163604049",
-   "title": "Universal Studios Hollywood, Global Brand and Commercial, Owned Channels & Commerce Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163604049",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T03:37:04.683Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163603019",
-   "title": "Universal Studios Hollywood, Finance & Strategy Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163603019",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T03:18:44.015Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163602429",
-   "title": "Universal Studios Hollywood, Finance & Strategy, Business Analytics & Industrial Engineering Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163602429",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T03:09:48.183Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "industrial",
-    "business"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163601600",
-   "title": "Universal Studios Hollywood, Food & Beverage, Food Quality & Safety Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163601600",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T02:55:52.159Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163600599",
-   "title": "Universal Studios Hollywood, Food & Beverage, Food Distribution Center Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163600599",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T02:41:30.651Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:NBCUniversal3:744000163583264",
-   "title": "Universal Studios Hollywood, Technical Services, Mechanical Engineering Internship – Summer 2027",
-   "location": "Universal City, CALIFORNIA, US",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000163583264",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T01:34:18.252Z",
-   "company": "DreamWorks Animation",
-   "ck": "nbcuniversal3",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000163608739",
    "title": "[SO] Supply Chain Intern (Japanese N2)",
    "location": "Ho Chi Minh City, VN",
@@ -22867,20 +22782,6 @@
    "first_seen": "2026-11-19T00:00Z"
   },
   {
-   "id": "sr:EgisGroup:744000162545779",
-   "title": "Intern Aviation Consultant",
-   "location": "Farnborough, England, GB",
-   "url": "https://jobs.smartrecruiters.com/EgisGroup/744000162545779",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T15:37:58.827Z",
-   "company": "Egis Group",
-   "ck": "egisgroup",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
    "id": "sr:SikaAG:744000162466760",
    "title": "HR Intern / Project Assistant",
    "location": "Singapore, One Raffles Place, SG",
@@ -23051,7 +22952,7 @@
   },
   {
    "id": "lv:zoox:7ff6f68a-52bd-48ab-87d4-029bcc43fa9f",
-   "title": "Process Improvement Intern Automation [Summer 2027]",
+   "title": "Process Improvement - Customer Support [Summer 2027]",
    "location": "Foster City, CA",
    "url": "https://jobs.lever.co/zoox/7ff6f68a-52bd-48ab-87d4-029bcc43fa9f",
    "posted": "2026-11-18",
@@ -30908,12 +30809,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332681",
+   "id": "gh:stripe:8332683",
    "title": "Product Design Intern",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:20-05:00",
+   "posted_at": "2026-11-05T18:57:43-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -30922,12 +30823,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332683",
+   "id": "gh:stripe:8332681",
    "title": "Product Design Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:43-05:00",
+   "posted_at": "2026-11-05T18:57:20-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33383,20 +33284,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333074",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:26-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333122",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
@@ -33411,12 +33298,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
-   "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "id": "gh:stripe:8333074",
+   "title": "Master's Machine Learning Engineer, Intern",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:26-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33431,6 +33318,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:28-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328664",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -35663,12 +35564,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466386009",
+   "id": "gh:hearst:4466419009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:49:10-04:00",
+   "posted_at": "2026-10-26T12:40:26-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -35677,12 +35578,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466419009",
+   "id": "gh:hearst:4466386009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:40:26-04:00",
+   "posted_at": "2026-10-26T12:49:10-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -35883,20 +35784,6 @@
    "ck": "hpiq",
    "fields": [
     "systems"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:hpiq:6141235004",
-   "title": "Product Design Engineering Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/hpiq/jobs/6141235004",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T23:27:23-04:00",
-   "company": "HP IQ",
-   "ck": "hpiq",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -37279,20 +37166,6 @@
    "ck": "respecinc",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
-   "id": "sr:AccorCorpo:744000157239709",
-   "title": "Internship / Global Brand Manager Assistant / Luxury Segment",
-   "location": "Paris, IDF, FR",
-   "url": "https://jobs.smartrecruiters.com/AccorCorpo/744000157239709",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T22:31:36.439Z",
-   "company": "Accor",
-   "ck": "accorcorpo",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -43038,20 +42911,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194291",
-   "title": "Data Analyst, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:29-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:stripe:8194287",
    "title": "Data Analyst, Intern",
    "location": "Toronto",
@@ -43066,12 +42925,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:stripe:8194285",
-   "title": "PhD Data Scientist, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "id": "gh:stripe:8194291",
+   "title": "Data Analyst, Intern",
+   "location": "New York, Seattle, South San Francisco HQ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:33-04:00",
+   "posted_at": "2026-10-01T11:05:29-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -43086,6 +42945,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8194283",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T11:05:25-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8194285",
+   "title": "PhD Data Scientist, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T11:05:33-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -50029,12 +49902,12 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "gh:lyft:8796124002",
+   "id": "gh:lyft:8767723002",
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "posted": "2026-09-11",
-   "posted_at": "2026-09-11T12:47:07-04:00",
+   "posted_at": "2026-09-11T12:47:05-04:00",
    "company": "Lyft",
    "ck": "lyft",
    "fields": [
@@ -50043,12 +49916,12 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "gh:lyft:8767723002",
+   "id": "gh:lyft:8796124002",
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "posted": "2026-09-11",
-   "posted_at": "2026-09-11T12:47:05-04:00",
+   "posted_at": "2026-09-11T12:47:07-04:00",
    "company": "Lyft",
    "ck": "lyft",
    "fields": [
@@ -54129,12 +54002,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -54143,12 +54016,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -54966,20 +54839,6 @@
    "ck": "westerndigital",
    "fields": [
     "chemical"
-   ],
-   "first_seen": "2026-08-25T00:00Z"
-  },
-  {
-   "id": "sr:Wabtec:3743990014833136",
-   "title": "Junior Sourcing Specialist – Intern",
-   "location": "Katy Wroclawskie, DS, PL",
-   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990014833136",
-   "posted": "2026-08-25",
-   "posted_at": "2026-08-25T13:03:20.903Z",
-   "company": "Wabtec",
-   "ck": "wabtec",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-08-25T00:00Z"
   },
@@ -66545,34 +66404,6 @@
     "software"
    ],
    "first_seen": "2022-06-30T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:743999833641001",
-   "title": "Red Bull Student Marketeer - University of Regina",
-   "location": "Regina, SK, CA",
-   "url": "https://jobs.smartrecruiters.com/RedBull/743999833641001",
-   "posted": "2022-06-17",
-   "posted_at": "2022-06-17T19:03:21.000Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2022-06-17T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:743999833638275",
-   "title": "Red Bull Student Marketeer - University of Saskatchewan",
-   "location": "Saskatoon, SK, CA",
-   "url": "https://jobs.smartrecruiters.com/RedBull/743999833638275",
-   "posted": "2022-06-17",
-   "posted_at": "2022-06-17T18:45:22.000Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2022-06-17T00:00Z"
   },
   {
    "id": "gh:virtu:5827302002",

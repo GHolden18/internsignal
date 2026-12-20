@@ -1,11 +1,13 @@
 {
  "window_days": 30,
- "postings_measured": 93,
- "median_min": 4,
- "p90_min": 210,
- "within_60_min_pct": 69,
+ "postings_measured": 100,
+ "median_min": 5,
+ "p90_min": 631,
+ "within_60_min_pct": 65,
  "by_company_median_min": {
   "AECOM": 342,
+  "AbbVie": 50,
+  "Accor": 786,
   "Ambiq": 3,
   "Antares Nuclear": 2,
   "Apex": 1,
@@ -25,6 +27,7 @@
   "Forward Networks": 4,
   "GoFundMe": 1,
   "Hudson Pacific Properties": 2,
+  "Intuitive Surgical": 1592,
   "Kira": 2,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
@@ -35,7 +38,7 @@
   "Pacific Fusion": 0,
   "Planet": 1,
   "Ramboll": 1,
-  "Red Bull": 134,
+  "Red Bull": 135,
   "Renaissance": 0,
   "Renesas Electronics": 30,
   "Robert Bosch Venture Capital": 173,
@@ -49,5 +52,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-20T22:18Z"
+ "updated": "2026-12-20T22:24Z"
 }
