@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:17Z",
+ "updated": "2026-12-20T04:02Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -37781,20 +37781,6 @@
    "ck": "rrdonnelley",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-10-21T00:00Z"
-  },
-  {
-   "id": "sr:FrasersGroup:744000156837431",
-   "title": "Dlhodobá Brigáda student- Kosice",
-   "location": "Kosice, SK",
-   "url": "https://jobs.smartrecruiters.com/FrasersGroup/744000156837431",
-   "posted": "2026-10-21",
-   "posted_at": "2026-10-21T15:34:50.342Z",
-   "company": "Frasers Group",
-   "ck": "frasersgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
