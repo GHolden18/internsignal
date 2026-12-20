@@ -54,13 +54,13 @@
   .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
   .companies strong { color:var(--ink); font-weight:600; }
   .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
-  .speed { display:grid; grid-template-columns:auto minmax(0,1fr); gap:36px; align-items:center; margin:16px 0 0; background:#07090d; color:#eef2f8; border-radius:14px; padding:28px 32px; }
+  .speed { display:grid; grid-template-columns:auto minmax(0,1fr); gap:32px; align-items:center; margin:16px 0 0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px 28px; }
   .speed[hidden] { display:none; }
-  .sp-num b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:64px; line-height:1; letter-spacing:-.04em; color:#5b9bff; }
-  .sp-num span { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:#c8d3e3; }
-  .sp-txt h3 { margin:0 0 6px; font-size:20px; } .sp-txt p { margin:0; color:#c8d3e3; font-size:15px; line-height:1.55; }
-  .sp-txt .sp-fine { margin-top:8px; font-size:13px; } .sp-fine a { color:#5b9bff; }
-  @media (max-width:640px) { .speed { grid-template-columns:1fr; gap:14px; padding:22px; } .sp-num b { font-size:48px; } }
+  .sp-num { padding-right:32px; border-right:1px solid var(--line); }
+  .sp-num b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:44px; line-height:1; letter-spacing:-.03em; color:var(--accent); }
+  .sp-num span { display:block; margin-top:6px; color:var(--muted); font-size:14px; }
+  .sp-txt h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; } .sp-txt p { margin:0; color:var(--muted); font-size:15px; }
+  @media (max-width:640px) { .speed { grid-template-columns:1fr; gap:12px; padding:22px; } .sp-num { padding:0 0 12px; border-right:0; border-bottom:1px solid var(--line); } }
   .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
   .why h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
   .why p { margin:0; color:var(--muted); font-size:15px; }
@@ -186,8 +186,7 @@
     <div class="sp-num"><b id="sp-med">–</b><span>median catch time</span></div>
     <div class="sp-txt">
       <h3>Measured, not promised.</h3>
-      <p>Other internship boards say they check company sites every 15 minutes. We time ours: from the moment a company publishes a role to the moment it shows up here, across the last <b id="sp-n">–</b> postings we could time in the past 30 days.</p>
-      <p class="sp-fine"><a href="speed.json">See the raw numbers</a> · updated with every scan</p>
+      <p>Other internship boards say they check company sites every 15 minutes. We time ours, from the moment a company posts a role to the moment it shows up here, across the last <span id="sp-n">–</span> postings we timed in the past 30 days.</p>
     </div>
   </section>
 
