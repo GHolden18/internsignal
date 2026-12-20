@@ -13,7 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "playbook", "playbook.xml")
 OUT = os.path.join(ROOT, "docs", "playbook", "index.html")
 SITE = "https://internsignal.com"
-SEASON = "https://buy.stripe.com/dRm4gA9Y2fJ4bDE0xl1ck02"
+SEASON = "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03"
+PORTAL = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00"
 E = html.escape
 
 LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" '
@@ -108,7 +109,7 @@ def block(el):
 ALERT_BOX = f"""<aside class="alert-box">
   <p class="lab">INSTANT ALERTS</p>
   <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
-  <p>An email minutes after a new engineering internship opens, from 2,000+ company job boards. $19 for the whole season, one payment, no auto-renewal.</p>
+  <p>An email minutes after a new engineering internship opens, from 2,000+ company job boards. $9.99 a month. Cancel anytime.</p>
   <a class="btn" href="{SEASON}">Get the alerts</a>
 </aside>"""
 
@@ -158,11 +159,11 @@ def main():
 </div>
 <section class="end">
   <div class="in">
-    <p class="lab">STEP ONE IS FINDING IT FIRST</p>
+    <p class="lab">KNOW THE SECOND IT OPENS</p>
     <h2>Get the alerts.</h2>
     <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new engineering internships and co-ops right away.</p>
-    <div class="cta"><a class="pill solid" href="{SEASON}">GET THE ALERTS · $19 / SEASON ↗</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
-    <p class="fine">One payment for the whole season. No auto-renewal. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
+    <div class="cta"><a class="pill solid" href="{SEASON}">GET THE ALERTS · $9.99 / MONTH ↗</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
+    <p class="fine">Renews monthly. Cancel anytime from <a href="{PORTAL}">your billing page</a>. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </div>
 </section>
 <footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a></footer>

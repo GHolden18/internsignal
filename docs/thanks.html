@@ -31,14 +31,15 @@
   <p>Bought the bundle? Your season of instant alerts goes to that same email. Watch for a confirmation email from InternSignal and click its link so alerts can start.</p>
   </div>
   <div id="season" hidden>
-  <p><b>Your season of instant alerts is on.</b> Watch your inbox for a confirmation email from InternSignal and click its link so alerts can start.</p>
+  <p><b>Your instant alerts are on.</b> Watch your inbox for a confirmation email from InternSignal and click its link so alerts can start.</p>
   <p>After that, you'll get an email minutes after a matching internship or co-op opens.</p>
+  <p>Your plan is $9.99 a month and renews monthly. Cancel anytime from <a href="https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00">your billing page</a>.</p>
   </div>
   <p>Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
-if (new URLSearchParams(location.search).get("p") === "season") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
+if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
 </script>
 <script src="/t.js" defer></script>
 </body>

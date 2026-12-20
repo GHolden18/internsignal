@@ -4,9 +4,11 @@
 //  - season/bundle: turns on instant alerts (Buttondown subscriber, tag "paid-season",
 //    type "regular" so a paying buyer skips the double opt-in),
 //  - sends one receipt-style email that matches what was bought.
+// monthly ($9.99 subscription): same as season, plus the subscription id is saved; when Stripe sends
+// customer.subscription.deleted (cancelled at period end, or unpaid), the paid-season tag comes off.
 // Secrets: STRIPE_WEBHOOK_SECRET, RESEND_API_KEY, BUTTONDOWN_API_KEY; optional FROM_EMAIL, REPLY_TO.
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { buyerEmail } from "../_shared/emails.ts";
+import { buyerEmail, endedEmail } from "../_shared/emails.ts";
 import { productOf, randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 
 const LINK_DAYS = 7;
@@ -64,6 +66,36 @@ async function warnOwner(email: string, product: string, session: string): Promi
   }).catch((e) => console.error(e));
 }
 
+/** Take the paid-season tag off when a monthly plan ends. Returns "ended" or "failed". */
+async function turnOffAlerts(email: string): Promise<string> {
+  const key = env("BUTTONDOWN_API_KEY");
+  if (!key) return "failed";
+  const h = { Authorization: `Token ${key}`, "Content-Type": "application/json" };
+  const url = `https://api.buttondown.com/v1/subscribers/${encodeURIComponent(email)}`;
+  const got = await fetch(url, { headers: h });
+  if (got.status === 404) return "ended";
+  if (!got.ok) return "failed";
+  const s = await got.json();
+  const tags = (s.tags ?? []).filter((t: string) => t !== "paid-season");
+  const r = await fetch(url, { method: "PATCH", headers: h, body: JSON.stringify({ tags }) });
+  if (!r.ok) { console.error("buttondown untag failed", r.status, await r.text()); return "failed"; }
+  return "ended";
+}
+
+async function subscriptionEnded(sub: { id: string }) {
+  const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
+  const { data: row } = await db.from("playbook_orders").select("id, email, alerts").eq("stripe_subscription", sub.id).maybeSingle();
+  if (!row) return json({ ignored: "unknown subscription" });
+  if (row.alerts === "ended") return json({ ok: true, duplicate: true });
+  // Another live paid plan for the same email keeps alerts on.
+  const { data: others } = await db.from("playbook_orders").select("id").eq("email", row.email).eq("alerts", "on").neq("id", row.id);
+  const result = others?.length ? "ended" : await turnOffAlerts(row.email).catch(() => "failed");
+  if (result === "failed") return json({ error: "untag" }, 500); // Stripe retries
+  await db.from("playbook_orders").update({ alerts: "ended" }).eq("id", row.id);
+  await sendEmail(row.email, endedEmail()).catch((e) => console.error(e));
+  return json({ ok: true, ended: sub.id });
+}
+
 Deno.serve(async (req) => {
   if (req.method !== "POST") return json({ error: "method" }, 405);
   const body = await req.text();
@@ -71,6 +103,7 @@ Deno.serve(async (req) => {
   if (!secret || !(await verifyStripe(body, req.headers.get("stripe-signature"), secret))) return json({ error: "bad signature" }, 400);
 
   const event = JSON.parse(body);
+  if (event.type === "customer.subscription.deleted") return await subscriptionEnded(event.data.object);
   if (!["checkout.session.completed", "checkout.session.async_payment_succeeded"].includes(event.type)) return json({ ignored: event.type });
   const s = event.data.object;
   if (s.payment_status !== "paid") return json({ waiting: s.payment_status });
@@ -88,13 +121,14 @@ Deno.serve(async (req) => {
     return again === "on" ? json({ ok: true, alerts: again }) : json({ error: "alerts" }, 500);
   }
 
-  const hasPlaybook = product !== "season";
+  const hasPlaybook = product === "playbook" || product === "bundle";
   const hasAlerts = product !== "playbook";
   const alerts = hasAlerts ? await turnOnAlerts(email).catch((e) => { console.error(e); return "failed"; }) : null;
 
   const token = randomToken();
   const row = {
     stripe_session: s.id, email, product, alerts,
+    stripe_subscription: s.subscription ?? null,
     amount_cents: s.amount_subtotal ?? s.amount_total ?? null,
     token_hash: await sha256Hex(token),
     // Season-only orders have no playbook: their token can never download anything.
