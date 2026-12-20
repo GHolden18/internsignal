@@ -1,0 +1,64 @@
+# InternSignal
+
+> InternSignal lists engineering internships and co-ops the moment they open on company job boards. It checks 2,159 company job boards every few minutes and sends a free weekly roundup by email. Paid options: instant alerts for a season and The Internship Playbook, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer.
+
+As of Dec 20, 2026: 2,068 engineering internships and co-ops open at 520 companies.
+
+## Open internships by field
+- [Software engineering internships](https://internsignal.com/internships/field/software/): 990 open
+- [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 343 open
+- [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 298 open
+- [Systems and test engineering internships](https://internsignal.com/internships/field/systems/): 214 open
+- [Civil engineering internships](https://internsignal.com/internships/field/civil/): 191 open
+- [Electrical engineering internships](https://internsignal.com/internships/field/electrical/): 177 open
+- [Aerospace engineering internships](https://internsignal.com/internships/field/aerospace/): 94 open
+- [Chemical engineering internships](https://internsignal.com/internships/field/chemical/): 48 open
+- [Biomedical engineering internships](https://internsignal.com/internships/field/biomedical/): 36 open
+- [Nuclear engineering internships](https://internsignal.com/internships/field/nuclear/): 17 open
+
+## Companies with the most open engineering internships
+- [Bosch](https://internsignal.com/internships/bosch/): 84 open
+- [Langan Engineering & Environmental Services](https://internsignal.com/internships/langan-engineering-environmental-services/): 72 open
+- [Palantir](https://internsignal.com/internships/palantir/): 36 open
+- [AECOM](https://internsignal.com/internships/aecom/): 31 open
+- [Anduril](https://internsignal.com/internships/anduril/): 30 open
+- [Astranis](https://internsignal.com/internships/astranis/): 28 open
+- [Lucid Motors](https://internsignal.com/internships/lucid-motors/): 28 open
+- [Rocket Lab](https://internsignal.com/internships/rocket-lab/): 25 open
+- [SharkNinja](https://internsignal.com/internships/sharkninja/): 25 open
+- [AbbVie](https://internsignal.com/internships/abbvie/): 24 open
+- [Rivian and Volkswagen Group Technologies](https://internsignal.com/internships/rivian-and-volkswagen-group-technologies/): 23 open
+- [Lawrence Livermore National Laboratory (LLNL)](https://internsignal.com/internships/lawrence-livermore-national-laboratory-llnl/): 22 open
+- [Hermeus](https://internsignal.com/internships/hermeus/): 20 open
+- [Waymo](https://internsignal.com/internships/waymo/): 20 open
+- [Base Power](https://internsignal.com/internships/base-power/): 19 open
+- [Cambridge Consultants](https://internsignal.com/internships/cambridge-consultants/): 19 open
+- [Freeform](https://internsignal.com/internships/freeform/): 19 open
+- [Western Digital](https://internsignal.com/internships/western-digital/): 18 open
+- [Zoox](https://internsignal.com/internships/zoox/): 18 open
+- [Bask Health](https://internsignal.com/internships/bask-health/): 17 open
+- [Neuralink](https://internsignal.com/internships/neuralink/): 16 open
+- [OHM Advisors](https://internsignal.com/internships/ohm-advisors/): 16 open
+- [Skydio](https://internsignal.com/internships/skydio/): 16 open
+- [Stripe](https://internsignal.com/internships/stripe/): 16 open
+- [Toyota Research Institute](https://internsignal.com/internships/toyota-research-institute/): 16 open
+- [DLR Group](https://internsignal.com/internships/dlr-group/): 15 open
+- [Eurofins](https://internsignal.com/internships/eurofins/): 15 open
+- [Formlabs](https://internsignal.com/internships/formlabs/): 15 open
+- [DreamWorks Animation](https://internsignal.com/internships/dreamworks-animation/): 14 open
+- [Fab2](https://internsignal.com/internships/fab2/): 14 open
+- [Atoms](https://internsignal.com/internships/atoms/): 13 open
+- [REGENT](https://internsignal.com/internships/regent/): 13 open
+- [Thomas & Hutton](https://internsignal.com/internships/thomas-hutton/): 13 open
+- [Varda Space](https://internsignal.com/internships/varda-space/): 13 open
+- [BGE](https://internsignal.com/internships/bge/): 12 open
+- [Red Bull](https://internsignal.com/internships/red-bull/): 12 open
+- [Reliable Robotics](https://internsignal.com/internships/reliable-robotics/): 12 open
+- [Woven](https://internsignal.com/internships/woven/): 12 open
+- [RESPEC](https://internsignal.com/internships/respec/): 11 open
+- [Apex](https://internsignal.com/internships/apex/): 10 open
+
+## More
+- [Every company hiring engineering interns now](https://internsignal.com/internships/)
+- [Live feed and free weekly roundup signup](https://internsignal.com/)
+- [Raw feed of open postings (JSON)](https://internsignal.com/jobs.json)

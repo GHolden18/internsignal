@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://internsignal.com/sitemap.xml

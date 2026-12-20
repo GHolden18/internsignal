@@ -27,3 +27,14 @@ An always-on computer (Orgo, about once a minute) and a backup GitHub Action (ev
 `orgo/runner.sh` runs the scan about once a minute on an always-on computer. Settings live in `~/.internsignal.env` on that computer (a GitHub fine-grained token with Contents read/write on this repo only, and later the Buttondown key). Start it with:
 `tmux new -d -s internsignal '~/internsignal/orgo/runner.sh >> ~/internsignal-runner.log 2>&1'`
 While it's saving at least hourly, the GitHub Actions scan skips itself and acts as a backup.
+
+## Marketing tracking and search pages
+
+- `docs/t.js` (on every page): keeps the `?src=` tag from shared links for the visit and logs anonymous
+  events (view, signup, checkout_click, purchase, confirm) to Supabase `public.site_events` through the
+  `hit` edge function (`delivery/hit`). No cookies, IPs, emails or visitor ids. Stripe links get
+  `client_reference_id=<tag>`. Visitors who land on a search page get the tag `seo-<page>`.
+- `pages.py` + `.github/workflows/pages.yml` (every 6 hours): builds `/internships/` (all companies),
+  `/internships/<company>/` and `/internships/field/<field>/` from `docs/jobs.json`, plus `sitemap.xml`,
+  `robots.txt` and `llms.txt`. Company pages are never deleted; when nothing is open they say so and are
+  marked noindex until roles come back.
