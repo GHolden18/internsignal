@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Not found · InternSignal</title>
+<script>
+// Short club links: internsignal.com/c/CODE -> the club page.
+(function () {
+  var m = location.pathname.match(/^\/c\/([a-z0-9-]{3,40})\/?$/i);
+  location.replace(m ? "/club.html?c=" + m[1].toLowerCase() : "/");
+})();
+</script>
+</head>
+<body><p><a href="/">InternSignal</a></p></body>
+</html>
