@@ -8,7 +8,7 @@ Sends only to subscribers tagged paid-season (bought alerts) or referral-month
 (a free month earned by inviting 3 friends; see delivery/referral) or club-month
 (a free month from a student club code; see delivery/club).
 """
-import json, os, sys, urllib.request
+import json, os, sys, urllib.parse, urllib.request
 
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
@@ -31,7 +31,10 @@ if not key or not new:
 
 lines = [f"{len(new)} new engineering internship{'s' if len(new) != 1 else ''} or co-op{'s' if len(new) != 1 else ''} just opened.", ""]
 for p in new:
-    lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
+    who = "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(f"{p['company']} university recruiter")
+    lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'}) · [who to message]({who})")
+lines += ["", "Apply first, then send one short note to a recruiter or engineer there the same day. "
+          "[The playbook's first-message template](https://internsignal.com/playbook/#chapter-3) shows what to say."]
 body = "\n".join(lines)
 first = new[0]
 subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) - 1} more)" if len(new) > 1 else "")

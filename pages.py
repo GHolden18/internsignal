@@ -4,6 +4,9 @@ Writes, under docs/:
   internships/index.html                 every company with open engineering roles
   internships/<company key>/index.html   "Is <Company> hiring interns right now?" with the open roles
   internships/field/<field>/index.html   open roles in one engineering field
+  internships/field/<field>/<term>/       one field in one term ("Aerospace engineering internships, Summer 2027")
+  internships/<term>/index.html          one term, all fields ("summer-2027")
+  internships/state/<state>/index.html   open roles in one US state
   sitemap.xml, robots.txt, llms.txt
 
 A company page is never deleted: when a company has nothing open, its page says so and asks
@@ -15,6 +18,7 @@ import html
 import json
 import os
 import re
+import urllib.parse
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
@@ -55,6 +59,95 @@ def is_coop(j):
 def term(j):
     m = re.search(r"\b(summer|fall|spring|winter)\b", j.get("title", ""), re.I)
     return m.group(1).capitalize() if m else ""
+
+
+SEASON_START = {"spring": 1, "winter": 1, "summer": 5, "fall": 8}
+
+
+def term_key(j):
+    """'summer-2027' from the title. A season with no year means its next start after the role opened."""
+    m = re.search(r"\b(summer|fall|spring|winter)\b", j.get("title", ""), re.I)
+    if not m:
+        return ""
+    season = m.group(1).lower()
+    y = re.search(r"\b(20[2-3]\d)\b", j.get("title", ""))
+    if y:
+        year = int(y.group(1))
+    else:
+        s = seen(j)
+        if s.year < 2000:
+            return ""
+        year = s.year if SEASON_START[season] > s.month else s.year + 1
+    return f"{season}-{year}"
+
+
+def upcoming(k, today=None):
+    """True while a term hasn't started yet or is under way (a term runs about four months)."""
+    today = today or dt.date.today()
+    season, year = k.split("-")
+    start = dt.date(int(year), SEASON_START[season], 1)
+    return (today - start).days < 120
+
+
+def term_label(k):
+    season, year = k.split("-")
+    return f"{season.capitalize()} {year}"
+
+
+STATES = {
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado",
+    "CT": "Connecticut", "DE": "Delaware", "DC": "Washington DC", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii",
+    "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana",
+    "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi",
+    "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey",
+    "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
+    "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
+    "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington",
+    "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
+}
+STATE_BY_NAME = {v.lower(): k for k, v in STATES.items()}
+CITY_STATE = {  # big cities that boards often list without a state
+    "san francisco": "CA", "los angeles": "CA", "san jose": "CA", "san diego": "CA", "santa clara": "CA",
+    "palo alto": "CA", "mountain view": "CA", "sunnyvale": "CA", "austin": "TX", "houston": "TX", "dallas": "TX",
+    "new york": "NY", "new york city": "NY", "nyc": "NY", "boston": "MA", "cambridge": "MA", "seattle": "WA",
+    "chicago": "IL", "denver": "CO", "atlanta": "GA", "pittsburgh": "PA", "detroit": "MI", "huntsville": "AL",
+}
+NON_US = re.compile(r"\b(canada|united kingdom|uk|india|germany|france|singapore|japan|china|mexico|netherlands|"
+                    r"ireland|australia|israel|poland|spain|italy|switzerland|sweden|korea|taiwan|vietnam|brazil)\b", re.I)
+
+
+def state_of(j):
+    """Two-letter US state from a location like 'Austin, TX', 'El Segundo, California, United States' or 'Austin'."""
+    loc = str(j.get("location") or "")
+    first = re.split(r"[;|/]| or ", loc)[0]
+    first = re.sub(r"\bD\.C\.?|\bDistrict of Columbia\b", "DC", re.sub(r"\(.*?\)", "", first))
+    first = re.sub(r"\s+(United States( of America)?|USA|US)\s*$", "", first.strip(), flags=re.I)
+    parts = [p.strip() for p in first.split(",") if p.strip()]
+    if NON_US.search(first):
+        return ""
+    if parts and parts[-1].upper() in ("US", "USA", "UNITED STATES", "UNITED STATES OF AMERICA"):
+        parts = parts[:-1]
+    elif len(parts) >= 3:
+        return ""  # "Bengaluru, KA, IN": the last part is a country, and it isn't the US
+    if len(parts) >= 2:
+        p = parts[1]
+        if p.upper() in STATES and p.isupper():
+            return p.upper()
+        if p.lower() in STATE_BY_NAME:
+            return STATE_BY_NAME[p.lower()]
+        return ""
+    if parts and parts[0].lower() in CITY_STATE:
+        return CITY_STATE[parts[0].lower()]
+    return ""
+
+
+def state_slug(code):
+    return re.sub(r"[^a-z0-9]+", "-", STATES[code].lower()).strip("-")
+
+
+def who_url(company):
+    """'Who to message': LinkedIn people search for the company's university recruiters (playbook chapter 2)."""
+    return "https://www.linkedin.com/search/results/people/?keywords=" + urllib.parse.quote(f"{company} university recruiter")
 
 
 def eng_fields(j):
@@ -130,11 +223,13 @@ def rows(jobs):
         for f in eng_fields(j):
             cls = f" t-{f}" if f in TAGGED else ""
             tags.append(f'<span class="tag{cls}">{e(FIELDS[f])}</span>')
+        co = j.get("company") or ""
         out.append(
-            f'<a class="row" href="{e(j.get("url"))}" target="_blank" rel="noopener nofollow">'
-            f'<div><b>{e(j.get("title"))}</b><div class="tags">{"".join(tags)}</div></div>'
+            f'<div class="row"><div><a class="go" href="{e(j.get("url"))}" target="_blank" rel="noopener nofollow">'
+            f'<b>{e(j.get("title"))}</b></a><div class="tags">{"".join(tags)}</div>'
+            f'<a class="who" href="{e(who_url(co))}" target="_blank" rel="noopener nofollow">Who to message at {e(co)} ↗</a></div>'
             f'<div class="loc">{e(j.get("location"))}</div>'
-            f'<div class="age">Opened {e(day(seen(j)))}</div></a>'
+            f'<div class="age">Opened {e(day(seen(j)))}</div></div>'
         )
     return '<div class="list">' + "".join(out) + "</div>"
 
@@ -250,6 +345,19 @@ def main():
             f"Is {co} hiring interns right now?", f"{co.upper()} · UPDATED {as_of.upper()}", body, index=False,
         ))
 
+    def term_links(f, lst):
+        """Links from a field page to its field + term pages (same 5-role minimum as the pages themselves)."""
+        n = {}
+        for j in lst:
+            k = term_key(j)
+            if k and upcoming(k):
+                n[k] = n.get(k, 0) + 1
+        ks = sorted((k for k in n if n[k] >= 5), key=lambda k: (k[-4:], SEASON_START[k.split("-")[0]]))
+        if not ks:
+            return ""
+        return '<h2>By term</h2><div class="rel">' + "".join(
+            f'<a href="/internships/field/{f}/{k}/">{e(term_label(k))} <span>{n[k]:,}</span></a>' for k in ks) + "</div>"
+
     # ---- field pages ----
     field_n = {}
     for f, label in FIELDS.items():
@@ -268,6 +376,7 @@ def main():
             f'<p class="lead">{len(lst):,} {e(noun.lower())} internships and co-ops are open at {len(cos):,} companies as of {e(as_of)}. '
             f"{week:,} opened in the last 7 days. Newest first; each links to the company's own posting.</p>"
             f'<h2>Companies with the most open roles</h2><div class="rel">{co_html}</div>'
+            + term_links(f, lst) +
             f'<h2>Newest {e(noun.lower())} internships</h2>{rows(lst[:150])}'
             + (f'<p class="note">Showing the newest 150 of {len(lst):,}. See every open role on <a href="/#openings">the live feed</a>.</p>' if len(lst) > 150 else "")
         )
@@ -280,6 +389,71 @@ def main():
             body,
         ))
         sitemap.append((f"{SITE}/internships/field/{f}/", today))
+
+    now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
+
+    def listing_page(path, lst, noun, h1, lab, extra_lead="", min_n=5):
+        """A page of open roles for one slice (term, state, field + term). Returns True if written and indexed."""
+        cos = {}
+        for j in lst:
+            cos[slug_of[j["ck"]]] = cos.get(slug_of[j["ck"]], 0) + 1
+        top_cos = sorted(cos, key=lambda c: -cos[c])[:24]
+        co_html = "".join(f'<a href="/internships/{c}/">{e(names[c])} <span>{cos[c]}</span></a>' for c in top_cos)
+        week = sum(1 for j in lst if (now - seen(j)).days < 7)
+        body = (
+            f'<p class="lead">{len(lst):,} {e(noun)} are open at {len(cos):,} companies as of {e(as_of)}. '
+            f"{week:,} opened in the last 7 days. {extra_lead}Newest first; each links to the company's own posting.</p>"
+            f'<h2>Companies with the most open roles</h2><div class="rel">{co_html}</div>'
+            f'<h2>Newest {e(noun)}</h2>{rows(lst[:150])}'
+            + (f'<p class="note">Showing the newest 150 of {len(lst):,}. See every open role on <a href="/#openings">the live feed</a>.</p>' if len(lst) > 150 else "")
+        )
+        index = len(lst) >= min_n
+        cap = noun[:1].upper() + noun[1:]
+        write(path.strip("/") + "/index.html", page(
+            path, f"{cap} open now ({len(lst):,}) · InternSignal",
+            f"{len(lst):,} {noun} open at {len(cos):,} companies, updated {as_of}. Checked every few minutes. Free weekly roundup of new ones.",
+            h1, lab, body, index=index,
+        ))
+        if index:
+            sitemap.append((f"{SITE}{path}", today))
+        return index
+
+    # ---- term pages (summer-2027) and field + term pages ----
+    by_term = {}
+    for j in jobs:
+        k = term_key(j)
+        if k and upcoming(k):
+            by_term.setdefault(k, []).append(j)
+    term_n, field_terms = {}, {}
+    for k in sorted(by_term, key=lambda k: (k[-4:], SEASON_START[k.split("-")[0]])):
+        lst, tl = by_term[k], term_label(k)
+        if listing_page(f"/internships/{k}/", lst, f"{tl.lower()} engineering internships and co-ops",
+                        f"{tl} engineering internships", f"{tl.upper()} · UPDATED {as_of.upper()}"):
+            term_n[k] = len(lst)
+        for f, label in FIELDS.items():
+            fl = [j for j in lst if f in eng_fields(j)]
+            if len(fl) < 5:
+                continue
+            noun = FIELD_NOUN.get(f, f"{label} engineering")
+            listing_page(f"/internships/field/{f}/{k}/", fl, f"{noun.lower()} internships for {tl.lower()}",
+                         f"{noun} internships, {tl}", f"{label.upper()} · {tl.upper()} · UPDATED {as_of.upper()}",
+                         extra_lead=f'See <a href="/internships/field/{f}/">every {e(noun.lower())} internship</a> or <a href="/internships/{k}/">every {e(tl)} role</a>. ')
+            field_terms.setdefault(f, []).append((k, len(fl)))
+
+    # ---- state pages ----
+    by_state = {}
+    for j in jobs:
+        st = state_of(j)
+        if st:
+            by_state.setdefault(st, []).append(j)
+    state_n = {}
+    for st, lst in sorted(by_state.items()):
+        if len(lst) < 3:
+            continue
+        name = STATES[st]
+        if listing_page(f"/internships/state/{state_slug(st)}/", lst, f"engineering internships and co-ops in {name}",
+                        f"Engineering internships in {name}", f"{name.upper()} · UPDATED {as_of.upper()}"):
+            state_n[st] = len(lst)
 
     # ---- all companies ----
     field_html = "".join(f'<a href="/internships/field/{f}/">{e(FIELDS[f])} <span>{field_n[f]:,}</span></a>' for f in sorted(field_n, key=lambda f: -field_n[f]))
@@ -294,7 +468,10 @@ def main():
     body = (
         f'<p class="lead">{len(jobs):,} engineering internships and co-ops are open at {len(by_co):,} companies as of {e(as_of)}. '
         f"InternSignal checks {int(tracked):,} company job boards every few minutes. Pick a field or a company.</p>"
-        f'<h2>By field</h2><div class="rel">{field_html}</div><h2>By company</h2>{az}'
+        f'<h2>By field</h2><div class="rel">{field_html}</div>'
+        + (f'<h2>By term</h2><div class="rel">' + "".join(f'<a href="/internships/{k}/">{e(term_label(k))} <span>{n:,}</span></a>' for k, n in term_n.items()) + "</div>" if term_n else "")
+        + (f'<h2>By state</h2><div class="rel">' + "".join(f'<a href="/internships/state/{state_slug(st)}/">{e(STATES[st])} <span>{state_n[st]:,}</span></a>' for st in sorted(state_n, key=lambda s: -state_n[s])) + "</div>" if state_n else "")
+        + f'<h2>By company</h2>{az}'
     )
     write("internships/index.html", page(
         "/internships/", f"Engineering internships open now, by company ({len(by_co):,} companies) · InternSignal",
