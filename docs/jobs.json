@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-20T17:11Z",
+ "updated": "2026-12-20T17:26Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "ab:clera:ceaba429-a14d-40e4-ab77-ec766a4c783a",
+   "title": "Operations Intern",
+   "location": "remote",
+   "url": "https://jobs.ashbyhq.com/Clera/ceaba429-a14d-40e4-ab77-ec766a4c783a",
+   "posted": "2026-12-20",
+   "posted_at": "2026-12-20T17:22:02.678+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-12-20T17:26Z"
+  },
   {
    "id": "gh:moloco:8235022003",
    "title": "Machine Learning Engineer Intern (3-month Internship)",
