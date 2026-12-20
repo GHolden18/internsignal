@@ -207,5 +207,27 @@
    "software"
   ],
   "note": "Not active: Ashby board 404 on Dec 19, 2026 and no Greenhouse/Lever/Ashby board found under bridger/bridgerphotonics/bridgeraerospace."
+ },
+ {
+  "key": "interwellhealth",
+  "name": "Interwell Health",
+  "ats": "greenhouse",
+  "slug": "interwellhealth",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Greenhouse board 404 on Dec 20, 2026; no Greenhouse/Lever/Ashby board found under interwellhealth/interwell."
+ },
+ {
+  "key": "aibio",
+  "name": "Substrate Bio",
+  "ats": "ashby",
+  "slug": "ai-bio",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Ashby board ai-bio 404 on Dec 20, 2026; no board found under aibio/substratebio (ashby \"substrate\" is a different company, the chip startup)."
  }
 ]

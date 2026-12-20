@@ -12,7 +12,7 @@
    "company": "Clera",
    "ck": "clera",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-19T17:16Z"
   },
@@ -97,8 +97,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-18T23:08Z"
   },
@@ -224,7 +223,7 @@
    "company": "Forward Networks",
    "ck": "forwardnetworks",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-18T22:33Z"
   },
@@ -252,8 +251,7 @@
    "company": "Crystal Dynamics",
    "ck": "crystaldynamics",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-18T20:55Z"
   },
@@ -366,7 +364,7 @@
    "company": "Eulerity",
    "ck": "eulerity",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -394,7 +392,7 @@
    "company": "Western Digital",
    "ck": "westerndigital",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -548,7 +546,7 @@
    "company": "Renesas Electronics",
    "ck": "renesaselectronics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -562,7 +560,7 @@
    "company": "McWane",
    "ck": "mcwaneinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -661,7 +659,7 @@
    "company": "Planet",
    "ck": "planetlabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-18T19:47Z"
   },
@@ -885,7 +883,7 @@
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-18T19:06Z"
   },
@@ -1221,8 +1219,7 @@
    "company": "Scout Motors",
    "ck": "scoutmotors",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-18T16:34Z"
   },
@@ -2054,7 +2051,7 @@
    "company": "Scout Motors",
    "ck": "scoutmotors",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -2097,7 +2094,6 @@
    "ck": "theexplorationcompany",
    "fields": [
     "aerospace",
-    "software",
     "systems"
    ],
    "first_seen": "2026-12-17T00:00Z"
@@ -2228,7 +2224,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -2298,7 +2294,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "chemical"
+    "other"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -2958,7 +2954,7 @@
    "company": "Anduril",
    "ck": "anduril",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3252,7 +3248,7 @@
    "company": "Collaborative Robotics",
    "ck": "cobot",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3266,7 +3262,7 @@
    "company": "Collaborative Robotics",
    "ck": "cobot",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3408,7 +3404,7 @@
    "company": "HUD",
    "ck": "hud",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3422,7 +3418,7 @@
    "company": "HUD",
    "ck": "hud",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3508,7 +3504,7 @@
    "company": "Quantum Space",
    "ck": "quantumspacellc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3707,7 +3703,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3735,8 +3731,7 @@
    "company": "Winklevoss Capital",
    "ck": "winklevosscapital",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3764,7 +3759,7 @@
    "company": "Woven",
    "ck": "wovenbytoyota",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3905,7 +3900,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3919,7 +3914,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3933,7 +3928,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -3947,7 +3942,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -4438,7 +4433,7 @@
    "company": "Geoprobe Systems",
    "ck": "geoprobe",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -4564,7 +4559,7 @@
    "company": "Bright Machines",
    "ck": "brightmachines",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -4662,7 +4657,7 @@
    "company": "Atalanta",
    "ck": "atalanta",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -4733,7 +4728,7 @@
    "company": "Clarity Innovations",
    "ck": "clarityinnovates",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -4986,7 +4981,7 @@
    "company": "Western Magnetics",
    "ck": "westmag",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -5198,7 +5193,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -5254,7 +5249,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -5268,7 +5263,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -5606,7 +5601,7 @@
    "company": "DMC Engineering",
    "ck": "dmcengineeringcampus",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -6863,7 +6858,8 @@
    "company": "Terranova",
    "ck": "terranova",
    "fields": [
-    "other"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-12-12T00:00Z"
   },
@@ -7005,7 +7001,6 @@
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
-    "chemical",
     "industrial"
    ],
    "first_seen": "2026-12-11T00:00Z"
@@ -7090,6 +7085,7 @@
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
+    "mechanical",
     "industrial",
     "systems"
    ],
@@ -7217,7 +7213,7 @@
    "company": "Eulerity",
    "ck": "eulerity",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -7231,7 +7227,7 @@
    "company": "Genius Sports",
    "ck": "geniussports",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -7569,7 +7565,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -7597,7 +7593,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -7611,7 +7607,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -7765,7 +7761,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -8496,6 +8492,7 @@
    "company": "UntilLabs",
    "ck": "until",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-12-10T00:00Z"
@@ -8666,7 +8663,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -8680,7 +8677,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -8792,9 +8789,7 @@
    "company": "RR Donnelley",
    "ck": "rrdonnelley",
    "fields": [
-    "mechanical",
-    "software",
-    "industrial"
+    "software"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -9090,7 +9085,7 @@
    "company": "Forward Networks",
    "ck": "forwardnetworks",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -9287,7 +9282,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -9301,7 +9296,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -9497,7 +9492,7 @@
    "company": "Renesas Electronics",
    "ck": "renesaselectronics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -9862,7 +9857,7 @@
    "company": "Ambiq",
    "ck": "ambiqmicroinc",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10045,7 +10040,7 @@
    "company": "Kroll Bond Rating Agency",
    "ck": "krollbondratingagency",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10059,7 +10054,7 @@
    "company": "Kroll Bond Rating Agency",
    "ck": "krollbondratingagency",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10663,7 +10658,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10803,7 +10798,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10846,7 +10841,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10930,7 +10925,7 @@
    "company": "Renesas Electronics",
    "ck": "renesaselectronics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10958,7 +10953,7 @@
    "company": "LinkedIn",
    "ck": "linkedin3",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10986,7 +10981,7 @@
    "company": "Accor",
    "ck": "accorcorpo",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -11028,7 +11023,7 @@
    "company": "RAVE Aerospace",
    "ck": "raveaerospace",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -11297,7 +11292,7 @@
    "company": "Austin Sensing Company",
    "ck": "austinsensing",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11311,8 +11306,7 @@
    "company": "Austin Sensing Company",
    "ck": "austinsensing",
    "fields": [
-    "electrical",
-    "software"
+    "electrical"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11326,8 +11320,7 @@
    "company": "Austin Sensing Company",
    "ck": "austinsensing",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11355,7 +11348,7 @@
    "company": "Austin Sensing Company",
    "ck": "austinsensing",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11568,7 +11561,7 @@
    "company": "MerQube",
    "ck": "merqube",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11582,7 +11575,7 @@
    "company": "Nexus Engineering Group",
    "ck": "nexusegroup",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11596,7 +11589,7 @@
    "company": "Parspec",
    "ck": "parspec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -11792,7 +11785,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12003,7 +11996,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "chemical"
+    "other"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12059,7 +12052,7 @@
    "company": "Intuitive Surgical",
    "ck": "intuitive",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12171,7 +12164,7 @@
    "company": "RAVE Aerospace",
    "ck": "raveaerospace",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12199,7 +12192,7 @@
    "company": "RAVE Aerospace",
    "ck": "raveaerospace",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12241,7 +12234,7 @@
    "company": "RAVE Aerospace",
    "ck": "raveaerospace",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12326,7 +12319,7 @@
    "company": "Keyrock",
    "ck": "keyrock",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-06T00:00Z"
   },
@@ -12368,7 +12361,7 @@
    "company": "Keyrock",
    "ck": "keyrock",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-06T00:00Z"
   },
@@ -12452,7 +12445,7 @@
    "company": "BestEx Research",
    "ck": "bestexresearch",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-05T00:00Z"
   },
@@ -12550,7 +12543,7 @@
    "company": "Neptune Medical",
    "ck": "neptunemedical",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -12592,7 +12585,7 @@
    "company": "Rescale",
    "ck": "rescale",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -12846,7 +12839,7 @@
    "company": "TerraPower",
    "ck": "terrapowerllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -12860,7 +12853,7 @@
    "company": "TerraPower",
    "ck": "terrapowerllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -12930,6 +12923,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
+    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-12-04T00:00Z"
@@ -13214,7 +13208,7 @@
    "company": "Sia Partners",
    "ck": "sia",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -13482,6 +13476,7 @@
    "company": "Rivian and Volkswagen Group Technologies",
    "ck": "rivianvwtech",
    "fields": [
+    "electrical",
     "software"
    ],
    "first_seen": "2026-12-03T00:00Z"
@@ -13666,7 +13661,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -13750,7 +13745,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -13820,7 +13815,7 @@
    "company": "Western Digital",
    "ck": "westerndigital",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -13876,7 +13871,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -13960,8 +13955,7 @@
    "company": "Klick",
    "ck": "klick1",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -14172,8 +14166,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -14257,7 +14250,7 @@
    "company": "Diamond Foundry",
    "ck": "diamondfoundry",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -14790,7 +14783,7 @@
    "company": "Tactile Medical",
    "ck": "tactilemedical",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -14875,6 +14868,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
+    "civil",
     "industrial",
     "business"
    ],
@@ -14962,7 +14956,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -15300,7 +15294,6 @@
    "company": "Accor",
    "ck": "accorcorpo",
    "fields": [
-    "chemical",
     "business"
    ],
    "first_seen": "2026-12-02T00:00Z"
@@ -15371,7 +15364,7 @@
    "company": "Anduril",
    "ck": "anduril",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -15596,7 +15589,7 @@
    "company": "Robinhood",
    "ck": "robinhood",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -15764,7 +15757,6 @@
    "company": "Emerson Collective",
    "ck": "emersoncollective",
    "fields": [
-    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-12-01T00:00Z"
@@ -16118,6 +16110,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
+    "software",
     "systems"
    ],
    "first_seen": "2026-12-01T00:00Z"
@@ -17003,7 +16996,8 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical",
+    "software"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
@@ -17045,7 +17039,7 @@
    "company": "Woolpert",
    "ck": "woolpert",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
@@ -17608,9 +17602,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "chemical",
-    "industrial"
+    "chemical"
    ],
    "first_seen": "2026-11-27T00:00Z"
   },
@@ -17934,7 +17926,6 @@
    "company": "Elk Valley Resources",
    "ck": "evr",
    "fields": [
-    "chemical",
     "business"
    ],
    "first_seen": "2026-11-26T00:00Z"
@@ -18285,8 +18276,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18427,7 +18417,7 @@
    "company": "Coinbase",
    "ck": "coinbase",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -18528,7 +18518,7 @@
    "company": "Diamond Foundry",
    "ck": "diamondfoundry",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -18556,7 +18546,7 @@
    "company": "Eight Sleep",
    "ck": "eightsleep",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -18810,7 +18800,7 @@
    "company": "Samsung Research America",
    "ck": "samsungresearchamericainternship",
    "fields": [
-    "chemical"
+    "other"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -18866,8 +18856,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -19715,7 +19704,7 @@
    "company": "Illumio",
    "ck": "illumio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -19842,8 +19831,7 @@
    "ck": "samsungsemiconductor",
    "fields": [
     "mechanical",
-    "electrical",
-    "software"
+    "electrical"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -20250,6 +20238,7 @@
    "company": "Contoro",
    "ck": "contoro",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-11-23T00:00Z"
@@ -20278,7 +20267,7 @@
    "company": "First Resonance",
    "ck": "firstresonance",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20306,7 +20295,7 @@
    "company": "GeoComply",
    "ck": "geocomply2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20362,6 +20351,7 @@
    "company": "GrayMatter Robotics",
    "ck": "graymatterrobotics",
    "fields": [
+    "mechanical",
     "systems"
    ],
    "first_seen": "2026-11-23T00:00Z"
@@ -20488,7 +20478,7 @@
    "company": "Illumio",
    "ck": "illumio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20530,7 +20520,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20544,7 +20534,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20558,7 +20548,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "software"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20659,7 +20649,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20673,7 +20663,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20687,7 +20677,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20813,7 +20803,7 @@
    "company": "Blueprint AI (Mental Health)",
    "ck": "blueprinthealth",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20827,7 +20817,7 @@
    "company": "Blueprint AI (Mental Health)",
    "ck": "blueprinthealth",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20841,7 +20831,7 @@
    "company": "Blueprint AI (Mental Health)",
    "ck": "blueprinthealth",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -20967,7 +20957,7 @@
    "company": "Metamorphic",
    "ck": "metamorphic",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-21T00:00Z"
   },
@@ -21080,7 +21070,7 @@
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21137,7 +21127,7 @@
    "company": "Commonwealth Fusion Systems",
    "ck": "cfsenergy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21249,7 +21239,7 @@
    "company": "AtriCure",
    "ck": "coopintern",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21333,7 +21323,7 @@
    "company": "GeoComply",
    "ck": "geocomply2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21446,7 +21436,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21460,7 +21450,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21474,7 +21464,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21488,7 +21478,7 @@
    "company": "PhysicsX",
    "ck": "earlycareerspx",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21559,7 +21549,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21587,7 +21577,7 @@
    "company": "Trener Robotics",
    "ck": "trenerrobotics",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21601,7 +21591,7 @@
    "company": "Woolpert",
    "ck": "woolpert",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21671,7 +21661,6 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-11-20T00:00Z"
@@ -21772,7 +21761,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21842,7 +21831,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -21885,7 +21874,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -22181,7 +22170,7 @@
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22349,8 +22338,7 @@
    "company": "Emerson Collective",
    "ck": "emersoncollective",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22434,8 +22422,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22463,7 +22450,6 @@
    "company": "Galaxy",
    "ck": "galaxydigitalservices",
    "fields": [
-    "software",
     "business"
    ],
    "first_seen": "2026-11-19T00:00Z"
@@ -22492,6 +22478,7 @@
    "company": "Georgian Partners Growth",
    "ck": "georgian",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-11-19T00:00Z"
@@ -22506,7 +22493,7 @@
    "company": "HeartFlow",
    "ck": "heartflowinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22534,7 +22521,7 @@
    "company": "Inferact",
    "ck": "inferact",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22576,7 +22563,7 @@
    "company": "Neptune Medical",
    "ck": "neptunemedical",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22674,7 +22661,8 @@
    "company": "Samsung",
    "ck": "samsungsemiconductor",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -22830,7 +22818,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -23155,7 +23143,7 @@
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
-    "software"
+    "electrical"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23211,7 +23199,7 @@
    "company": "Castelion",
    "ck": "castelioncorporation",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23534,7 +23522,7 @@
    "company": "Samsung",
    "ck": "samsungsemiconductor",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23590,7 +23578,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23604,6 +23592,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
+    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-11-18T00:00Z"
@@ -24068,7 +24057,7 @@
    "company": "Deeplocal",
    "ck": "deeplocal",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24110,6 +24099,7 @@
    "company": "Exowatt",
    "ck": "exowatt",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-11-17T00:00Z"
@@ -24293,7 +24283,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24307,7 +24297,7 @@
    "company": "Warp Sciences",
    "ck": "warpsciences",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24532,7 +24522,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24591,7 +24581,7 @@
    "company": "Thorlabs",
    "ck": "thorlabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24605,7 +24595,7 @@
    "company": "Thorlabs",
    "ck": "thorlabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24787,7 +24777,7 @@
    "company": "PGTEK",
    "ck": "pgtek",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24801,7 +24791,7 @@
    "company": "PGTEK",
    "ck": "pgtek",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24815,7 +24805,7 @@
    "company": "PGTEK",
    "ck": "pgtek",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -24914,7 +24904,7 @@
    "company": "Pacific Fusion",
    "ck": "pacificfusion",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25099,7 +25089,7 @@
    "company": "ICONIQ Capital",
    "ck": "iconiqhandshake",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25142,7 +25132,7 @@
    "company": "Reliable Robotics",
    "ck": "reliablerobotics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25170,7 +25160,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25184,7 +25174,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25198,7 +25188,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -25551,7 +25541,8 @@
    "company": "Fanatics",
    "ck": "fanaticscollectibles",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-11-15T00:00Z"
   },
@@ -26072,7 +26063,7 @@
    "company": "Reliable Robotics",
    "ck": "reliablerobotics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -26245,7 +26236,7 @@
    "company": "Samsung",
    "ck": "samsungsemiconductor",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -26343,7 +26334,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -26414,7 +26405,7 @@
    "company": "Egis Group",
    "ck": "egisgroup",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -26470,7 +26461,7 @@
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
-    "electrical"
+    "other"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -27018,6 +27009,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
+    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-11-12T00:00Z"
@@ -27396,7 +27388,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27410,7 +27402,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27424,7 +27416,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27438,7 +27430,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27452,7 +27444,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27466,7 +27458,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27480,7 +27472,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27494,7 +27486,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27508,7 +27500,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27522,7 +27514,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27690,7 +27682,7 @@
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -27704,7 +27696,7 @@
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -27718,7 +27710,7 @@
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28280,7 +28272,7 @@
    "company": "REGENT",
    "ck": "regent",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28464,7 +28456,7 @@
    "company": "The Exploration Company",
    "ck": "theexplorationcompany",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28478,7 +28470,7 @@
    "company": "Thomas & Hutton",
    "ck": "tandh",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28604,7 +28596,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28618,7 +28610,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28632,7 +28624,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28646,7 +28638,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28660,7 +28652,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28716,7 +28708,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28730,7 +28722,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28744,7 +28736,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28758,7 +28750,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28772,7 +28764,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28884,7 +28876,7 @@
    "company": "Anduril",
    "ck": "anduril",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -29108,7 +29100,7 @@
    "company": "DEPT",
    "ck": "dept",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -29122,7 +29114,7 @@
    "company": "DEPT",
    "ck": "dept",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -29361,7 +29353,7 @@
    "company": "REGENT",
    "ck": "regent",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -29756,7 +29748,7 @@
    "company": "Illumio",
    "ck": "illumio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
@@ -29856,7 +29848,7 @@
    "company": "Pivotal Aero",
    "ck": "pivotal",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
@@ -29927,7 +29919,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
@@ -30110,6 +30102,7 @@
    "company": "Moss",
    "ck": "mossrobotics",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-11-07T00:00Z"
@@ -30278,7 +30271,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30348,7 +30341,7 @@
    "company": "Machina Cognita Technologies",
    "ck": "machinacognita",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30516,8 +30509,7 @@
    "company": "REGENT",
    "ck": "regent",
    "fields": [
-    "aerospace",
-    "software"
+    "aerospace"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30587,7 +30579,7 @@
    "company": "Tinder",
    "ck": "matchgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30601,7 +30593,7 @@
    "company": "Tinder",
    "ck": "matchgroup",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30643,7 +30635,7 @@
    "company": "Tinder",
    "ck": "matchgroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30727,7 +30719,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -30853,7 +30845,6 @@
    "company": "Keenfinity",
    "ck": "keenfinity",
    "fields": [
-    "chemical",
     "business"
    ],
    "first_seen": "2026-11-06T00:00Z"
@@ -31124,7 +31115,7 @@
    "company": "General Matter",
    "ck": "generalmatter",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -31348,8 +31339,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -31391,7 +31381,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -31629,7 +31619,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -31686,7 +31676,7 @@
    "company": "Samsung Research America",
    "ck": "samsungresearchamericainternship",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -31728,7 +31718,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -31826,7 +31816,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -31868,7 +31858,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-04T00:00Z"
   },
@@ -32166,8 +32156,7 @@
    "company": "Jomboy Media",
    "ck": "jomboymedia",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -32181,8 +32170,7 @@
    "company": "Jomboy Media",
    "ck": "jomboymedia",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -32252,7 +32240,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -32266,7 +32254,7 @@
    "company": "Nex",
    "ck": "nex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -32309,6 +32297,7 @@
    "company": "RoboForce",
    "ck": "roboforce",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-11-03T00:00Z"
@@ -32778,7 +32767,7 @@
    "company": "ID.me",
    "ck": "idmeuniversityrecruiting",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-11-02T00:00Z"
   },
@@ -33286,6 +33275,7 @@
    "company": "Tevora",
    "ck": "tevora",
    "fields": [
+    "electrical",
     "software",
     "systems"
    ],
@@ -33514,6 +33504,7 @@
    "company": "Astera",
    "ck": "astera",
    "fields": [
+    "mechanical",
     "systems"
    ],
    "first_seen": "2026-10-30T00:00Z"
@@ -33557,7 +33548,7 @@
    "company": "Garda Capital Partners",
    "ck": "gardacp",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-30T00:00Z"
   },
@@ -33585,7 +33576,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-30T00:00Z"
   },
@@ -33686,8 +33677,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-30T00:00Z"
   },
@@ -33898,7 +33888,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-30T00:00Z"
   },
@@ -34053,7 +34043,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34067,7 +34057,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34235,7 +34225,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34249,7 +34239,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34278,8 +34268,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34391,7 +34380,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34405,7 +34394,7 @@
    "company": "Sophinea",
    "ck": "sophinea",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34419,7 +34408,7 @@
    "company": "Sophinea",
    "ck": "sophinea",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -34475,7 +34464,7 @@
    "company": "Figma",
    "ck": "figma",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },
@@ -34560,7 +34549,7 @@
    "company": "Certa",
    "ck": "certa",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },
@@ -34840,6 +34829,7 @@
    "company": "WorldEngine AI",
    "ck": "worldengine",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-10-28T00:00Z"
@@ -35092,7 +35082,7 @@
    "company": "Waymo",
    "ck": "waymo",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -35232,7 +35222,7 @@
    "company": "Mercor",
    "ck": "mercor",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -35289,7 +35279,7 @@
    "company": "Remanence",
    "ck": "remanence",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -35345,6 +35335,7 @@
    "company": "Resurgent Industries",
    "ck": "resurgentindustries",
    "fields": [
+    "electrical",
     "software"
    ],
    "first_seen": "2026-10-27T00:00Z"
@@ -35653,7 +35644,7 @@
    "company": "Commonwealth Fusion Systems",
    "ck": "cfsenergy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -35667,7 +35658,7 @@
    "company": "Commonwealth Fusion Systems",
    "ck": "cfsenergy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -35891,8 +35882,7 @@
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
-    "mechanical",
-    "industrial"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -35976,7 +35966,7 @@
    "company": "Lila Sciences",
    "ck": "lilasciences",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36075,7 +36065,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36089,7 +36079,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36131,7 +36121,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36145,7 +36135,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36159,7 +36149,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36285,7 +36275,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36299,7 +36289,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36313,7 +36303,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -36383,7 +36373,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-25T00:00Z"
   },
@@ -36397,7 +36387,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-25T00:00Z"
   },
@@ -36411,7 +36401,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-25T00:00Z"
   },
@@ -36509,7 +36499,7 @@
    "company": "ID.me",
    "ck": "idmeuniversityrecruiting",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-23T00:00Z"
   },
@@ -36593,6 +36583,7 @@
    "company": "Trace Labs",
    "ck": "tracelabs",
    "fields": [
+    "mechanical",
     "electrical",
     "software"
    ],
@@ -36608,7 +36599,7 @@
    "company": "Upscale AI",
    "ck": "upscaleai",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-23T00:00Z"
   },
@@ -36622,6 +36613,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
+    "civil",
     "industrial"
    ],
    "first_seen": "2026-10-23T00:00Z"
@@ -36804,7 +36796,7 @@
    "company": "Crystal Dynamics",
    "ck": "crystaldynamics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -36902,7 +36894,7 @@
    "company": "Nex",
    "ck": "nex",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -37044,6 +37036,7 @@
    "company": "Rivian and Volkswagen Group Technologies",
    "ck": "rivianvwtech",
    "fields": [
+    "electrical",
     "software"
    ],
    "first_seen": "2026-10-22T00:00Z"
@@ -37058,6 +37051,7 @@
    "company": "Rivian and Volkswagen Group Technologies",
    "ck": "rivianvwtech",
    "fields": [
+    "electrical",
     "software"
    ],
    "first_seen": "2026-10-22T00:00Z"
@@ -37142,7 +37136,7 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -37412,7 +37406,7 @@
    "company": "Anduril",
    "ck": "anduril",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -37597,7 +37591,7 @@
    "company": "Sygaldry Technologies",
    "ck": "sygaldrytechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -37766,7 +37760,7 @@
    "company": "Renesas Electronics",
    "ck": "renesaselectronics",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -37836,7 +37830,7 @@
    "company": "FSH Technologies",
    "ck": "fsh",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-20T00:00Z"
   },
@@ -37878,7 +37872,7 @@
    "company": "HPR (Hyannis Port Research)",
    "ck": "hyannisportresearch",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-20T00:00Z"
   },
@@ -37962,7 +37956,7 @@
    "company": "ISO New England",
    "ck": "studentinternships",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-20T00:00Z"
   },
@@ -38314,7 +38308,7 @@
    "company": "Anduril",
    "ck": "anduril",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-19T00:00Z"
   },
@@ -38693,7 +38687,7 @@
    "company": "The Allen Institute for AI",
    "ck": "thealleninstitute",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-19T00:00Z"
   },
@@ -38792,8 +38786,7 @@
    "company": "Syngenta Group",
    "ck": "syngentagroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-19T00:00Z"
   },
@@ -38961,7 +38954,7 @@
    "company": "ISO New England",
    "ck": "studentinternships",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-16T00:00Z"
   },
@@ -39101,7 +39094,6 @@
    "company": "Avery Dennison",
    "ck": "averydennison",
    "fields": [
-    "chemical",
     "business"
    ],
    "first_seen": "2026-10-16T00:00Z"
@@ -39286,7 +39278,7 @@
    "company": "General Matter",
    "ck": "generalmatter",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39426,7 +39418,7 @@
    "company": "SiTime",
    "ck": "sitimecorporation",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39440,6 +39432,7 @@
    "company": "SiTime",
    "ck": "sitimecorporation",
    "fields": [
+    "electrical",
     "systems"
    ],
    "first_seen": "2026-10-15T00:00Z"
@@ -39483,7 +39476,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39553,7 +39546,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39567,7 +39560,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39697,7 +39690,7 @@
    "company": "EQT Corporation",
    "ck": "eqtcorporation",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-14T00:00Z"
   },
@@ -39865,7 +39858,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-14T00:00Z"
   },
@@ -40190,7 +40183,7 @@
    "company": "Armadin",
    "ck": "armadin",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
@@ -40218,6 +40211,7 @@
    "company": "Field AI",
    "ck": "fieldai",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-10-13T00:00Z"
@@ -40232,7 +40226,7 @@
    "company": "Field AI",
    "ck": "fieldai",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
@@ -40275,7 +40269,7 @@
    "company": "Parallel Wireless",
    "ck": "parallelwireless",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
@@ -40402,7 +40396,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
@@ -40824,7 +40818,7 @@
    "company": "Coinbase",
    "ck": "coinbase",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-09T00:00Z"
   },
@@ -40852,7 +40846,7 @@
    "company": "Arcesium",
    "ck": "arcesiumllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-09T00:00Z"
   },
@@ -41190,6 +41184,7 @@
    "company": "Rugged Robotics",
    "ck": "ruggedrobotics",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-10-08T00:00Z"
@@ -41330,7 +41325,7 @@
    "company": "Wabtec",
    "ck": "wabtec",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-08T00:00Z"
   },
@@ -41443,7 +41438,7 @@
    "company": "Happyrobot",
    "ck": "happyrobotai",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-07T00:00Z"
   },
@@ -41471,7 +41466,7 @@
    "company": "Human Computer Lab",
    "ck": "humancomputerlab",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-07T00:00Z"
   },
@@ -41485,7 +41480,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-10-07T00:00Z"
   },
@@ -41779,7 +41774,7 @@
    "company": "Relay",
    "ck": "relaypro",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-06T00:00Z"
   },
@@ -42049,7 +42044,7 @@
    "company": "Bobyard",
    "ck": "bobyard",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42091,7 +42086,7 @@
    "company": "Freeform",
    "ck": "freeformfuturecorp",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42162,7 +42157,7 @@
    "company": "RosaicLabs",
    "ck": "rosaiclabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42176,7 +42171,7 @@
    "company": "RosaicLabs",
    "ck": "rosaiclabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42190,8 +42185,6 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
-    "industrial",
     "business"
    ],
    "first_seen": "2026-10-05T00:00Z"
@@ -42262,8 +42255,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42277,7 +42269,6 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-10-05T00:00Z"
@@ -42461,8 +42452,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42546,8 +42536,7 @@
    "company": "Syngenta Group",
    "ck": "syngentagroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42561,8 +42550,7 @@
    "company": "Syngenta Group",
    "ck": "syngentagroup",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42590,7 +42578,7 @@
    "company": "New Flyer",
    "ck": "newflyer",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -42618,6 +42606,7 @@
    "company": "Palona AI",
    "ck": "palona",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-10-04T00:00Z"
@@ -42831,7 +42820,7 @@
    "company": "Relling",
    "ck": "relling",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },
@@ -42845,6 +42834,7 @@
    "company": "Relling",
    "ck": "relling",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-10-02T00:00Z"
@@ -42859,7 +42849,7 @@
    "company": "Relling",
    "ck": "relling",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },
@@ -43452,7 +43442,7 @@
    "company": "Cambridge Consultants",
    "ck": "cambridgeconsultantslimited",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -43821,8 +43811,7 @@
    "company": "EQT Corporation",
    "ck": "eqtcorporation",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -43934,6 +43923,7 @@
    "company": "Solidigm",
    "ck": "solidigm",
    "fields": [
+    "electrical",
     "industrial"
    ],
    "first_seen": "2026-10-01T00:00Z"
@@ -43948,6 +43938,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
+    "civil",
     "industrial"
    ],
    "first_seen": "2026-10-01T00:00Z"
@@ -44018,7 +44009,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -44032,7 +44023,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -44046,7 +44037,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -44060,7 +44051,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -44344,7 +44335,7 @@
    "company": "Hermeus",
    "ck": "hermeus",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -44484,7 +44475,7 @@
    "company": "Field AI",
    "ck": "fieldai",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
@@ -44669,7 +44660,7 @@
    "company": "Virginia Green",
    "ck": "virginiagreen",
    "fields": [
-    "electrical"
+    "other"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
@@ -44697,7 +44688,7 @@
    "company": "Société Générale de Surveillance (SGS)",
    "ck": "sgs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
@@ -45020,7 +45011,7 @@
    "company": "Bedrock Robotics",
    "ck": "bedrockrobotics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -45090,7 +45081,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -45104,7 +45095,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -45160,7 +45151,7 @@
    "company": "RF-SMART",
    "ck": "rfsmart",
    "fields": [
-    "chemical"
+    "other"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -45272,7 +45263,7 @@
    "company": "Western Digital",
    "ck": "westerndigital",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -45412,7 +45403,7 @@
    "company": "Field AI",
    "ck": "fieldai",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-27T00:00Z"
   },
@@ -45426,7 +45417,7 @@
    "company": "Field AI",
    "ck": "fieldai",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-27T00:00Z"
   },
@@ -45525,7 +45516,8 @@
    "company": "Terranova",
    "ck": "terranova",
    "fields": [
-    "other"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-09-26T00:00Z"
   },
@@ -45595,7 +45587,7 @@
    "company": "Bedrock Robotics",
    "ck": "bedrockrobotics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-25T00:00Z"
   },
@@ -45637,7 +45629,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-25T00:00Z"
   },
@@ -45651,7 +45643,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-25T00:00Z"
   },
@@ -46007,7 +45999,7 @@
    "company": "Continental",
    "ck": "continental",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-24T00:00Z"
   },
@@ -46133,7 +46125,7 @@
    "company": "Bracket Bot",
    "ck": "bracketbot",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
@@ -46292,7 +46284,7 @@
    "company": "Smiths Detection Group",
    "ck": "smithsgroup2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
@@ -46306,7 +46298,7 @@
    "company": "Smiths Detection Group",
    "ck": "smithsgroup2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
@@ -46554,7 +46546,7 @@
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-22T00:00Z"
   },
@@ -46638,7 +46630,7 @@
    "company": "Tanium",
    "ck": "tanium",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-22T00:00Z"
   },
@@ -46652,6 +46644,7 @@
    "company": "Xcimer Energy",
    "ck": "xcimer",
    "fields": [
+    "electrical",
     "systems"
    ],
    "first_seen": "2026-09-22T00:00Z"
@@ -46864,7 +46857,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-21T00:00Z"
   },
@@ -46892,7 +46885,7 @@
    "company": "Relay",
    "ck": "relaypro",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-21T00:00Z"
   },
@@ -47187,7 +47180,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-18T00:00Z"
   },
@@ -47201,7 +47194,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-18T00:00Z"
   },
@@ -47215,7 +47208,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-18T00:00Z"
   },
@@ -47454,7 +47447,7 @@
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47680,7 +47673,7 @@
    "company": "Physical Intelligence",
    "ck": "physicalintelligence",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47752,7 +47745,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47766,7 +47759,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47906,9 +47899,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "mechanical",
-    "software",
-    "industrial"
+    "software"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -48206,6 +48197,7 @@
    "company": "Contoro",
    "ck": "contoro",
    "fields": [
+    "mechanical",
     "systems"
    ],
    "first_seen": "2026-09-16T00:00Z"
@@ -48319,7 +48311,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-16T00:00Z"
   },
@@ -48459,7 +48451,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-16T00:00Z"
   },
@@ -48557,7 +48549,7 @@
    "company": "Avery Dennison",
    "ck": "averydennison",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-16T00:00Z"
   },
@@ -48669,7 +48661,7 @@
    "company": "Acron Aviation",
    "ck": "acronaviation",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },
@@ -48711,7 +48703,7 @@
    "company": "Base Power",
    "ck": "basepower",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },
@@ -49020,7 +49012,7 @@
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },
@@ -49485,7 +49477,7 @@
    "company": "Elk Valley Resources",
    "ck": "evr",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -49695,8 +49687,7 @@
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -49710,7 +49701,7 @@
    "company": "Pace",
    "ck": "withpace",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -50201,7 +50192,7 @@
    "company": "Baidu USA",
    "ck": "baidu",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50215,7 +50206,7 @@
    "company": "CAMS",
    "ck": "camstex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50243,7 +50234,7 @@
    "company": "DiDi Global",
    "ck": "didi",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50313,7 +50304,7 @@
    "company": "Elveo",
    "ck": "elveo",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50439,7 +50430,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50482,7 +50473,7 @@
    "company": "Veeam Software",
    "ck": "veeamsoftware",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50524,7 +50515,7 @@
    "company": "Xcimer Energy",
    "ck": "xcimer",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -50766,7 +50757,7 @@
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
@@ -50780,7 +50771,7 @@
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
@@ -50906,7 +50897,7 @@
    "company": "Mach Industries",
    "ck": "machindustries",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
@@ -51004,7 +50995,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
@@ -51032,6 +51023,7 @@
    "company": "The Exploration Company",
    "ck": "theexplorationcompany",
    "fields": [
+    "electrical",
     "systems"
    ],
    "first_seen": "2026-09-10T00:00Z"
@@ -51258,7 +51250,7 @@
    "company": "Crest Industries",
    "ck": "crestoperations",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51357,7 +51349,7 @@
    "company": "Hex Technologies",
    "ck": "hex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51638,7 +51630,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51652,7 +51644,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51666,7 +51658,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51680,7 +51672,7 @@
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51864,7 +51856,7 @@
    "company": "Divergent",
    "ck": "divergent",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51906,7 +51898,7 @@
    "company": "Verkada",
    "ck": "verkada",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51934,7 +51926,7 @@
    "company": "Coinbase",
    "ck": "coinbase",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51976,7 +51968,7 @@
    "company": "Coinbase",
    "ck": "coinbase",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52286,7 +52278,7 @@
    "company": "Qube Research & Technologies",
    "ck": "quberesearchandtechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52328,7 +52320,7 @@
    "company": "Qube Research & Technologies",
    "ck": "quberesearchandtechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52566,7 +52558,7 @@
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52622,7 +52614,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -52916,7 +52908,7 @@
    "company": "Fab2",
    "ck": "fab2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-05T00:00Z"
   },
@@ -52944,7 +52936,7 @@
    "company": "Powertown",
    "ck": "powertown",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-05T00:00Z"
   },
@@ -52986,7 +52978,7 @@
    "company": "Fairlife",
    "ck": "fairlife",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-04T00:00Z"
   },
@@ -53000,7 +52992,7 @@
    "company": "Fairlife",
    "ck": "fairlife",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-04T00:00Z"
   },
@@ -53185,7 +53177,7 @@
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -53299,7 +53291,7 @@
    "company": "Skydio",
    "ck": "skydio",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -53327,7 +53319,7 @@
    "company": "The Exploration Company",
    "ck": "theexplorationcompany",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -53355,7 +53347,7 @@
    "company": "The Exploration Company",
    "ck": "theexplorationcompany",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -53495,7 +53487,7 @@
    "company": "Cheiron",
    "ck": "cheiron",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-02T00:00Z"
   },
@@ -53650,7 +53642,7 @@
    "company": "Hadrian",
    "ck": "hadrianautomation",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-02T00:00Z"
   },
@@ -53879,7 +53871,7 @@
    "company": "Stoke Space",
    "ck": "stokespacetechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-01T00:00Z"
   },
@@ -53935,7 +53927,7 @@
    "company": "Eulerity",
    "ck": "eulerity",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-09-01T00:00Z"
   },
@@ -54090,7 +54082,7 @@
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-09-01T00:00Z"
   },
@@ -54454,7 +54446,7 @@
    "company": "Pluralis Research",
    "ck": "pluralisresearch",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-31T00:00Z"
   },
@@ -54622,7 +54614,7 @@
    "company": "Fab2",
    "ck": "fab2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-27T00:00Z"
   },
@@ -54777,7 +54769,7 @@
    "company": "General Matter",
    "ck": "generalmatter",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-26T00:00Z"
   },
@@ -54861,7 +54853,7 @@
    "company": "Qube Research & Technologies",
    "ck": "quberesearchandtechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-26T00:00Z"
   },
@@ -54875,7 +54867,7 @@
    "company": "Qube Research & Technologies",
    "ck": "quberesearchandtechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-26T00:00Z"
   },
@@ -54987,7 +54979,7 @@
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-25T00:00Z"
   },
@@ -55001,7 +54993,7 @@
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-25T00:00Z"
   },
@@ -55141,7 +55133,7 @@
    "company": "Freeform",
    "ck": "freeformfuturecorp",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
@@ -55169,7 +55161,8 @@
    "company": "Gritt",
    "ck": "gritt",
    "fields": [
-    "other"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
@@ -55282,7 +55275,7 @@
    "company": "Meridian Partners",
    "ck": "morsecorpcoop",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
@@ -55310,7 +55303,7 @@
    "company": "Meridian Partners",
    "ck": "morsecorpcoop",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
@@ -55422,6 +55415,7 @@
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-08-21T00:00Z"
@@ -55619,7 +55613,7 @@
    "company": "Zipline",
    "ck": "zipline",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-08-19T00:00Z"
   },
@@ -55860,7 +55854,7 @@
    "company": "Freeform",
    "ck": "freeformfuturecorp",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-18T00:00Z"
   },
@@ -55902,7 +55896,7 @@
    "company": "H3X Technologies",
    "ck": "h3xtechnologies",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-18T00:00Z"
   },
@@ -56058,7 +56052,7 @@
    "company": "Wabtec",
    "ck": "wabtec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-18T00:00Z"
   },
@@ -56240,7 +56234,7 @@
    "company": "Dedalus Labs",
    "ck": "dedaluslabs",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-15T00:00Z"
   },
@@ -56254,7 +56248,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-14T00:00Z"
   },
@@ -56268,7 +56262,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-14T00:00Z"
   },
@@ -56548,7 +56542,7 @@
    "company": "Nexus Engineering Group",
    "ck": "nexusegroup",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-12T00:00Z"
   },
@@ -56604,7 +56598,7 @@
    "company": "OpenMind",
    "ck": "openmind",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-11T00:00Z"
   },
@@ -56674,7 +56668,7 @@
    "company": "blp",
    "ck": "blpdigital",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-10T00:00Z"
   },
@@ -56899,7 +56893,7 @@
    "company": "Tulip",
    "ck": "tulip",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-06T00:00Z"
   },
@@ -56913,7 +56907,7 @@
    "company": "Tulip",
    "ck": "tulip",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-06T00:00Z"
   },
@@ -56969,6 +56963,7 @@
    "company": "Faraday Future",
    "ck": "faradayfuture",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-08-05T00:00Z"
@@ -56997,7 +56992,7 @@
    "company": "Nexus Engineering Group",
    "ck": "nexusegroup",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-08-05T00:00Z"
   },
@@ -57039,7 +57034,7 @@
    "company": "Conveo.ai",
    "ck": "conveo",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-04T00:00Z"
   },
@@ -57223,7 +57218,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57237,7 +57232,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57251,7 +57246,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57308,7 +57303,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57322,7 +57317,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57336,7 +57331,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -57534,7 +57529,7 @@
    "company": "Heron Power",
    "ck": "heronpower",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-07-31T00:00Z"
   },
@@ -57562,7 +57557,7 @@
    "company": "Forus",
    "ck": "forus",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-07-30T00:00Z"
   },
@@ -57716,6 +57711,7 @@
    "company": "Fuku",
    "ck": "fuku",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2026-07-28T00:00Z"
@@ -57730,7 +57726,7 @@
    "company": "Appian",
    "ck": "appian",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-07-27T00:00Z"
   },
@@ -58139,7 +58135,7 @@
    "company": "Gritt",
    "ck": "gritt",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-07-21T00:00Z"
   },
@@ -58153,7 +58149,7 @@
    "company": "Gritt",
    "ck": "gritt",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-07-21T00:00Z"
   },
@@ -58728,7 +58724,7 @@
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2026-07-07T00:00Z"
   },
@@ -58854,7 +58850,7 @@
    "company": "Bot Auto",
    "ck": "botauto",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-07-02T00:00Z"
   },
@@ -58980,7 +58976,7 @@
    "company": "Perplexity AI",
    "ck": "perplexity",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-07-01T00:00Z"
   },
@@ -59036,7 +59032,6 @@
    "company": "Sika",
    "ck": "sikaag",
    "fields": [
-    "mechanical",
     "industrial"
    ],
    "first_seen": "2026-06-30T00:00Z"
@@ -59303,7 +59298,7 @@
    "company": "Sorting Robotics",
    "ck": "sortingrobotics",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-06-26T00:00Z"
   },
@@ -59612,7 +59607,7 @@
    "company": "OceanComm",
    "ck": "oceancomm",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-06-16T00:00Z"
   },
@@ -59921,7 +59916,7 @@
    "company": "Clera",
    "ck": "clera",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-06-03T00:00Z"
   },
@@ -59949,7 +59944,7 @@
    "company": "TransMarket Group",
    "ck": "transmarketgroup",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-06-02T00:00Z"
   },
@@ -60232,7 +60227,8 @@
    "company": "Base Power",
    "ck": "basepower",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-05-18T00:00Z"
   },
@@ -60414,7 +60410,7 @@
    "company": "Acceldata",
    "ck": "acceldata",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-05-08T00:00Z"
   },
@@ -60806,7 +60802,7 @@
    "company": "Revise Robotics",
    "ck": "reviserobotics",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-04-23T00:00Z"
   },
@@ -61075,6 +61071,7 @@
    "company": "RoboForce",
    "ck": "roboforce",
    "fields": [
+    "mechanical",
     "electrical"
    ],
    "first_seen": "2026-04-14T00:00Z"
@@ -61439,6 +61436,7 @@
    "company": "Odys Aviation",
    "ck": "odysaviation",
    "fields": [
+    "mechanical",
     "software",
     "systems"
    ],
@@ -62085,7 +62083,8 @@
    "company": "Neuralink",
    "ck": "neuralink",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2026-02-18T00:00Z"
   },
@@ -62352,7 +62351,7 @@
    "company": "Smiths Detection Group",
    "ck": "smithsgroup2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-02-06T00:00Z"
   },
@@ -62366,7 +62365,7 @@
    "company": "Smiths Detection Group",
    "ck": "smithsgroup2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-02-06T00:00Z"
   },
@@ -62450,7 +62449,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-02-03T00:00Z"
   },
@@ -62716,7 +62715,7 @@
    "company": "Verne Robotics",
    "ck": "verne",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-21T00:00Z"
   },
@@ -63346,7 +63345,7 @@
    "company": "Octaura",
    "ck": "octaura",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-05T00:00Z"
   },
@@ -63430,7 +63429,7 @@
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2025-12-24T00:00Z"
   },
@@ -64060,7 +64059,7 @@
    "company": "k-ID",
    "ck": "kid",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-10-02T00:00Z"
   },
@@ -64088,7 +64087,7 @@
    "company": "Neuralink",
    "ck": "neuralink",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-09-30T00:00Z"
   },
@@ -64242,7 +64241,7 @@
    "company": "Roam",
    "ck": "tryroam",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-09-07T00:00Z"
   },
@@ -64270,7 +64269,7 @@
    "company": "Nanopath",
    "ck": "nanopathinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-09-04T00:00Z"
   },
@@ -64410,7 +64409,7 @@
    "company": "Prosidian Consulting",
    "ck": "prosidianconsulting",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-25T00:00Z"
   },
@@ -64424,7 +64423,7 @@
    "company": "Prosidian Consulting",
    "ck": "prosidianconsulting",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-21T00:00Z"
   },
@@ -64466,9 +64465,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
-    "mechanical",
-    "software",
-    "industrial"
+    "software"
    ],
    "first_seen": "2025-08-19T00:00Z"
   },
@@ -64482,7 +64479,7 @@
    "company": "Twin Labs",
    "ck": "twinso",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-19T00:00Z"
   },
@@ -64510,7 +64507,7 @@
    "company": "Space Kinetic",
    "ck": "spacekinetic",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-13T00:00Z"
   },
@@ -64720,7 +64717,7 @@
    "company": "Red Rabbit Robotics",
    "ck": "redrabbitrobotics",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2025-07-23T00:00Z"
   },
@@ -64748,6 +64745,7 @@
    "company": "Neuralink",
    "ck": "neuralink",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2025-07-15T00:00Z"
@@ -64888,9 +64886,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
-    "mechanical",
-    "software",
-    "industrial"
+    "software"
    ],
    "first_seen": "2025-06-26T00:00Z"
   },
@@ -64904,9 +64900,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
-    "mechanical",
-    "software",
-    "industrial"
+    "software"
    ],
    "first_seen": "2025-06-26T00:00Z"
   },
@@ -64962,6 +64956,7 @@
    "company": "Neuralink",
    "ck": "neuralink",
    "fields": [
+    "mechanical",
     "electrical"
    ],
    "first_seen": "2025-06-13T00:00Z"
@@ -65396,7 +65391,7 @@
    "company": "SoloPulse",
    "ck": "solopulseco",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2025-03-06T00:00Z"
   },
@@ -65438,6 +65433,7 @@
    "company": "Dexmate",
    "ck": "dexmate",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2025-03-02T00:00Z"
@@ -65466,7 +65462,7 @@
    "company": "Defense Unicorns",
    "ck": "defenseunicorns",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-02-25T00:00Z"
   },
@@ -65536,6 +65532,7 @@
    "company": "Neuralink",
    "ck": "neuralink",
    "fields": [
+    "mechanical",
     "software"
    ],
    "first_seen": "2025-01-14T00:00Z"
@@ -66559,7 +66556,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2022-08-03T00:00Z"
   },
@@ -66657,7 +66654,8 @@
    "company": "Omni Design Technologies",
    "ck": "omnidesigntech",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "electrical"
    ],
    "first_seen": "2022-01-06T00:00Z"
   },
@@ -66769,7 +66767,7 @@
    "company": "Inbulks",
    "ck": "inbulkscorp",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2021-05-25T00:00Z"
   },
@@ -67049,8 +67047,7 @@
    "company": "Felix Magazine",
    "ck": "luxemediallc",
    "fields": [
-    "mechanical",
-    "industrial"
+    "other"
    ],
    "first_seen": "2017-08-08T00:00Z"
   },
@@ -68367,7 +68364,7 @@
    "company": "Collabera",
    "ck": "collabera2",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2015-04-27T00:00Z"
   },
@@ -68437,7 +68434,7 @@
    "company": "iFLIP4",
    "ck": "iflip4",
    "fields": [
-    "software"
+    "other"
    ],
    "first_seen": "2014-11-05T00:00Z"
   },

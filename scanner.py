@@ -40,12 +40,12 @@ INTERN_RE = re.compile(r"\b(intern|interns|internship|co-?op|summer\s+20\d\d|stu
 
 FIELDS = {
     "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics",
-    "mechanical": r"mechanical|design engineer|manufacturing|production|test engineer|materials|tooling|quality",
-    "electrical": r"electrical|electronics|rf\b|antenna|power|hardware|pcb|fpga",
-    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|it\b",
-    "civil": r"civil|structural|construction|geotech|transportation|environmental",
-    "chemical": r"chemical|process engineer|battery|cell|chemistry|materials science",
-    "industrial": r"industrial|manufacturing engineer|operations|supply chain|lean|production",
+    "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality",
+    "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls",
+    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile",
+    "civil": r"civil|structural|construction|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental",
+    "chemical": r"chemical|process engineer|battery|\bcells?\b|chemistry|materials science",
+    "industrial": r"industrial|manufacturing engineer|operations|supply chain|lean|production (?:engineer|planning|control)",
     "biomedical": r"biomedical|medical|clinical|bio",
     "nuclear": r"nuclear|reactor|fusion",
     "systems": r"systems|integration|test|validation|reliability",
@@ -114,6 +114,9 @@ def is_intern(title):
 def tag_fields(title):
     t = title.lower()
     tags = [name for name, pat in FIELDS.items() if re.search(pat, t)]
+    # "Engineering Intern" and the like name no field but are still engineering roles.
+    if not tags and re.search(r"engineer", t):
+        tags = ["engineering"]
     return tags or ["other"]
 
 

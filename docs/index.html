@@ -46,7 +46,8 @@
   #signup input::placeholder { color:#93a4bd; }
   .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; padding:28px 0 4px; text-align:center; }
   .stat + .stat { border-left:1px solid var(--line); }
-  .pick { display:flex; flex-direction:column; gap:10px; align-items:flex-end; }
+  .pick { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .pick .filters { flex-basis:100%; }
   .pick select { font:inherit; font-size:14px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; color:var(--ink); min-height:38px; max-width:260px; }
   .stat b { font-size:32px; letter-spacing:-.02em; display:block; line-height:1.1; }
   .stat span { color:var(--muted); font-size:14px; }
@@ -71,7 +72,7 @@
   .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
   .tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
   .t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
-  .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; }
+  .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-engineering { background:#e8edf5; color:#0f172a; }
   .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
   .age.fresh { color:#0a7a3e; font-weight:600; }
@@ -127,7 +128,7 @@
   @media (max-width:820px) { .refer { grid-template-columns:1fr; } .refer ol { grid-template-columns:1fr; } }
   footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
   @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
-  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick { align-items:stretch; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
+  @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick select { flex:1 1 100%; width:100%; min-width:0; max-width:none; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
 </style>
 </head>
 <body>
@@ -253,7 +254,7 @@ function joinList(tag) {
   setTimeout(() => e.focus({ preventScroll: true }), 350);
   return false;
 }
-const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"]];
+const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"],["engineering","General eng."]];
 const LABEL = Object.fromEntries(FIELDS);
 let jobs = [], field = "all", company = "", kind = "", shown = 25;
 const isCoop = j => /co-?op/i.test(j.title);

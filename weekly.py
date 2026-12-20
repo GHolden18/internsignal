@@ -30,7 +30,7 @@ def in_us(loc):
         return True
     parts = [p.strip() for p in loc.split(",")]
     return len(parts) == 2 and parts[1] in STATES  # "City, ST"
-RANK = ["aerospace", "mechanical", "electrical", "systems", "industrial", "civil", "chemical", "biomedical", "nuclear", "software"]
+RANK = ["aerospace", "mechanical", "electrical", "systems", "industrial", "civil", "chemical", "biomedical", "nuclear", "engineering", "software"]
 def score(j):
     loc = j.get("location") or ""
     us = in_us(loc)
