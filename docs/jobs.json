@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:03Z",
+ "updated": "2026-12-20T11:27Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -14712,20 +14712,6 @@
    "posted_at": "2026-12-02T18:33:19-05:00",
    "company": "Samsung Research America",
    "ck": "samsungresearchamericainternship",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
-   "id": "ab:ai-bio:e85f3854-4244-4de3-a8a1-8c8ef553f767",
-   "title": "Intern, Science, AI and Engineering, Partnerships",
-   "location": "London or San Francisco",
-   "url": "https://jobs.ashbyhq.com/AI-bio/e85f3854-4244-4de3-a8a1-8c8ef553f767",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T19:00:26.435+00:00",
-   "company": "Substrate Bio",
-   "ck": "aibio",
    "fields": [
     "software"
    ],
@@ -60077,6 +60063,20 @@
    "first_seen": "2026-05-27T00:00Z"
   },
   {
+   "id": "gh:quaise:4259386009",
+   "title": "Future Internship Opportunities",
+   "location": "Houston, TX",
+   "url": "https://job-boards.greenhouse.io/quaise/jobs/4259386009",
+   "posted": "2026-05-27",
+   "posted_at": "2026-05-27T14:40:20-04:00",
+   "company": "Quaise Energy",
+   "ck": "quaise",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-05-27T00:00Z"
+  },
+  {
    "id": "gh:newsbreak:4684555006",
    "title": "Research Intern, Agent RL Training",
    "location": "Mountain View, California, United States",
@@ -65453,14 +65453,14 @@
    "first_seen": "2025-02-27T00:00Z"
   },
   {
-   "id": "gh:defenseunicorns:4661526007",
+   "id": "ab:defenseunicorns:42ae4634-4585-474d-843a-57108a018f09",
    "title": "SkillBridge Intern - Platform Engineer",
-   "location": "Remote, United States",
-   "url": "https://job-boards.greenhouse.io/defenseunicorns/jobs/4661526007",
+   "location": "United States - Remote",
+   "url": "https://jobs.ashbyhq.com/defenseunicorns/42ae4634-4585-474d-843a-57108a018f09",
    "posted": "2025-02-25",
-   "posted_at": "2025-02-25T11:42:52-05:00",
+   "posted_at": "2025-02-25T16:42:52.416+00:00",
    "company": "Defense Unicorns",
-   "ck": "defenseunicorns",
+   "ck": "defenseunicorns-ashby",
    "fields": [
     "engineering"
    ],
