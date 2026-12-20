@@ -318,24 +318,30 @@ fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
 // Everything here stays hidden unless the referral function says the program is on.
 const REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral";
 (function () {
+  // The banner shows only on a visit that came through an invite link. The code is also kept for 7 days
+  // so a friend who comes back later still counts, but quietly, and it's cleared after they sign up.
   const q = (new URLSearchParams(location.search).get("ref") || "").trim().toLowerCase();
-  if (/^[a-z0-9]{4,16}$/.test(q)) localStorage.setItem("is-ref", JSON.stringify({ code: q, t: Date.now() }));
+  const fromLink = /^[a-z0-9]{4,16}$/.test(q);
+  if (fromLink) localStorage.setItem("is-ref", JSON.stringify({ code: q, t: Date.now() }));
   let saved = null;
   try { saved = JSON.parse(localStorage.getItem("is-ref") || "null"); } catch (e) {}
-  const code = saved && Date.now() - saved.t < 30 * 864e5 ? saved.code : "";
+  const code = saved && Date.now() - saved.t < 7 * 864e5 ? saved.code : "";
+  if (!code) localStorage.removeItem("is-ref");
   fetch(REF_API, { cache: "no-store" }).then(r => r.json()).then(st => {
     if (!st.enabled) return;
     document.getElementById("refer").style.display = "grid";
     if (!code) return;
-    document.getElementById("invited").style.display = "block";
+    if (fromLink) document.getElementById("invited").style.display = "block";
     const form = document.getElementById("signup"), msg = document.getElementById("signup-msg");
+    const plain = () => { localStorage.removeItem("is-ref"); form.target = "_self"; form.submit(); }; // normal signup, no invite credit
     form.addEventListener("submit", e => {
       e.preventDefault();
       msg.textContent = "";
       const btn = form.querySelector("button"); btn.disabled = true;
       fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: document.getElementById("email").value, ref: code }) })
-        .then(r => r.json()).then(d => {
-          if (d.ok) { location.href = d.already ? "confirmed.html" : "subscribed.html"; return; }
+        .then(r => r.json().then(d => [r.status, d])).then(([status, d]) => {
+          if (d.ok) { localStorage.removeItem("is-ref"); location.href = d.already ? "confirmed.html" : "subscribed.html"; return; }
+          if (status === 400 && /invite link/.test(d.error || "")) { btn.disabled = false; plain(); return; } // stale or wrong code
           msg.textContent = d.error || "Something went wrong. Try again in a minute."; btn.disabled = false;
         }).catch(() => { msg.textContent = "Something went wrong. Try again in a minute."; btn.disabled = false; });
     });
