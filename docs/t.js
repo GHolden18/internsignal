@@ -65,7 +65,7 @@
     var a = e.target && e.target.closest ? e.target.closest('a[href*="buy.stripe.com"]') : null;
     if (!a) return;
     tagStripe(a);
-    var h = a.href, p = /dRm4gA9Y2fJ4bDE0xl1ck02/.test(h) ? "season" : /cNiaEYb262WigXY7ZN1ck01/.test(h) ? "bundle" : "playbook";
+    var h = a.href, p = /aFadRac6a7cy5fg0xl1ck03/.test(h) ? "monthly" : /dRm4gA9Y2fJ4bDE0xl1ck02/.test(h) ? "season" : /cNiaEYb262WigXY7ZN1ck01/.test(h) ? "bundle" : "playbook";
     send("checkout_click", p);
   }, true);
 })();

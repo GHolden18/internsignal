@@ -66,7 +66,7 @@ lines += [
     "---",
     "",
     "**Want these as soon as we spot them?** Instant alerts email you minutes after a role opens, "
-    "all season for $19, one payment. [Get the alerts](https://internsignal.com/#pricing)",
+    "$9.99 a month, cancel anytime. [Get the alerts](https://internsignal.com/#pricing)",
     "",
     "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
     "by networking first. [Read it free](https://internsignal.com/playbook/)",

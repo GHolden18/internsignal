@@ -5,7 +5,7 @@ import { createClient } from "jsr:@supabase/supabase-js@2";
 
 const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const KINDS = new Set(["view", "signup", "checkout_click", "purchase", "confirm"]);
-const PRODUCTS = new Set(["playbook", "bundle", "season"]);
+const PRODUCTS = new Set(["playbook", "bundle", "season", "monthly"]);
 const ORIGINS = new Set(["https://internsignal.com", "https://www.internsignal.com"]);
 const tag = (v: unknown) => {
   const s = String(v ?? "").trim().toLowerCase().slice(0, 80);
