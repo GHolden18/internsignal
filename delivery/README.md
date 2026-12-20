@@ -37,7 +37,7 @@ confirm their email. One free month per person, ever.
   (double opt-in, tags `weekly` + `invited`, `referring_subscriber_id`) and records it,
   `POST {action:"sweep"}` (hourly, `.github/workflows/referrals.yml`) marks confirmed friends as counted,
   starts free months (Buttondown tag `referral-month`, 30 days), ends them, and sends the two reward emails
-  through Resend (unlocked; ending in 3 days with the $19 season link).
+  through Resend (unlocked; ending in 3 days with the $9 season link).
 - Tables: `referrals`, `referral_rewards`, `referral_settings` (RLS on, no public access).
 - Switches, in `referral_settings`: `enabled` (site sections, joins, sweep), `emails_on` (reward emails).
   Both start false. `notify.py` sends instant alerts to `paid-season` OR `referral-month`.
@@ -54,7 +54,7 @@ The confirmation page asks for a LinkedIn Page follow; it is not required (Linke
   (RLS on, no public access).
 - Reward: Buttondown tag `club-month`; `notify.py` sends alerts to `paid-season`, `referral-month` or `club-month`.
 - Sweep: hourly in `.github/workflows/referrals.yml`, and `confirmed.html` nudges it after each confirmation.
-- Emails (Resend): "free month is on" (asks for a LinkedIn follow) and a 3-day "ending" note with the $19 season link.
+- Emails (Resend): "free month is on" (asks for a LinkedIn follow) and a 3-day "ending" note with the $9 season link.
 
 Add a club:
 

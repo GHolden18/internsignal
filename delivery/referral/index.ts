@@ -65,8 +65,8 @@ export const unlockEmail = (endsAt: string) => ({
 });
 export const endingEmail = (endsAt: string) => ({
   subject: `Your free instant alerts end ${fmtDate(endsAt)}`,
-  text: `Your free month of instant alerts ends on ${fmtDate(endsAt)}. After that you'll still get the free weekly roundup.\n\nWant to keep instant alerts? The season pass is $19, one payment, no auto-renewal: ${SEASON_LINK}`,
-  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month ends ${fmtDate(endsAt)}.</p><p>After that you'll still get the free weekly roundup.</p><p>Want to keep instant alerts? The season pass is $19, one payment, no auto-renewal.</p><p><a href="${SEASON_LINK}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Keep instant alerts</a></p>`),
+  text: `Your free month of instant alerts ends on ${fmtDate(endsAt)}. After that you'll still get the free weekly roundup.\n\nWant to keep instant alerts? The season pass is $9, one payment, no auto-renewal: ${SEASON_LINK}`,
+  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month ends ${fmtDate(endsAt)}.</p><p>After that you'll still get the free weekly roundup.</p><p>Want to keep instant alerts? The season pass is $9, one payment, no auto-renewal.</p><p><a href="${SEASON_LINK}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Keep instant alerts</a></p>`),
 });
 
 // ---------- actions ----------

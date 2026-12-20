@@ -34,7 +34,7 @@ export function productOf(session: { metadata?: Record<string, string> | null; a
   const m = session.metadata?.product;
   if (m && ["playbook", "bundle", "season"].includes(m)) return m;
   // Match on the pre-tax subtotal, since sales tax can change the total.
-  const byAmount: Record<number, string> = { 2900: "playbook", 3900: "bundle", 1900: "season" };
+  const byAmount: Record<number, string> = { 1900: "playbook", 2400: "bundle", 900: "season" };
   for (const a of [session.amount_subtotal, session.amount_total]) if (a != null && byAmount[a]) return byAmount[a];
   return null;
 }

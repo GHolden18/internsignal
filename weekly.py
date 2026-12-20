@@ -65,8 +65,8 @@ lines += [
     "",
     "---",
     "",
-    "**Want these as soon as we spot them?** The season pass sends instant alerts all season for $19, one payment. "
-    "[The Internship Playbook](https://internsignal.com/#pricing) ($29) shows how I landed two NASA internships "
+    "**Want these as soon as we spot them?** The season pass sends instant alerts all season for $9, one payment. "
+    "[The Internship Playbook](https://internsignal.com/#pricing) ($19) shows how I landed two NASA internships "
     "and a defense-industry internship by networking first.",
     "",
     "[See the plans](https://internsignal.com/#pricing)",
