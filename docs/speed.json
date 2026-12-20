@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 91,
+ "postings_measured": 92,
  "median_min": 4,
  "p90_min": 210,
  "within_60_min_pct": 68,
@@ -29,6 +29,7 @@
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 0,
   "McWane": 125,
+  "Moloco": 5,
   "NielsenIQ": 703,
   "OpusClip": 3,
   "Pacific Fusion": 0,
@@ -48,5 +49,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-20T12:27Z"
+ "updated": "2026-12-20T12:45Z"
 }
