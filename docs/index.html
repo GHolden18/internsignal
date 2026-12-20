@@ -54,6 +54,13 @@
   .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
   .companies strong { color:var(--ink); font-weight:600; }
   .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
+  .speed { display:grid; grid-template-columns:auto minmax(0,1fr); gap:36px; align-items:center; margin:16px 0 0; background:#07090d; color:#eef2f8; border-radius:14px; padding:28px 32px; }
+  .speed[hidden] { display:none; }
+  .sp-num b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:64px; line-height:1; letter-spacing:-.04em; color:#5b9bff; }
+  .sp-num span { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:#c8d3e3; }
+  .sp-txt h3 { margin:0 0 6px; font-size:20px; } .sp-txt p { margin:0; color:#c8d3e3; font-size:15px; line-height:1.55; }
+  .sp-txt .sp-fine { margin-top:8px; font-size:13px; } .sp-fine a { color:#5b9bff; }
+  @media (max-width:640px) { .speed { grid-template-columns:1fr; gap:14px; padding:22px; } .sp-num b { font-size:48px; } }
   .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
   .why h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
   .why p { margin:0; color:var(--muted); font-size:15px; }
@@ -67,6 +74,8 @@
   .row { display:grid; grid-template-columns:minmax(0,1fr) 180px 110px; gap:16px; align-items:center; padding:14px 18px; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
   .row:last-child { border-bottom:0; }
   .row:hover { background:#f5f8ff; }
+  .row { position:relative; } .row a.go { color:inherit; text-decoration:none; } .row a.go::after { content:""; position:absolute; inset:0; }
+  .who { position:relative; z-index:1; display:inline-block; margin-top:6px; font-size:12.5px; font-weight:600; color:#1f6feb; text-decoration:none; } .who:hover { text-decoration:underline; }
   .row b { font-weight:600; font-size:15px; display:block; }
   .tags { display:flex; gap:6px; flex-wrap:wrap; margin-top:5px; }
   .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
@@ -173,6 +182,15 @@
     <div><h3>Every engineer</h3><p>Mechanical, electrical, aerospace, software, systems and more. Filter by field or company.</p></div>
   </section>
 
+  <section class="speed" id="speed" hidden>
+    <div class="sp-num"><b id="sp-med">–</b><span>median catch time</span></div>
+    <div class="sp-txt">
+      <h3>Measured, not promised.</h3>
+      <p>Other internship boards say they check company sites every 15 minutes. We time ours: from the moment a company publishes a role to the moment it shows up here, across the last <b id="sp-n">–</b> postings we could time in the past 30 days.</p>
+      <p class="sp-fine"><a href="speed.json">See the raw numbers</a> · updated with every scan</p>
+    </div>
+  </section>
+
   <section class="playbook" id="playbook">
     <div class="pb-bg" aria-hidden="true"></div>
     <div class="pb-in">
@@ -265,11 +283,14 @@ function ago(t) {
 }
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
+// "Who to message": LinkedIn people search for the company's university recruiters (playbook ch. 2 explains the rest).
+const who = c => "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(`${c} university recruiter`);
+
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
-    return `<a class="row" href="${esc(j.url)}" target="_blank" rel="noopener"><div><b>${esc(j.title)}</b><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></a>`;
+    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div><a class="who" href="${who(j.company)}" target="_blank" rel="noopener nofollow" title="Find recruiters and engineers at ${esc(j.company)} on LinkedIn">Who to message ↗</a></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
   }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
 }
@@ -282,8 +303,9 @@ function filters() {
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
 fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  // Engineering roles only: drop postings tagged purely as business roles.
-  jobs = (d.jobs || []).filter(j => !(j.fields || []).every(f => f === "business"));
+  // Engineering roles only (same rule as paid alerts and the weekly roundup): drop postings
+  // tagged only "other" or "business" (accounting, marketing, HR and similar internships).
+  jobs = (d.jobs || []).filter(j => (j.fields || []).some(f => f !== "other" && f !== "business"));
   jobs.sort((a, b) => seenAt(b) - seenAt(a));
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;
@@ -305,6 +327,9 @@ fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
   if (!(s.postings_measured >= 20) || s.median_min == null) return;
   document.getElementById("s-speed").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
   document.getElementById("s-speed-l").textContent = "Median catch time";
+  document.getElementById("sp-med").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
+  document.getElementById("sp-n").textContent = Number(s.postings_measured).toLocaleString("en-US");
+  document.getElementById("speed").hidden = false;
 }).catch(() => {});
 </script>
 <script>
