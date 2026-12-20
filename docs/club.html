@@ -103,7 +103,15 @@
 <script>
 const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/club";
 const $ = id => document.getElementById(id);
-const code0 = (new URLSearchParams(location.search).get("c") || "").trim().toLowerCase();
+// Find the club code however the link arrived: ?c=CODE, a mangled ?c%3DCODE (some mail apps encode the "="),
+// #CODE, or /c/CODE (the 404 page forwards those here).
+function findCode() {
+  let s = location.search + " " + location.hash;
+  try { s = decodeURIComponent(decodeURIComponent(s)); } catch (e) {}
+  const m = s.match(/[?&#\s]c=([a-z0-9-]{3,40})/i) || location.hash.match(/^#([a-z0-9-]{3,40})$/i);
+  return m ? m[1].toLowerCase() : "";
+}
+const code0 = findCode();
 $("code").value = code0;
 
 function show(info) {
