@@ -21,7 +21,6 @@ h3 { font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--muted);
 .row { display:grid; grid-template-columns:minmax(0,1fr) 200px 140px; gap:16px; align-items:center; padding:14px 18px; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
 .row:last-child { border-bottom:0; } .row:hover { background:#f5f8ff; }
 .row { position:relative; } .row a.go { color:inherit; text-decoration:none; } .row a.go::after { content:""; position:absolute; inset:0; }
-.who { position:relative; z-index:1; display:inline-block; margin-top:6px; font-size:12.5px; font-weight:600; text-decoration:none; } .who:hover { text-decoration:underline; }
 .row b { font-weight:600; font-size:15px; display:block; }
 .loc { font-size:14px; color:var(--muted); } .age { font-size:13px; color:var(--muted); text-align:right; }
 .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }

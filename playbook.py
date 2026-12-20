@@ -130,6 +130,7 @@ def main():
 <title>The Internship Playbook: how to land an engineering internship (free) · InternSignal</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}/playbook/">
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an engineering internship","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","isAccessibleForFree":true,"author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="The Internship Playbook (free)">
 <meta property="og:description" content="{E(desc)}">
