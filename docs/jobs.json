@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:06Z",
+ "updated": "2026-12-20T17:11Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -5588,20 +5588,6 @@
    "ck": "clera",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "ab:clera:29d019b7-7fc8-49d5-b1ea-2d2af15c910f",
-   "title": "Founders Associate Intern",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/29d019b7-7fc8-49d5-b1ea-2d2af15c910f",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T17:18:30.329+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
