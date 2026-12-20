@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:45Z",
+ "updated": "2026-12-20T17:06Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -6730,48 +6730,6 @@
     "other"
    ],
    "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "ab:clera:ff8fe624-e8a7-4e88-b326-e4f2fabb4977",
-   "title": "Strategy & Operations Working Student",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/ff8fe624-e8a7-4e88-b326-e4f2fabb4977",
-   "posted": "2026-12-13",
-   "posted_at": "2026-12-13T17:21:03.983+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-12-13T00:00Z"
-  },
-  {
-   "id": "ab:clera:e1c03ea2-7675-47c3-bf44-ec5f061ef7c9",
-   "title": "Working Student GTM",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/e1c03ea2-7675-47c3-bf44-ec5f061ef7c9",
-   "posted": "2026-12-13",
-   "posted_at": "2026-12-13T17:20:16.660+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-13T00:00Z"
-  },
-  {
-   "id": "ab:clera:2156ba17-fcf4-4216-bf3a-f77fa567d427",
-   "title": "Strategic Operations Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/2156ba17-fcf4-4216-bf3a-f77fa567d427",
-   "posted": "2026-12-13",
-   "posted_at": "2026-12-13T17:21:52.781+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-12-13T00:00Z"
   },
   {
    "id": "sr:WesternDigital:744000166813459",

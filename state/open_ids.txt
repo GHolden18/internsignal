@@ -187,7 +187,6 @@ ab:cheiron:e193c411-f175-480e-a341-72e7131e009a
 ab:clasp-group:f8d587df-da38-414f-abba-92c78eff7eff
 ab:clera:10907156-2dec-4897-b016-747cd05a41e8
 ab:clera:2054a9ed-4229-4e36-8600-a6e2e68ba9d7
-ab:clera:2156ba17-fcf4-4216-bf3a-f77fa567d427
 ab:clera:29d019b7-7fc8-49d5-b1ea-2d2af15c910f
 ab:clera:404383af-6bdd-437c-a98b-e4f2862630e8
 ab:clera:5280779a-bcd0-499c-9c3b-41e5dc493092
@@ -195,8 +194,6 @@ ab:clera:5bf4d6bd-713e-4324-9294-4dc91cafc866
 ab:clera:75aac028-a5c2-4947-bf89-65da8818b96f
 ab:clera:8ac1ca93-b14d-4005-b7ae-a530a328a0b7
 ab:clera:d3c69268-3324-4a84-b911-7a4303672767
-ab:clera:e1c03ea2-7675-47c3-bf44-ec5f061ef7c9
-ab:clera:ff8fe624-e8a7-4e88-b326-e4f2fabb4977
 ab:clickhouse:558c0c16-5fde-407a-966b-7a2255d3531b
 ab:cobot:413b33ca-8093-484e-9fc7-a434ed1e2686
 ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27
