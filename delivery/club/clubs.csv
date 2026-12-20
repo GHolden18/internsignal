@@ -1,0 +1,49 @@
+code,club,school,email_domain,contact_email,contact_note,source
+aiaa-ucla,AIAA at UCLA,UCLA,ucla.edu,aiaa@g.ucla.edu,club address,https://www.seas.ucla.edu/aiaa/contact.html
+aiaa-uf,AIAA UF,University of Florida,ufl.edu,ufl.aiaa.vpexternal@gmail.com,VP External (club role address),https://mae.ufl.edu/students/organizations/aiaa
+aiaa-uw,AIAA UW,University of Washington,uw.edu,aiaauw@uw.edu,club address,https://sites.uw.edu/aiaa
+aiaa-mines,AIAA Mines,Colorado School of Mines,mines.edu,ccsmith1@mines.edu,Membership & Outreach officer (personal school address; no club address listed),https://orgs.mines.edu/aiaa/?p=301
+aiaa-csu,AIAA CSU,Colorado State University,colostate.edu,aiaa.coloradostate@gmail.com,club address,https://www.engr.colostate.edu/organizations/aiaa/?p=813
+aiaa-nd,AIAA Notre Dame,University of Notre Dame,nd.edu,aiaa@nd.edu,club address,https://sites.nd.edu/aiaa-club
+aiaa-nmsu,AIAA NMSU,New Mexico State University,nmsu.edu,nmsu_aiaa@nmsu.edu,club address,https://mae.nmsu.edu/academic-programs/student-orgs/aiaa.html
+masa-umich,MASA (Michigan Aeronautical Science Association),University of Michigan,umich.edu,masaleads@umich.edu,team leads address,https://masa.engin.umich.edu/Contact/
+bsli-osu,Buckeye Space Launch Initiative,Ohio State University,osu.edu,ENG-buckeyesli@osu.edu,club address,https://u.osu.edu/rocket
+rocketry-rochester,UR Rocketry,University of Rochester,rochester.edu,rocketry.rochester@gmail.com,club address,https://ccc.rochester.edu/rocketry/contact-us/
+rocketry-wvu,WVU Experimental Rocketry,West Virginia University,wvu.edu,wvurocketry@gmail.com,club address,https://experimentalrocketry.orgs.wvu.edu/contact-us
+rocketry-uf,Swamp Launch Rocket Team,University of Florida,ufl.edu,swamplaunch@mae.ufl.edu,team address,https://mae.ufl.edu/students/organizations/swamp-launch-rocket-team/
+rocketry-washu,WURocketry,Washington University in St. Louis,wustl.edu,wurocketry@gmail.com,club address,https://mckelveyconnect.washu.edu/organizations/wurocketry/
+seds-purdue,Purdue SEDS,Purdue University,purdue.edu,purdue@chapter.seds.org,club address,https://engineering.purdue.edu/AAE/academics/studentorgs/seds/contact.html
+seds-case,SEDS CWRU,Case Western Reserve University,case.edu,seds.cwru@gmail.com,club address,https://community.case.edu/seds/contact-us/
+seds-arizona,Arizona SEDS,University of Arizona,arizona.edu,arizonaseds@gmail.com,club address,https://seds.arizona.edu
+seds-uw,SEDS UW,University of Washington,uw.edu,seds@uw.edu,club address,https://sites.uw.edu/seds
+seds-gatech,SEDS Georgia Tech,Georgia Tech,gatech.edu,seds.gatech@gmail.com,CHECK: read from a broken link on their site,https://sites.gatech.edu/seds/about
+seds-ucsd,SEDS UCSD,UC San Diego,ucsd.edu,seds.ucsd@gmail.com,club address,https://studentorg.ucsd.edu/Home/Details/17338
+swe-mit,MIT SWE,MIT,mit.edu,swe-exec@mit.edu,exec board address,https://www.mit.edu/~swe/contact.html
+swe-case,SWE Case Western,Case Western Reserve University,case.edu,sweexec@case.edu,exec board address,https://community.case.edu/SWE/
+swe-mtu,SWE Michigan Tech,Michigan Technological University,mtu.edu,swe@mtu.edu,club address,https://involvement.mtu.edu/organization/society-of-women-engineers
+swe-ucdavis,SWE UC Davis,UC Davis,ucdavis.edu,sweofficers@ucdavis.edu,officers address,https://aggielife.ucdavis.edu/swe/contact-us/
+swe-rutgers,Rutgers SWE,Rutgers University,rutgers.edu,ru.swe.evp@gmail.com,External VP (club role address),https://swe.rutgers.edu/contactus.html
+swe-nd,SWE Notre Dame,University of Notre Dame,nd.edu,swe@nd.edu,club address,https://sites.nd.edu/swe/contact-us/
+swe-ku,KU SWE,University of Kansas,ku.edu,kusocietyofwomenengineers@gmail.com,club address,https://ceae.ku.edu/swe
+swe-wisc,SWE UW-Madison,University of Wisconsin-Madison,wisc.edu,sweofficersuw@gmail.com,officers address,https://swe.slc.engr.wisc.edu/staff-type/executive-board/
+asme-njit,ASME NJIT,NJIT,njit.edu,asme.njit@gmail.com,club address,https://asme.njit.edu/contact.html
+asme-ucsd,ASME UCSD,UC San Diego,ucsd.edu,asme@ucsd.edu,club address,https://studentorg.ucsd.edu/Home/Details/18568
+asme-umn,ASME Minnesota,University of Minnesota,umn.edu,asme@umn.edu,club address,https://gopherlink.umn.edu/0493/
+asme-binghamton,ASME Binghamton,Binghamton University,binghamton.edu,asme@binghamtonsa.org,club address,https://www.binghamton.edu/mechanical-engineering/about/student-groups/asme.html
+asme-usc,ASME USC,University of Southern California,usc.edu,uscasme@gmail.com,membership address,https://ame.usc.edu/?p=1592
+asme-nau,ASME NAU,Northern Arizona University,nau.edu,asmenau@gmail.com,club address,https://in.nau.edu/mechanical-engineering/welcome-to-asme/
+ieee-utexas,IEEE UT,UT Austin,utexas.edu,ieee@ieeeut.org,club address,https://ieee.ece.utexas.edu/contact
+ieee-ncsu,IEEE at NC State,NC State,ncsu.edu,ieeestudentbranch@ncsu.edu,club address,https://ewh.ieee.org/sb/nc/ncsu/
+ieee-buffalo,UB IEEE,University at Buffalo,buffalo.edu,ieee@buffalo.edu,club address,https://ieee.eng.buffalo.edu/contact-us/index.html
+ieee-ucsd,IEEE UCSD,UC San Diego,ucsd.edu,ieee@ucsd.edu,club address,https://studentorg.ucsd.edu/Home/Details/17345
+ieee-scu,SCU IEEE,Santa Clara University,scu.edu,ieeescu@gmail.com,officers address,https://ewh.ieee.org/sb/scv/scu/contact.html
+ieee-montanastate,IEEE Montana State,Montana State University,montana.edu,ieee.montanastateuniversity@gmail.com,club address,https://montana.edu/ieee
+ieee-lsu,IEEE LSU,Louisiana State University,lsu.edu,ieee.lsu2021@gmail.com,club address,https://tigerlink.lsu.edu/ieee/home/
+ieee-binghamton,IEEE Binghamton,Binghamton University,binghamton.edu,ieee@binghamtonsa.org,club address,https://bengaged.binghamton.edu/ieee
+asce-nd,ASCE Notre Dame,University of Notre Dame,nd.edu,asce@nd.edu,club address,https://asce.nd.edu/contact-us/
+asce-berkeley,Cal ASCE,UC Berkeley,berkeley.edu,calasceofficers@gmail.com,officers address,https://www.asce.berkeley.edu/contact
+asce-utah,ASCE at the U,University of Utah,utah.edu,asce.uofu@gmail.com,club address,https://www.civil.utah.edu/asce-student-chapter
+asce-ku,ASCE KU,University of Kansas,ku.edu,ascekuchapter@gmail.com,club address,https://ceae.ku.edu/asce
+asce-case,ASCE Case Western,Case Western Reserve University,case.edu,cwru.asce@gmail.com,club address,https://community.case.edu/ASCE/
+asce-utexas,ASCE UT Austin,UT Austin,utexas.edu,utexas.asce@gmail.com,club address,https://sites.utexas.edu/sec/organizations/asce/
+asce-uvm,ASCE UVM,University of Vermont,uvm.edu,asce@uvm.edu,club address,https://www.uvm.edu/cems/american-society-civil-engineers-asce
