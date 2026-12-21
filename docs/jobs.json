@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:33Z",
+ "updated": "2026-12-21T14:41Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -29627,20 +29627,6 @@
    "ck": "brex",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-09T00:00Z"
-  },
-  {
-   "id": "ab:adaptivesecurity:65a632db-db1a-47ae-9d10-1057c5640c24",
-   "title": "GTM Intern - Winter/Spring",
-   "location": "LA",
-   "url": "https://jobs.ashbyhq.com/adaptivesecurity/65a632db-db1a-47ae-9d10-1057c5640c24",
-   "posted": "2026-11-09",
-   "posted_at": "2026-11-09T19:04:28.602+00:00",
-   "company": "Adaptive Security",
-   "ck": "adaptivesecurity",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
