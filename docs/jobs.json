@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:29Z",
+ "updated": "2026-12-21T18:33Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -14307,20 +14307,6 @@
    "ck": "costellomedical",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "wk:pacific-defense:C5EDC22A89",
-   "title": "Software Engineering Intern- Mukilteo, WA",
-   "location": "Mukilteo, Washington, United States",
-   "url": "https://apply.workable.com/j/C5EDC22A89",
-   "posted": "2026-12-03",
-   "posted_at": "",
-   "company": "Pacific Defense",
-   "ck": "pacificdefense",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
