@@ -22149,5 +22149,38 @@
    "chemical",
    "energy"
   ]
+ },
+ {
+  "key": "sambanova",
+  "name": "SambaNova Systems",
+  "ats": "greenhouse",
+  "slug": "sambanovasystems",
+  "fields": [
+   "electrical",
+   "software"
+  ]
+ },
+ {
+  "key": "span",
+  "name": "Span",
+  "ats": "ashby",
+  "slug": "span",
+  "fields": [
+   "electrical",
+   "mechanical",
+   "software",
+   "energy"
+  ]
+ },
+ {
+  "key": "locusrobotics",
+  "name": "Locus Robotics",
+  "ats": "greenhouse",
+  "slug": "locusrobotics",
+  "fields": [
+   "mechanical",
+   "electrical",
+   "software"
+  ]
  }
 ]

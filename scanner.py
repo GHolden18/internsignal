@@ -42,10 +42,11 @@ FIELDS = {
     "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics",
     "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality",
     "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls",
-    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile",
+    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile",
     "civil": r"civil|structural|construction|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental",
     "chemical": r"chemical|process engineer|battery|\bcells?\b|chemistry|materials science",
-    "industrial": r"industrial|manufacturing engineer|operations|supply chain|lean|production (?:engineer|planning|control)",
+    # Bare "operations" is usually a business role (sales/people/fund operations), so only engineering kinds count.
+    "industrial": r"industrial|manufacturing engineer|(?:technical|manufacturing|plant|production|space) operations|operations (?:engineer|research)|supply chain|lean|production (?:engineer|planning|control)",
     "biomedical": r"biomedical|medical|clinical|bio",
     "nuclear": r"nuclear|reactor|fusion",
     "systems": r"systems|integration|test|validation|reliability",
@@ -111,12 +112,24 @@ def is_intern(title):
     return bool(INTERN_RE.search(title))
 
 
+# Words that make a role non-engineering (InternSignal is engineering-only), unless the title
+# also names engineering work: "Sales Data Analyst Intern" is sales, "Sales Engineer Intern" is not.
+NON_ENG_RE = re.compile(r"\b(legal|counsel|paralegal|marketing|sales|finance|financial|accounting|accountant|recruit\w*|"
+                        r"talent|human resources|people (?:operations|partner)|mba|medical writ\w*|middle office|"
+                        r"trade operations|creative|communications|public relations|brand|social media|investment|"
+                        r"equity|tax|audit|treasury)\b", re.I)
+ENG_WORD_RE = re.compile(r"engineer|developer|scientist|technician|programmer|robotic|hardware|software|firmware|"
+                         r"mechanical|electrical|aerospace|civil|chemical|nuclear|cyber", re.I)
+
+
 def tag_fields(title):
     t = title.lower()
     tags = [name for name, pat in FIELDS.items() if re.search(pat, t)]
     # "Engineering Intern" and the like name no field but are still engineering roles.
     if not tags and re.search(r"engineer", t):
         tags = ["engineering"]
+    if NON_ENG_RE.search(t) and not ENG_WORD_RE.search(t):
+        tags = ["business"]
     return tags or ["other"]
 
 
@@ -450,6 +463,8 @@ def main():
         end_fp = hashlib.md5(("\n".join(sorted(p["id"] for p in open_now)) + "\n").encode()).hexdigest()
         save(cache_path, {"fp": end_fp, "last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
 
+    for p in open_now:  # carried-over postings get the current tagging rules too
+        p["fields"] = tag_fields(p["title"])
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
     save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "tracked": len(companies), "jobs": open_now})
