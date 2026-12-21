@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-21T17:06Z",
+ "updated": "2026-12-21T17:16Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:clera:d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
+   "title": "Working Student GTM",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:13:36.148+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T17:16Z"
+  },
+  {
+   "id": "ab:clera:cfc104d5-9088-4437-a14c-63f996c717bf",
+   "title": "Strategy & Operations Working Student",
+   "location": "United States (Remote)",
+   "url": "https://jobs.ashbyhq.com/Clera/cfc104d5-9088-4437-a14c-63f996c717bf",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:14:42.526+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T17:16Z"
+  },
+  {
+   "id": "ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
+   "title": "Strategic Operations Intern",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:15:31.149+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T17:16Z"
+  },
   {
    "id": "gh:motional:8240616003",
    "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Onboard Operating System)",
