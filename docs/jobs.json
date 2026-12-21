@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:05Z",
+ "updated": "2026-12-21T17:06Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -5947,20 +5947,6 @@
    "ck": "celonis",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "ab:clera:2054a9ed-4229-4e36-8600-a6e2e68ba9d7",
-   "title": "Marketing Intern",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/2054a9ed-4229-4e36-8600-a6e2e68ba9d7",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T17:28:43.886+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
