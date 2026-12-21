@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:48Z",
+ "updated": "2026-12-21T16:52Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -32306,20 +32306,6 @@
    "ck": "zoox",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-02T00:00Z"
-  },
-  {
-   "id": "gh:divergent:5393537008",
-   "title": "Summer 2027 Data & Process Analytics Intern",
-   "location": "Torrance, California, United States",
-   "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008",
-   "posted": "2026-11-02",
-   "posted_at": "2026-11-02T15:54:23-05:00",
-   "company": "Divergent",
-   "ck": "divergent",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-02T00:00Z"
   },
