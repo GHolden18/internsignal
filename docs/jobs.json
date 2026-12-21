@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:42Z",
+ "updated": "2026-12-21T16:48Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -14555,20 +14555,6 @@
    "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969663002",
    "posted": "2026-12-02",
    "posted_at": "2026-12-02T15:52:53-05:00",
-   "company": "KnowBe4",
-   "ck": "knowbe4",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
-   "id": "gh:knowbe4:8969827002",
-   "title": "Sales Development Representative Intern(Fluent in Italian) (Located in the Netherlands)",
-   "location": "Utrecht, Netherlands",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969827002",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T16:22:10-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -32803,12 +32789,12 @@
    "first_seen": "2026-11-02T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919174002",
+   "id": "gh:knowbe4:8919154002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
+   "location": "Clearwater, FL",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:20:46-05:00",
+   "posted_at": "2026-11-01T14:21:41-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -32817,12 +32803,12 @@
    "first_seen": "2026-11-01T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919154002",
+   "id": "gh:knowbe4:8919174002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Clearwater, FL",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:21:41-05:00",
+   "posted_at": "2026-11-01T14:20:46-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41278,12 +41264,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41292,12 +41278,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
