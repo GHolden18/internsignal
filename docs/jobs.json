@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T14:58Z",
+ "updated": "2026-12-21T15:11Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:oscar:8484120",
+   "title": "Product Design Intern",
+   "location": "New York, New York, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:08:27-05:00",
+   "company": "Oscar Health",
+   "ck": "oscar",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T15:11Z"
+  },
   {
    "id": "gh:motional:8238599003",
    "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
