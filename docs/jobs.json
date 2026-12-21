@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T18:40Z",
+ "updated": "2026-12-21T18:43Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:airbnb:8506861",
+   "title": "Data Science Intern, Guest & Host (PhD)",
+   "location": "San Francisco, CA",
+   "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T13:43:22-05:00",
+   "company": "Airbnb",
+   "ck": "airbnb",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T18:43Z"
+  },
   {
    "id": "sr:BoschGroup:744000168250950",
    "title": "AI-Native Software Engineering Intern",
