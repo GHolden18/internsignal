@@ -1694,6 +1694,7 @@ gh:lucidmotors:5290790007
 gh:lucidmotors:5290796007
 gh:lucidmotors:5290803007
 gh:lucidmotors:5290807007
+gh:lucidmotors:5290811007
 gh:lucidmotors:5290815007
 gh:lucidmotors:5290820007
 gh:lucidmotors:5290822007

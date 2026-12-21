@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T22:37Z",
+ "updated": "2026-12-21T22:41Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:lucidmotors:5290811007",
+   "title": "AME Intern - Logistics Engineering",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:40:10-05:00",
+   "company": "Lucid Motors",
+   "ck": "lucid",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-21T22:41Z"
+  },
   {
    "id": "gh:motional:8241034003",
    "title": "2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation)",
@@ -9472,12 +9486,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -9486,12 +9500,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
