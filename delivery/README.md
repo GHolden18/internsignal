@@ -22,6 +22,21 @@ Function secrets (Supabase dashboard > Edge Functions > Secrets):
 To update the guide: upload a new PDF over `playbook/master.pdf`. Future downloads use it.
 To resend a link: clear `emailed_at` for the order and resend the event from the Stripe dashboard.
 
+## Invite link email (`invite-welcome` function)
+
+Buttondown's own confirm and welcome emails can't carry a per-person link on the Basic plan, so right after
+someone confirms, Buttondown's webhook (Settings > API > Webhooks, event `subscriber.confirmed`) calls
+`invite-welcome`, which emails them "You're in. Here's your invite link" from founder@internsignal.com with
+`internsignal.com/?ref=<their referral_code>`. One email per subscriber ever (table `public.invite_welcome`);
+it follows the invite program's `referral_settings` switches. Deploy with verify_jwt off.
+
+```sql
+create table if not exists public.invite_welcome (
+  subscriber_id text primary key, email text not null, referral_code text not null,
+  sent_at timestamptz not null default now());
+alter table public.invite_welcome enable row level security;
+```
+
 ## Invite program (`referral` function)
 
 Invite 3 friends, get one free month of instant alerts. Rules Gabe agreed (Dec 19, 2026): a friend counts
