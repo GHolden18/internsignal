@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T15:20Z",
+ "updated": "2026-12-21T15:24Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "wk:weekday-1:7E8954C33A",
+   "title": "Marketing Intern",
+   "location": "Mumbai, Maharashtra, India",
+   "url": "https://apply.workable.com/j/7E8954C33A",
+   "posted": "2026-12-21",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-21T15:24Z"
+  },
   {
    "id": "gh:oscar:8484120",
    "title": "Product Design Intern",
