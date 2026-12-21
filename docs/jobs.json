@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:04Z",
+ "updated": "2026-12-21T19:05Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -9694,20 +9694,6 @@
    "ck": "krollbondratingagency",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "ab:opusclip:1f7e202a-9558-4ea1-a135-e3d4e1f02f9c",
-   "title": "Chief of Staff Intern",
-   "location": "Mountain View",
-   "url": "https://jobs.ashbyhq.com/opusclip/1f7e202a-9558-4ea1-a135-e3d4e1f02f9c",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T23:36:00.155+00:00",
-   "company": "OpusClip",
-   "ck": "opusclip",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
