@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T09:20Z",
+ "updated": "2026-12-21T09:55Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "ab:spaice-tech:e3f67cc8-c383-478a-89dc-bd535605cd9b",
+   "title": "Computer Vision Engineer Intern",
+   "location": "London",
+   "url": "https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T09:55:01.696+00:00",
+   "company": "SPAICE Technology",
+   "ck": "spaicetech",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-21T09:55Z"
+  },
   {
    "id": "sr:BoschGroup:744000168172389",
    "title": "[Bosch R&D - Internship] Product Development Intern (Mechanical)",

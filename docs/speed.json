@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 103,
+ "postings_measured": 104,
  "median_min": 5,
  "p90_min": 414,
  "within_60_min_pct": 63,
@@ -43,6 +43,7 @@
   "Renesas Electronics": 30,
   "Robert Bosch Venture Capital": 173,
   "SOCOTEC Global": 104,
+  "SPAICE Technology": 0,
   "SPLC": 4,
   "Strava": 1,
   "Superhuman": 2,
@@ -52,5 +53,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T09:20Z"
+ "updated": "2026-12-21T09:55Z"
 }

@@ -617,6 +617,7 @@ ab:snowflake:aada80b0-a940-4441-89c0-08d929db38a7
 ab:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8
 ab:snowflake:cffe3bcc-9a6c-41ef-b35c-379be6966fb9
 ab:spacial:67b76194-6cc0-4d37-a3e3-c21a14ff4a26
+ab:spaice-tech:e3f67cc8-c383-478a-89dc-bd535605cd9b
 ab:standinsurance:3b895f53-9bb3-4b0f-a6da-6745a7736f58
 ab:starfish-space-inc:0ec96f1b-710f-4109-b08a-028defb755fe
 ab:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d
