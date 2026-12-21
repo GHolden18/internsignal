@@ -8,11 +8,20 @@ Sends only to subscribers tagged paid-season (bought alerts) or referral-month
 (a free month earned by inviting 3 friends; see delivery/referral) or club-month
 (a free month from a student club code; see delivery/club).
 """
-import json, os, sys, urllib.request
+import json, os, sys, time, urllib.error, urllib.request
 
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
 new = json.load(open(os.path.join(root, "out", "new.json")))
+# Alerts Buttondown refused on an earlier run wait here (out/ stays on the scanner's disk) and go out
+# with the next one. Anything older than 6 hours is dropped: it isn't "just opened" any more.
+UNSENT = os.path.join(root, "out", "unsent.json")
+try:
+    waiting = [p for p in json.load(open(UNSENT)) if time.time() - p["queued_at"] < 6 * 3600]
+except (FileNotFoundError, ValueError):
+    waiting = []
+ids_now = {p["id"] for p in new}
+new += [p for p in waiting if p["id"] not in ids_now]
 # Paid alerts are for engineering roles: skip postings tagged only "other" or "business"
 # (the big company list also carries accounting, sales, HR and similar internships).
 new = [p for p in new if set(p.get("fields") or ["other"]) - {"other", "business"}]
@@ -37,6 +46,8 @@ first = new[0]
 subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) - 1} more)" if len(new) > 1 else "")
 
 H = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
+# Buttondown refuses (400 sending_requires_confirmation) a key's first about_to_send without this header.
+SEND_H = {**H, "X-Buttondown-Live-Dangerously": "true"}
 
 def tag_ids():
     """Buttondown filters need tag ids, not names."""
@@ -63,7 +74,15 @@ req = urllib.request.Request(
     data=json.dumps({"subject": subject[:140], "body": body, "status": status,
                      "filters": {"predicate": "or", "groups": [], "filters": [
                          {"field": "subscriber.tags", "operator": "contains", "value": t} for t in alert_tags]}}).encode(),
-    headers=H,
+    headers=SEND_H if status == "about_to_send" else H,
 )
-with urllib.request.urlopen(req, timeout=30) as r:
-    print("buttondown", r.status, status)
+try:
+    with urllib.request.urlopen(req, timeout=30) as r:
+        print("buttondown", r.status, status)
+except urllib.error.HTTPError as e:
+    # A refusal means nothing was sent, so it's safe to try these again on the next run.
+    json.dump([{**p, "queued_at": p.get("queued_at", time.time())} for p in new], open(UNSENT, "w"))
+    print(f"ALERT NOT SENT: buttondown {e.code} {e.read().decode(errors='replace')[:500]}")
+    sys.exit(1)
+if os.path.exists(UNSENT):
+    os.remove(UNSENT)
