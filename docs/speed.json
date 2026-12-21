@@ -1,7 +1,7 @@
 {
  "window_days": 30,
- "postings_measured": 144,
- "median_min": 4,
+ "postings_measured": 145,
+ "median_min": 3,
  "p90_min": 342,
  "within_60_min_pct": 69,
  "by_company_median_min": {
@@ -34,6 +34,7 @@
   "GoFundMe": 1,
   "Happyrobot": 1,
   "Hearst": 2,
+  "Heron Power": 3,
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
   "Intuitive Surgical": 1592,
@@ -69,5 +70,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T22:07Z"
+ "updated": "2026-12-21T22:11Z"
 }

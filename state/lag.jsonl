@@ -152,3 +152,4 @@
 {"id": "gh:formlabs:8488495", "company": "Formlabs", "title": "Talent Brand Intern (Summer 2027)", "posted_at": "2026-12-21T15:46:15-05:00", "first_seen": "2026-12-21T20:46Z", "lag_min": 0, "suspect": false}
 {"id": "gh:axontalentcommunity:7837133003", "company": "Axon", "title": "2027 US Software Engineering Internship", "posted_at": "2026-08-07T17:47:26-04:00", "first_seen": "2026-12-21T21:11Z", "lag_min": 195804, "suspect": true}
 {"id": "gh:nuro:8470431", "company": "Nuro", "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction", "posted_at": "2026-12-21T17:06:48-05:00", "first_seen": "2026-12-21T22:07Z", "lag_min": 0, "suspect": false}
+{"id": "ab:heron-power:2289ac70-b237-4500-b429-76a725fdbb6a", "company": "Heron Power", "title": "Intern, Power Electronics Engineer, Fall 2027", "posted_at": "2026-12-21T22:07:59.202+00:00", "first_seen": "2026-12-21T22:11Z", "lag_min": 3, "suspect": false}

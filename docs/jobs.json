@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T22:07Z",
+ "updated": "2026-12-21T22:11Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:heron-power:2289ac70-b237-4500-b429-76a725fdbb6a",
+   "title": "Intern, Power Electronics Engineer, Fall 2027",
+   "location": "Scotts Valley",
+   "url": "https://jobs.ashbyhq.com/heron-power/2289ac70-b237-4500-b429-76a725fdbb6a",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T22:07:59.202+00:00",
+   "company": "Heron Power",
+   "ck": "heronpower",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-21T22:11Z"
+  },
   {
    "id": "gh:nuro:8470431",
    "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
@@ -43215,6 +43229,34 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
+   "id": "gh:dlrgroup:5441384008",
+   "title": "Mechanical Engineering Intern | Summer 2027",
+   "location": "Denver, Colorado, United States; Phoenix, Arizona, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441384008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T14:26:13-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:dlrgroup:5441865008",
+   "title": "Mechanical Engineering Intern | Summer 2027",
+   "location": "Overland Park, Kansas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T19:16:39-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
    "id": "gh:dlrgroup:5441863008",
    "title": "Mechanical Engineering Intern | Summer 2027",
    "location": "Dallas, Texas, United States; Houston, Texas, United States",
@@ -43249,34 +43291,6 @@
    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T13:00:21-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:dlrgroup:5441384008",
-   "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Denver, Colorado, United States; Phoenix, Arizona, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441384008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T14:26:13-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:dlrgroup:5441865008",
-   "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Overland Park, Kansas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:16:39-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
