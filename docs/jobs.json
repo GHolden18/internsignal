@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:22Z",
+ "updated": "2026-12-21T19:24Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -25009,20 +25009,6 @@
    "first_seen": "2026-11-16T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4727535006",
-   "title": "Spring 2027: Service Desk Co-op (January to June)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727535006",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T10:04:04-05:00",
-   "company": "SharkNinja",
-   "ck": "sharkninjaoperatingllc",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
    "id": "gh:sharkninjaoperatingllc:4721309006",
    "title": "Summer 2027: HW UX/UI Design Intern (May through August)",
    "location": "Needham, MA, United States",
@@ -27605,20 +27591,6 @@
    "ck": "lightmatter",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "gh:lightmatter:5479684008",
-   "title": "Packaging Mechanical Design Internship - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5479684008?gh_jid=5479684008",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T17:49:07-05:00",
-   "company": "Lightmatter",
-   "ck": "lightmatter",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
