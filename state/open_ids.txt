@@ -848,8 +848,6 @@ gh:astranis:4718211006
 gh:astranis:4725805006
 gh:astronicscorporation:4458283009
 gh:astronicscorporation:4508864009
-gh:attainpartners:5485402008
-gh:attainpartners:5485427008
 gh:auterion:8928210002
 gh:auterion:8963913002
 gh:axontalentcommunity:7978840003
