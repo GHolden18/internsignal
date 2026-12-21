@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:53Z",
+ "updated": "2026-12-21T14:58Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -40234,20 +40234,6 @@
    "ck": "hex",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
-   "id": "gh:rfsmart:5433175008",
-   "title": "Human Resource Intern - Summer 2027",
-   "location": "Jacksonville, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/rfsmart/jobs/5433175008",
-   "posted": "2026-10-12",
-   "posted_at": "2026-10-12T11:28:57-04:00",
-   "company": "RF-SMART",
-   "ck": "rfsmart",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-12T00:00Z"
   },
