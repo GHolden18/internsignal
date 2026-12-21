@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:21Z",
+ "updated": "2026-12-21T13:25Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -65997,20 +65997,6 @@
     "software"
    ],
    "first_seen": "2023-09-12T00:00Z"
-  },
-  {
-   "id": "gh:databricks:6866534002",
-   "title": "Software Engineering Intern (2027 Start) - Amsterdam",
-   "location": "Amsterdam, Netherlands",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
-   "posted": "2023-09-01",
-   "posted_at": "2023-09-01T07:35:43-04:00",
-   "company": "Databricks",
-   "ck": "databricks",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2023-09-01T00:00Z"
   },
   {
    "id": "gh:databricks:6866531002",
