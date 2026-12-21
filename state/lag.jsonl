@@ -166,3 +166,4 @@
 {"id": "sr:HenryFordHealth1:3743990017565686", "company": "Henry Ford Health", "title": "2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan", "posted_at": "2026-12-21T18:12:06.519Z", "first_seen": "2026-12-21T22:37Z", "lag_min": 265, "suspect": false}
 {"id": "sr:HenryFordHealth1:3743990017564436", "company": "Henry Ford Health", "title": "College Intern Product Operations (Hybrid in Troy, MI) - Health Alliance Plan", "posted_at": "2026-12-21T17:33:06.457Z", "first_seen": "2026-12-21T22:37Z", "lag_min": 304, "suspect": false}
 {"id": "gh:lucidmotors:5290811007", "company": "Lucid Motors", "title": "AME Intern - Logistics Engineering", "posted_at": "2026-12-21T17:40:10-05:00", "first_seen": "2026-12-21T22:41Z", "lag_min": 1, "suspect": false}
+{"id": "gh:airbnb:8501658", "company": "Airbnb", "title": "Legal Intern, Policy", "posted_at": "2026-12-21T18:15:48-05:00", "first_seen": "2026-12-21T23:16Z", "lag_min": 0, "suspect": false}
