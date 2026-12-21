@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 139,
+ "postings_measured": 140,
  "median_min": 4,
  "p90_min": 377,
  "within_60_min_pct": 68,
@@ -33,6 +33,7 @@
   "Happyrobot": 1,
   "Hearst": 2,
   "Hudson Pacific Properties": 2,
+  "Human Computer Lab": 1,
   "Intuitive Surgical": 1592,
   "Kira": 2,
   "Kroll Bond Rating Agency": 1,
@@ -64,5 +65,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T20:02Z"
+ "updated": "2026-12-21T20:03Z"
 }

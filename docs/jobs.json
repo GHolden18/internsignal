@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T20:02Z",
+ "updated": "2026-12-21T20:03Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:human-computer-lab:004ff3a2-7e38-4959-8bd7-48489cbc78f4",
+   "title": "Intern - Electrical Engineer",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T20:01:32.472+00:00",
+   "company": "Human Computer Lab",
+   "ck": "humancomputerlab",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-21T20:03Z"
+  },
   {
    "id": "gh:bgeinc:5517453008",
    "title": "HOUSTON - Hydrology and Hydraulics, Internship",
