@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T20:35Z",
+ "updated": "2026-12-21T20:36Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:warp-sciences:e4a81c06-d10a-454d-9942-56a86ad4fe74",
+   "title": "Scientist, Chemistry Internship",
+   "location": "South San Francisco",
+   "url": "https://jobs.ashbyhq.com/warp-sciences/e4a81c06-d10a-454d-9942-56a86ad4fe74",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T20:35:02.068+00:00",
+   "company": "Warp Sciences",
+   "ck": "warpsciences",
+   "fields": [
+    "chemical"
+   ],
+   "first_seen": "2026-12-21T20:36Z"
+  },
   {
    "id": "gh:aircapture:4737862006",
    "title": "Technical Program Management Intern",

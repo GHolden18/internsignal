@@ -148,3 +148,4 @@
 {"id": "gh:bgeinc:5517453008", "company": "BGE", "title": "HOUSTON - Hydrology and Hydraulics, Internship", "posted_at": "2026-12-21T14:00:41-05:00", "first_seen": "2026-12-21T19:04Z", "lag_min": 3, "suspect": false}
 {"id": "ab:human-computer-lab:004ff3a2-7e38-4959-8bd7-48489cbc78f4", "company": "Human Computer Lab", "title": "Intern - Electrical Engineer", "posted_at": "2026-12-21T20:01:32.472+00:00", "first_seen": "2026-12-21T20:03Z", "lag_min": 1, "suspect": false}
 {"id": "gh:aircapture:4737862006", "company": "AirCapture", "title": "Technical Program Management Intern", "posted_at": "2026-12-21T15:12:16-05:00", "first_seen": "2026-12-21T20:15Z", "lag_min": 3, "suspect": false}
+{"id": "ab:warp-sciences:e4a81c06-d10a-454d-9942-56a86ad4fe74", "company": "Warp Sciences", "title": "Scientist, Chemistry Internship", "posted_at": "2026-12-21T20:35:02.068+00:00", "first_seen": "2026-12-21T20:36Z", "lag_min": 1, "suspect": false}
