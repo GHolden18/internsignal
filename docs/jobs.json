@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T20:03Z",
+ "updated": "2026-12-21T20:15Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:aircapture:4737862006",
+   "title": "Technical Program Management Intern",
+   "location": "Berkeley, CA",
+   "url": "https://job-boards.greenhouse.io/aircapture/jobs/4737862006",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T15:12:16-05:00",
+   "company": "AirCapture",
+   "ck": "aircapture",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T20:15Z"
+  },
   {
    "id": "ab:human-computer-lab:004ff3a2-7e38-4959-8bd7-48489cbc78f4",
    "title": "Intern - Electrical Engineer",
