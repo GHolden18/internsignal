@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:15Z",
+ "updated": "2026-12-21T15:20Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -54138,20 +54138,6 @@
    "url": "https://jobs.ashbyhq.com/Fab2/f38b33e7-149e-45b2-b03f-fb8c1b437765",
    "posted": "2026-08-28",
    "posted_at": "2026-08-28T00:07:37.038+00:00",
-   "company": "Fab2",
-   "ck": "fab2",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-28T00:00Z"
-  },
-  {
-   "id": "ab:fab2:0c4dc4f4-01c9-4138-a666-e7234cda7e95",
-   "title": "Fab Software Engineering Intern - Winter",
-   "location": "Austin",
-   "url": "https://jobs.ashbyhq.com/Fab2/0c4dc4f4-01c9-4138-a666-e7234cda7e95",
-   "posted": "2026-08-28",
-   "posted_at": "2026-08-28T01:45:08.376+00:00",
    "company": "Fab2",
    "ck": "fab2",
    "fields": [
