@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:30Z",
+ "updated": "2026-12-21T09:00Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -33242,12 +33242,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328662",
+   "id": "gh:stripe:8328664",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:28-04:00",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33256,12 +33256,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
+   "id": "gh:stripe:8328662",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:28-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -42809,62 +42809,6 @@
    "ck": "muonspace",
    "fields": [
     "electrical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:stripe:8194287",
-   "title": "Data Analyst, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:36-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:stripe:8194291",
-   "title": "Data Analyst, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194291",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:29-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:stripe:8194283",
-   "title": "PhD Data Scientist, Intern",
-   "location": "New York, Seattle, South San Francisco HQ",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:25-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:stripe:8194285",
-   "title": "PhD Data Scientist, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T11:05:33-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -53890,12 +53834,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53904,12 +53848,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
