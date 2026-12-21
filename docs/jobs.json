@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-21T11:50Z",
+ "updated": "2026-12-21T12:00Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:RedBull:744000168205759",
+   "title": "Student Marketeer - Trakya Üniversitesi",
+   "location": "Edirne, Edirne, TR",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168205759",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:49:56.643Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T12:00Z"
+  },
+  {
+   "id": "sr:RedBull:744000168199679",
+   "title": "Student Marketeer-Karlstad",
+   "location": "Karlstad, Varmland County, SE",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168199679",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:18:10.711Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T12:00Z"
+  },
+  {
+   "id": "sr:RedBull:744000168198789",
+   "title": "Student Marketeer - Örebro",
+   "location": "Örebro, Örebro County, SE",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168198789",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:13:44.838Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T12:00Z"
+  },
   {
    "id": "sr:BoschGroup:744000168197530",
    "title": "Paid Internship in AI Application Team (f/m)",
@@ -37098,20 +37140,6 @@
    "first_seen": "2026-10-22T00:00Z"
   },
   {
-   "id": "sr:RedBull:744000157082033",
-   "title": "Internship Breaking",
-   "location": "Fuschl, Salzburg, AT",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000157082033",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T09:33:14.241Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
    "id": "sr:SyngentaGroup:744000157160848",
    "title": "Crop Protection Field Development Intern",
    "location": "Houston, TEXAS, US",
@@ -65985,34 +66013,6 @@
    "first_seen": "2023-11-30T00:00Z"
   },
   {
-   "id": "sr:RedBull:743999947691204",
-   "title": "Red Bull Student Marketeer - Generalist - Salvador",
-   "location": "Salvador, BA, BR",
-   "url": "https://jobs.smartrecruiters.com/RedBull/743999947691204",
-   "posted": "2023-11-29",
-   "posted_at": "2023-11-29T18:51:41.487Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2023-11-29T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:743999946397010",
-   "title": "Red Bull Student Marketeer - Gerenalist - Fortaleza",
-   "location": "Fortaleza, CE, BR",
-   "url": "https://jobs.smartrecruiters.com/RedBull/743999946397010",
-   "posted": "2023-11-23",
-   "posted_at": "2023-11-23T16:58:39.704Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2023-11-23T00:00Z"
-  },
-  {
    "id": "gh:figureai:4303098006",
    "title": "Mechanical Engineer Intern [Winter 2027]",
    "location": "San Jose, CA",
@@ -66039,20 +66039,6 @@
     "other"
    ],
    "first_seen": "2023-11-07T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:743999941151308",
-   "title": "STUDENT MARKETEER - Brescia",
-   "location": "Brescia, Lombardy, IT",
-   "url": "https://jobs.smartrecruiters.com/RedBull/743999941151308",
-   "posted": "2023-10-31",
-   "posted_at": "2023-10-31T16:34:55.430Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2023-10-31T00:00Z"
   },
   {
    "id": "lv:veeva:87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
