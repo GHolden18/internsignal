@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 132,
+ "postings_measured": 136,
  "median_min": 4,
- "p90_min": 301,
- "within_60_min_pct": 69,
+ "p90_min": 377,
+ "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -14,7 +14,7 @@
   "Astranis": 0,
   "BGE": 3,
   "Bertelsmann": 414,
-  "Bosch": 96,
+  "Bosch": 224,
   "Braze": 4,
   "Centerfield": 0,
   "Clera": 2,
@@ -63,5 +63,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T18:39Z"
+ "updated": "2026-12-21T18:40Z"
 }

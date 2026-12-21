@@ -139,3 +139,7 @@
 {"id": "gh:usconec:4561943009", "company": "US Conec", "title": "Engineering Intern - Summer 2027", "posted_at": "2026-12-21T13:16:43-05:00", "first_seen": "2026-12-21T18:17Z", "lag_min": 0, "suspect": false}
 {"id": "gh:bgeinc:5517373008", "company": "BGE", "title": "HOUSTON - Structural Engineering - Transportation, Internship", "posted_at": "2026-12-21T13:19:34-05:00", "first_seen": "2026-12-21T18:19Z", "lag_min": -1, "suspect": false}
 {"id": "gh:bgeinc:5517412008", "company": "BGE", "title": "HOUSTON - Roadway - Transportation, Internship", "posted_at": "2026-12-21T13:34:24-05:00", "first_seen": "2026-12-21T18:39Z", "lag_min": 5, "suspect": false}
+{"id": "sr:BoschGroup:744000168250950", "company": "Bosch", "title": "AI-Native Software Engineering Intern", "posted_at": "2026-12-21T14:55:34.682Z", "first_seen": "2026-12-21T18:40Z", "lag_min": 224, "suspect": false}
+{"id": "sr:BoschGroup:744000168226240", "company": "Bosch", "title": "Working Student at Bosch Sales Mobility Aftermarket", "posted_at": "2026-12-21T13:09:53.303Z", "first_seen": "2026-12-21T18:40Z", "lag_min": 330, "suspect": false}
+{"id": "sr:BoschGroup:744000168208732", "company": "Bosch", "title": "Internship in Product Management and Digital Strategy", "posted_at": "2026-12-21T11:04:42.401Z", "first_seen": "2026-12-21T18:40Z", "lag_min": 455, "suspect": false}
+{"id": "sr:BoschGroup:744000168200619", "company": "Bosch", "title": "Demand planning intern", "posted_at": "2026-12-21T10:24:03.237Z", "first_seen": "2026-12-21T18:40Z", "lag_min": 496, "suspect": false}
