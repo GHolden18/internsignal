@@ -190,7 +190,6 @@ ab:clera:8ac1ca93-b14d-4005-b7ae-a530a328a0b7
 ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c
 ab:clera:c8d13f78-c168-4ced-b1ee-bf7968a48d74
 ab:clera:ceaba429-a14d-40e4-ab77-ec766a4c783a
-ab:clera:cfc104d5-9088-4437-a14c-63f996c717bf
 ab:clera:d3c69268-3324-4a84-b911-7a4303672767
 ab:clera:d5ce2943-036a-4b00-9f3d-65120f7b3b5e
 ab:clickhouse:558c0c16-5fde-407a-966b-7a2255d3531b
