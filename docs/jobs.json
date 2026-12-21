@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:30Z",
+ "updated": "2026-12-21T15:34Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -40754,20 +40754,6 @@
    "ck": "cambridgeconsultantslimited",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-08T00:00Z"
-  },
-  {
-   "id": "ab:Commure:10000d9e-8635-4c47-8389-3ea52c8de6c7",
-   "title": "Talent Acquisition Intern (Bangladesh)",
-   "location": "Dhaka, Bangladesh",
-   "url": "https://jobs.ashbyhq.com/Commure/10000d9e-8635-4c47-8389-3ea52c8de6c7",
-   "posted": "2026-10-08",
-   "posted_at": "2026-10-08T12:37:42.625+00:00",
-   "company": "Commure",
-   "ck": "commure",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-10-08T00:00Z"
   },
