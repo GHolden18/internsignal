@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:40Z",
+ "updated": "2026-12-21T17:42Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -10775,20 +10775,6 @@
    "ck": "tactilemedical",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "ab:american-housing:b74655eb-0ac4-4603-8fbc-557b14247c9b",
-   "title": "Software Engineering Internship (Summer 2027)",
-   "location": "Austin",
-   "url": "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T17:19:26.089+00:00",
-   "company": "The American Housing Corporation",
-   "ck": "americanhousing",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -47001,12 +46987,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47015,12 +47001,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47057,20 +47043,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990138003",
    "title": "Systems Engineering Intern Summer 2027",
    "location": "Pasadena, CA",
@@ -47091,6 +47063,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:59:30-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990272003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
