@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T21:48Z",
+ "updated": "2026-12-21T22:07Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:nuro:8470431",
+   "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+   "location": "Mountain View, California (HQ)",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:06:48-05:00",
+   "company": "Nuro",
+   "ck": "nuro",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-21T22:07Z"
+  },
   {
    "id": "gh:axontalentcommunity:7837133003",
    "title": "2027 US Software Engineering Internship",

@@ -151,3 +151,4 @@
 {"id": "ab:warp-sciences:e4a81c06-d10a-454d-9942-56a86ad4fe74", "company": "Warp Sciences", "title": "Scientist, Chemistry Internship", "posted_at": "2026-12-21T20:35:02.068+00:00", "first_seen": "2026-12-21T20:36Z", "lag_min": 1, "suspect": false}
 {"id": "gh:formlabs:8488495", "company": "Formlabs", "title": "Talent Brand Intern (Summer 2027)", "posted_at": "2026-12-21T15:46:15-05:00", "first_seen": "2026-12-21T20:46Z", "lag_min": 0, "suspect": false}
 {"id": "gh:axontalentcommunity:7837133003", "company": "Axon", "title": "2027 US Software Engineering Internship", "posted_at": "2026-08-07T17:47:26-04:00", "first_seen": "2026-12-21T21:11Z", "lag_min": 195804, "suspect": true}
+{"id": "gh:nuro:8470431", "company": "Nuro", "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction", "posted_at": "2026-12-21T17:06:48-05:00", "first_seen": "2026-12-21T22:07Z", "lag_min": 0, "suspect": false}
