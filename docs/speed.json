@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 119,
+ "postings_measured": 120,
  "median_min": 4,
  "p90_min": 377,
  "within_60_min_pct": 66,
@@ -61,5 +61,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T16:52Z"
+ "updated": "2026-12-21T16:54Z"
 }

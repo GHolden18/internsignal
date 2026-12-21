@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T16:52Z",
+ "updated": "2026-12-21T16:54Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5517224008",
+   "title": "HOUSTON - Public Works, Internship",
+   "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5517224008",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T11:53:22-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T16:54Z"
+  },
   {
    "id": "gh:motional:8240164003",
    "title": "2027 Research Engineering Intern – PhD – Actions (Motion Planning)",
@@ -1227,7 +1241,7 @@
   },
   {
    "id": "gh:bgeinc:5515421008",
-   "title": "FRISCO - Transportation, Internship",
+   "title": "FRISCO - Structural Engineering, Internship",
    "location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
    "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515421008",
    "posted": "2026-12-18",
@@ -2449,8 +2463,8 @@
   },
   {
    "id": "gh:sharkninjaoperatingllc:4733331006",
-   "title": "Spring 2027: Social Media & Content Intern (January to June)",
-   "location": "Needham, MA, United States",
+   "title": "Spring 2027: Social Shark Social Media & Content Co-op, Canada (January to June)",
+   "location": "Mississauga, Ontario, Canada",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733331006",
    "posted": "2026-12-17",
    "posted_at": "2026-12-17T12:23:53-05:00",
@@ -9151,12 +9165,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -9165,12 +9179,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -35031,12 +35045,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720208006",
+   "id": "gh:sharkninjaoperatingllc:4720294006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:39:23-04:00",
+   "posted_at": "2026-10-27T12:51:59-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
@@ -35045,12 +35059,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720294006",
+   "id": "gh:sharkninjaoperatingllc:4720208006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:51:59-04:00",
+   "posted_at": "2026-10-27T12:39:23-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
