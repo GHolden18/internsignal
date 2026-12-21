@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:50Z",
+ "updated": "2026-12-21T15:53Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -50638,20 +50638,6 @@
    "ck": "waabi",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-09-10T00:00Z"
-  },
-  {
-   "id": "lv:wepclinical:b6c288e9-3db6-4281-b02c-92773c55a621",
-   "title": "Human Resources Intern",
-   "location": "Morrisville, North Carolina, US",
-   "url": "https://jobs.lever.co/wepclinical/b6c288e9-3db6-4281-b02c-92773c55a621",
-   "posted": "2026-09-10",
-   "posted_at": "2026-09-10T20:02:50.868000+00:00",
-   "company": "WEP Clinical",
-   "ck": "wepclinical",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
