@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:25Z",
+ "updated": "2026-12-21T15:30Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -54112,20 +54112,6 @@
    "posted_at": "2026-08-28T01:16:43.904+00:00",
    "company": "Exa",
    "ck": "exa",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-28T00:00Z"
-  },
-  {
-   "id": "ab:fab2:4e3958f5-4e0d-4acc-9072-e40822ddf904",
-   "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
-   "location": "Austin",
-   "url": "https://jobs.ashbyhq.com/Fab2/4e3958f5-4e0d-4acc-9072-e40822ddf904",
-   "posted": "2026-08-28",
-   "posted_at": "2026-08-28T00:20:19.018+00:00",
-   "company": "Fab2",
-   "ck": "fab2",
    "fields": [
     "software"
    ],
