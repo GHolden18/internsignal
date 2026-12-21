@@ -136,3 +136,4 @@
 {"id": "ab:clera:c8d13f78-c168-4ced-b1ee-bf7968a48d74", "company": "Clera", "title": "Founders Associate Intern", "posted_at": "2026-12-21T17:26:15.113+00:00", "first_seen": "2026-12-21T17:31Z", "lag_min": 5, "suspect": false}
 {"id": "gh:motional:8240747003", "company": "Motional", "title": "2027 Research Engineering Intern \u2013 PhD \u2013 Infrastructure (Data Mining)", "posted_at": "2026-12-21T12:40:28-05:00", "first_seen": "2026-12-21T17:40Z", "lag_min": 0, "suspect": false}
 {"id": "gh:waymo:8193731", "company": "Waymo", "title": "2027 Summer Intern, MS/PhD, Software Engineer", "posted_at": "2026-09-14T12:08:24-04:00", "first_seen": "2026-12-21T18:00Z", "lag_min": 141232, "suspect": true}
+{"id": "gh:usconec:4561943009", "company": "US Conec", "title": "Engineering Intern - Summer 2027", "posted_at": "2026-12-21T13:16:43-05:00", "first_seen": "2026-12-21T18:17Z", "lag_min": 0, "suspect": false}

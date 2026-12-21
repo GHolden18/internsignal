@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 129,
+ "postings_measured": 130,
  "median_min": 4,
  "p90_min": 342,
  "within_60_min_pct": 68,
@@ -58,9 +58,10 @@
   "Tanium": 2,
   "The New York Times": 3,
   "The Wonderful Company": 63,
+  "US Conec": 0,
   "Verkada": 0,
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T18:14Z"
+ "updated": "2026-12-21T18:17Z"
 }
