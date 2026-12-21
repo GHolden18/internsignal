@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:34Z",
+ "updated": "2026-12-21T23:41Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -41163,20 +41163,6 @@
     "business"
    ],
    "first_seen": "2026-10-07T00:00Z"
-  },
-  {
-   "id": "gh:figureai:4719591006",
-   "title": "Commercial Operations Intern [Winter 2027]",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/figureai/jobs/4719591006",
-   "posted": "2026-10-06",
-   "posted_at": "2026-10-06T18:53:50-04:00",
-   "company": "Figure AI",
-   "ck": "figure",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-06T00:00Z"
   },
   {
    "id": "gh:lyft:8817974002",
