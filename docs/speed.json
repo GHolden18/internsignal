@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 145,
- "median_min": 3,
+ "postings_measured": 157,
+ "median_min": 4,
  "p90_min": 342,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 65,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -14,6 +14,7 @@
   "Antares Nuclear": 2,
   "Apex": 1,
   "Astranis": 0,
+  "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 414,
   "Bosch": 224,
@@ -34,6 +35,7 @@
   "GoFundMe": 1,
   "Happyrobot": 1,
   "Hearst": 2,
+  "Henry Ford Health": 265,
   "Heron Power": 3,
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
@@ -59,16 +61,18 @@
   "SPAICE Technology": 0,
   "SPLC": 4,
   "SharkNinja": 3,
+  "Société Générale de Surveillance (SGS)": 139,
   "Strava": 1,
   "Superhuman": 2,
   "Tanium": 2,
   "The New York Times": 3,
-  "The Wonderful Company": 63,
+  "The Wonderful Company": 180,
   "US Conec": 0,
   "Verkada": 0,
+  "Vusion": 657,
   "Warp Sciences": 1,
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T22:29Z"
+ "updated": "2026-12-21T22:37Z"
 }
