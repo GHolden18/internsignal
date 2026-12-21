@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:17Z",
+ "updated": "2026-12-21T16:27Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -42120,20 +42120,6 @@
    "ck": "syngentagroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "wk:new-flyer:17723449F7",
-   "title": "Student Engineering Intern",
-   "location": "Winnipeg, Manitoba, Canada",
-   "url": "https://apply.workable.com/j/17723449F7",
-   "posted": "2026-10-05",
-   "posted_at": "",
-   "company": "New Flyer",
-   "ck": "newflyer",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },

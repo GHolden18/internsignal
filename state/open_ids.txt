@@ -4717,7 +4717,6 @@ wk:luminance-1:E045EF5A7A
 wk:matternet:E030ADEC67
 wk:monarch-quantum:354B8E0ED9
 wk:monarch-quantum:354B8E0ED9
-wk:new-flyer:17723449F7
 wk:nuovophotography:6C8DDB723A
 wk:oceancomm:78353F7951
 wk:oceancomm:AB7EE4F02B
