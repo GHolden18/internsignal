@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 113,
+ "postings_measured": 114,
  "median_min": 5,
  "p90_min": 377,
  "within_60_min_pct": 64,
@@ -29,6 +29,7 @@
   "Forward Networks": 4,
   "GoFundMe": 1,
   "Happyrobot": 1,
+  "Hearst": 2,
   "Hudson Pacific Properties": 2,
   "Intuitive Surgical": 1592,
   "Kira": 2,
@@ -57,5 +58,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T14:24Z"
+ "updated": "2026-12-21T14:29Z"
 }
