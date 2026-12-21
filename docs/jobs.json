@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:53Z",
+ "updated": "2026-12-21T15:56Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -33298,12 +33298,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328662",
+   "id": "gh:stripe:8328664",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:28-04:00",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33312,12 +33312,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
+   "id": "gh:stripe:8328662",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:28-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -37854,20 +37854,6 @@
    "ck": "oneethos",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-20T00:00Z"
-  },
-  {
-   "id": "lv:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
-   "title": "Data Engineer Intern - Summer 2027",
-   "location": "Overland Park, KS",
-   "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
-   "posted": "2026-10-20",
-   "posted_at": "2026-10-20T21:48:05.902000+00:00",
-   "company": "Quest Analytics",
-   "ck": "questanalytics",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-20T00:00Z"
   },
@@ -43271,12 +43257,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441880008",
+   "id": "gh:dlrgroup:5441194008",
    "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Cleveland, Ohio, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:35:47-04:00",
+   "posted_at": "2026-10-01T12:25:57-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43285,12 +43271,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441194008",
+   "id": "gh:dlrgroup:5441880008",
    "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
+   "location": "Cleveland, Ohio, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:25:57-04:00",
+   "posted_at": "2026-10-01T19:35:47-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43313,12 +43299,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441778008",
+   "id": "gh:dlrgroup:5441863008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Orlando, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441778008",
+   "location": "Dallas, Texas, United States; Houston, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441863008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T17:39:56-04:00",
+   "posted_at": "2026-10-01T19:11:20-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43327,12 +43313,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441148008",
+   "id": "gh:dlrgroup:5441778008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
+   "location": "Orlando, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441778008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:04:42-04:00",
+   "posted_at": "2026-10-01T17:39:56-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43369,20 +43355,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441863008",
-   "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Dallas, Texas, United States; Houston, Texas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441863008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:11:20-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:dlrgroup:5441865008",
    "title": "Mechanical Engineering Intern | Summer 2027",
    "location": "Overland Park, Kansas, United States",
@@ -43397,16 +43369,16 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441805008",
-   "title": "Structural Engineering Intern | Summer 2027",
-   "location": "Dallas, Texas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
+   "id": "gh:dlrgroup:5441148008",
+   "title": "Mechanical Engineering Intern | Summer 2027",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T18:01:36-04:00",
+   "posted_at": "2026-10-01T12:04:42-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
-    "civil"
+    "mechanical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -43417,6 +43389,20 @@
    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441213008",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T12:38:45-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:dlrgroup:5441805008",
+   "title": "Structural Engineering Intern | Summer 2027",
+   "location": "Dallas, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T18:01:36-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -53754,12 +53740,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53768,12 +53754,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
