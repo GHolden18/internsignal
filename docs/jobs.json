@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T23:16Z",
+ "updated": "2026-12-21T23:29Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:verkada:5331186007",
+   "title": "Hardware Engineer (Summer Co-Op 2027)",
+   "location": "San Mateo, CA United States",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T18:28:34-05:00",
+   "company": "Verkada",
+   "ck": "verkada",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-21T23:29Z"
+  },
   {
    "id": "gh:airbnb:8501658",
    "title": "Legal Intern, Policy",
@@ -10708,20 +10722,6 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4532289009",
-   "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
-   "location": "Arlington, VA",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T15:18:14-05:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4532273009",
    "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
    "location": "Doylestown, PA",
@@ -10736,16 +10736,16 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4532893009",
-   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Cincinnati, Ohio, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532893009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4532289009",
+   "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
+   "location": "Arlington, VA",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009",
    "posted": "2026-12-08",
-   "posted_at": "2026-12-08T09:55:40-05:00",
+   "posted_at": "2026-12-08T15:18:14-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
-    "civil"
+    "other"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -10756,6 +10756,20 @@
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009",
    "posted": "2026-12-08",
    "posted_at": "2026-12-08T09:54:15-05:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4532893009",
+   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+   "location": "Cincinnati, Ohio, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532893009",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T09:55:40-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -14828,12 +14842,12 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4519576009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4519474009",
    "title": "Intern/Co-op - GIS (Summer 2027)",
-   "location": "Denver, Colorado, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+   "location": "Charlotte, NC",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
    "posted": "2026-12-02",
-   "posted_at": "2026-12-02T11:47:14-05:00",
+   "posted_at": "2026-12-02T11:46:41-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -14856,12 +14870,12 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4519474009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4519576009",
    "title": "Intern/Co-op - GIS (Summer 2027)",
-   "location": "Charlotte, NC",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+   "location": "Denver, Colorado, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
    "posted": "2026-12-02",
-   "posted_at": "2026-12-02T11:46:41-05:00",
+   "posted_at": "2026-12-02T11:47:14-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -46551,26 +46565,12 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4407654009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4408781009",
    "title": "Intern/Co-op - Environmental (Summer 2027)",
-   "location": "Parsippany, NJ",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4407654009",
+   "location": "West Palm Beach, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
    "posted": "2026-09-18",
-   "posted_at": "2026-09-18T16:16:34-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-18T00:00Z"
-  },
-  {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4408559009",
-   "title": "Intern/Co-op - Environmental (Summer 2027)",
-   "location": "Miami, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408559009",
-   "posted": "2026-09-18",
-   "posted_at": "2026-09-18T16:18:12-04:00",
+   "posted_at": "2026-09-18T17:01:15-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -46593,12 +46593,26 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4408781009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4408559009",
    "title": "Intern/Co-op - Environmental (Summer 2027)",
-   "location": "West Palm Beach, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
+   "location": "Miami, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408559009",
    "posted": "2026-09-18",
-   "posted_at": "2026-09-18T17:01:15-04:00",
+   "posted_at": "2026-09-18T16:18:12-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-18T00:00Z"
+  },
+  {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4407654009",
+   "title": "Intern/Co-op - Environmental (Summer 2027)",
+   "location": "Parsippany, NJ",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4407654009",
+   "posted": "2026-09-18",
+   "posted_at": "2026-09-18T16:16:34-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -47748,12 +47762,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403141009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403132009",
    "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-   "location": "Milwaukee, WI",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009",
+   "location": "Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403132009",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T16:38:10-04:00",
+   "posted_at": "2026-09-16T12:22:32-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -47776,12 +47790,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403132009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403141009",
    "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-   "location": "Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403132009",
+   "location": "Milwaukee, WI",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403141009",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T12:22:32-04:00",
+   "posted_at": "2026-09-16T16:38:10-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -48308,40 +48322,12 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403095009",
-   "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Cleveland, OH; United States of America",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009",
-   "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:09:54-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-15T00:00Z"
-  },
-  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4375460009",
    "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
    "location": "Orlando, Florida, United States",
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4375460009",
    "posted": "2026-09-15",
    "posted_at": "2026-09-15T11:59:02-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-15T00:00Z"
-  },
-  {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403087009",
-   "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Pittsburgh, PA; United States of America",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009",
-   "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:08:31-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -48364,6 +48350,34 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403087009",
+   "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
+   "location": "Pittsburgh, PA; United States of America",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T16:08:31-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403095009",
+   "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
+   "location": "Cleveland, OH; United States of America",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403095009",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T16:09:54-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4393425009",
    "title": "Intern/Co-op – Landscape Architecture & Planning (Summer 2027)",
    "location": "Houston, TX",
@@ -48378,12 +48392,12 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403078009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403064009",
    "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
-   "location": "Milwaukee, WI",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
+   "location": "Chicago, IL",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403064009",
    "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:03:37-04:00",
+   "posted_at": "2026-09-15T16:01:03-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -48406,12 +48420,12 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403064009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403078009",
    "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
-   "location": "Chicago, IL",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403064009",
+   "location": "Milwaukee, WI",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
    "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:01:03-04:00",
+   "posted_at": "2026-09-15T16:03:37-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -50261,12 +50275,12 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4391566009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4388898009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Tyler, TX",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4391566009",
+   "location": "Fort Worth, TX",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4388898009",
    "posted": "2026-09-10",
-   "posted_at": "2026-09-10T15:06:50-04:00",
+   "posted_at": "2026-09-10T14:59:42-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -50289,12 +50303,12 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4388898009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4391566009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Fort Worth, TX",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4388898009",
+   "location": "Tyler, TX",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4391566009",
    "posted": "2026-09-10",
-   "posted_at": "2026-09-10T14:59:42-04:00",
+   "posted_at": "2026-09-10T15:06:50-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
