@@ -1388,7 +1388,6 @@ gh:hearst:4466388009
 gh:hearst:4466393009
 gh:hearst:4466410009
 gh:hearst:4466419009
-gh:hearst:4466421009
 gh:hearst:4466478009
 gh:hearst:4472833009
 gh:hearst:4512590009
@@ -1569,7 +1568,6 @@ gh:langanengineeringandenvironmentalservicesllc:4386144009
 gh:langanengineeringandenvironmentalservicesllc:4386908009
 gh:langanengineeringandenvironmentalservicesllc:4388898009
 gh:langanengineeringandenvironmentalservicesllc:4389217009
-gh:langanengineeringandenvironmentalservicesllc:4389286009
 gh:langanengineeringandenvironmentalservicesllc:4390486009
 gh:langanengineeringandenvironmentalservicesllc:4391566009
 gh:langanengineeringandenvironmentalservicesllc:4393315009
