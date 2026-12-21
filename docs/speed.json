@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 142,
+ "postings_measured": 143,
  "median_min": 4,
  "p90_min": 342,
- "within_60_min_pct": 68,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -29,6 +29,7 @@
   "Eurofins": 116,
   "Exowatt": 1,
   "Financial Times": 3,
+  "Formlabs": 0,
   "Forward Networks": 4,
   "GoFundMe": 1,
   "Happyrobot": 1,
@@ -67,5 +68,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T20:39Z"
+ "updated": "2026-12-21T20:46Z"
 }

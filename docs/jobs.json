@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T20:39Z",
+ "updated": "2026-12-21T20:46Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:formlabs:8488495",
+   "title": "Talent Brand Intern (Summer 2027)",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T15:46:15-05:00",
+   "company": "Formlabs",
+   "ck": "formlabs",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-21T20:46Z"
+  },
   {
    "id": "ab:warp-sciences:e4a81c06-d10a-454d-9942-56a86ad4fe74",
    "title": "Scientist, Chemistry Internship",
