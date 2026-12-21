@@ -2,8 +2,9 @@
 import { esc } from "./util.ts";
 
 const NAMES: Record<string, string> = { playbook: "The Internship Playbook", bundle: "Playbook + season of alerts", season: "Season of instant alerts", monthly: "Instant alerts, $9.99 a month" };
-/** Stripe customer portal: subscribers sign in with their email to cancel or update their card. */
-export const PORTAL = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00";
+/** Forwards to the Stripe customer portal (docs/billing). Emails link to our own domain because
+ *  links to a different domain than the sender's look like phishing to school mail filters. */
+export const PORTAL = "https://internsignal.com/billing/";
 
 export function buyerEmail(product: string, link: string | null, linkDays = 7) {
   if (product === "monthly") return monthlyEmail();
