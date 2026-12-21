@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-21T09:55Z",
+ "updated": "2026-12-21T10:05Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000168197530",
+   "title": "Paid Internship in AI Application Team (f/m)",
+   "location": "Warszawa, Województwo mazowieckie, PL",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:05:09.995Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T10:05Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168191879",
+   "title": "Internship in Human Resources",
+   "location": "Tranås, Jönköpings län, SE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168191879",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T09:36:32.620Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T10:05Z"
+  },
   {
    "id": "ab:spaice-tech:e3f67cc8-c383-478a-89dc-bd535605cd9b",
    "title": "Computer Vision Engineer Intern",
@@ -10608,20 +10636,6 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000165990035",
-   "title": "Working Student Data Management & Reporting",
-   "location": "Cluj-Napoca, CJ, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165990035",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T14:14:48.327Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000165979369",
    "title": "Quality Engineering Intern / Co-op - Spring 2027",
    "location": "Florence, KY, US",
@@ -11858,20 +11872,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000165695734",
-   "title": "[ETA] Embedded Software Engineer Intern",
-   "location": "Ho Chi Minh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165695734",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T08:58:16.372Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
