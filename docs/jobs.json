@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:59Z",
+ "updated": "2026-12-21T16:02Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -11230,20 +11230,6 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "wk:raveaerospace:782E373262",
-   "title": "Intern - Mechanical Engineering",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/782E373262",
-   "posted": "2026-12-08",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
    "id": "wk:raveaerospace:3DB5554B06",
    "title": "Intern - Product Management",
    "location": "Brea, California, United States",
@@ -12328,48 +12314,6 @@
    "first_seen": "2026-12-07T00:00Z"
   },
   {
-   "id": "wk:raveaerospace:C0C0A96921",
-   "title": "Intern - Certification Engineering",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/C0C0A96921",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "wk:raveaerospace:B0B7D8C6D4",
-   "title": "Intern - Desktop Support",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/B0B7D8C6D4",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "wk:raveaerospace:181611F66A",
-   "title": "Intern - Engineering Analytics",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/181611F66A",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
    "id": "wk:raveaerospace:7DFA5624D0",
    "title": "Intern - Passenger Experience",
    "location": "Brea, California, United States",
@@ -12384,53 +12328,11 @@
    "first_seen": "2026-12-07T00:00Z"
   },
   {
-   "id": "wk:raveaerospace:E4D60BF601",
-   "title": "Intern - Program Support",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/E4D60BF601",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "wk:raveaerospace:919DDDFFFC",
-   "title": "Intern - Qualification Engineering",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/919DDDFFFC",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "wk:raveaerospace:0BCE5B00A6",
-   "title": "Intern - Software Engineering",
-   "location": "Brea, California, United States",
-   "url": "https://apply.workable.com/j/0BCE5B00A6",
-   "posted": "2026-12-07",
-   "posted_at": "",
-   "company": "RAVE Aerospace",
-   "ck": "raveaerospace",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
    "id": "wk:raveaerospace:CB75F1E391",
    "title": "Intern - Software Engineering (Test Automation)",
    "location": "Laramie, Wyoming, United States",
    "url": "https://apply.workable.com/j/CB75F1E391",
-   "posted": "2026-12-07",
+   "posted": "2026-12-21",
    "posted_at": "",
    "company": "RAVE Aerospace",
    "ck": "raveaerospace",
@@ -54606,20 +54508,6 @@
    "ck": "imc",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7967614003",
-   "title": "Cloud Software Engineer Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967614003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T20:50:28-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
