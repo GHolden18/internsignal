@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:00Z",
+ "updated": "2026-12-21T13:21Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -24514,38 +24514,10 @@
    "first_seen": "2026-11-17T00:00Z"
   },
   {
-   "id": "wk:thorlabs:A99615DCF8",
-   "title": "Summer 2027 Business Operations Internship",
-   "location": "Newton, New Jersey, United States",
-   "url": "https://apply.workable.com/j/A99615DCF8",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
    "id": "wk:thorlabs:3E22166EFB",
    "title": "Summer 2027 Engineering Internship",
    "location": "Newton, New Jersey, United States",
    "url": "https://apply.workable.com/j/3E22166EFB",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "wk:thorlabs:628DD709D1",
-   "title": "Summer 2027 Engineering Internship",
-   "location": "Sterling, Virginia, United States",
-   "url": "https://apply.workable.com/j/628DD709D1",
    "posted": "2026-11-17",
    "posted_at": "",
    "company": "Thorlabs",
@@ -24654,20 +24626,6 @@
    "first_seen": "2026-11-17T00:00Z"
   },
   {
-   "id": "wk:thorlabs:1763D35BAF",
-   "title": "Summer 2027 Internship",
-   "location": "Lafayette, Colorado, United States",
-   "url": "https://apply.workable.com/j/1763D35BAF",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
    "id": "wk:thorlabs:8F984E4FF9",
    "title": "Summer 2027 Internship Human Resources",
    "location": "Newton, New Jersey, United States",
@@ -24706,20 +24664,6 @@
    "ck": "thorlabs",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "wk:thorlabs:2987B69B0D",
-   "title": "Summer 2027 TQE Internship",
-   "location": "Jessup, Maryland, United States",
-   "url": "https://apply.workable.com/j/2987B69B0D",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
