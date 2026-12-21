@@ -37,6 +37,17 @@ create table if not exists public.invite_welcome (
 alter table public.invite_welcome enable row level security;
 ```
 
+## Unsubscribed but still paying (`unsub-billing` function)
+
+Unsubscribing in Buttondown stops the emails but not the Stripe plan. Buttondown's webhook (event
+`subscriber.unsubscribed`) calls `unsub-billing`, which emails anyone with a live monthly plan a link to
+internsignal.com/billing/, at most once a week. It never cancels a plan itself (Gabe's choice, Dec 21, 2026).
+Deploy with verify_jwt off.
+
+```sql
+alter table public.playbook_orders add column if not exists unsub_notice_at timestamptz;
+```
+
 ## Invite program (`referral` function)
 
 Invite 3 friends, get one free month of instant alerts. Rules Gabe agreed (Dec 19, 2026): a friend counts
