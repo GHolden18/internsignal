@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T17:47Z",
+ "updated": "2026-12-21T18:00Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:waymo:8193731",
+   "title": "2027 Summer Intern, MS/PhD, Software Engineer",
+   "location": "San Francisco, California",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8193731",
+   "posted": "2026-09-14",
+   "posted_at": "2026-09-14T12:08:24-04:00",
+   "company": "Waymo",
+   "ck": "waymo",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T18:00Z"
+  },
   {
    "id": "gh:motional:8240747003",
    "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
@@ -47029,20 +47043,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990138003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T14:15:29-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
    "location": "Tucson, AZ",
@@ -47063,6 +47063,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:58:26-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990138003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T14:15:29-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47506,21 +47520,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
-   "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-09-16T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7987020003",
    "title": "Manufacturing Engineering Intern Spring 2027",
    "location": "Middle River, MD",
@@ -47536,12 +47535,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984564003",
-   "title": "Manufacturing Engineering Intern Summer 2027",
+   "id": "gh:rocketlab:7984943003",
+   "title": "Manufacturing Engineering Intern Spring 2027",
    "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:36-04:00",
+   "posted_at": "2026-09-16T15:02:01-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47557,6 +47556,21 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
    "posted": "2026-09-16",
    "posted_at": "2026-09-16T16:41:44-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "mechanical",
+    "industrial"
+   ],
+   "first_seen": "2026-09-16T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7984564003",
+   "title": "Manufacturing Engineering Intern Summer 2027",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "posted": "2026-09-16",
+   "posted_at": "2026-09-16T15:02:36-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
