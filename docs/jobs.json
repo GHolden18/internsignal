@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:24Z",
+ "updated": "2026-12-21T18:29Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -52606,20 +52606,6 @@
    "ck": "axq",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5394164008",
-   "title": "HOUSTON - Transportation, Internship",
-   "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5394164008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T18:35:01-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
