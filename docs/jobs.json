@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:41Z",
+ "updated": "2026-12-21T14:51Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -19496,20 +19496,6 @@
    "ck": "carta",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
-   "id": "gh:dept:8413625",
-   "title": "Influencer Marketing Intern",
-   "location": "Amsterdam, Hybrid",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8413625",
-   "posted": "2026-11-24",
-   "posted_at": "2026-11-24T05:52:42-05:00",
-   "company": "DEPT",
-   "ck": "dept",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
