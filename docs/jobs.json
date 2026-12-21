@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:19Z",
+ "updated": "2026-12-21T18:24Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -35798,20 +35798,6 @@
    "ck": "morph",
    "fields": [
     "electrical"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:parallel:5275719007",
-   "title": "Product Management Intern",
-   "location": "Los Angeles, CA",
-   "url": "https://boards.greenhouse.io/parallel/jobs/5275719007?gh_jid=5275719007",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T17:53:37-04:00",
-   "company": "Parallel Systems",
-   "ck": "parallel",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
