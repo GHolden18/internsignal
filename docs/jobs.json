@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:24Z",
+ "updated": "2026-12-21T19:38Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -38588,20 +38588,6 @@
    "first_seen": "2026-10-16T00:00Z"
   },
   {
-   "id": "gh:studentinternships:4455635009",
-   "title": "Student Internship - Interconnection Services & Resource Qualifications Intern",
-   "location": "Windsor, Connecticut, United States",
-   "url": "https://job-boards.greenhouse.io/studentinternships/jobs/4455635009",
-   "posted": "2026-10-16",
-   "posted_at": "2026-10-16T15:46:11-04:00",
-   "company": "ISO New England",
-   "ck": "studentinternships",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-16T00:00Z"
-  },
-  {
    "id": "gh:studentinternships:4455620009",
    "title": "Student Internship - Market Analysis Engineer",
    "location": "Holyoke, Massachusetts, United States",
@@ -41292,12 +41278,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41306,12 +41292,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
