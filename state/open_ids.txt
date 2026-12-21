@@ -1797,12 +1797,7 @@ gh:mongodb:8462947
 gh:morph:4463089009
 gh:morph:4467369009
 gh:morph:4467371009
-gh:morsecorpcoop:7967400003
-gh:morsecorpcoop:7967961003
-gh:morsecorpcoop:7968076003
 gh:morsecorpcoop:7968306003
-gh:morsecorpcoop:7968523003
-gh:morsecorpcoop:7968605003
 gh:morsecorpcoop:7968729003
 gh:motional:7600024003
 gh:motional:8223062003

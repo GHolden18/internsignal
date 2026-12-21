@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:07Z",
+ "updated": "2026-12-21T16:12Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -54508,77 +54508,6 @@
    "ck": "imc",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7968605003",
-   "title": "Embedded Software Engineer Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968605003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T23:07:54-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7968523003",
-   "title": "Embedded Software Engineer Graduate Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968523003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T23:06:53-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7967400003",
-   "title": "Flight Software Engineer Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967400003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T20:22:51-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "aerospace",
-    "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7967961003",
-   "title": "Front End Software Engineer Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967961003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T21:42:14-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7968076003",
-   "title": "Front End Software Engineer Graduate Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968076003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T21:44:57-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
