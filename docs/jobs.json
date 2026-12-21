@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:16Z",
+ "updated": "2026-12-21T16:17Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -54508,20 +54508,6 @@
    "ck": "morsecorpcoop",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:morsecorpcoop:7968729003",
-   "title": "Network Engineer Graduate Co-op",
-   "location": "Cambridge, MA",
-   "url": "https://job-boards.greenhouse.io/morsecorpcoop/jobs/7968729003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T23:24:59-04:00",
-   "company": "Meridian Partners",
-   "ck": "morsecorpcoop",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
