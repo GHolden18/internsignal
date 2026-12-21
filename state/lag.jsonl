@@ -138,3 +138,4 @@
 {"id": "gh:waymo:8193731", "company": "Waymo", "title": "2027 Summer Intern, MS/PhD, Software Engineer", "posted_at": "2026-09-14T12:08:24-04:00", "first_seen": "2026-12-21T18:00Z", "lag_min": 141232, "suspect": true}
 {"id": "gh:usconec:4561943009", "company": "US Conec", "title": "Engineering Intern - Summer 2027", "posted_at": "2026-12-21T13:16:43-05:00", "first_seen": "2026-12-21T18:17Z", "lag_min": 0, "suspect": false}
 {"id": "gh:bgeinc:5517373008", "company": "BGE", "title": "HOUSTON - Structural Engineering - Transportation, Internship", "posted_at": "2026-12-21T13:19:34-05:00", "first_seen": "2026-12-21T18:19Z", "lag_min": -1, "suspect": false}
+{"id": "gh:bgeinc:5517412008", "company": "BGE", "title": "HOUSTON - Roadway - Transportation, Internship", "posted_at": "2026-12-21T13:34:24-05:00", "first_seen": "2026-12-21T18:39Z", "lag_min": 5, "suspect": false}
