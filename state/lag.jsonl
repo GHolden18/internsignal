@@ -130,3 +130,4 @@
 {"id": "ab:clera:d5ce2943-036a-4b00-9f3d-65120f7b3b5e", "company": "Clera", "title": "Working Student GTM", "posted_at": "2026-12-21T17:13:36.148+00:00", "first_seen": "2026-12-21T17:16Z", "lag_min": 2, "suspect": false}
 {"id": "ab:clera:cfc104d5-9088-4437-a14c-63f996c717bf", "company": "Clera", "title": "Strategy & Operations Working Student", "posted_at": "2026-12-21T17:14:42.526+00:00", "first_seen": "2026-12-21T17:16Z", "lag_min": 1, "suspect": false}
 {"id": "ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c", "company": "Clera", "title": "Strategic Operations Intern", "posted_at": "2026-12-21T17:15:31.149+00:00", "first_seen": "2026-12-21T17:16Z", "lag_min": 0, "suspect": false}
+{"id": "gh:bgeinc:5517272008", "company": "BGE", "title": "HOUSTON - Planning & Landscape Architecture, Internship", "posted_at": "2026-12-21T12:15:59-05:00", "first_seen": "2026-12-21T17:19Z", "lag_min": 3, "suspect": false}

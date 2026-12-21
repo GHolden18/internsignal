@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T17:18Z",
+ "updated": "2026-12-21T17:19Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5517272008",
+   "title": "HOUSTON - Planning & Landscape Architecture, Internship",
+   "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5517272008",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T12:15:59-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T17:19Z"
+  },
   {
    "id": "ab:clera:d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
    "title": "Working Student GTM",
@@ -52562,20 +52576,6 @@
    "posted_at": "2026-09-03T14:32:35-04:00",
    "company": "AXQ Capital",
    "ck": "axq",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-09-03T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5415804008",
-   "title": "HOUSTON - Planning & Landscape Architecture, Internship",
-   "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5415804008",
-   "posted": "2026-09-03",
-   "posted_at": "2026-09-03T19:31:38-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
    "fields": [
     "other"
    ],
