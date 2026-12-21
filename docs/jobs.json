@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:11Z",
+ "updated": "2026-12-21T15:15Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -54118,20 +54118,6 @@
    "first_seen": "2026-08-28T00:00Z"
   },
   {
-   "id": "ab:fab2:476007f4-4f8c-4160-86c2-8be11c5efee4",
-   "title": "Process Engineering Intern - Winter",
-   "location": "Austin",
-   "url": "https://jobs.ashbyhq.com/Fab2/476007f4-4f8c-4160-86c2-8be11c5efee4",
-   "posted": "2026-08-28",
-   "posted_at": "2026-08-28T00:43:59.939+00:00",
-   "company": "Fab2",
-   "ck": "fab2",
-   "fields": [
-    "chemical"
-   ],
-   "first_seen": "2026-08-28T00:00Z"
-  },
-  {
    "id": "ab:fab2:4e3958f5-4e0d-4acc-9072-e40822ddf904",
    "title": "Rust Software Engineering Intern, Chip Design Tools - Winter",
    "location": "Austin",
@@ -54184,20 +54170,6 @@
    "ck": "fab2",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-08-27T00:00Z"
-  },
-  {
-   "id": "ab:fab2:96e96a9c-8419-4a67-ba4a-4b28e87b3f16",
-   "title": "Packaging Engineering Intern - Winter",
-   "location": "Austin",
-   "url": "https://jobs.ashbyhq.com/Fab2/96e96a9c-8419-4a67-ba4a-4b28e87b3f16",
-   "posted": "2026-08-27",
-   "posted_at": "2026-08-27T21:28:47.758+00:00",
-   "company": "Fab2",
-   "ck": "fab2",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-08-27T00:00Z"
   },
