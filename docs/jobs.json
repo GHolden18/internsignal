@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:59Z",
+ "updated": "2026-12-21T17:05Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -21228,20 +21228,6 @@
    "ck": "coopintern",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "ab:bedrock-robotics:4a2a5456-92c4-4d25-bdff-662ff27da790",
-   "title": "2027 Internship Marketing Intern",
-   "location": "San Francisco, CA",
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/4a2a5456-92c4-4d25-bdff-662ff27da790",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T20:16:17.248+00:00",
-   "company": "Bedrock Robotics",
-   "ck": "bedrockrobotics",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -52727,7 +52713,7 @@
   {
    "id": "ab:the-exploration-company:3f4e976b-0d0c-4440-a943-6b4b0b2f6ddf",
    "title": "Spring 2027 Internship (Engineering)",
-   "location": "Houston, Texas",
+   "location": "Houston",
    "url": "https://jobs.ashbyhq.com/the-exploration-company/3f4e976b-0d0c-4440-a943-6b4b0b2f6ddf",
    "posted": "2026-09-03",
    "posted_at": "2026-09-03T18:16:10.623+00:00",
@@ -52755,7 +52741,7 @@
   {
    "id": "ab:the-exploration-company:2493c3ce-e861-4a66-97a1-df97ff016cd4",
    "title": "Summer 2027 Internship (Engineering)",
-   "location": "Houston, Texas",
+   "location": "Houston",
    "url": "https://jobs.ashbyhq.com/the-exploration-company/2493c3ce-e861-4a66-97a1-df97ff016cd4",
    "posted": "2026-09-03",
    "posted_at": "2026-09-03T19:31:34.450+00:00",
