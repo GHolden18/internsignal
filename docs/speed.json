@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 112,
+ "postings_measured": 113,
  "median_min": 5,
  "p90_min": 377,
- "within_60_min_pct": 63,
+ "within_60_min_pct": 64,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -48,6 +48,7 @@
   "SOCOTEC Global": 104,
   "SPAICE Technology": 0,
   "SPLC": 4,
+  "SharkNinja": 3,
   "Strava": 1,
   "Superhuman": 2,
   "Tanium": 2,
@@ -56,5 +57,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T14:22Z"
+ "updated": "2026-12-21T14:24Z"
 }

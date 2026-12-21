@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T14:22Z",
+ "updated": "2026-12-21T14:24Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:sharkninjaoperatingllc:4731398006",
+   "title": "Summer 2027: Product Development Intern, Ninja (May to August)",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T09:21:07-05:00",
+   "company": "SharkNinja",
+   "ck": "sharkninjaoperatingllc",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T14:24Z"
+  },
   {
    "id": "gh:financialtimes33:5083242101",
    "title": "FT Operations Intern (6 month, starting January 2027)",
@@ -21116,20 +21130,6 @@
    "fields": [
     "electrical",
     "systems"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "lv:cfsenergy:83ca56d7-f142-4ecc-af72-5484519eaf08",
-   "title": "Intern - Molten Salt Blanket Engineer - Summer 2027",
-   "location": "Devens, MA",
-   "url": "https://jobs.lever.co/cfsenergy/83ca56d7-f142-4ecc-af72-5484519eaf08",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T17:11:13.726000+00:00",
-   "company": "Commonwealth Fusion Systems",
-   "ck": "cfsenergy",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
