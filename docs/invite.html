@@ -97,10 +97,12 @@ function show(d) {
 if (!/^[a-z0-9]{4,16}$/.test(code)) {
   note("Your personal invite link is at the bottom of every weekly roundup email. Open it from there to see your progress. Not subscribed yet? <a href=\"/#signup\">Get the free weekly roundup</a>.");
 } else {
+  // Nudge the hourly count along so friends who just confirmed show up (the server limits this to once per 5 minutes).
+  fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "sweep" }) }).catch(() => {}).finally(() =>
   fetch(API + "?ref=" + encodeURIComponent(code), { cache: "no-store" }).then(r => r.json()).then(d => {
     if (!d.enabled) return note("Invites aren't open yet. Check back soon.");
     show(d);
-  }).catch(() => note("Couldn't load your invites. Try refreshing."));
+  }).catch(() => note("Couldn't load your invites. Try refreshing.")));
 }
 </script>
 <script src="/t.js" defer></script>
