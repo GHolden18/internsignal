@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:11Z",
+ "updated": "2026-12-21T21:48Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -4161,6 +4161,20 @@
    "ck": "minitab",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "gh:nationallifeinsurancecompany:4556489009",
+   "title": "Insurance Systems Intern - Summer 2027",
+   "location": "Addison, TX; Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T15:26:20-05:00",
+   "company": "National Life",
+   "ck": "nationallifeinsurancecompany",
+   "fields": [
+    "systems"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -51641,12 +51655,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51655,12 +51669,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
