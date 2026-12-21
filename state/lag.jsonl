@@ -131,3 +131,5 @@
 {"id": "ab:clera:cfc104d5-9088-4437-a14c-63f996c717bf", "company": "Clera", "title": "Strategy & Operations Working Student", "posted_at": "2026-12-21T17:14:42.526+00:00", "first_seen": "2026-12-21T17:16Z", "lag_min": 1, "suspect": false}
 {"id": "ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c", "company": "Clera", "title": "Strategic Operations Intern", "posted_at": "2026-12-21T17:15:31.149+00:00", "first_seen": "2026-12-21T17:16Z", "lag_min": 0, "suspect": false}
 {"id": "gh:bgeinc:5517272008", "company": "BGE", "title": "HOUSTON - Planning & Landscape Architecture, Internship", "posted_at": "2026-12-21T12:15:59-05:00", "first_seen": "2026-12-21T17:19Z", "lag_min": 3, "suspect": false}
+{"id": "gh:bgeinc:5517281008", "company": "BGE", "title": "HOUSTON - Survey, Internship", "posted_at": "2026-12-21T12:27:31-05:00", "first_seen": "2026-12-21T17:29Z", "lag_min": 1, "suspect": false}
+{"id": "ab:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb", "company": "Centerfield", "title": "Software Engineer Intern", "posted_at": "2026-12-21T17:28:31.582+00:00", "first_seen": "2026-12-21T17:29Z", "lag_min": 0, "suspect": false}
