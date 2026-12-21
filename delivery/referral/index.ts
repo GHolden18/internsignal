@@ -19,7 +19,7 @@ const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), {
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, apikey, authorization" };
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, "Content-Type": "application/json" } });
 const REWARD_TAG = "referral-month";
-const SEASON_LINK = "https://buy.stripe.com/dRm4gA9Y2fJ4bDE0xl1ck02";
+const ALERTS_LINK = "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03";
 
 // ---------- Buttondown ----------
 const bd = (path: string, init: RequestInit = {}) => fetch(`https://api.buttondown.com/v1${path}`, {
@@ -65,8 +65,8 @@ export const unlockEmail = (endsAt: string) => ({
 });
 export const endingEmail = (endsAt: string) => ({
   subject: `Your free instant alerts end ${fmtDate(endsAt)}`,
-  text: `Your free month of instant alerts ends on ${fmtDate(endsAt)}. After that you'll still get the free weekly roundup.\n\nWant to keep instant alerts? The season pass is $19, one payment, no auto-renewal: ${SEASON_LINK}`,
-  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month ends ${fmtDate(endsAt)}.</p><p>After that you'll still get the free weekly roundup.</p><p>Want to keep instant alerts? The season pass is $19, one payment, no auto-renewal.</p><p><a href="${SEASON_LINK}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Keep instant alerts</a></p>`),
+  text: `Your free month of instant alerts ends on ${fmtDate(endsAt)}. After that you'll still get the free weekly roundup.\n\nWant to keep instant alerts? They are $9.99 a month, renewing monthly until you cancel: ${ALERTS_LINK}`,
+  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month ends ${fmtDate(endsAt)}.</p><p>After that you'll still get the free weekly roundup.</p><p>Want to keep instant alerts? They are $9.99 a month, renewing monthly until you cancel.</p><p><a href="${ALERTS_LINK}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Keep instant alerts</a></p>`),
 });
 
 // ---------- actions ----------
