@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T17:31Z",
+ "updated": "2026-12-21T17:40Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:motional:8240747003",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure (Data Mining)",
+   "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+   "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T12:40:28-05:00",
+   "company": "Motional",
+   "ck": "motional",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T17:40Z"
+  },
   {
    "id": "ab:clera:c8d13f78-c168-4ced-b1ee-bf7968a48d74",
    "title": "Founders Associate Intern",
