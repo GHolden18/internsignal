@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:27Z",
+ "updated": "2026-12-21T16:42Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -30416,6 +30416,20 @@
    "ck": "matchgroup",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-11-06T00:00Z"
+  },
+  {
+   "id": "lv:matchgroup:107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
+   "title": "Technical Program Management Intern",
+   "location": "Los Angeles, California",
+   "url": "https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c",
+   "posted": "2026-11-06",
+   "posted_at": "2026-11-06T05:02:10.172000+00:00",
+   "company": "Tinder",
+   "ck": "matchgroup",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
