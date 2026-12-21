@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:05Z",
+ "updated": "2026-12-21T11:05Z",
  "tracked": 2159,
  "jobs": [
   {
@@ -33214,20 +33214,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333122",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:21-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333074",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
@@ -33242,12 +33228,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "id": "gh:stripe:8333122",
+   "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:21-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33262,6 +33248,20 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:28-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328664",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53834,12 +53834,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53848,12 +53848,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
