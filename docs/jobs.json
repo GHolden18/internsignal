@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T15:35Z",
+ "updated": "2026-12-21T15:37Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:thenewyorktimes:4766224005",
+   "title": "Program Operations Intern, Global Security",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T10:33:46-05:00",
+   "company": "The New York Times",
+   "ck": "thenewyorktimes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T15:37Z"
+  },
   {
    "id": "wk:weekday-1:7E8954C33A",
    "title": "Marketing Intern",
