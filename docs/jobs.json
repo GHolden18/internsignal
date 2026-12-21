@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:19Z",
+ "updated": "2026-12-21T19:22Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -32189,20 +32189,6 @@
    "ck": "stratolaunch",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-03T00:00Z"
-  },
-  {
-   "id": "ab:terranova:b6ce03c4-07b6-45e1-94e9-24b3ec17d942",
-   "title": "AI Intern — Part-Time, Temporary (In Person)",
-   "location": "Berkeley",
-   "url": "https://jobs.ashbyhq.com/Terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942",
-   "posted": "2026-11-03",
-   "posted_at": "2026-11-03T06:53:12.665+00:00",
-   "company": "Terranova",
-   "ck": "terranova",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
