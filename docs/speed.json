@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 109,
+ "postings_measured": 110,
  "median_min": 5,
  "p90_min": 414,
- "within_60_min_pct": 62,
+ "within_60_min_pct": 63,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -26,6 +26,7 @@
   "Exowatt": 1,
   "Forward Networks": 4,
   "GoFundMe": 1,
+  "Happyrobot": 1,
   "Hudson Pacific Properties": 2,
   "Intuitive Surgical": 1592,
   "Kira": 2,
@@ -53,5 +54,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T12:00Z"
+ "updated": "2026-12-21T12:02Z"
 }
