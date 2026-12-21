@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T20:46Z",
+ "updated": "2026-12-21T21:11Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:axontalentcommunity:7837133003",
+   "title": "2027 US Software Engineering Internship",
+   "location": "Seattle, Washington, United States",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
+   "posted": "2026-08-07",
+   "posted_at": "2026-08-07T17:47:26-04:00",
+   "company": "Axon",
+   "ck": "axontalentcommunity",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T21:11Z"
+  },
   {
    "id": "gh:formlabs:8488495",
    "title": "Talent Brand Intern (Summer 2027)",
@@ -35479,12 +35493,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466419009",
+   "id": "gh:hearst:4466386009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:40:26-04:00",
+   "posted_at": "2026-10-26T12:49:10-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -35493,12 +35507,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466386009",
+   "id": "gh:hearst:4466419009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:49:10-04:00",
+   "posted_at": "2026-10-26T12:40:26-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
