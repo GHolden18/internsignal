@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:12Z",
+ "updated": "2026-12-21T12:21Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -14097,20 +14097,6 @@
    "ck": "missioncriticalgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "sr:Boskalis:744000165067526",
-   "title": "Graduation Internship Noise Mitigation Systems",
-   "location": "Papendrecht, ZH, NL",
-   "url": "https://jobs.smartrecruiters.com/Boskalis/744000165067526",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T15:10:03.523Z",
-   "company": "Boskalis",
-   "ck": "boskalis",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
