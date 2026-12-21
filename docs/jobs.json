@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T14:31Z",
+ "updated": "2026-12-21T14:33Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:motional:8238599003",
+   "title": "2027 Engineering Intern – MS/PhD – Infrastructure (Data Foundry)",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "url": "https://motional.com/open-positions/?gh_jid=8238599003#/8238599003",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T09:32:37-05:00",
+   "company": "Motional",
+   "ck": "motional",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-21T14:33Z"
+  },
   {
    "id": "gh:motional:8238532003",
    "title": "2027 Research Engineering Intern – PhD – Behaviors",
