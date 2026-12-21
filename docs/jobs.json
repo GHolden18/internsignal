@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:42Z",
+ "updated": "2026-12-21T17:47Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -40710,20 +40710,6 @@
    "posted_at": "2026-10-08T02:50:12-04:00",
    "company": "DoorDash",
    "ck": "doordashusa",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-08T00:00Z"
-  },
-  {
-   "id": "lv:eqbank:c924506b-22ad-4906-aea5-61d9b79163f3",
-   "title": "Intern - Software Engineer, Winter 2027",
-   "location": "Toronto",
-   "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
-   "posted": "2026-10-08",
-   "posted_at": "2026-10-08T15:20:12.949000+00:00",
-   "company": "Equitable Bank",
-   "ck": "eqbank",
    "fields": [
     "software"
    ],
