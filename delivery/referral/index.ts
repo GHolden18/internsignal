@@ -5,7 +5,8 @@
 // which notify.py sends to alongside "paid-season"). One free month per person, ever.
 //
 //   GET  ?ref=CODE                      -> progress for that link (counts only, no emails)
-//   POST {action:"join", email, ref}    -> subscribe a friend (Buttondown double opt-in) and record it
+//   POST {action:"join", email, ref}    -> record a friend's invite; the page then submits the normal Buttondown
+//                                          signup form (same path and spam checks as every other signup)
 //   POST {action:"sweep"}               -> count confirmed friends, start/end free months, send reward emails
 //                                          (hourly from GitHub Actions; safe to call any time)
 //
@@ -51,7 +52,7 @@ async function sendEmail(to: string, e: { subject: string; html: string; text: s
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <invites@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...e }),
+    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...e }),
   });
   if (!r.ok) console.error("resend", r.status, await r.text());
   return r.ok;
@@ -110,23 +111,20 @@ async function join(rawEmail: string, rawCode: string, ip: string) {
     await db.from("referrals").insert({ ...base, friend_id: existingNorm.id, status: "already_subscribed", decided_at: new Date().toISOString() });
     return json({ ok: true, already: true, student });
   }
-  // New subscriber: Buttondown sends its usual "confirm your subscription" email (double opt-in).
-  const r = await bd("/subscribers", { method: "POST", body: JSON.stringify({
-    email_address: rawEmail.trim(), tags: ["weekly", "invited"], referring_subscriber_id: inviter.id,
-    referrer_url: `https://internsignal.com/?ref=${code}`, utm_source: "invite", ip_address: ip || undefined,
-  }) });
-  if (!r.ok) { console.error("bd create", r.status, await r.text()); return json({ error: "Something went wrong. Try again in a minute." }, 502); }
-  const made = await r.json();
-  await db.from("referrals").insert({ ...base, friend_id: made.id, status: student ? "pending" : "not_student", decided_at: student ? null : new Date().toISOString() });
-  return json({ ok: true, student });
+  // New to the list: record the invite, then the page submits the normal Buttondown signup form.
+  // (Creating subscribers through the API trips Buttondown's spam firewall, which marks them "blocked"
+  // so they never get the confirm email; the form is the path every other signup uses.)
+  // The sweep finds them by this address and counts them once they confirm.
+  await db.from("referrals").insert({ ...base, friend_raw: rawEmail.trim().toLowerCase(), status: student ? "pending" : "not_student", decided_at: student ? null : new Date().toISOString() });
+  return json({ ok: true, subscribe: true, student });
 }
 
 async function sweep(emailsOn: boolean) {
   const out = { counted: 0, dead: 0, expired: 0, granted: 0, ended: 0, emails: 0 };
   // 1) Pending friends: confirmed -> counted.
-  const { data: pend } = await db.from("referrals").select("id, friend_id, friend_email, created_at").eq("status", "pending").limit(500);
+  const { data: pend } = await db.from("referrals").select("id, friend_id, friend_raw, friend_email, created_at").eq("status", "pending").limit(500);
   for (const p of pend ?? []) {
-    const s = await subscriber(p.friend_id ?? p.friend_email);
+    const s = await subscriber(p.friend_id ?? p.friend_raw ?? p.friend_email);
     if (s === "error") continue;
     const verdict = judgeFriend(s ? s.type : null, p.created_at);
     if (verdict === "wait") continue;

@@ -33,8 +33,8 @@ confirm their email. One free month per person, ever.
   reader's link with `{{ subscriber.referral_code }}` when `alerts.json` has `"referrals": true`.
   Progress page: `https://internsignal.com/invite.html?ref=CODE`.
 - `referral` (verify_jwt off; deployed copy inlines `_shared/referral-rules.ts`):
-  `GET ?ref=` progress, `POST {action:"join"}` subscribes the friend through the Buttondown API
-  (double opt-in, tags `weekly` + `invited`, `referring_subscriber_id`) and records it,
+  `GET ?ref=` progress, `POST {action:"join"}` records the friend, then the page submits the normal Buttondown signup form
+  (tags `weekly` + `invited`; API-created subscribers get blocked by the spam firewall),
   `POST {action:"sweep"}` (hourly, `.github/workflows/referrals.yml`) marks confirmed friends as counted,
   starts free months (Buttondown tag `referral-month`, 30 days), ends them, and sends the two reward emails
   through Resend (unlocked; ending in 3 days with the $9.99 a month alerts link).

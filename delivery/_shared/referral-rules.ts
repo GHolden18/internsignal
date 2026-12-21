@@ -40,7 +40,8 @@ export type Pending = { status: string; created_at: string; friend_type?: string
 export function judgeFriend(friendType: string | null, createdAt: string, now = Date.now()): "counted" | "dead" | "expired" | "wait" {
   if (friendType && CONFIRMED.has(friendType)) return "counted";
   if (friendType && DEAD.has(friendType)) return "dead";
-  if (friendType === null) return "dead"; // deleted from the list
+  // null = not in Buttondown (yet): the friend signs up through the normal form right after the invite
+  // is recorded, so give them the same window to appear and confirm.
   if (now - Date.parse(createdAt) > PENDING_DAYS * 864e5) return "expired";
   return "wait";
 }

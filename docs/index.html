@@ -357,7 +357,11 @@ const REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral"
       const btn = form.querySelector("button"); btn.disabled = true;
       fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: document.getElementById("email").value, ref: code }) })
         .then(r => r.json().then(d => [r.status, d])).then(([status, d]) => {
-          if (d.ok) { localStorage.removeItem("is-ref"); location.href = d.already ? "confirmed.html" : "subscribed.html"; return; }
+          if (d.ok && d.subscribe) { // invite recorded: sign up through the normal form, tagged as invited
+            const t = document.getElementById("extra-tag"); t.value = "invited"; t.disabled = false;
+            btn.disabled = false; plain(); return;
+          }
+          if (d.ok) { localStorage.removeItem("is-ref"); location.href = "confirmed.html"; return; }
           if (status === 400 && /invite link/.test(d.error || "")) { btn.disabled = false; plain(); return; } // stale or wrong code
           msg.textContent = d.error || "Something went wrong. Try again in a minute."; btn.disabled = false;
         }).catch(() => { msg.textContent = "Something went wrong. Try again in a minute."; btn.disabled = false; });
