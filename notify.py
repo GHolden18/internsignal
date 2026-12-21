@@ -41,6 +41,9 @@ if not key or not new:
 lines = [f"{len(new)} new engineering internship{'s' if len(new) != 1 else ''} or co-op{'s' if len(new) != 1 else ''} just opened.", ""]
 for p in new:
     lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
+# Buttondown puts its own "unsubscribe" link under every email, and that never touches Stripe billing.
+lines += ["", "---", "", "**Paying for alerts?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
+          "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/)."]
 body = "\n".join(lines)
 first = new[0]
 subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) - 1} more)" if len(new) > 1 else "")

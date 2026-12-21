@@ -71,6 +71,11 @@ lines += [
     "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
     "by networking first. [Read it free](https://internsignal.com/playbook/)",
 ]
+lines += [
+    "",
+    "Already paying for alerts? Unsubscribing stops all our emails but not your $9.99 a month. "
+    "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/).",
+]
 if cfg.get("referrals"):
     # {{ subscriber.referral_code }} is filled in by Buttondown, so every reader gets their own link.
     lines += [

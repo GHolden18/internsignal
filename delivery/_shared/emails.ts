@@ -58,11 +58,13 @@ export function monthlyEmail() {
   const inner = `<p style="margin:0 0 16px">Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes. No confirmation step needed.</p>
 <div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">$9.99 a month, cancel anytime</p>
-<p style="margin:0">Your plan renews each month until you cancel. To cancel or update your card, <a href="${PORTAL}" style="color:#1F6FEB">manage your subscription</a> and sign in with this email. Alerts keep coming until the end of the month you've paid for.</p></div>
+<p style="margin:0">Your plan renews each month until you cancel. To cancel or update your card, go to <a href="${PORTAL}" style="color:#1F6FEB">your billing page</a> and sign in with this email. Alerts keep coming until the end of the month you've paid for.</p>
+<p style="margin:10px 0 0"><b>Unsubscribing from our emails doesn't cancel your plan.</b> It stops the alerts, but you'd still be charged until you cancel on the billing page.</p></div>
 <p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sender to your contacts so alerts don't land in spam.</p>`;
   const text = [heading, "",
     "Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes.", "",
     "$9.99 a month, renews monthly until you cancel. Cancel or update your card anytime: " + PORTAL + " (sign in with this email).", "",
+    "Unsubscribing from our emails doesn't cancel your plan. It stops the alerts, but you'd still be charged until you cancel on the billing page.", "",
     "Questions? Reply to this email.", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
   return { subject: "Your InternSignal instant alerts are on", html: shell(heading, inner, NAMES.monthly), text };
 }
