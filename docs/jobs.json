@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T18:49Z",
+ "updated": "2026-12-21T19:04Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:bgeinc:5517453008",
+   "title": "HOUSTON - Hydrology and Hydraulics, Internship",
+   "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
+   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5517453008",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T14:00:41-05:00",
+   "company": "BGE",
+   "ck": "bgeinc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-21T19:04Z"
+  },
   {
    "id": "gh:bgeinc:5517440008",
    "title": "KATY - Structural Engineering - Transportation, Internship",

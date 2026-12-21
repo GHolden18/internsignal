@@ -145,3 +145,4 @@
 {"id": "sr:BoschGroup:744000168200619", "company": "Bosch", "title": "Demand planning intern", "posted_at": "2026-12-21T10:24:03.237Z", "first_seen": "2026-12-21T18:40Z", "lag_min": 496, "suspect": false}
 {"id": "gh:airbnb:8506861", "company": "Airbnb", "title": "Data Science Intern, Guest & Host (PhD)", "posted_at": "2026-12-21T13:43:22-05:00", "first_seen": "2026-12-21T18:43Z", "lag_min": 0, "suspect": false}
 {"id": "gh:bgeinc:5517440008", "company": "BGE", "title": "KATY - Structural Engineering - Transportation, Internship", "posted_at": "2026-12-21T13:48:42-05:00", "first_seen": "2026-12-21T18:49Z", "lag_min": 0, "suspect": false}
+{"id": "gh:bgeinc:5517453008", "company": "BGE", "title": "HOUSTON - Hydrology and Hydraulics, Internship", "posted_at": "2026-12-21T14:00:41-05:00", "first_seen": "2026-12-21T19:04Z", "lag_min": 3, "suspect": false}

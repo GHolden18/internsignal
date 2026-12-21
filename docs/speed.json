@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 138,
+ "postings_measured": 139,
  "median_min": 4,
  "p90_min": 377,
- "within_60_min_pct": 67,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -64,5 +64,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T18:49Z"
+ "updated": "2026-12-21T19:04Z"
 }
