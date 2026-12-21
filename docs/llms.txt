@@ -2,10 +2,10 @@
 
 > InternSignal lists engineering internships and co-ops the moment they open on company job boards. It checks 2,159 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. Paid option: instant email alerts for $9.99 a month, cancel anytime.
 
-As of Dec 20, 2026: 2,399 engineering internships and co-ops open at 573 companies.
+As of Dec 21, 2026: 2,397 engineering internships and co-ops open at 573 companies.
 
 ## Open internships by field
-- [Software engineering internships](https://internsignal.com/internships/field/software/): 1,000 open
+- [Software engineering internships](https://internsignal.com/internships/field/software/): 998 open
 - [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 377 open
 - [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 263 open
 - [General engineering internships](https://internsignal.com/internships/field/engineering/): 263 open
