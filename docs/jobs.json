@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T09:14Z",
+ "updated": "2026-12-21T09:20Z",
  "tracked": 2159,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000168172389",
+   "title": "[Bosch R&D - Internship] Product Development Intern (Mechanical)",
+   "location": "Ho Chi Minh City, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168172389",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T07:43:46.440Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-12-21T09:20Z"
+  },
   {
    "id": "gh:quberesearchandtechnologies:8623972002",
    "title": "2027 - Internship, Data Engineering",
@@ -16076,20 +16090,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000164549869",
-   "title": "Internship: Global Recruiting Governance & Diversity, Equity and Inclusion (m/f/d)",
-   "location": "Gerlingen, BW, DE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164549869",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T13:02:57.071Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000164534590",
    "title": "[BD] Admin Intern",
    "location": "Ho Chi Minh, VN",
@@ -17563,20 +17563,6 @@
    "ck": "boschgroup",
    "fields": [
     "chemical"
-   ],
-   "first_seen": "2026-11-27T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000164009949",
-   "title": "Working Student in Sales Planning",
-   "location": "Cluj-Napoca, CJ, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949",
-   "posted": "2026-11-27",
-   "posted_at": "2026-11-27T10:54:02.537Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-27T00:00Z"
   },
@@ -22564,20 +22550,6 @@
    "ck": "boschgroup",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000162539869",
-   "title": "Extracurricular Internship: Project Management for Digitalization (f/m/div.)",
-   "location": "Aveiro, PT",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162539869",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T15:15:21.217Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
