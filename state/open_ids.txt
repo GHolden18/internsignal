@@ -406,7 +406,6 @@ ab:mossrobotics:a5518c4a-9e9e-4bd7-9c4c-1875aa8813ff
 ab:mossrobotics:d16d9e47-fc07-4e49-95dc-6a997421114c
 ab:mossrobotics:e334b018-a6b5-4e8c-9613-4435a730b501
 ab:mubit:49b1c4d0-0a92-48a8-9208-1b2fbfeb76e5
-ab:neocognition:f6b58e72-94eb-4090-a84e-d96197ffeb76
 ab:netic:4fdf0ad2-7cc7-465d-8045-80adf42e90f1
 ab:nexttoken:f202a966-912e-40b8-b55a-8cca851eef5e
 ab:nexus-cognitive:22c64819-67fc-48d0-b206-5b41d370f6a5
