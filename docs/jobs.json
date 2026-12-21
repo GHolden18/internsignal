@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T13:41Z",
+ "updated": "2026-12-21T13:55Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:financialtimes33:5083242101",
+   "title": "FT Operations Intern (6 month, starting January 2027)",
+   "location": "United Kingdom",
+   "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T08:52:08-05:00",
+   "company": "Financial Times",
+   "ck": "financialtimes33",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T13:55Z"
+  },
   {
    "id": "gh:cortland:4561732009",
    "title": "Investments Intern - Atlanta, GA",
@@ -33436,20 +33450,6 @@
    "ck": "gardacp",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
-   "id": "gh:lilasciences:4469148009",
-   "title": "Co-Op, Bayesian Methods for Complex Decision Making",
-   "location": "Cambridge, MA USA; San Francisco, CA USA",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4469148009",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T08:36:02-04:00",
-   "company": "Lila Sciences",
-   "ck": "lilasciences",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-30T00:00Z"
   },
