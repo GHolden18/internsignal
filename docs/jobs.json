@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:48Z",
+ "updated": "2026-12-21T12:55Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -44152,20 +44152,6 @@
    "posted_at": "2026-09-30T14:24:51-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "lv:tandh:b27ea15d-4b2e-4b3b-9b89-5ee5fc700886",
-   "title": "Civil Design Intern",
-   "location": "Myrtle Beach, South Carolina",
-   "url": "https://jobs.lever.co/tandh/b27ea15d-4b2e-4b3b-9b89-5ee5fc700886",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T12:01:21.733000+00:00",
-   "company": "Thomas & Hutton",
-   "ck": "tandh",
    "fields": [
     "civil"
    ],
