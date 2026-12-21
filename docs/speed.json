@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 110,
+ "postings_measured": 111,
  "median_min": 5,
- "p90_min": 414,
+ "p90_min": 377,
  "within_60_min_pct": 63,
  "by_company_median_min": {
   "AECOM": 342,
@@ -19,6 +19,7 @@
   "Clera": 4,
   "Cloudflare": 0,
   "Continental": 678,
+  "Cortland": 4,
   "Crusoe": 7,
   "Crystal Dynamics": 1,
   "Eulerity": 5,
@@ -54,5 +55,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-21T13:25Z"
+ "updated": "2026-12-21T13:41Z"
 }
