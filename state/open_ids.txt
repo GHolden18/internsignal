@@ -617,6 +617,7 @@ ab:snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8
 ab:snowflake:cffe3bcc-9a6c-41ef-b35c-379be6966fb9
 ab:spacial:67b76194-6cc0-4d37-a3e3-c21a14ff4a26
 ab:spaice-tech:e3f67cc8-c383-478a-89dc-bd535605cd9b
+ab:span:74c2553f-e6c1-4f6d-a6f0-6e4ccf703739
 ab:standinsurance:3b895f53-9bb3-4b0f-a6da-6745a7736f58
 ab:starfish-space-inc:0ec96f1b-710f-4109-b08a-028defb755fe
 ab:starfish-space-inc:9b4ba138-abe7-44a4-90e9-50fab227bd9d
@@ -2136,6 +2137,18 @@ gh:rtwinvestments:5164335008
 gh:ruggedrobotics:4724214005
 gh:ruggedrobotics:4730900005
 gh:ruggedrobotics:4730908005
+gh:sambanovasystems:6270727004
+gh:sambanovasystems:6270729004
+gh:sambanovasystems:6271183004
+gh:sambanovasystems:6271200004
+gh:sambanovasystems:6271289004
+gh:sambanovasystems:6271308004
+gh:sambanovasystems:6271328004
+gh:sambanovasystems:6271338004
+gh:sambanovasystems:6271345004
+gh:sambanovasystems:6271352004
+gh:sambanovasystems:6271382004
+gh:sambanovasystems:6271395004
 gh:samsara:8082093
 gh:samsara:8226608
 gh:samsungresearchamericainternship:8927216002
