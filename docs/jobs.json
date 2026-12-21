@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-21T17:29Z",
+ "updated": "2026-12-21T17:31Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:clera:c8d13f78-c168-4ced-b1ee-bf7968a48d74",
+   "title": "Founders Associate Intern",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/c8d13f78-c168-4ced-b1ee-bf7968a48d74",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T17:26:15.113+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-21T17:31Z"
+  },
   {
    "id": "gh:bgeinc:5517281008",
    "title": "HOUSTON - Survey, Internship",
