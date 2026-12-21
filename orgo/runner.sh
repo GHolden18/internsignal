@@ -33,7 +33,7 @@ while true; do
   else
     echo "$(date -u) scan failed:"; tail -5 /tmp/internsignal-scan.log
   fi
-  grep -E "^speed:|new this run: [1-9]" /tmp/internsignal-scan.log | sed "s/^/$(date -u +%H:%MZ) /"
+  grep -E "^speed:|new this run: [1-9]|ALERT NOT SENT|^buttondown" /tmp/internsignal-scan.log | sed "s/^/$(date -u +%H:%MZ) /"
   # aim for one loop per minute (each loop already spends ~45s politely spacing requests)
   sleep $(( 60 - ( $(date +%s) - started ) > 5 ? 60 - ( $(date +%s) - started ) : 5 ))
 done

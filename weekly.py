@@ -117,7 +117,8 @@ req = urllib.request.Request(
     data=json.dumps({"subject": subject, "body": body, "status": status,
                      "filters": {"predicate": "and", "groups": [], "filters": [
                          {"field": "subscriber.tags", "operator": "contains", "value": tid}]}}).encode(),
-    headers=H,
+    # Buttondown refuses (400 sending_requires_confirmation) a key's first about_to_send without this header.
+    headers={**H, "X-Buttondown-Live-Dangerously": "true"} if status == "about_to_send" else H,
 )
 with urllib.request.urlopen(req, timeout=30) as r:
     print("buttondown", r.status, status)
