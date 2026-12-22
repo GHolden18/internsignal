@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:38Z",
+ "updated": "2026-12-22T19:42Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -10874,20 +10874,6 @@
    "ck": "clenera",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "gh:dvtrading:4761840005",
-   "title": "Accounting Intern - Summer 2027",
-   "location": "Chicago",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4761840005",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T13:52:42-05:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -55282,12 +55268,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719119005",
+   "id": "gh:dvtrading:4719125005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:40:33-04:00",
+   "posted_at": "2026-08-10T18:43:54-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
@@ -55296,12 +55282,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719125005",
+   "id": "gh:dvtrading:4719119005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:43:54-04:00",
+   "posted_at": "2026-08-10T18:40:33-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
