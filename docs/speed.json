@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 184,
+ "postings_measured": 185,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 65,
@@ -40,7 +40,7 @@
   "GoFundMe": 1,
   "Happyrobot": 1,
   "Hearst": 2,
-  "Henry Ford Health": 265,
+  "Henry Ford Health": 257,
   "Heron Power": 3,
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
@@ -82,5 +82,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T18:08Z"
+ "updated": "2026-12-22T18:11Z"
 }

@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T18:08Z",
+ "updated": "2026-12-22T18:11Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:HenryFordHealth1:3743990017590336",
+   "title": "College Intern Marketing Brand Coordinator (Hybrid in Troy, MI) - Health Alliance Plan",
+   "location": "Troy, MI, US",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017590336",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T18:10:55.601Z",
+   "company": "Henry Ford Health",
+   "ck": "henryfordhealth1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T18:11Z"
+  },
   {
    "id": "ab:cobot:cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
    "title": "Robotics Integration Engineering Intern",
