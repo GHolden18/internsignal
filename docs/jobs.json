@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T16:58Z",
+ "updated": "2026-12-22T17:03Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:phoenixcontact:8241714003",
+   "title": "Creative Media Intern - Summer 2027",
+   "location": "Middletown, Pennsylvania ",
+   "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T12:00:20-05:00",
+   "company": "Phoenix Contact",
+   "ck": "phoenixcontact",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T17:03Z"
+  },
   {
    "id": "gh:phoenixcontact:8241709003",
    "title": "Business Intelligence Intern - Summer 2027",
@@ -46592,20 +46606,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
-   "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
    "location": "Middle River, MD",
@@ -46620,12 +46620,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990063003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "id": "gh:rocketlab:7990378003",
+   "title": "Supply Chain Intern Spring 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:41-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46648,12 +46648,26 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "id": "gh:rocketlab:7990063003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T12:04:41-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990272003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46676,12 +46690,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
