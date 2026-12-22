@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:33Z",
+ "updated": "2026-12-22T18:42Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -43370,20 +43370,6 @@
    "first_seen": "2026-09-30T00:00Z"
   },
   {
-   "id": "gh:ecjobb:8231797",
-   "title": "Business Operations Intern",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231797",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T16:53:19-04:00",
-   "company": "CarGurus",
-   "ck": "ecjobb",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
    "id": "gh:ecjobb:8230675",
    "title": "Consumer Marketing Intern",
    "location": "Boston, Massachusetts, United States",
@@ -43440,12 +43426,12 @@
    "first_seen": "2026-09-30T00:00Z"
   },
   {
-   "id": "gh:ecjobb:8230777",
+   "id": "gh:ecjobb:8230763",
    "title": "Software Development Engineer Intern (Full Stack)",
    "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
+   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
    "posted": "2026-09-30",
-   "posted_at": "2026-09-30T17:25:40-04:00",
+   "posted_at": "2026-09-30T17:24:50-04:00",
    "company": "CarGurus",
    "ck": "ecjobb",
    "fields": [
@@ -43454,12 +43440,12 @@
    "first_seen": "2026-09-30T00:00Z"
   },
   {
-   "id": "gh:ecjobb:8230763",
+   "id": "gh:ecjobb:8230777",
    "title": "Software Development Engineer Intern (Full Stack)",
    "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230763",
+   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230777",
    "posted": "2026-09-30",
-   "posted_at": "2026-09-30T17:24:50-04:00",
+   "posted_at": "2026-09-30T17:25:40-04:00",
    "company": "CarGurus",
    "ck": "ecjobb",
    "fields": [

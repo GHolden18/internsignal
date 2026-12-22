@@ -1152,7 +1152,6 @@ gh:ecjobb:8230726
 gh:ecjobb:8230763
 gh:ecjobb:8230777
 gh:ecjobb:8231504
-gh:ecjobb:8231797
 gh:energysolutionsinternships:5229243007
 gh:energysolutionsinternships:5229251007
 gh:engineersgate:7946542
