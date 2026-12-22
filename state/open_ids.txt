@@ -4684,7 +4684,6 @@ wk:jcc-greater-boston:CFAC3D16A5
 wk:jcc-greater-boston:D2899ACF0F
 wk:luminance-1:E045EF5A7A
 wk:matternet:E030ADEC67
-wk:nuovophotography:6C8DDB723A
 wk:oceancomm:78353F7951
 wk:oceancomm:AB7EE4F02B
 wk:ohm-advisors:0BE2892FC8
