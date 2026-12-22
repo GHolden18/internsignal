@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:11Z",
+ "updated": "2026-12-22T18:15Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -3232,20 +3232,6 @@
    "ck": "prophet",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "lv:researchinnovations.com:0bfc5e93-f0ac-4be3-959c-1d1d31dc6714",
-   "title": "Targeting & Fires Operations Subject Matter Expert - SkillBridge Internship",
-   "location": "Remote",
-   "url": "https://jobs.lever.co/researchinnovations.com/0bfc5e93-f0ac-4be3-959c-1d1d31dc6714",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T15:53:39.022000+00:00",
-   "company": "Research Innovations",
-   "ck": "researchinnovationscom",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
