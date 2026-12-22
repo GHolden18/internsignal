@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 197,
+ "postings_measured": 198,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 67,
@@ -41,6 +41,7 @@
   "Formlabs": 0,
   "Forward Networks": 4,
   "GoFundMe": 1,
+  "Hadrian": 5,
   "Happyrobot": 1,
   "Hearst": 2,
   "Henry Ford Health": 257,
@@ -88,5 +89,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T22:50Z"
+ "updated": "2026-12-22T22:52Z"
 }

@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T22:50Z",
+ "updated": "2026-12-22T22:52Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "ab:hadrian-automation:5925a75f-1022-4ea0-8564-9a5ebbbe9210",
+   "title": "Strategy & Operations Intern",
+   "location": "Los Angeles, CA",
+   "url": "https://jobs.ashbyhq.com/hadrian-automation/5925a75f-1022-4ea0-8564-9a5ebbbe9210",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T22:47:20.983+00:00",
+   "company": "Hadrian",
+   "ck": "hadrianautomation",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T22:52Z"
+  },
   {
    "id": "gh:robinhood:8207970",
    "title": "Security Risk Management Intern (Summer 2027)",
@@ -28983,12 +28997,12 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
-   "id": "gh:addepar1:8927507002",
+   "id": "gh:addepar1:8927531002",
    "title": "Software Engineering Intern - Summer 2027",
-   "location": "Edinburgh, UK",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
    "posted": "2026-11-10",
-   "posted_at": "2026-11-10T11:16:17-05:00",
+   "posted_at": "2026-11-10T11:17:30-05:00",
    "company": "Addepar",
    "ck": "addepar1",
    "fields": [
@@ -28997,12 +29011,12 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
-   "id": "gh:addepar1:8927531002",
+   "id": "gh:addepar1:8927507002",
    "title": "Software Engineering Intern - Summer 2027",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+   "location": "Edinburgh, UK",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
    "posted": "2026-11-10",
-   "posted_at": "2026-11-10T11:17:30-05:00",
+   "posted_at": "2026-11-10T11:16:17-05:00",
    "company": "Addepar",
    "ck": "addepar1",
    "fields": [
