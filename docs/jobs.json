@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:43Z",
+ "updated": "2026-12-22T21:45Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -33873,20 +33873,6 @@
    "ck": "tri",
    "fields": [
     "systems"
-   ],
-   "first_seen": "2026-10-29T00:00Z"
-  },
-  {
-   "id": "lv:tri:3e69a8d4-6286-4d00-8677-7597e98fdb56",
-   "title": "Human Interactive Driving Research Intern, Decision-Making for Driving at the Limits",
-   "location": "Los Altos, CA",
-   "url": "https://jobs.lever.co/tri/3e69a8d4-6286-4d00-8677-7597e98fdb56",
-   "posted": "2026-10-29",
-   "posted_at": "2026-10-29T19:22:04.724000+00:00",
-   "company": "Toyota Research Institute",
-   "ck": "tri",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
