@@ -211,3 +211,4 @@
 {"id": "gh:robinhood:8207970", "company": "Robinhood", "title": "Security Risk Management Intern (Summer 2027)", "posted_at": "2026-09-16T10:59:41-04:00", "first_seen": "2026-12-22T22:21Z", "lag_min": 140121, "suspect": true}
 {"id": "ab:hadrian-automation:5925a75f-1022-4ea0-8564-9a5ebbbe9210", "company": "Hadrian", "title": "Strategy & Operations Intern", "posted_at": "2026-12-22T22:47:20.983+00:00", "first_seen": "2026-12-22T22:52Z", "lag_min": 5, "suspect": false}
 {"id": "gh:samsungresearchamericainternship:8989888002", "company": "Samsung Research America", "title": "2027 Summer Intern, SoC Modeling", "posted_at": "2026-12-22T18:01:27-05:00", "first_seen": "2026-12-22T23:06Z", "lag_min": 5, "suspect": false}
+{"id": "gh:astranis:4706026006", "company": "Astranis", "title": "Avionics Intern (Spring 2027)", "posted_at": "2026-12-22T18:48:59-05:00", "first_seen": "2026-12-22T23:49Z", "lag_min": 0, "suspect": false}
