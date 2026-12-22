@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:04Z",
+ "updated": "2026-12-22T11:39Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -19903,20 +19903,6 @@
    "ck": "illumio",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
-   "id": "gh:instead:7761472003",
-   "title": "Software Engineering Intern",
-   "location": "San Francisco",
-   "url": "https://job-boards.greenhouse.io/instead/jobs/7761472003",
-   "posted": "2026-11-24",
-   "posted_at": "",
-   "company": "Instead",
-   "ck": "instead",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
