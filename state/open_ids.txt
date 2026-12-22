@@ -620,7 +620,6 @@ ab:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e
 ab:steel:5fbdbebf-ddb2-4264-a941-3ab6d475208c
 ab:subtotal:3891929c-0ee6-46ea-a833-4efba2862801
 ab:superlinear:6a87f42b-c8de-4fb3-a74d-3c3c298a9e48
-ab:swarmaero:22b876dc-c2ba-4002-b10f-b48eea5bd430
 ab:sygaldry-technologies:005a422d-62ec-401a-af19-3c84db2909b7
 ab:sygaldry-technologies:97918981-2ef3-4f17-96e1-1ad379f7dab1
 ab:tacit:9d8cf04c-4033-40ff-9af4-91dd8e4f02c6
