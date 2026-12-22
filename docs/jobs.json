@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T21:23Z",
+ "updated": "2026-12-22T21:25Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "lv:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31",
+   "title": "RF Engineering Intern (May 2027) (8-16 months)",
+   "location": "Toronto, Ontario",
+   "url": "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T15:58:06.466000+00:00",
+   "company": "Kepler Communications",
+   "ck": "kepler",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-22T21:25Z"
+  },
   {
    "id": "gh:accuweather:8509829",
    "title": "Forecasting Intern, State College, PA",
