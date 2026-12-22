@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T13:13Z",
+ "updated": "2026-12-22T13:31Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:SGS:744000168457120",
+   "title": "UAE National - Student - Intern",
+   "location": "Abudhabi, AE",
+   "url": "https://jobs.smartrecruiters.com/SGS/744000168457120",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T06:30:00.131Z",
+   "company": "Société Générale de Surveillance (SGS)",
+   "ck": "sgs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T13:31Z"
+  },
   {
    "id": "sr:SyngentaGroup:744000168493939",
    "title": "Internship Research Chemistry (m/f/d)",
