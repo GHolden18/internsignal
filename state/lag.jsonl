@@ -196,3 +196,4 @@
 {"id": "sr:HenryFordHealth1:3743990017590336", "company": "Henry Ford Health", "title": "College Intern Marketing Brand Coordinator (Hybrid in Troy, MI) - Health Alliance Plan", "posted_at": "2026-12-22T18:10:55.601Z", "first_seen": "2026-12-22T18:11Z", "lag_min": 0, "suspect": false}
 {"id": "gh:accuweather:8509539", "company": "AccuWeather", "title": "Forecasting Intern, State College, PA", "posted_at": "2026-12-22T14:09:35-05:00", "first_seen": "2026-12-22T19:13Z", "lag_min": 3, "suspect": false}
 {"id": "gh:accuweather:8509772", "company": "AccuWeather", "title": "Forecasting Intern, Wichita, KS", "posted_at": "2026-12-22T14:18:11-05:00", "first_seen": "2026-12-22T19:18Z", "lag_min": 0, "suspect": false}
+{"id": "gh:waymo:8508232", "company": "Waymo", "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern", "posted_at": "2026-12-22T14:26:38-05:00", "first_seen": "2026-12-22T19:27Z", "lag_min": 0, "suspect": false}
