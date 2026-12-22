@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:35Z",
+ "updated": "2026-12-22T20:43Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -11141,20 +11141,6 @@
    "ck": "minitab",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "gh:nationallifeinsurancecompany:4489020009",
-   "title": "Data Science Intern – Summer 2027",
-   "location": "Addison, TX; Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T09:56:58-05:00",
-   "company": "National Life",
-   "ck": "nationallifeinsurancecompany",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -40995,12 +40981,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41009,12 +40995,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -51146,12 +51132,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51160,12 +51146,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
