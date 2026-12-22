@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 193,
+ "postings_measured": 194,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 66,
@@ -31,6 +31,7 @@
   "Cowboy Space": 4,
   "Crusoe": 7,
   "Crystal Dynamics": 1,
+  "DLH": 2,
   "Divergent": 1,
   "Eulerity": 5,
   "Eurofins": 116,
@@ -85,5 +86,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T21:38Z"
+ "updated": "2026-12-22T21:43Z"
 }

@@ -204,3 +204,4 @@
 {"id": "lv:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31", "company": "Kepler Communications", "title": "RF Engineering Intern (May 2027) (8-16 months)", "posted_at": "2026-12-16T15:58:06.466000+00:00", "first_seen": "2026-12-22T21:25Z", "lag_min": 8967, "suspect": true}
 {"id": "gh:mongodb:8446166", "company": "MongoDB", "title": "2027 - Sales Intern, US", "posted_at": "2026-12-22T16:33:43-05:00", "first_seen": "2026-12-22T21:34Z", "lag_min": 0, "suspect": false}
 {"id": "gh:mongodb:8446170", "company": "MongoDB", "title": "Sales Intern", "posted_at": "2026-12-22T16:33:46-05:00", "first_seen": "2026-12-22T21:34Z", "lag_min": 0, "suspect": false}
+{"id": "gh:dlhcorporation:5318777007", "company": "DLH", "title": "Fire Protection Engineer Intern (1555)", "posted_at": "2026-12-22T16:40:36-05:00", "first_seen": "2026-12-22T21:43Z", "lag_min": 2, "suspect": false}
