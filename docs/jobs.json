@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:06Z",
+ "updated": "2026-12-22T23:17Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -4683,20 +4683,6 @@
    "ck": "cobot",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "ab:cowboyspace:a2d4e530-7852-4374-8094-991595a82bad",
-   "title": "Intern, Launch & Satellite 2027",
-   "location": "Kent, Washington",
-   "url": "https://jobs.ashbyhq.com/cowboyspace/a2d4e530-7852-4374-8094-991595a82bad",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T23:20:02.148+00:00",
-   "company": "Cowboy Space",
-   "ck": "cowboyspace",
-   "fields": [
-    "aerospace"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -10178,10 +10164,10 @@
   {
    "id": "ab:cowboyspace:785956e4-2d57-4b5a-9621-c2e54e99ccc0",
    "title": "Internship 2027",
-   "location": "Kent, Washington",
+   "location": "San Carlos, CA or Kent, WA",
    "url": "https://jobs.ashbyhq.com/cowboyspace/785956e4-2d57-4b5a-9621-c2e54e99ccc0",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T17:28:00.337+00:00",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T23:11:24.185+00:00",
    "company": "Cowboy Space",
    "ck": "cowboyspace",
    "fields": [
@@ -46548,20 +46534,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984568003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:51-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990063003",
    "title": "Supply Chain Intern Summer 2027",
    "location": "Middle River, MD",
@@ -46576,16 +46548,16 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990138003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Pasadena, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+   "id": "gh:rocketlab:7984568003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T14:15:29-04:00",
+   "posted_at": "2026-09-17T16:57:51-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "systems"
+    "industrial"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -46596,6 +46568,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:59:30-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990138003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T14:15:29-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47053,12 +47039,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
+   "id": "gh:rocketlab:7987020003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
+   "posted_at": "2026-09-16T15:02:20-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47068,12 +47054,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7987020003",
+   "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
+   "posted_at": "2026-09-16T15:02:01-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
