@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:43Z",
+ "updated": "2026-12-22T20:48Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -50608,20 +50608,6 @@
    "ck": "secretariatadvisorsllc",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:tanium:8180996",
-   "title": "Sales Intern – Summer 2027",
-   "location": "Addison, TX (Hybrid)",
-   "url": "https://job-boards.greenhouse.io/tanium/jobs/8180996",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T09:07:10-04:00",
-   "company": "Tanium",
-   "ck": "tanium",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
