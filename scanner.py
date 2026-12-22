@@ -42,8 +42,8 @@ FIELDS = {
     "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics",
     "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality",
     "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls",
-    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile",
-    "civil": r"civil|structural|construction|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental",
+    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile|reconstruction",
+    "civil": r"civil|structural|\bconstruction|public works|hydrology|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental",
     "chemical": r"chemical|process engineer|battery|\bcells?\b|chemistry|materials science",
     # Bare "operations" is usually a business role (sales/people/fund operations), so only engineering kinds count.
     "industrial": r"industrial|manufacturing engineer|(?:technical|manufacturing|plant|production|space) operations|operations (?:engineer|research)|supply chain|lean|production (?:engineer|planning|control)",
@@ -122,8 +122,14 @@ ENG_WORD_RE = re.compile(r"engineer|developer|scientist|technician|programmer|ro
                          r"mechanical|electrical|aerospace|civil|chemical|nuclear|cyber", re.I)
 
 
+# Business roles even when the title names an engineering field ("Business Development (Aerospace) Intern").
+BIZ_RE = re.compile(r"\bbusiness development\b", re.I)
+
+
 def tag_fields(title):
     t = title.lower()
+    if BIZ_RE.search(t) and not re.search(r"engineer", t):
+        return ["business"]
     tags = [name for name, pat in FIELDS.items() if re.search(pat, t)]
     # "Engineering Intern" and the like name no field but are still engineering roles.
     if not tags and re.search(r"engineer", t):
@@ -340,6 +346,7 @@ def main():
     lag_rows = []
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     open_now, new, report = [], [], []
+    fails = {}  # "hiring system: error" -> company keys, saved with the run so broken boards are easy to find
 
     # Last run's open postings, by company: kept as they were for any company that isn't
     # checked this run (not due yet, unchanged since last check, or its board failed),
@@ -422,6 +429,8 @@ def main():
             if isinstance(err, urllib.error.HTTPError) and err.code == 429:
                 cooling[c["key"]] = t_now + 30 * 60
             report.append(f"FAIL {c['name']}: {err}")
+            code = f"HTTP {err.code}" if isinstance(err, urllib.error.HTTPError) else type(err).__name__
+            fails.setdefault(f"{c['ats']}: {code}", []).append(c["key"])
             open_now.extend(carried.get(c["key"], []))
             continue
         last_at[c["key"]] = t_now
@@ -474,9 +483,11 @@ def main():
     with open(os.path.join(ROOT, "state", "open_ids.txt"), "w") as f:
         f.write("\n".join(sorted(p["id"] for p in open_now)) + "\n")
     append_jsonl(os.path.join(ROOT, "state", "lag.jsonl"), lag_rows)
-    append_jsonl(os.path.join(ROOT, "state", "runs.jsonl"), [{
-        "at": now, "companies_ok": sum(r.startswith("ok") for r in report),
-        "companies_failed": sum(r.startswith("FAIL") for r in report), "new": len(new)}])
+    run = {"at": now, "companies_ok": sum(r.startswith("ok") for r in report),
+           "companies_failed": sum(r.startswith("FAIL") for r in report), "new": len(new)}
+    if fails:  # count per error, plus up to 5 company keys each
+        run["fails"] = {k: {"n": len(v), "keys": v[:5]} for k, v in sorted(fails.items())}
+    append_jsonl(os.path.join(ROOT, "state", "runs.jsonl"), [run])
     speed = speed_summary(os.path.join(ROOT, "state", "lag.jsonl"))
     speed["updated"] = now
     save(os.path.join(ROOT, "docs", "speed.json"), speed)

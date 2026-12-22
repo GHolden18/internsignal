@@ -3,7 +3,12 @@ name: Weekly roundup (free subscribers)
 on:
   schedule:
     - cron: "0 13 * * 1"   # Mondays 13:00 UTC = 7:00 AM Central
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: "Only say whether this week's roundup already went out; send nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -20,4 +25,5 @@ jobs:
       - name: Save (or send) the weekly roundup in Buttondown
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          CHECK_ONLY: ${{ inputs.check_only }}
         run: python weekly.py
