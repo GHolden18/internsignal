@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:29Z",
+ "updated": "2026-12-22T17:38Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -215,7 +215,7 @@
   },
   {
    "id": "gh:verkada:5331169007",
-   "title": "Supply Chain (Taiwan Co-op)",
+   "title": "Supply Chain Internship - Taiwan",
    "location": "Taipei, Taiwan",
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
    "posted": "2026-12-22",
@@ -34088,21 +34088,6 @@
    "first_seen": "2026-10-28T00:00Z"
   },
   {
-   "id": "gh:arcboatcompany:5466630008",
-   "title": "Manufacturing Engineering Intern",
-   "location": "Torrance, CA",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5466630008",
-   "posted": "2026-10-28",
-   "posted_at": "2026-10-28T23:40:56-04:00",
-   "company": "Arc",
-   "ck": "arcboatcompany",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-10-28T00:00Z"
-  },
-  {
    "id": "ab:axiommath:bc494f2d-64d0-4f8e-a18a-3c9059d5940e",
    "title": "Member of Technical Staff Intern",
    "location": "Palo Alto",
@@ -41358,21 +41343,6 @@
    "ck": "figma",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "gh:arcboatcompany:5442958008",
-   "title": "Mechanical Engineering Intern - Powertrain",
-   "location": "Torrance, CA",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442958008",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T12:57:16-04:00",
-   "company": "Arc",
-   "ck": "arcboatcompany",
-   "fields": [
-    "mechanical",
-    "electrical"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
