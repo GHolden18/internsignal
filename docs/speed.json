@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 191,
+ "postings_measured": 193,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 66,
@@ -51,6 +51,7 @@
   "Lucid Motors": 1,
   "McWane": 125,
   "Moloco": 5,
+  "MongoDB": 0,
   "Motional": 0,
   "NielsenIQ": 703,
   "Nuro": 0,
@@ -84,5 +85,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T21:29Z"
+ "updated": "2026-12-22T21:34Z"
 }
