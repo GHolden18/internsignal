@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T19:27Z",
+ "updated": "2026-12-22T19:28Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:accuweather:8509792",
+   "title": "Forecasting Intern, Wichita, KS",
+   "location": "Wichita, KS",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509792",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T14:27:52-05:00",
+   "company": "AccuWeather",
+   "ck": "accuweather",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T19:28Z"
+  },
   {
    "id": "gh:waymo:8508232",
    "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
