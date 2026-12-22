@@ -4761,11 +4761,7 @@ wk:scout-clean-energy:EC27E34D20
 wk:sophinea:1CDAAA0252
 wk:sophinea:B392177653
 wk:sorting-robotics:05B01A3981
-wk:thorlabs:0B2DF98FDB
-wk:thorlabs:3E22166EFB
-wk:thorlabs:55C7223C91
 wk:thorlabs:5D42612F30
-wk:thorlabs:8F984E4FF9
 wk:thorlabs:FD5D518250
 wk:trexquant:C08D3575FF
 wk:utilisave-llc-1:6638DD2261
