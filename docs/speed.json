@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 182,
+ "postings_measured": 183,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 65,
@@ -13,6 +13,7 @@
   "Ambiq": 3,
   "Antares Nuclear": 2,
   "Apex": 1,
+  "Astera": 3,
   "Astranis": 0,
   "BEUMER Group": 121,
   "BGE": 3,
@@ -80,5 +81,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T17:58Z"
+ "updated": "2026-12-22T17:59Z"
 }
