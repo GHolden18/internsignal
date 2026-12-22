@@ -2541,7 +2541,6 @@ gh:waymo:8227640
 gh:waymo:8233746
 gh:waymo:8234161
 gh:waymo:8237997
-gh:waymo:8240198
 gh:waymo:8243556
 gh:waymo:8243732
 gh:waymo:8244128

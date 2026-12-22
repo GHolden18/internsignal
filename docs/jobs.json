@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:02Z",
+ "updated": "2026-12-22T00:22Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -43534,20 +43534,6 @@
    "ck": "astranis",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "gh:waymo:8240198",
-   "title": "2027 Summer Intern, MS/PhD, Software Engineer, Onboard Developer Platform",
-   "location": "Mountain View, CA, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8240198",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T14:03:17-04:00",
-   "company": "Waymo",
-   "ck": "waymo",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
