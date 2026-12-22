@@ -18,6 +18,20 @@
   h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:22px; letter-spacing:-.02em; margin:36px 0 8px; }
   p, li { color:#334155; } .muted { color:#64748b; font-size:14px; }
   a { color:#1f6feb; }
+  .offer { margin:36px 0 0; padding:30px 28px 26px; border-radius:16px; color:#eef2f8; background:#07090d radial-gradient(80% 60% at 90% 0%,rgba(59,130,246,.55),transparent 70%); }
+  .offer .lab { color:#b6c4d9; margin:0; }
+  .offer h2 { font-size:34px; letter-spacing:-.035em; line-height:1.05; margin:12px 0 10px; }
+  .offer p { color:#cbd5e1; margin:0; }
+  .offer .price { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 10px; font-family:"Inter Tight",Inter,sans-serif; font-size:44px; font-weight:700; letter-spacing:-.04em; line-height:1; color:#eef2f8; margin:22px 0 0; }
+  .offer .price small { font:400 15px Inter,sans-serif; letter-spacing:0; color:#b6c4d9; white-space:nowrap; }
+  .offer ul { list-style:none; margin:18px 0 22px; padding:0; }
+  .offer li { position:relative; padding:9px 0 9px 26px; border-top:1px solid rgba(238,242,248,.15); color:#eef2f8; }
+  .offer li::before { content:"✓"; position:absolute; left:0; color:#5b9bff; font-weight:700; }
+  .cta { display:flex; flex-wrap:wrap; gap:10px; }
+  .cta a { flex:1 1 240px; text-align:center; padding:14px 16px; border-radius:8px; border:1px solid rgba(238,242,248,.5); color:#eef2f8; text-decoration:none; font-weight:600; font-size:15px; }
+  .cta a.yes { background:#eef2f8; border-color:#eef2f8; color:#07090d; }
+  .cta a:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; }
+  .offer .fine { font-size:13px; color:#b6c4d9; margin-top:16px; } .offer .fine a { color:#cfe0ff; }
 </style>
 </head>
 <body>
@@ -26,8 +40,25 @@
   <p class="lab">ONE MORE STEP</p>
   <h1>Check your email.</h1>
   <p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it, and you're in.</p>
-  <p class="muted">Don't see it in a minute or two? Check spam or promotions, and mark it "not spam" so alerts land in your inbox.</p>
-  <p><a href="/">Back to the openings</a></p>
+  <p class="muted">Don't see it in a minute or two? Check spam or promotions, and mark it "not spam" so our emails land in your inbox.</p>
+  <section class="offer" aria-labelledby="offer-h">
+    <p class="lab">WHILE YOU'RE HERE</p>
+    <h2 id="offer-h">Want instant alerts too?</h2>
+    <p>The free roundup comes once a week. Instant alerts come as roles open.</p>
+    <p class="price">$9.99 <small>a month, cancel anytime</small></p>
+    <ul>
+      <li>An email minutes after we spot a new role</li>
+      <li>2,000+ company job boards, checked every few minutes</li>
+      <li>Engineering internships and co&#8209;ops only</li>
+      <li>A direct link to apply for every role</li>
+      <li>You still get the free weekly roundup</li>
+    </ul>
+    <div class="cta">
+      <a class="yes" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Yes, get instant alerts</a>
+      <a href="/">No thanks, just the free roundup</a>
+    </div>
+    <p class="fine">Renews at $9.99 a month until you cancel on <a href="/billing/">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
+  </section>
 </main>
 <script src="/t.js" defer></script>
 </body>
