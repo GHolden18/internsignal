@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 189,
+ "postings_measured": 190,
  "median_min": 4,
- "p90_min": 304,
+ "p90_min": 330,
  "within_60_min_pct": 66,
  "by_company_median_min": {
   "AECOM": 342,
@@ -18,7 +18,7 @@
   "Astranis": 0,
   "BEUMER Group": 121,
   "BGE": 3,
-  "Bertelsmann": 414,
+  "Bertelsmann": 354,
   "Bosch": 168,
   "Braze": 4,
   "Celonis": 2,
@@ -84,5 +84,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T19:32Z"
+ "updated": "2026-12-22T19:37Z"
 }
