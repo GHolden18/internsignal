@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 198,
+ "postings_measured": 199,
  "median_min": 4,
  "p90_min": 304,
  "within_60_min_pct": 67,
@@ -72,6 +72,7 @@
   "SOCOTEC Global": 104,
   "SPAICE Technology": 0,
   "SPLC": 4,
+  "Samsung Research America": 5,
   "SharkNinja": 3,
   "Société Générale de Surveillance (SGS)": 421,
   "Strava": 1,
@@ -89,5 +90,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T22:52Z"
+ "updated": "2026-12-22T23:06Z"
 }

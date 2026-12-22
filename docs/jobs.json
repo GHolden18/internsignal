@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T22:52Z",
+ "updated": "2026-12-22T23:06Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:samsungresearchamericainternship:8989888002",
+   "title": "2027 Summer Intern, SoC Modeling",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T18:01:27-05:00",
+   "company": "Samsung Research America",
+   "ck": "samsungresearchamericainternship",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T23:06Z"
+  },
   {
    "id": "ab:hadrian-automation:5925a75f-1022-4ea0-8564-9a5ebbbe9210",
    "title": "Strategy & Operations Intern",
