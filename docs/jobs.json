@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T09:48Z",
+ "updated": "2026-12-22T09:55Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000168457169",
+   "title": "[EMN] Hardware Internship for High-Performance Computing Platform (3–6 Months)",
+   "location": "Ho Chi Minh, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168457169",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T06:20:27.843Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-22T09:55Z"
+  },
   {
    "id": "gh:verkada:5331169007",
    "title": "Supply Chain (Taiwan Co-op)",
@@ -491,20 +505,6 @@
    "ck": "boschgroup",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-21T18:40Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000168208732",
-   "title": "Internship in Product Management and Digital Strategy",
-   "location": "München, BY, DE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168208732",
-   "posted": "2026-12-21",
-   "posted_at": "2026-12-21T11:04:42.401Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-21T18:40Z"
   },
@@ -4768,20 +4768,6 @@
    "ck": "boschgroup",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000167365129",
-   "title": "Hardware Internship for High-Performance Computing Platform (3–6 Months)",
-   "location": "Ho Chi Minh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167365129",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T06:33:49.328Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -21807,12 +21793,12 @@
    "first_seen": "2026-11-20T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000162665059",
-   "title": "[Bosch HcP - Internship] Spare Part Management Intern",
-   "location": "An Phuoc Commune, Dong Nai, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162665059",
+   "id": "sr:BoschGroup:744000162663639",
+   "title": "Working Student Claims Management",
+   "location": "Blaj, Alba, RO",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639",
    "posted": "2026-11-20",
-   "posted_at": "2026-11-20T07:02:00.585Z",
+   "posted_at": "2026-11-20T06:49:50.059Z",
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
@@ -21831,20 +21817,6 @@
    "ck": "boschgroup",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000162663639",
-   "title": "Working Student Claims Management",
-   "location": "Blaj, Alba, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162663639",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T06:49:50.059Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -22916,21 +22888,6 @@
    "ck": "boschgroup",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000162475139",
-   "title": "Working Student - Manufacturing Operations",
-   "location": "Blaj, Alba, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162475139",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T09:51:21.586Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical",
-    "industrial"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -24396,20 +24353,6 @@
    "ck": "boschgroup",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000162025499",
-   "title": "Working Student - Accounts Receivable",
-   "location": "Timișoara, TM, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162025499",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T09:07:50.166Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -30528,20 +30471,6 @@
    "ck": "tri",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000160152929",
-   "title": "Working Student - Accounts Receivable with German",
-   "location": "Timișoara, TM, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160152929",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T09:32:47.375Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
