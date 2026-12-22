@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T13:31Z",
+ "updated": "2026-12-22T13:35Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:RedBull:744000168477269",
+   "title": "Internship Global Partnerships",
+   "location": "Fuschl, Salzburg, AT",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168477269",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T09:13:54.615Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T13:35Z"
+  },
+  {
+   "id": "sr:RedBull:744000168511589",
+   "title": "Student Marketeer Bratislava",
+   "location": "Bratislava, Bratislava Region, SK",
+   "url": "https://jobs.smartrecruiters.com/RedBull/744000168511589",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T12:16:08.433Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T13:35Z"
+  },
   {
    "id": "sr:SGS:744000168457120",
    "title": "UAE National - Student - Intern",
@@ -40448,20 +40476,6 @@
    "first_seen": "2026-10-09T00:00Z"
   },
   {
-   "id": "sr:RedBull:744000154573650",
-   "title": "Student Marketeer - Gold Coast",
-   "location": "Gold Coast, QLD, AU",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000154573650",
-   "posted": "2026-10-09",
-   "posted_at": "2026-10-09T02:00:10.499Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-09T00:00Z"
-  },
-  {
    "id": "gh:waymo:8262154",
    "title": "2027 Summer Intern, PhD, Machine Learning, Planning/Prediction",
    "location": "Mountain View, CA, USA",
@@ -41936,34 +41950,6 @@
    "ck": "sgs",
    "fields": [
     "biomedical"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000153439424",
-   "title": "Red Bull Student Marketeer - Cluj-Napoca",
-   "location": "Cluj-Napoca, CJ, RO",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000153439424",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T08:59:02.670Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000153437934",
-   "title": "Red Bull Student Marketeer - Iasi",
-   "location": "Iași, IS, RO",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000153437934",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T08:57:37.950Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -65067,6 +65053,34 @@
     "other"
    ],
    "first_seen": "2023-11-30T00:00Z"
+  },
+  {
+   "id": "sr:RedBull:743999947691204",
+   "title": "Red Bull Student Marketeer - Generalist - Salvador",
+   "location": "Salvador, BA, BR",
+   "url": "https://jobs.smartrecruiters.com/RedBull/743999947691204",
+   "posted": "2023-11-29",
+   "posted_at": "2023-11-29T18:51:41.487Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2023-11-29T00:00Z"
+  },
+  {
+   "id": "sr:RedBull:743999946397010",
+   "title": "Red Bull Student Marketeer - Gerenalist - Fortaleza",
+   "location": "Fortaleza, CE, BR",
+   "url": "https://jobs.smartrecruiters.com/RedBull/743999946397010",
+   "posted": "2023-11-23",
+   "posted_at": "2023-11-23T16:58:39.704Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2023-11-23T00:00Z"
   },
   {
    "id": "gh:figureai:4303098006",
