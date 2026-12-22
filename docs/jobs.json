@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:59Z",
+ "updated": "2026-12-22T16:29Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -64098,20 +64098,6 @@
     "engineering"
    ],
    "first_seen": "2025-02-25T00:00Z"
-  },
-  {
-   "id": "gh:tensordyne:7853359002",
-   "title": "Working Student - ML Compiler",
-   "location": "Munich, Germany",
-   "url": "https://job-boards.greenhouse.io/tensordyne/jobs/7853359002",
-   "posted": "2025-02-07",
-   "posted_at": "2025-02-07T11:38:35-05:00",
-   "company": "Tensordyne",
-   "ck": "tensordyne",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2025-02-07T00:00Z"
   },
   {
    "id": "lv:crestoperations:a4e1fa07-80f5-4a7d-989e-b755a7ac7d7e",

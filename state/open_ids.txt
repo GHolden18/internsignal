@@ -2372,7 +2372,6 @@ gh:tanium:8180996
 gh:tanium:8181017
 gh:tanium:8181019
 gh:technergetics:4345298006
-gh:tensordyne:7853359002
 gh:tensordyne:8926410002
 gh:terrapowerllc:4535287009
 gh:terrapowerllc:4535321009
