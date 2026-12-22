@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T15:12Z",
+ "updated": "2026-12-22T15:58Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:phoenixcontact:8241636003",
+   "title": "MarCom Intern - Summer 2027",
+   "location": "Middletown, Pennsylvania ",
+   "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241636003",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T10:58:21-05:00",
+   "company": "Phoenix Contact",
+   "ck": "phoenixcontact",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T15:58Z"
+  },
   {
    "id": "gh:toshibaglobalcommercesolutions:5334484007",
    "title": "Engineering Internship - 2027",
@@ -41051,12 +41065,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41065,12 +41079,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
