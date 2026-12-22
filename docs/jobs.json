@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:04Z",
+ "updated": "2026-12-22T15:12Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -2983,7 +2983,7 @@
   },
   {
    "id": "ab:niantic-spatial:77e89f80-3818-4329-a0a1-6eb2b421f70c",
-   "title": "PhD R&D Semantics Intern",
+   "title": "PhD R&D Intern",
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/77e89f80-3818-4329-a0a1-6eb2b421f70c",
    "posted": "2026-12-17",
@@ -2997,7 +2997,7 @@
   },
   {
    "id": "ab:niantic-spatial:cb1e91f1-71a3-40a6-ae1e-72421847e81a",
-   "title": "PhD Localization Research Intern",
+   "title": "PhD R&D Intern",
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a",
    "posted": "2026-12-17",
@@ -3011,7 +3011,7 @@
   },
   {
    "id": "ab:niantic-spatial:cda87be0-0484-4b78-ac5e-679a429df98d",
-   "title": "PhD Reconstruction Research Intern",
+   "title": "PhD R&D Intern",
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d",
    "posted": "2026-12-17",
@@ -3019,13 +3019,13 @@
    "company": "Niantic Spatial",
    "ck": "nianticspatial",
    "fields": [
-    "civil"
+    "other"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
   {
    "id": "ab:niantic-spatial:ac1a9c83-9794-4247-9502-a4b04c394b0f",
-   "title": "PhD Research Intern",
+   "title": "PhD R&D intern",
    "location": "London",
    "url": "https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f",
    "posted": "2026-12-17",
@@ -10283,34 +10283,6 @@
    "ck": "redbull",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "sr:RenesasElectronics:744000166307190",
-   "title": "Reliability Stress Lab Engineering Intern",
-   "location": "Palm Bay, Florida, US",
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T20:23:39.302Z",
-   "company": "Renesas Electronics",
-   "ck": "renesaselectronics",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "sr:RenesasElectronics:744000166304909",
-   "title": "Failure Analysis Engineering Intern",
-   "location": "Palm Bay, Florida, US",
-   "url": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T20:05:11.845Z",
-   "company": "Renesas Electronics",
-   "ck": "renesaselectronics",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -49894,20 +49866,6 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4732697005",
-   "title": "Client Platforms Engineer Intern - Summer 2027",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4732697005",
-   "posted": "2026-09-10",
-   "posted_at": "2026-09-10T10:08:34-04:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-09-10T00:00Z"
-  },
-  {
    "id": "gh:dvtrading:4732700005",
    "title": "Client Platforms Engineer Intern - Summer 2027",
    "location": "London",
@@ -55437,12 +55395,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719125005",
+   "id": "gh:dvtrading:4719119005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:43:54-04:00",
+   "posted_at": "2026-08-10T18:40:33-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
@@ -55451,12 +55409,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719119005",
+   "id": "gh:dvtrading:4719125005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:40:33-04:00",
+   "posted_at": "2026-08-10T18:43:54-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [

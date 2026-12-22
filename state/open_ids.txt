@@ -1121,7 +1121,6 @@ gh:dvtrading:4719125005
 gh:dvtrading:4719135005
 gh:dvtrading:4722749005
 gh:dvtrading:4732429005
-gh:dvtrading:4732697005
 gh:dvtrading:4732700005
 gh:dvtrading:4733133005
 gh:dvtrading:4733138005
@@ -4333,8 +4332,6 @@ sr:RenesasElectronics:744000165924760
 sr:RenesasElectronics:744000166008844
 sr:RenesasElectronics:744000166012869
 sr:RenesasElectronics:744000166023959
-sr:RenesasElectronics:744000166304909
-sr:RenesasElectronics:744000166307190
 sr:RenesasElectronics:744000166642639
 sr:RenesasElectronics:744000167214530
 sr:RenesasElectronics:744000167955439
