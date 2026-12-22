@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 167,
+ "postings_measured": 168,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 65,
@@ -66,6 +66,7 @@
   "Société Générale de Surveillance (SGS)": 139,
   "Strava": 1,
   "Superhuman": 2,
+  "Syngenta Group": 86,
   "Tanium": 2,
   "The New York Times": 3,
   "The Wonderful Company": 180,
@@ -76,5 +77,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T11:39Z"
+ "updated": "2026-12-22T12:07Z"
 }
