@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45Z",
+ "updated": "2026-12-22T03:25Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -29092,20 +29092,6 @@
    "ck": "parspec",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:2b47c43c-79ad-499f-8570-61f9107ff32c",
-   "title": "Systems Engineering Intern (Commercial) (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/2b47c43c-79ad-499f-8570-61f9107ff32c",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:00:31.054+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
