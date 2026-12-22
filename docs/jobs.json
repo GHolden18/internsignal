@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:51Z",
+ "updated": "2026-12-22T17:58Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -44294,20 +44294,6 @@
    "ck": "nationallifeinsurancecompany",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-28T00:00Z"
-  },
-  {
-   "id": "gh:nationallifeinsurancecompany:4404976009",
-   "title": "Graphic Design Intern – Summer 2027",
-   "location": "Addison, TX; Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4404976009",
-   "posted": "2026-09-28",
-   "posted_at": "2026-09-28T08:57:36-04:00",
-   "company": "National Life",
-   "ck": "nationallifeinsurancecompany",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
