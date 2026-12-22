@@ -2370,8 +2370,6 @@ gh:tanium:8181017
 gh:tanium:8181019
 gh:technergetics:4345298006
 gh:tensordyne:8926410002
-gh:terrapowerllc:4535287009
-gh:terrapowerllc:4535321009
 gh:terrapowerllc:4535350009
 gh:terrapowerllc:4535490009
 gh:terrapowerllc:4535500009
@@ -4740,12 +4738,6 @@ wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scout-clean-energy:30CCB1602D
-wk:scout-clean-energy:56C8F2E503
-wk:scout-clean-energy:7BF0CEDF9F
-wk:scout-clean-energy:A8E47900DA
-wk:scout-clean-energy:DFBEEB7A59
-wk:scout-clean-energy:E75C2C93CB
-wk:scout-clean-energy:EC27E34D20
 wk:sophinea:1CDAAA0252
 wk:sophinea:B392177653
 wk:sorting-robotics:05B01A3981

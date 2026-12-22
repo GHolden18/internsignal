@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:56Z",
+ "updated": "2026-12-22T19:01Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -13284,20 +13284,6 @@
    "first_seen": "2026-12-04T00:00Z"
   },
   {
-   "id": "gh:terrapowerllc:4535287009",
-   "title": "AI Analyst Intern",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T16:49:08-05:00",
-   "company": "TerraPower",
-   "ck": "terrapowerllc",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
    "id": "gh:terrapowerllc:4535635009",
    "title": "Business Development and Strategy Intern",
    "location": "Bellevue, WA",
@@ -13308,20 +13294,6 @@
    "ck": "terrapowerllc",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "gh:terrapowerllc:4535321009",
-   "title": "Digital Twin Developer Intern",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T16:59:39-05:00",
-   "company": "TerraPower",
-   "ck": "terrapowerllc",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
@@ -35869,20 +35841,6 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "wk:scout-clean-energy:A8E47900DA",
-   "title": "East Region Development Intern - Spring 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/A8E47900DA",
-   "posted": "2026-10-26",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
    "id": "wk:scout-clean-energy:30CCB1602D",
    "title": "Resource Assessment Intern - Summer 2027",
    "location": "Boulder, Colorado, United States",
@@ -40109,48 +40067,6 @@
    "first_seen": "2026-10-12T00:00Z"
   },
   {
-   "id": "wk:scout-clean-energy:E75C2C93CB",
-   "title": "East Region Development Intern - Summer 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/E75C2C93CB",
-   "posted": "2026-10-12",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
-   "id": "wk:scout-clean-energy:56C8F2E503",
-   "title": "Geospatial Intern - Summer 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/56C8F2E503",
-   "posted": "2026-10-12",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
-   "id": "wk:scout-clean-energy:EC27E34D20",
-   "title": "Real Estate Systems Intern - Summer 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/EC27E34D20",
-   "posted": "2026-10-12",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
    "id": "gh:advancedspace:4444656009",
    "title": "2026-2027 Technical Growth and Capture Intern/Co-op",
    "location": "Westminster, CO",
@@ -40949,20 +40865,6 @@
    "ck": "redbull",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-07T00:00Z"
-  },
-  {
-   "id": "wk:scout-clean-energy:DFBEEB7A59",
-   "title": "Accounting Intern - Summer 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/DFBEEB7A59",
-   "posted": "2026-10-07",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-10-07T00:00Z"
   },
@@ -42259,20 +42161,6 @@
    "ck": "socotec",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-02T00:00Z"
-  },
-  {
-   "id": "wk:scout-clean-energy:7BF0CEDF9F",
-   "title": "Operations Engineering Intern - Summer 2027",
-   "location": "Boulder, Colorado, United States",
-   "url": "https://apply.workable.com/j/7BF0CEDF9F",
-   "posted": "2026-10-02",
-   "posted_at": "",
-   "company": "Scout Clean Energy",
-   "ck": "scoutcleanenergy",
-   "fields": [
-    "industrial"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },
@@ -51061,12 +50949,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:datadog:8114161",
+   "id": "gh:datadog:8114186",
    "title": "Software Engineering Intern",
-   "location": "Madrid, Spain",
-   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+   "location": "Paris, France",
+   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T10:04:29-04:00",
+   "posted_at": "2026-09-08T10:06:46-04:00",
    "company": "Datadog",
    "ck": "datadog",
    "fields": [
@@ -51075,12 +50963,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:datadog:8114186",
+   "id": "gh:datadog:8114161",
    "title": "Software Engineering Intern",
-   "location": "Paris, France",
-   "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+   "location": "Madrid, Spain",
+   "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T10:06:46-04:00",
+   "posted_at": "2026-09-08T10:04:29-04:00",
    "company": "Datadog",
    "ck": "datadog",
    "fields": [
