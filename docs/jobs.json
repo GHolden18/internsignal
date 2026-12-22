@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T17:38Z",
+ "updated": "2026-12-22T17:41Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:HenryFordHealth1:3743990017588874",
+   "title": "College Intern Marketing Operations (Hybrid in Troy, MI) - Health Alliance Plan",
+   "location": "Troy, MI, US",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017588874",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T17:38:46.683Z",
+   "company": "Henry Ford Health",
+   "ck": "henryfordhealth1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T17:41Z"
+  },
   {
    "id": "ab:clera:ce30ed3a-b2a5-4ce0-acb4-b9114210a815",
    "title": "Marketing Intern",
@@ -42847,12 +42861,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441194008",
+   "id": "gh:dlrgroup:5441880008",
    "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
+   "location": "Cleveland, Ohio, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:25:57-04:00",
+   "posted_at": "2026-10-01T19:35:47-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -42861,12 +42875,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441880008",
+   "id": "gh:dlrgroup:5441194008",
    "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Cleveland, Ohio, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:35:47-04:00",
+   "posted_at": "2026-10-01T12:25:57-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -42973,20 +42987,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441805008",
-   "title": "Structural Engineering Intern | Summer 2027",
-   "location": "Dallas, Texas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T18:01:36-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:dlrgroup:5441213008",
    "title": "Structural Engineering Intern | Summer 2027",
    "location": "Minneapolis, Minnesota, United States",
@@ -43001,9 +43001,23 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
+   "id": "gh:dlrgroup:5441805008",
+   "title": "Structural Engineering Intern | Summer 2027",
+   "location": "Dallas, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441805008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T18:01:36-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
    "id": "gh:eqtcorporation:5424754008",
    "title": "Production Services Intern",
-   "location": "Remote",
+   "location": "Canonsburg, PA",
    "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T12:47:47-04:00",
