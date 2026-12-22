@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 177,
+ "postings_measured": 178,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 64,
@@ -54,7 +54,7 @@
   "OpusClip": 3,
   "Oscar Health": 3,
   "Pacific Fusion": 0,
-  "Phoenix Contact": 0,
+  "Phoenix Contact": 2,
   "Planet": 1,
   "Ramboll": 1,
   "Red Bull": 134,
@@ -80,5 +80,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T16:54Z"
+ "updated": "2026-12-22T16:58Z"
 }

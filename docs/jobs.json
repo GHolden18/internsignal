@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T16:54Z",
+ "updated": "2026-12-22T16:58Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:phoenixcontact:8241709003",
+   "title": "Business Intelligence Intern - Summer 2027",
+   "location": "Middletown, Pennsylvania ",
+   "url": "https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T11:55:59-05:00",
+   "company": "Phoenix Contact",
+   "ck": "phoenixcontact",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T16:58Z"
+  },
   {
    "id": "gh:celonis:8068499003",
    "title": "Working Student - Query Engine / Database Systems",
