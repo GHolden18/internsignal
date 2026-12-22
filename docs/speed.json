@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 174,
+ "postings_measured": 175,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 63,
@@ -70,6 +70,7 @@
   "Tanium": 2,
   "The New York Times": 3,
   "The Wonderful Company": 180,
+  "Toshiba Global Commerce": 0,
   "US Conec": 0,
   "Verkada": 0,
   "Vusion": 657,
@@ -77,5 +78,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T14:58Z"
+ "updated": "2026-12-22T14:59Z"
 }
