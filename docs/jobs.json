@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:24Z",
+ "updated": "2026-12-22T08:29Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -57195,20 +57195,6 @@
    "ck": "bildai",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-07-20T00:00Z"
-  },
-  {
-   "id": "gh:brunswickgroup:8479278002",
-   "title": "Internship Program Spring 2027, Frankfurt - Germany",
-   "location": "Frankfurt am Main, Hesse, Germany",
-   "url": "https://job-boards.greenhouse.io/brunswickgroup/jobs/8479278002",
-   "posted": "2026-07-20",
-   "posted_at": "2026-07-20T05:29:04-04:00",
-   "company": "Brunswick Group",
-   "ck": "brunswickgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-07-20T00:00Z"
   },
