@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:34Z",
+ "updated": "2026-12-22T21:38Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -41065,12 +41065,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8015269003",
+   "id": "gh:sigmacomputing:7861424003",
    "title": "AI/ML PhD Intern (Summer 2027)",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T21:58:00-04:00",
+   "posted_at": "2026-10-06T18:56:51-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -41079,12 +41079,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:7861424003",
+   "id": "gh:sigmacomputing:8015269003",
    "title": "AI/ML PhD Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T18:56:51-04:00",
+   "posted_at": "2026-10-06T21:58:00-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -49959,21 +49959,6 @@
    "ck": "tanium",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-09-10T00:00Z"
-  },
-  {
-   "id": "ab:the-exploration-company:c0bd5a1e-0150-417f-9e83-afa9494d2357",
-   "title": "Internship - Radiation Testing of Electronic Components and Test Automation",
-   "location": "Munich, Germany",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/c0bd5a1e-0150-417f-9e83-afa9494d2357",
-   "posted": "2026-09-10",
-   "posted_at": "2026-09-10T10:14:58.876+00:00",
-   "company": "The Exploration Company",
-   "ck": "theexplorationcompany",
-   "fields": [
-    "electrical",
-    "systems"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
