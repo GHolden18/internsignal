@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 176,
+ "postings_measured": 177,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 64,
@@ -19,6 +19,7 @@
   "Bertelsmann": 414,
   "Bosch": 168,
   "Braze": 4,
+  "Celonis": 2,
   "Centerfield": 0,
   "Clera": 2,
   "Cloudflare": 0,
@@ -79,5 +80,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-22T16:45Z"
+ "updated": "2026-12-22T16:53Z"
 }

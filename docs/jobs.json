@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-22T16:45Z",
+ "updated": "2026-12-22T16:53Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:celonis:8068499003",
+   "title": "Working Student - Query Engine / Database Systems",
+   "location": "Munich, Germany",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8068499003?gh_jid=8068499003",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T11:51:08-05:00",
+   "company": "Celonis",
+   "ck": "celonis",
+   "fields": [
+    "software",
+    "systems"
+   ],
+   "first_seen": "2026-12-22T16:53Z"
+  },
   {
    "id": "gh:phoenixcontact:8241636003",
    "title": "MarCom Intern - Summer 2027",
