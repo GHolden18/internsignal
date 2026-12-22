@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:08Z",
+ "updated": "2026-12-22T13:13Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -29585,21 +29585,6 @@
    "company": "Pivotal Aero",
    "ck": "pivotal",
    "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-09T00:00Z"
-  },
-  {
-   "id": "ab:the-exploration-company:bdb17a37-2330-4893-87ba-9ca342bb0748",
-   "title": "Software Intern- Mission Control Center",
-   "location": "Bordeaux, France",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/bdb17a37-2330-4893-87ba-9ca342bb0748",
-   "posted": "2026-11-09",
-   "posted_at": "2026-11-09T14:33:54.088+00:00",
-   "company": "The Exploration Company",
-   "ck": "theexplorationcompany",
-   "fields": [
-    "aerospace",
     "software"
    ],
    "first_seen": "2026-11-09T00:00Z"
