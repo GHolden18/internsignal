@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:52Z",
+ "updated": "2026-12-22T01:04Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -283,20 +283,6 @@
     "civil"
    ],
    "first_seen": "2026-12-21T22:07Z"
-  },
-  {
-   "id": "gh:axontalentcommunity:7837133003",
-   "title": "2027 US Software Engineering Internship",
-   "location": "Seattle, Washington, United States",
-   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837133003",
-   "posted": "2026-08-07",
-   "posted_at": "2026-08-07T17:47:26-04:00",
-   "company": "Axon",
-   "ck": "axontalentcommunity",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-21T21:11Z"
   },
   {
    "id": "gh:formlabs:8488495",
