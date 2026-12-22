@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:10Z",
+ "updated": "2026-12-22T02:45Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -29092,20 +29092,6 @@
    "ck": "parspec",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:8bd9c9a5-04f4-4321-b837-9888a70d363d",
-   "title": "Aerodynamics Engineering Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/8bd9c9a5-04f4-4321-b837-9888a70d363d",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T23:44:18.680+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "aerospace"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
