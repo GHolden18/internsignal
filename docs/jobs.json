@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T07:54Z",
+ "updated": "2026-12-22T08:24Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:verkada:5331169007",
+   "title": "Supply Chain (Taiwan Co-op)",
+   "location": "Taipei, Taiwan",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T03:24:01-05:00",
+   "company": "Verkada",
+   "ck": "verkada",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-12-22T08:24Z"
+  },
   {
    "id": "sr:BoschGroup:744000168450649",
    "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
