@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-22T03:25Z",
+ "updated": "2026-12-22T04:20Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "wk:fuku:EC0AE0D5E2",
+   "title": "Student Recruitment Executive India Market",
+   "location": "New Delhi, Delhi, India",
+   "url": "https://apply.workable.com/j/EC0AE0D5E2",
+   "posted": "2026-12-22",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T04:20Z"
+  },
+  {
+   "id": "wk:fuku:4DDBFE5D92",
+   "title": "Student Recruitment Executive Vietnam Market",
+   "location": "Hanoi, Ha Noi, Vietnam",
+   "url": "https://apply.workable.com/j/4DDBFE5D92",
+   "posted": "2026-12-22",
+   "posted_at": "",
+   "company": "Fuku",
+   "ck": "fuku",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-22T04:20Z"
+  },
   {
    "id": "gh:divergent:5510181008",
    "title": "Summer 2027 Business Development (Aerospace & Defense) Intern",
