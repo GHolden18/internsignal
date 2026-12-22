@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:01Z",
+ "updated": "2026-12-22T19:03Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -35472,20 +35472,6 @@
    "ck": "hivefinancialsystems",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:hpiq:6114741004",
-   "title": "Engineering Intern, Wireless Automation and Test (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114741004",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T23:21:56-04:00",
-   "company": "HP IQ",
-   "ck": "hpiq",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
