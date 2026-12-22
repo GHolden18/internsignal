@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:53Z",
+ "updated": "2026-12-22T14:58Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -11425,6 +11425,20 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
+   "id": "sr:AECOM2:744000166049179",
+   "title": "Internship Opportunities - Hiring Event with AECOM - Coral Gables, FL",
+   "location": "Coral Gables, FL, US",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166049179",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T19:03:40.460Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
    "id": "sr:AECOM2:744000166025939",
    "title": "Science Intern – Hiring Event with AECOM – Coral Gables, FL",
    "location": "Coral Gables, FL, US",
@@ -11445,20 +11459,6 @@
    "url": "https://jobs.smartrecruiters.com/AECOM2/744000165991670",
    "posted": "2026-12-08",
    "posted_at": "2026-12-08T14:16:26.075Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000166049179",
-   "title": "Internship Opportunities - Hiring Event with AECOM - Coral Gables, FL",
-   "location": "Coral Gables, FL, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166049179",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T19:03:40.460Z",
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
@@ -64996,20 +64996,6 @@
     "other"
    ],
    "first_seen": "2023-11-07T00:00Z"
-  },
-  {
-   "id": "lv:veeva:87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
-   "title": "Intern Technical Consultant",
-   "location": "China - Shanghai",
-   "url": "https://jobs.lever.co/veeva/87ae81ed-831f-4bc3-b12b-bf9a77f954c0",
-   "posted": "2023-10-13",
-   "posted_at": "2023-10-13T14:02:51.219000+00:00",
-   "company": "Veeva Systems",
-   "ck": "veeva",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2023-10-13T00:00Z"
   },
   {
    "id": "lv:salesdemo-jr:a5070161-0ed6-4872-b34a-28f90f7fc8c3",
