@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:05Z",
+ "updated": "2026-12-22T14:06Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -33901,20 +33901,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-29T00:00Z"
-  },
-  {
-   "id": "sr:Solidigm:744000158408539",
-   "title": "Supply Chain Intern - Rotation Program",
-   "location": "Dailan, CN",
-   "url": "https://jobs.smartrecruiters.com/Solidigm/744000158408539",
-   "posted": "2026-10-29",
-   "posted_at": "2026-10-29T00:57:00.814Z",
-   "company": "Solidigm",
-   "ck": "solidigm",
-   "fields": [
-    "industrial"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
