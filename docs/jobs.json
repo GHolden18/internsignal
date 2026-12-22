@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-22T19:37Z",
+ "updated": "2026-12-22T19:38Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "gh:accuweather:8509829",
+   "title": "Forecasting Intern, State College, PA",
+   "location": "State College, PA",
+   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509829",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T14:35:35-05:00",
+   "company": "AccuWeather",
+   "ck": "accuweather",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T19:38Z"
+  },
   {
    "id": "sr:Bertelsmann-Jobs:744000168527630",
    "title": "Working Student Talent Agency (m/w/d)",
@@ -57,20 +71,6 @@
     "software"
    ],
    "first_seen": "2026-12-22T19:27Z"
-  },
-  {
-   "id": "gh:accuweather:8509539",
-   "title": "Forecasting Intern, State College, PA",
-   "location": "State College, PA",
-   "url": "https://job-boards.greenhouse.io/accuweather/jobs/8509539",
-   "posted": "2026-12-22",
-   "posted_at": "2026-12-22T14:09:35-05:00",
-   "company": "AccuWeather",
-   "ck": "accuweather",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-22T19:13Z"
   },
   {
    "id": "sr:HenryFordHealth1:3743990017590336",
@@ -9881,12 +9881,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -9895,12 +9895,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
