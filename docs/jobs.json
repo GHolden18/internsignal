@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:55Z",
+ "updated": "2026-12-22T10:04Z",
  "tracked": 2162,
  "jobs": [
   {
@@ -10339,20 +10339,6 @@
    "ck": "jccgreaterboston",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "wk:weekday-1:B35D72DBC2",
-   "title": "Finance Intern",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://apply.workable.com/j/B35D72DBC2",
-   "posted": "2026-12-09",
-   "posted_at": "",
-   "company": "Weekday AI",
-   "ck": "weekday1",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
