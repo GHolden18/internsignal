@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-22T04:21Z",
+ "updated": "2026-12-22T04:45Z",
  "tracked": 2162,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000168450649",
+   "title": "[SX/BSV-VN] Android Engineer Intern (Embedded/Automotive domain)",
+   "location": "Ho Chi Minh, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168450649",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T04:05:44.910Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-22T04:45Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168372724",
+   "title": "[Internship] Planning Support Intern (Logistics Planning - Japanese speaking)",
+   "location": "Ho Chi Minh City, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168372724",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T01:56:55.670Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-22T04:45Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168328399",
+   "title": "AI/ML: Foundation Models - Intern",
+   "location": "Sunnyvale, CA, US",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T00:13:59.534Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-22T04:45Z"
+  },
   {
    "id": "wk:fuku:EC0AE0D5E2",
    "title": "Student Recruitment Executive India Market",
@@ -9332,20 +9374,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000166370299",
-   "title": "Internship - SAP Developer (JS, Java, ABAP, Fiori, BTP)",
-   "location": "Ho Chi Minh city, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166370299",
-   "posted": "2026-12-10",
-   "posted_at": "2026-12-10T04:20:11.057Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-10T00:00Z"
-  },
-  {
    "id": "sr:AECOM2:744000166534258",
    "title": "Environmental Science Intern",
    "location": "Mississauga, ON, CA",
@@ -16474,20 +16502,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000164466959",
-   "title": "[SX/BSV-VN] Embedded Android Intern",
-   "location": "Ho Chi Minh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164466959",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T05:01:33.522Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "sr:Solidigm:744000164654760",
    "title": "Competitive Intelligence Undergraduate Intern",
    "location": "Rancho Cordova, CA, US",
@@ -18494,20 +18508,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163812900",
-   "title": "[BSV] Embedded Software Intern (C/C++, Modeling Language)",
-   "location": "Hanoi, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163812900",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T07:10:06.632Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
