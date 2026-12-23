@@ -427,3 +427,4 @@
 {"at": "2026-12-23T07:26Z", "companies_ok": 10, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T08:01Z", "companies_ok": 12, "companies_failed": 42, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 39, "keys": ["altomtransport", "premiummerchantfunding3", "hyperlight", "dayshape", "arenainvestorslp"]}}}
 {"at": "2026-12-23T08:17Z", "companies_ok": 12, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
+{"at": "2026-12-23T08:48Z", "companies_ok": 10, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
