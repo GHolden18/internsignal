@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T08:55Z",
+ "updated": "2026-12-23T09:00Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "wk:weekday-1:23F42F23E8",
+   "title": "Research Intern",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://apply.workable.com/j/23F42F23E8",
+   "posted": "2026-12-23",
+   "posted_at": "",
+   "company": "Weekday AI",
+   "ck": "weekday1",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T09:00Z"
+  },
   {
    "id": "gh:applovin:4738367006",
    "title": "Creator Operations Intern",
