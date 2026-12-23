@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-23T00:26Z",
+ "updated": "2026-12-23T04:22Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1",
+   "title": "Intern, Electronics Design Engineer, Spring 2028",
+   "location": "Scotts Valley",
+   "url": "https://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T01:58:33.206+00:00",
+   "company": "Heron Power",
+   "ck": "heronpower",
+   "fields": [
+    "mechanical",
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T02:01Z"
+  },
+  {
+   "id": "ab:heron-power:2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+   "title": "Intern, Electronics Design Engineer, Fall 2027",
+   "location": "Scotts Valley",
+   "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T01:55:44.000+00:00",
+   "company": "Heron Power",
+   "ck": "heronpower",
+   "fields": [
+    "mechanical",
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T02:01Z"
+  },
+  {
+   "id": "gh:axontalentcommunity:7837252003",
+   "title": "2027 US Electrical Engineering Internship",
+   "location": "Scottsdale, Arizona, United States",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003",
+   "posted": "2026-08-07",
+   "posted_at": "2026-08-07T17:45:23-04:00",
+   "company": "Axon",
+   "ck": "axontalentcommunity",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T01:04Z"
+  },
   {
    "id": "gh:astranis:4706026006",
    "title": "Avionics Intern (Spring 2027)",
@@ -8234,12 +8278,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8248,12 +8292,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -26571,20 +26615,6 @@
    "first_seen": "2026-11-13T00:00Z"
   },
   {
-   "id": "wk:rystad-energy:4EFB2E64E7",
-   "title": "Graduate Analyst - Summer 2027",
-   "location": "Jakarta, Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/4EFB2E64E7",
-   "posted": "2026-11-13",
-   "posted_at": "",
-   "company": "Rystad Energy",
-   "ck": "rystadenergy",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
    "id": "wk:bask-health-1:F97DED6047",
    "title": "Customer Success Intern",
    "location": "United States",
@@ -27392,20 +27422,6 @@
    "posted_at": "",
    "company": "Belmond",
    "ck": "belmondukltd",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-12T00:00Z"
-  },
-  {
-   "id": "wk:rystad-energy:FF05133D0E",
-   "title": "Graduate Management Consultant - Summer 2027",
-   "location": "Singapore, Singapore, Singapore",
-   "url": "https://apply.workable.com/j/FF05133D0E",
-   "posted": "2026-11-12",
-   "posted_at": "",
-   "company": "Rystad Energy",
-   "ck": "rystadenergy",
    "fields": [
     "other"
    ],
@@ -52055,21 +52071,6 @@
    "first_seen": "2026-09-04T00:00Z"
   },
   {
-   "id": "ab:skydio:3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "title": "Flight Test Intern - Summer 2027",
-   "location": "San Mateo, California, United States",
-   "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "posted": "2026-09-04",
-   "posted_at": "2026-09-04T19:01:54.953+00:00",
-   "company": "Skydio",
-   "ck": "skydio",
-   "fields": [
-    "aerospace",
-    "systems"
-   ],
-   "first_seen": "2026-09-04T00:00Z"
-  },
-  {
    "id": "ab:skydio:e541e878-567c-4c03-add8-baf19c63418f",
    "title": "Product Design Engineer Intern",
    "location": "San Mateo, California, United States",
@@ -58944,20 +58945,6 @@
    "ck": "palantir",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-05-11T00:00Z"
-  },
-  {
-   "id": "ab:heron-power:7c3f30a6-f806-4bf5-a94c-cb4dece20cb2",
-   "title": "Intern, System Integration & Test Automation (Spring 2027)",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/7c3f30a6-f806-4bf5-a94c-cb4dece20cb2",
-   "posted": "2026-05-11",
-   "posted_at": "2026-05-11T20:18:55.064+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-05-11T00:00Z"
   },

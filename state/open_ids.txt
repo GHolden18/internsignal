@@ -306,9 +306,10 @@ ab:heliux:c71c0650-b6f7-491f-b291-6b280f58ee9c
 ab:heliux:ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef
 ab:heron-power:225d25cd-4b1a-4025-92bf-0624f2261862
 ab:heron-power:2289ac70-b237-4500-b429-76a725fdbb6a
+ab:heron-power:2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48
 ab:heron-power:3960bba4-6f5b-438a-bb84-10e6e370d0b1
 ab:heron-power:5dbf22e3-41ba-40de-b428-6fab9934d6da
-ab:heron-power:7c3f30a6-f806-4bf5-a94c-cb4dece20cb2
+ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1
 ab:heron-power:93dd15fe-6c82-412b-a662-c14c75360f36
 ab:heron-power:b220d7a4-19a9-416b-85cf-9dc8f9f46f40
 ab:heron-power:bae1ec8f-af0b-4f8e-b009-4e459b92e769
@@ -584,7 +585,6 @@ ab:skydio:2282be30-b1b5-41d5-b0b3-d72215338639
 ab:skydio:273efaaf-3425-460b-b5ec-8b8739d9a06a
 ab:skydio:33f1f123-8cec-4e6a-b125-e8831603a62a
 ab:skydio:39c4238e-4f2d-4c38-8fae-0dde7a014561
-ab:skydio:3eb06d6e-b6f0-4814-a80a-f1c43075873b
 ab:skydio:57336f0f-a8ed-4ede-b6da-d399e5335fe4
 ab:skydio:6e76d5fa-981e-4986-955b-602aa6ddcb1b
 ab:skydio:79fdda46-4ff5-42c7-b208-55f2084cdb8c
@@ -849,6 +849,7 @@ gh:astronicscorporation:4458283009
 gh:astronicscorporation:4508864009
 gh:auterion:8928210002
 gh:auterion:8963913002
+gh:axontalentcommunity:7837252003
 gh:axontalentcommunity:7978840003
 gh:axq:5562433004
 gh:axq:6181069004
@@ -4737,8 +4738,6 @@ wk:rmf-engineering-inc:A57E9C8BAE
 wk:rmf-engineering-inc:BD5080C814
 wk:rmf-engineering-inc:D46FEB915A
 wk:rmf-engineering-inc:E8159624C8
-wk:rystad-energy:4EFB2E64E7
-wk:rystad-energy:FF05133D0E
 wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scitec:3650732037
