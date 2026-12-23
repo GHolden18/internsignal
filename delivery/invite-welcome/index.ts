@@ -7,7 +7,7 @@
 // subscriber from Buttondown, sends only to a confirmed subscriber, and only once ever
 // (public.invite_welcome). Follows the invite program's switches (referral_settings enabled + emails_on).
 // It also saves the fields the student picked on the signup form (metadata "fields" -> tags f-mechanical, ...)
-// and, while free_week_settings.enabled is true, starts their free first week of instant alerts (tag "free-week";
+// and, while free_week_settings.enabled is true, starts their free first week of instant alerts if they asked for it on the form (metadata "plan" = "week"; tag "free-week";
 // one per person ever, table public.free_weeks; the `alerts` function ends it). Club members, who get a month
 // from their club, and anyone who already has alerts don't get a week.
 // Secrets: BUTTONDOWN_API_KEY, RESEND_API_KEY; optional REFERRAL_FROM, REPLY_TO.
@@ -55,11 +55,11 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
 }
 
 /** Save picked fields and start the free week, in one tag update. Returns when the week ends, or null for no week. */
-async function setUpAlerts(s: { id: string; email_address: string; tags?: string[] }, picks: string[]): Promise<string | null> {
+async function setUpAlerts(s: { id: string; email_address: string; tags?: string[] }, picks: string[], wantsWeek: boolean): Promise<string | null> {
   const tags = s.tags ?? [], email = normEmail(s.email_address);
   let ends: string | null = null, started = false;
   const { data: st } = await db.from("free_week_settings").select("enabled").eq("id", 1).maybeSingle();
-  if (st?.enabled && !tags.includes("club") && !OTHER_ALERT_TAGS.some((t) => tags.includes(t))) {
+  if (wantsWeek && st?.enabled && !tags.includes("club") && !OTHER_ALERT_TAGS.some((t) => tags.includes(t))) {
     const { data: had } = await db.from("free_weeks").select("subscriber_id, ends_at, ended_at").eq("email", email).maybeSingle();
     // One week per person, ever. The same subscriber mid-week is just a retry of this email.
     if (had) ends = had.subscriber_id === s.id && !had.ended_at && Date.parse(had.ends_at) > Date.now() ? had.ends_at : null;
@@ -101,7 +101,7 @@ async function handler(req: Request): Promise<Response> {
   const { error: claim } = await db.from("invite_welcome").insert({ subscriber_id: s.id ?? id, email: s.email_address, referral_code: s.referral_code });
   if (claim) return json({ skipped: "already sent" });
   const picks = parsePicks(s.metadata?.fields);
-  const e = inviteEmail(String(s.referral_code).toLowerCase(), s.id ?? id, picks, await setUpAlerts({ ...s, id: s.id ?? id }, picks));
+  const e = inviteEmail(String(s.referral_code).toLowerCase(), s.id ?? id, picks, await setUpAlerts({ ...s, id: s.id ?? id }, picks, s.metadata?.plan === "week"));
   const sent = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },

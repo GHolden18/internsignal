@@ -42,7 +42,7 @@
   <h1>You're in.</h1>
   <p>You're on the list for the free weekly roundup: new engineering internships and co-ops from 2,000+ company job boards.</p>
   <section class="offer" id="offer" aria-labelledby="offer-h">
-    <p class="lab">NEW HERE?</p>
+    <p class="lab">INSTANT ALERTS</p>
     <h2 id="offer-h">Your free week is on.</h2>
     <p>For the next 7 days you'll get an email minutes after a role opens. No card, and it ends on its own.</p>
     <ul>
@@ -58,6 +58,8 @@
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
+// The free week is only for people who chose it (this browser remembers the choice from the signup form).
+try { if (localStorage.getItem("is-plan") !== "week") document.getElementById("offer").hidden = true; } catch (e) {}
 // Club members just got a free month of alerts, so the free week isn't for them.
 try { if (Date.now() - Number(localStorage.getItem("is-club") || 0) < 30 * 864e5) document.getElementById("offer").hidden = true; } catch (e) {}
 // Club codes: a confirmed member's free month starts on the next sweep; nudge it now (harmless, rate-limited).

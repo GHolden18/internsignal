@@ -95,7 +95,8 @@ Who claimed: `select code, status, count(*) from club_redemptions group by 1, 2 
 
 ## Field picks and the free first week (`alerts` function, plus `invite-welcome`)
 
-New subscribers get 7 days of instant alerts, no card (Gabe chose this Dec 22, 2026). Everyone can choose which
+New subscribers can choose 7 days of instant alerts, no card, or just the free weekly roundup (Gabe, Dec 22, 2026).
+The form sends the choice as `metadata__plan` = `week` or `roundup`; only `week` starts one. Everyone can choose which
 engineering fields they hear about.
 
 - Picks: the signup form sends `metadata__fields` ("mechanical,aerospace"). On confirm, `invite-welcome` turns them

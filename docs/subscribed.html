@@ -32,6 +32,7 @@
   .cta a.yes { background:#eef2f8; border-color:#eef2f8; color:#07090d; }
   .cta a:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; }
   .offer .fine { font-size:13px; color:#b6c4d9; margin-top:16px; } .offer .fine a { color:#cfe0ff; }
+  .offer[hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -39,12 +40,12 @@
 <main>
   <p class="lab">ONE MORE STEP</p>
   <h1>Check your email.</h1>
-  <p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it to start your free week.</p>
+  <p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it, and you're in.</p>
   <p class="muted">Don't see it in a minute or two? Check spam or promotions, and mark it "not spam" so our emails land in your inbox.</p>
-  <section class="offer" aria-labelledby="offer-h">
+  <section class="offer" id="offer" aria-labelledby="offer-h">
     <p class="lab">STARTS WHEN YOU CONFIRM</p>
     <h2 id="offer-h">7 days of instant alerts, free.</h2>
-    <p>New here? Your free week starts as soon as you click the link in that email.</p>
+    <p>Your free week starts as soon as you click the link in that email.</p>
     <ul>
       <li>An email minutes after we spot a new role</li>
       <li>Only the fields you pick, and you can change them anytime</li>
@@ -53,6 +54,10 @@
     </ul>
   </section>
 </main>
+<script>
+// Chose the free roundup only? Then no free week starts, so don't mention one.
+try { if (localStorage.getItem("is-plan") !== "week") document.getElementById("offer").hidden = true; } catch (e) {}
+</script>
 <script src="/t.js" defer></script>
 </body>
 </html>

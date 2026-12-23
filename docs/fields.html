@@ -38,7 +38,7 @@
   <h1>Pick your fields.</h1>
   <p id="state">Loading your settings…</p>
   <form id="f" hidden>
-    <fieldset class="picks"><legend>Only alert me about</legend><label><input type="checkbox" value="mechanical"><span>Mechanical</span></label><label><input type="checkbox" value="electrical"><span>Electrical</span></label><label><input type="checkbox" value="aerospace"><span>Aerospace</span></label><label><input type="checkbox" value="software"><span>Software</span></label><label><input type="checkbox" value="systems"><span>Systems &amp; test</span></label><label><input type="checkbox" value="industrial"><span>Industrial</span></label><label><input type="checkbox" value="civil"><span>Civil</span></label><label><input type="checkbox" value="chemical"><span>Chemical</span></label><label><input type="checkbox" value="biomedical"><span>Biomedical</span></label><label><input type="checkbox" value="nuclear"><span>Nuclear</span></label><label><input type="checkbox" value="engineering"><span>General (any major)</span></label></fieldset>
+    <fieldset class="picks"><legend>What do you want alerts for?</legend><label><input type="checkbox" value="all"><span>All fields</span></label><label><input type="checkbox" value="mechanical"><span>Mechanical</span></label><label><input type="checkbox" value="electrical"><span>Electrical</span></label><label><input type="checkbox" value="aerospace"><span>Aerospace</span></label><label><input type="checkbox" value="software"><span>Software</span></label><label><input type="checkbox" value="systems"><span>Systems &amp; test</span></label><label><input type="checkbox" value="industrial"><span>Industrial</span></label><label><input type="checkbox" value="civil"><span>Civil</span></label><label><input type="checkbox" value="chemical"><span>Chemical</span></label><label><input type="checkbox" value="biomedical"><span>Biomedical</span></label><label><input type="checkbox" value="nuclear"><span>Nuclear</span></label><label><input type="checkbox" value="engineering"><span>General (any major)</span></label></fieldset>
     <p class="muted" id="hint"></p>
     <button type="submit" id="save">Save my fields</button>
     <p id="msg" role="status"></p>
@@ -49,9 +49,9 @@
 const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/alerts";
 const $ = id => document.getElementById(id), boxes = [...document.querySelectorAll(".picks input")];
 const s = new URLSearchParams(location.search).get("s") || "";
-const hint = () => { const n = boxes.filter(b => b.checked).length; $("hint").textContent = n ? "You'll only hear about the " + (n === 1 ? "field" : n + " fields") + " you picked." : "Nothing picked, so you'll hear about every engineering field."; };
+const hint = () => { const n = boxes.filter(b => b.checked && b.value !== "all").length; $("hint").textContent = n ? "You'll only hear about the " + (n === 1 ? "field" : n + " fields") + " you picked." : "You'll hear about every engineering field."; };
 function show(d) {
-  boxes.forEach(b => b.checked = d.fields.includes(b.value));
+  boxes.forEach(b => b.checked = b.value === "all" ? !d.fields.length : d.fields.includes(b.value));
   const day = d.week_ends ? new Date(d.week_ends).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "America/Chicago" }) : "";
   $("state").innerHTML = day ? "Your free week of instant alerts runs until <b>" + day + "</b>. <a href='/?src=site-fields#pricing'>Keep them after that</a>."
     : d.alerts ? "Instant alerts are on." : "Instant alerts are off right now. You can still set your fields, and <a href='/?src=site-fields#pricing'>turn alerts on</a>.";
@@ -60,7 +60,7 @@ function show(d) {
 const bad = m => { $("state").textContent = m || "Something went wrong. Try again in a minute."; };
 if (!s) bad("Open this page from the link in one of our emails.");
 else fetch(API + "?s=" + encodeURIComponent(s), { cache: "no-store" }).then(r => r.json()).then(d => d.ok ? show(d) : bad(d.error)).catch(() => bad());
-boxes.forEach(b => b.onchange = () => { hint(); $("msg").textContent = ""; });
+boxes.forEach(b => b.onchange = () => { if (b.checked) boxes.forEach(x => { if ((x.value === "all") !== (b.value === "all")) x.checked = false; }); if (!boxes.some(x => x.checked)) boxes[0].checked = true; hint(); $("msg").textContent = ""; });
 $("f").onsubmit = e => {
   e.preventDefault(); $("save").disabled = true; $("msg").className = ""; $("msg").textContent = "Saving…";
   fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "save", s, fields: boxes.filter(b => b.checked).map(b => b.value) }) })
