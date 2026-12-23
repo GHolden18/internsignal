@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:01Z",
+ "updated": "2026-12-23T05:18Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -25945,20 +25945,6 @@
    "posted_at": "2026-11-13T16:14:12-05:00",
    "company": "Robinhood",
    "ck": "robinhood",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
-   "id": "gh:66degrees:6260964004",
-   "title": "Human Resources Intern",
-   "location": "Pune",
-   "url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004",
-   "posted": "2026-11-13",
-   "posted_at": "2026-11-13T00:06:16-05:00",
-   "company": "66 Degrees",
-   "ck": "66degrees",
    "fields": [
     "business"
    ],
