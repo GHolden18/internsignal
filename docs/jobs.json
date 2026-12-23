@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:04Z",
+ "updated": "2026-12-23T14:12Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -8807,20 +8807,6 @@
    "posted_at": "2026-12-11T22:35:21.641+00:00",
    "company": "Vital Lyfe",
    "ck": "vitallyfe",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "gh:woolpert:4507306009",
-   "title": "Urban Planning & Design Intern (Summer 2027)",
-   "location": "Cincinnati, OH",
-   "url": "https://job-boards.greenhouse.io/woolpert/jobs/4507306009",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T11:50:35-05:00",
-   "company": "Woolpert",
-   "ck": "woolpert",
    "fields": [
     "other"
    ],
