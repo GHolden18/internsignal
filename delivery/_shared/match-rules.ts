@@ -119,6 +119,8 @@ export function finish(p: Profile, j: Job, score: number, why: string[], watch: 
 
 /** What the AI sees about a student: never their name or email. */
 export const forAI = (p: Profile) => {
-  const { name: _n, ...rest } = p;
+  const { name: _n, remote, abroad, states, ...others } = p;
+  // Said in words: a bare "remote: true" reads as "wants remote only".
+  const rest = { ...others, preferred_places: states, remote_roles: remote ? "fine too, but on-site is just as good" : "no, on-site only", outside_us: abroad ? "fine" : "no" };
   return Object.fromEntries(Object.entries(rest).filter(([, v]) => (Array.isArray(v) ? v.length : v !== "")));
 };
