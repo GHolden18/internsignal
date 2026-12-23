@@ -501,3 +501,4 @@
 {"at": "2026-12-23T20:15Z", "companies_ok": 17, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T20:22Z", "companies_ok": 18, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "lever: TimeoutError": {"n": 1, "keys": ["eqbank"]}}}
 {"at": "2026-12-23T20:25Z", "companies_ok": 13, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
+{"at": "2026-12-23T20:27Z", "companies_ok": 23, "companies_failed": 21, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 18, "keys": ["avksegukltd", "esgusa", "lovey", "digitalmediaservices", "harlemchildrenszone"]}}}
