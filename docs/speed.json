@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 208,
+ "postings_measured": 211,
  "median_min": 4,
- "p90_min": 330,
+ "p90_min": 342,
  "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 342,
@@ -20,7 +20,7 @@
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
-  "Bosch": 168,
+  "Bosch": 188,
   "Boskalis": 3,
   "Braze": 4,
   "Celonis": 2,
@@ -93,5 +93,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T09:00Z"
+ "updated": "2026-12-23T09:29Z"
 }
