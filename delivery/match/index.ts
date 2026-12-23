@@ -2,9 +2,10 @@
 //
 // Anyone:   GET                                       -> { enabled }
 //           POST {action:"login", email}              -> emails a one-time sign-in link
-//           POST {action:"verify", token}             -> { session }
+//           POST {action:"verify", token}             -> { session }, from the link
+//           POST {action:"verify", email, code}       -> { session }, from the 6-digit code in the same email
 //           POST {action:"read", pdf|text}            -> résumé blocks, before there is an account (page: docs/start/)
-//           POST {action:"draft", profile}            -> { id, token }: answers wait for the payment, 7 days at most
+//           POST {action:"draft", profile, email}          -> { id, token }: answers wait for the payment, 7 days at most
 //           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
 //           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark} | signout | delete
@@ -13,7 +14,7 @@
 //           jobs {jobs:[{id, company, title, location, url, fields, first_seen, text}]}
 //
 // These sign-ins are our own tables, not Supabase Auth, because Supabase Auth on this project belongs to the
-// Calstead client portal. Secrets: ANTHROPIC_API_KEY, RESEND_API_KEY, BUTTONDOWN_API_KEY; optional MATCH_KEY, MATCH_MODEL.
+// Calstead client portal. Secrets: ANTHROPIC_API_KEY, RESEND_API_KEY, BUTTONDOWN_API_KEY; STRIPE_API_KEY (reads subscriptions); optional MATCH_KEY, MATCH_MODEL.
 import postgres from "npm:postgres@4";
 import { randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 import { withFooter } from "../_shared/mail-footer.ts";
@@ -28,7 +29,7 @@ const SITE = env("MATCH_SITE") || "https://internsignal.com";
 const CORS = { "Access-Control-Allow-Origin": SITE, "Vary": "Origin", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, x-session" };
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": "no-store" } });
 const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error("background", e)); (globalThis as any).EdgeRuntime?.waitUntil(q); };
-const LINK_MIN = 20, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
+const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
 const BATCH = 10;         // roles per AI call
 const RETRY = "Something went wrong. Try again in a minute.";
@@ -51,10 +52,10 @@ async function counted<T extends { usage: Usage }>(p: Promise<T>): Promise<T> {
 }
 
 // ---------- email and plan ----------
-async function send(to: string, mail: { subject: string; html: string; text: string }): Promise<boolean> {
+async function send(to: string, mail: { subject: string; html: string; text: string }, from = env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>"): Promise<boolean> {
   const r = await fetch((env("RESEND_URL") || "https://api.resend.com") + "/emails", {
     method: "POST", headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...mail }),
+    body: JSON.stringify({ from, to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...mail }),
   });
   if (!r.ok) console.error("resend", r.status, await r.text());
   return r.ok;
@@ -62,16 +63,44 @@ async function send(to: string, mail: { subject: string; html: string; text: str
 const bd = (path: string, init: RequestInit = {}) => fetch((env("BUTTONDOWN_URL") || "https://api.buttondown.com") + `/v1${path}`, {
   ...init, headers: { Authorization: `Token ${env("BUTTONDOWN_API_KEY")}`, "Content-Type": "application/json" },
 });
-/** Does this person have instant alerts right now? Asks Buttondown at most every 30 minutes; keeps the old answer on an error. */
+/** Stripe's word on a subscription: active, trialing, past_due, unpaid, canceled... null if we couldn't ask. */
+async function subStatus(id: string): Promise<string | null> {
+  const r = await fetch((env("STRIPE_URL") || "https://api.stripe.com") + `/v1/subscriptions/${encodeURIComponent(id)}`, {
+    headers: { Authorization: `Bearer ${env("STRIPE_API_KEY")}` }, signal: AbortSignal.timeout(6000),
+  }).catch((e) => { console.error("stripe", e); return null; });
+  if (!r?.ok) { if (r) console.error("stripe", r.status); return null; }
+  return (await r.json()).status;
+}
+/** Subscriptions we haven't been told are over. Stripe may still say the card is failing. */
+const openPlans = (email: string) => sql<{ id: string }[]>`select stripe_subscription as id from playbook_orders
+  where email = ${email} and stripe_subscription is not null and alerts is distinct from 'ended'`;
+/**
+ * Does this person have a plan right now? A monthly plan counts while Stripe says it's active or in its free week, so
+ * a failed card or a cancelled plan shuts the matches off even if a webhook is missed. Free months and club months are
+ * Buttondown tags. Asked again after 30 minutes, or after 1 minute if the answer was no. Keeps the old answer on an error.
+ */
 async function planOn(a: Account): Promise<boolean> {
-  if (a.plan_checked && Date.now() - a.plan_checked.getTime() < 30 * 60e3) return a.plan_on;
-  const r = await bd(`/subscribers/${encodeURIComponent(a.email)}`);
-  if (!r.ok && r.status !== 404) { console.error("bd get", r.status); return a.plan_on; }
-  const s = r.ok ? await r.json() : null;
-  const on = !!s && s.type !== "unsubscribed" && [...OTHER_ALERT_TAGS, WEEK_TAG].some((t) => (s.tags ?? []).includes(t));
+  if (a.plan_checked && Date.now() - a.plan_checked.getTime() < (a.plan_on ? 30 : 1) * 60e3) return a.plan_on;
+  const plans = await openPlans(a.email), states = await Promise.all(plans.map((p) => subStatus(p.id)));
+  let on = states.some((s) => s === "active" || s === "trialing");
+  if (!on && states.includes(null)) return a.plan_checked ? a.plan_on : true;
+  if (!on) {
+    const tags = await alertTags(a.email);
+    if (!tags) return a.plan_on;
+    // With an unpaid plan on record, its own tag is no proof of payment.
+    on = [...OTHER_ALERT_TAGS, WEEK_TAG].some((t) => tags.includes(t) && !(plans.length && t === "paid-season"));
+  }
   await sql`update match_accounts set plan_on = ${on}, plan_checked = now() where id = ${a.id}`;
   a.plan_on = on; a.plan_checked = new Date();
   return on;
+}
+/** Tags of an active subscriber, [] if there is none, null if Buttondown didn't answer. */
+async function alertTags(email: string): Promise<string[] | null> {
+  const r = await bd(`/subscribers/${encodeURIComponent(email)}`);
+  if (r.status === 404) return [];
+  if (!r.ok) { console.error("bd get", r.status); return null; }
+  const s = await r.json();
+  return s.type === "unsubscribed" ? [] : s.tags ?? [];
 }
 /** The matches-only tag keeps the regular alert emails away (notify.py leaves these people out). */
 async function setMatchesOnly(email: string, on: boolean): Promise<boolean> {
@@ -157,6 +186,9 @@ async function work() {
   const [lock] = await sql`update match_settings set busy_until = now() + interval '3 minutes' where id = 1 and busy_until < now() returning id`;
   if (!lock) return;
   try {
+    // A plan that stopped for a failed card may be paid again: look, so its high alerts come back without a visit.
+    for (const a of await sql<Account[]>`select a.* from match_accounts a where not plan_on and plan_checked < now() - interval '6 hours'
+      and exists (select 1 from playbook_orders o where o.email = a.email and o.stripe_subscription is not null and o.alerts is distinct from 'ended') limit 10`) await planOn(a);
     for (const { id } of await sql`select id from match_accounts where rescore and ready and plan_on limit 20`) await rescore(id);
     const waiting = await sql<Account[]>`select a.* from match_accounts a where a.plan_on and (a.ready and exists (
       select 1 from match_jobs j where j.closed_at is null and j.facts is not null and j.first_seen > now() - interval '24 hours' and j.first_seen > a.created_at
@@ -251,6 +283,8 @@ async function draft(req: Request, body: any) {
   const ip = await ipHash(req);
   const [n] = await sql`select count(*)::int as n from match_drafts where ip_hash = ${ip} and created_at > now() - interval '1 hour'`;
   if (n.n >= 40) return json({ error: "Too many tries from one place. Wait an hour and try again." }, 429);
+  // Paying twice for one account is worse than saying that an email has a plan.
+  if ((await openPlans(String(body.email ?? "").trim().toLowerCase())).length) return json({ error: "That email already has a plan. Log in instead, so you don't pay twice.", login: true }, 409);
   const id = crypto.randomUUID().replaceAll("-", ""), token = randomToken();
   await sql`insert into match_drafts (id, token_hash, profile, ip_hash) values (${id}, ${await sha256Hex(token)}, ${sql.json(cleanProfile(body.profile) as any)}, ${ip})`;
   return json({ ok: true, id, token });
@@ -277,18 +311,35 @@ async function login(req: Request, raw: unknown) {
   const [st] = await sql`select enabled or ${email} = any(testers) as open from match_settings where id = 1`;
   if (!st.open) return json({ error: SOON }, 403);
   const ip = await ipHash(req);
+  // match_logins holds a row per link, plus "code:" rows (the 6-digit codes) and "try:" rows (codes typed in).
   const [n] = await sql`select count(*) filter (where email = ${email})::int as mine, count(*)::int as ip from match_logins
-    where created_at > now() - interval '1 hour' and (email = ${email} or ip_hash = ${ip})`;
-  if (n.mine >= 4 || n.ip >= 30) return json({ error: "Too many sign-in emails. Try the last one we sent, or wait an hour." }, 429);
-  const token = randomToken();
-  await sql`insert into match_logins (token_hash, email, ip_hash) values (${await sha256Hex(token)}, ${email}, ${ip})`;
-  if (!(await send(email, signInEmail(token)))) return json({ error: "We couldn't send the email. Try again in a minute." }, 502);
+    where token_hash not like '%:%' and created_at > now() - interval '1 hour' and (email = ${email} or ip_hash = ${ip})`;
+  if (n.mine >= 6 || n.ip >= 100) return json({ error: "We've sent a lot of login emails here. Use the newest one, or wait an hour. Look in Updates, Promotions and spam." }, 429);
+  const token = randomToken(), code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e6).padStart(6, "0");
+  const hashes = [await sha256Hex(token), await codeHash(email, code)];
+  for (const h of hashes) await sql`insert into match_logins (token_hash, email, ip_hash) values (${h}, ${email}, ${ip}) on conflict (token_hash) do update set created_at = now(), used_at = null`;
+  // Its own sender, so it doesn't sit under the job alerts in the inbox.
+  if (!(await send(email, signInEmail(token, code), "InternSignal Login <login@internsignal.com>").catch(() => false))) {
+    await sql`delete from match_logins where token_hash in ${sql(hashes)}`; // an email that never left doesn't count
+    return json({ error: "We couldn't send the email. Try again in a minute." }, 502);
+  }
   return json({ ok: true });
 }
-async function verify(token: unknown) {
-  const [l] = await sql`update match_logins set used_at = now() where token_hash = ${await sha256Hex(String(token ?? ""))} and used_at is null
+const codeHash = async (email: string, code: string) => "code:" + await sha256Hex(`${env("SUPABASE_SERVICE_ROLE_KEY")}:${email}:${code}`);
+async function verify(req: Request, body: any) {
+  const byCode = body.code !== undefined, email = String(body.email ?? "").trim().toLowerCase();
+  let attempt = "";
+  if (byCode) { // a 6-digit code can be guessed, so an address gets a few tries an hour
+    attempt = "try:" + crypto.randomUUID();
+    await sql`insert into match_logins (token_hash, email, ip_hash, used_at) values (${attempt}, ${email.slice(0, 200)}, ${await ipHash(req)}, now())`;
+    const [n] = await sql`select count(*)::int as n from match_logins where email = ${email} and token_hash like 'try:%' and created_at > now() - interval '1 hour'`;
+    if (n.n > CODE_TRIES) return json({ error: "Too many wrong codes. Use the link in the email instead." }, 429);
+  }
+  const hash = byCode ? await codeHash(email, String(body.code).replace(/\D/g, "")) : await sha256Hex(String(body.token ?? ""));
+  const [l] = await sql`update match_logins set used_at = now() where token_hash = ${hash} and used_at is null
     and created_at > now() - make_interval(mins => ${LINK_MIN}) returning email`;
-  if (!l) return json({ error: "That link has expired or was already used. Get a new one below." }, 401);
+  if (!l) return json({ error: byCode ? "That code isn't right, or it has expired. Use the newest email." : "That link has expired or was already used. Get a new one below." }, 401);
+  if (byCode) await sql`delete from match_logins where token_hash = ${attempt}`;
   const [was] = await sql`select id from match_accounts where email = ${l.email} and not verified`;
   if (was) await sql`delete from match_sessions where account_id = ${was.id}`; // made by a payment: whoever holds the inbox owns it now
   const [a] = await sql`insert into match_accounts (email, verified) values (${l.email}, true) on conflict (email) do update set verified = true returning id`;
@@ -302,7 +353,8 @@ async function me(a: Account) {
     where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
     order by r.score desc, j.first_seen desc limit 100`;
   const [s] = await sql`select rescore or rescored_at is null as working, (select count(*)::int from match_jobs where closed_at is null) as roles from match_accounts where id = ${a.id}`;
-  return { ok: true, email: a.email, profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
+  const owes = !plan && (await openPlans(a.email)).length > 0; // a plan on record that Stripe says isn't being paid
+  return { ok: true, email: a.email, owes, profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
 }
 
 async function student(req: Request, a: Account, body: any): Promise<Response> {
@@ -357,7 +409,7 @@ async function handler(req: Request): Promise<Response> {
     return json(await addJobs(Array.isArray(body.jobs) ? body.jobs : []));
   }
   if (body.action === "login") return await login(req, body.email);
-  if (body.action === "verify") return await verify(body.token);
+  if (body.action === "verify") return await verify(req, body);
   if (body.action === "read") return await guestRead(req, body);
   if (body.action === "draft") return await draft(req, body);
   if (body.action === "claim") return await claim(body.token);

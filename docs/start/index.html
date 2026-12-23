@@ -193,7 +193,7 @@ async function checkout(email) {
   if (window.IS_DEMO) return window.IS_DEMO({ action: "checkout", email });
   $("pay-go").disabled = true;
   try {
-    const p = answers(), d = await api({ action: "draft", profile: p }), u = new URL(TRIAL_LINK);
+    const p = answers(), d = await api({ action: "draft", profile: p, email }), u = new URL(TRIAL_LINK);
     store.set("is-draft", d.token);
     let src = ""; try { src = sessionStorage.getItem("is_src") || ""; } catch (e) {} src ||= store.get("is_last_src") || "site";
     u.searchParams.set("prefilled_email", email);
@@ -202,7 +202,7 @@ async function checkout(email) {
     // Came through a friend's invite link? Record it first, so the friend gets credit once this person is on the list.
     if (invite()) await fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email, ref: invite() }), signal: AbortSignal.timeout(3000) }).catch(() => {});
     location.href = u;
-  } catch (e) { $("pay-msg").textContent = e.message; }
+  } catch (e) { $("pay-msg").textContent = e.message + " "; if (/already has a plan/.test(e.message)) $("pay-msg").insertAdjacentHTML("beforeend", '<a href="/account/">Log in</a>'); }
   $("pay-go").disabled = false;
 }
 
@@ -210,8 +210,8 @@ const fill = p => { TEXTS.forEach(k => { $(k).value = p[k] || ""; }); GROUPS.for
 let was = null; try { was = JSON.parse(sessionStorage.getItem("is-start")); } catch (e) {}
 if (was && was.p) fill(was.p);
 go(was ? was.at : "fields");
-// Already has an account but no plan: the account page links here with ?go=offer, straight to the last slide.
-if (session && new URLSearchParams(location.search).get("go") === "offer") api({ action: "me" }).then(d => { if (d.plan) location.replace("/account/"); else { fill(d.profile); $("email").value = d.email; go(d.profile.fields.length ? "offer" : "fields"); } }).catch(() => {});
+// Logged in with a plan? Go to the account, so nobody pays twice. No plan: the account page links here with ?go=offer, straight to the last slide.
+if (session) api({ action: "me" }).then(d => { if (d.plan || d.owes) location.replace("/account/"); else if (new URLSearchParams(location.search).get("go") === "offer") { fill(d.profile); $("email").value = d.email; go(d.profile.fields.length ? "offer" : "fields"); } }).catch(() => {});
 </script>
 <script src="/t.js" defer></script>
 </body>

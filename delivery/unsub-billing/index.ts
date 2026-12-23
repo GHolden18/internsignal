@@ -42,6 +42,9 @@ Deno.serve(async (req) => {
   if (s.type !== "unsubscribed") { console.log("not unsubscribed:", s.type); return json({ ok: true }); }
 
   const email = String(s.email_address ?? "").trim().toLowerCase();
+  // Their account's high alerts are emails too. The matches stay: they're part of the plan. Alerts can be turned back on there.
+  const { error: pingErr } = await db.from("match_accounts").update({ ping: false }).eq("email", email);
+  if (pingErr) console.error("account", pingErr);
   const { data: rows, error } = await db.from("playbook_orders").select("id, unsub_notice_at")
     .eq("email", email).eq("product", "monthly").eq("alerts", "on").not("stripe_subscription", "is", null);
   if (error) { console.error(error); return json({ error: "db" }, 500); }

@@ -98,6 +98,9 @@ async function subscriptionEnded(sub: { id: string }) {
   const result = others?.length ? "ended" : await turnOffAlerts(row.email).catch(() => "failed");
   if (result === "failed") return json({ error: "untag" }, 500); // Stripe retries
   await db.from("playbook_orders").update({ alerts: "ended" }).eq("id", row.id);
+  // Have the account look its plan up again now, not at its next half-hourly check. (Accounts we gave away are dated 2099.)
+  const { error } = await db.from("match_accounts").update({ plan_checked: null }).eq("email", row.email).lt("plan_checked", "2090-01-01");
+  if (error) console.error("account", error);
   await sendEmail(row.email, endedEmail()).catch((e) => console.error(e));
   return json({ ok: true, ended: sub.id });
 }
