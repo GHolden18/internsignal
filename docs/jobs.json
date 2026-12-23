@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:02Z",
+ "updated": "2026-12-23T16:04Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -38926,20 +38926,6 @@
    "ck": "inversionspace",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-10-14T00:00Z"
-  },
-  {
-   "id": "lv:atomcomputing:f17f16bc-d448-4a24-8449-281d660fdbfc",
-   "title": "Research Intern",
-   "location": "Berkeley, CA",
-   "url": "https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc",
-   "posted": "2026-10-14",
-   "posted_at": "2026-10-14T19:04:59.445000+00:00",
-   "company": "Atom Computing",
-   "ck": "atomcomputing",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-14T00:00Z"
   },
