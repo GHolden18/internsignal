@@ -99,12 +99,16 @@ async function score(a: Account, jobs: Job[], isNew: boolean): Promise<boolean> 
     if (!(await underCap())) return false;
     const batch = open.slice(i, i + BATCH);
     try {
-      const { data } = await counted(scoreRoles(forAI(p), today(), batch.map(role)));
-      for (const r of data.roles) {
-        const j = batch.find((x) => x.id === r.id);
-        if (!j) continue;
-        const f = finish(p, j, r.score, r.why, r.watch);
-        await saveRow(j, f.score, f.why, f.watch);
+      // The AI sometimes skips a role in a long list, so ask once more about any it left out.
+      for (let left = batch, tries = 0; left.length && tries < 2; tries++) {
+        const { data } = await counted(scoreRoles(forAI(p), today(), left.map(role)));
+        for (const r of data.roles) {
+          const j = left.find((x) => x.id === r.id);
+          if (!j) continue;
+          left = left.filter((x) => x !== j);
+          const f = finish(p, j, r.score, r.why, r.watch);
+          await saveRow(j, f.score, f.why, f.watch);
+        }
       }
     } catch (e) { console.error("score", e); if (isOutage(e)) return false; }
   }
