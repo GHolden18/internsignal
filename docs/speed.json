@@ -1,7 +1,7 @@
 {
  "window_days": 30,
- "postings_measured": 238,
- "median_min": 4,
+ "postings_measured": 239,
+ "median_min": 3,
  "p90_min": 330,
  "within_60_min_pct": 70,
  "by_company_median_min": {
@@ -56,7 +56,7 @@
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
   "Intuitive Surgical": 1592,
-  "Kepler Communications": 11,
+  "Kepler Communications": 2,
   "Kira": 2,
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 1,
@@ -105,5 +105,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T19:39Z"
+ "updated": "2026-12-23T19:42Z"
 }

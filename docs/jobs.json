@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T19:39Z",
+ "updated": "2026-12-23T19:42Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "lv:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+   "title": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+   "location": "Toronto, Ontario",
+   "url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T19:39:37.702000+00:00",
+   "company": "Kepler Communications",
+   "ck": "kepler",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-12-23T19:42Z"
+  },
   {
    "id": "gh:guidepointsecurity:6306082004",
    "title": "Product Marketing Intern - GPSU",
