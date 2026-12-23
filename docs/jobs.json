@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:48Z",
+ "updated": "2026-12-23T08:55Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -16540,20 +16540,6 @@
    "ck": "jomboymedia",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "lv:loftorbital:db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
-   "title": "Satellite Program Management Intern: Ways of Working & Program Execution",
-   "location": "Toulouse, Occitanie",
-   "url": "https://jobs.lever.co/loftorbital/db34d1e1-bcdd-4f4e-8126-33b4869f01c7",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:22:25.616000+00:00",
-   "company": "Loft Orbital",
-   "ck": "loftorbital",
-   "fields": [
-    "aerospace"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
