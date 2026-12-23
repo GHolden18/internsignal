@@ -38,6 +38,7 @@
   .brand svg { width:26px; height:26px; } .yr { font-weight:400; font-size:15px; color:#93a4bd; }
   .links { display:flex; gap:30px; font-size:12px; letter-spacing:.12em; } .links a { color:#c8d3e3; text-decoration:none; } .links a:hover { color:#fff; }
   .pill { display:inline-flex; align-items:center; justify-content:center; border:1px solid #eef2f8; border-radius:6px; padding:11px 16px; font-size:12px; letter-spacing:.1em; color:#eef2f8; background:transparent; text-decoration:none; cursor:pointer; white-space:nowrap; }
+  .pill.alerts { background:var(--accent); border-color:var(--accent); color:#fff; }
   .pill.solid { background:#eef2f8; color:#07090d; } .pill:hover { background:#fff; color:#07090d; }
   .lab { font-size:13px; letter-spacing:.1em; color:#c8d3e3; margin-top:auto; padding-top:120px; }
   h1 { font-size:clamp(48px,9vw,124px); line-height:.92; letter-spacing:-.055em; margin:18px 0 0; font-weight:700; }
@@ -79,6 +80,9 @@
   .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
   .age.fresh { color:#0a7a3e; font-weight:600; }
+  .nudge { display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap; padding:18px; background:#07090d radial-gradient(60% 140% at 95% 0%,rgba(59,130,246,.5),transparent 70%); color:#eef2f8; }
+  .nudge b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:19px; letter-spacing:-.02em; line-height:1.2; }
+  .nudge span { font-size:14px; color:#b6c4d9; }
   .more { margin:20px 0 48px; text-align:center; }
   .playbook { position:relative; overflow:hidden; margin:20px 0 56px; background:#07090d; color:#eef2f8; border-radius:18px; }
   .pb-bg { position:absolute; inset:-60px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.04) 14px 16px),radial-gradient(50% 70% at 12% 20%,rgba(59,130,246,.55) 0%,transparent 60%),radial-gradient(40% 60% at 95% 95%,rgba(30,64,175,.6) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); }
@@ -154,7 +158,7 @@
       <div class="links"><a href="#openings">OPENINGS</a><a href="/playbook/">PLAYBOOK</a><a href="#pricing">PRICING</a><a href="#openings" onclick="setTimeout(()=>document.getElementById('co').focus(),400)">COMPANIES</a></div>
     </nav>
     <h1>Know the second<br>it opens.</h1>
-    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Then a free playbook that turns an application into an offer.</p>
+    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Get them free every Monday, or minutes after they open for $9.99 a month.</p>
     <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Join with your school email (.edu)</b> so it counts for them.</p>
     <div class="hbot">
       <!-- Signup: Buttondown newsletter "internsignal". -->
@@ -163,7 +167,7 @@
         <input type="hidden" name="tag" value="weekly">
         <input type="hidden" name="tag" id="extra-tag" value="" disabled>
         <button class="pill solid" type="submit">FREE WEEKLY ROUNDUP ↗</button>
-        <a class="pill" href="/playbook/">FREE PLAYBOOK</a>
+        <a class="pill alerts" href="#pricing">INSTANT ALERTS · $9.99/MO</a>
         <p id="signup-msg" role="status"></p>
       </form>
     </div>
@@ -287,11 +291,14 @@ function ago(t) {
 }
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
+// Shown inside the list, after the first few roles.
+const NUDGE = `<div class="nudge"><div><b>Don't wait for Monday.</b><span>Get an email minutes after a role opens. $9.99 a month, cancel anytime.</span></div><a class="pill solid" href="#pricing">GET INSTANT ALERTS</a></div>`;
+
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
-  document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
+  document.getElementById("rows").innerHTML = list.slice(0, shown).map((j, i) => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
-    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
+    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>` + (i === 4 ? NUDGE : "");
   }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
 }

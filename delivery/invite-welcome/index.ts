@@ -17,12 +17,14 @@ const CONFIRMED = ["regular", "premium", "gifted", "trialed"];
 export function inviteEmail(code: string) {
   const link = `https://internsignal.com/?ref=${code}&src=email-invite-welcome`;
   const progress = `https://internsignal.com/invite.html?ref=${code}`;
+  const alerts = "https://internsignal.com/?src=em-welcome#pricing";
   return {
     subject: "You're in. Here's your invite link",
-    text: `You're on the InternSignal list. The free roundup of new engineering internships and co-ops comes every Monday.\n\nKnow other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free: an email minutes after a new role opens. It starts on its own and there's nothing to cancel.\n\nSee who's joined: ${progress}`,
+    text: `You're on the InternSignal list. The free roundup of new engineering internships and co-ops comes every Monday.\n\nDon't want to wait for Monday? Instant alerts email you minutes after a role opens. $9.99 a month, cancel anytime:\n${alerts}\n\nKnow other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free: an email minutes after a new role opens. It starts on its own and there's nothing to cancel.\n\nSee who's joined: ${progress}`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">You're in.</p>
 <p>The free roundup of new engineering internships and co-ops comes every Monday.</p>
+<p><b>Don't want to wait for Monday?</b> Instant alerts email you minutes after a role opens. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
 <p><b>Invite 3 friends, get a month of instant alerts free.</b> When 3 engineering students join with their school email and confirm it, you get an email minutes after a new role opens, for a month. It starts on its own and there's nothing to cancel.</p>
 <p style="margin:18px 0 6px;color:#475569;font-size:14px">Your invite link</p>
 <p style="margin:0 0 18px"><a href="${link}" style="font-family:Menlo,Consolas,monospace;color:#1f6feb">internsignal.com/?ref=${code}</a></p>
