@@ -98,7 +98,7 @@
 <main class="wrap" id="in" hidden>
   <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
-    <div class="note" id="upsell" hidden><div><b>Want these the minute they open?</b><span>High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel.</span></div><a class="btn" href="/start/">Start my free week</a></div>
+    <div class="note" id="upsell" hidden><div><b>Your matches come with a plan.</b><span>Free for 7 days, then $9.99 a month until you cancel.</span></div><a class="btn" href="/start/?go=offer">Start my free week</a></div>
     <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="strong"><span>Strong only</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label></fieldset>
     <div id="list"></div><p class="hint">Scores come from AI comparing your profile with each posting. It can miss things, so read the posting before you apply.</p>
   </section>
@@ -190,22 +190,22 @@ document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.tes
 async function load() {
   me = await api({ action: "me" });
   $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("signout").hidden = false; $("who").textContent = me.email;
-  fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready ? "m" : "p"); wait();
+  fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait();
 }
 function head() {
   const name = me.profile.name.split(" ")[0], strong = me.matches.filter(m => m.score >= 80 && m.mark !== "applied").length;
   $("hi").textContent = name ? "Hi, " + name + "." : "Welcome.";
-  $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
+  $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : !me.plan ? "Your profile is saved. Start your free week to see your matches." : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
   $("n-strong").textContent = strong; $("n-roles").textContent = me.roles.toLocaleString("en-US"); $("n-alert").textContent = me.ready && me.ping && me.plan ? "On" : "Off";
-  $("upsell").hidden = me.plan || !me.ready;
-  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : 'High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel. <a href="/start/">Start my free week</a>';
+  $("upsell").hidden = me.plan;
+  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : 'High alerts come with a plan: free for 7 days, then $9.99 a month until you cancel. <a href="/start/?go=offer">Start my free week</a>';
 }
 function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
 
 function drawMatches() {
   const show = document.querySelector("[name=show]:checked").value;
   const list = me.matches.filter(m => show === "all" ? true : show === "strong" ? m.score >= 80 : m.mark === show);
-  $("show").hidden = !me.matches.length;
+  $("show").hidden = !me.matches.length; $("list").hidden = !me.plan;
   $("list").innerHTML = list.map(m => `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="mono">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
     <ul>${m.why.map(w => `<li>${esc(w)}</li>`).join("")}${m.watch.map(w => `<li class="w">${esc(w)}</li>`).join("")}</ul>
     <div class="acts">${m.closed ? "" : `<a class="btn blue" href="${/^https:/.test(m.url) ? esc(m.url) : "#"}" target="_blank" rel="noopener">See the posting</a>`}${[["saved","Save"],["applied","I applied"],["hidden","Not for me"]].map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-mark="${k}"${k === "hidden" ? "" : ` aria-pressed="${m.mark === k}"`} aria-label="${t}: ${esc(m.title)}">${t}</button>`).join("")}</div></div></article>`).join("")

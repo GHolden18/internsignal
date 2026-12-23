@@ -61,7 +61,7 @@
   <section class="s" data-s="fields"><h1 tabindex="-1">What kind of engineering?</h1><p class="why">Pick every field you'd take a role in.</p><fieldset class="chips" id="fields"><legend hidden>Fields</legend></fieldset></section>
   <section class="s" data-s="when" hidden><h1 tabindex="-1">When do you want to work?</h1><p class="why">Pick as many as you like, or skip it if you're open.</p><fieldset class="chips" id="terms"><legend>Term</legend></fieldset><fieldset class="chips" id="kinds"><legend>Type</legend><label><input type="checkbox" value="internship"><span>Internships</span></label><label><input type="checkbox" value="coop"><span>Co-ops</span></label></fieldset></section>
   <section class="s" data-s="where" hidden><h1 tabindex="-1">Where would you go?</h1><p class="why">We favor these places. Strong matches elsewhere in the US still show up.</p><div class="f" style="margin-bottom:24px"><label for="states">Places you'd like</label><input id="states" maxlength="300" placeholder="Texas, Colorado, Chicago"></div><fieldset class="chips"><legend>Also fine with me</legend><label><input type="checkbox" id="remote"><span>Remote roles</span></label><label><input type="checkbox" id="abroad"><span>Roles outside the US</span></label></fieldset></section>
-  <section class="s" data-s="resume" hidden><h1 tabindex="-1">Add your résumé.</h1><p class="why">We sort it into sections you can edit, and use it to judge what fits. We read the file once and don't keep it.</p>
+  <section class="s" data-s="resume" hidden><h1 tabindex="-1">Add your résumé.</h1><p class="why">We sort it into sections you can edit, and use it to judge what fits. We read the file once and don't keep it. If you stop before the end, nothing is saved.</p>
     <div class="drop" id="drop"><div id="idle"><b>Drop your résumé here</b><p>PDF, up to 4 MB</p><button type="button" id="pick">Choose a PDF</button><input type="file" id="file" accept="application/pdf,.pdf" aria-label="Résumé PDF" hidden><button type="button" class="text" id="paste">Or paste the text</button></div><div id="busy" role="status" hidden><b><span class="spin"></span> Reading your résumé</b><p style="margin-bottom:0">Usually 10 to 20 seconds.</p></div></div>
     <div class="f" id="paste-box" style="margin-top:18px" hidden><label for="paste-text">Paste your résumé</label><textarea id="paste-text" rows="8"></textarea><button type="button" class="line" id="paste-go" style="margin-top:12px">Read it</button></div></section>
   <section class="s" data-s="check" hidden><h1 tabindex="-1">Did we get it right?</h1><p class="why" id="check-why"></p><div id="blocks"></div></section>
@@ -69,7 +69,7 @@
     <div class="f"><label for="name">First name</label><input id="name" autocomplete="given-name" maxlength="80"></div><div class="f"><label for="school">School</label><input id="school" maxlength="120"></div>
     <div class="f"><label for="major">Major</label><input id="major" maxlength="120" placeholder="Mechanical engineering"></div><div class="f"><label for="level">Working toward</label><select id="level"><option value="">Choose one</option><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="phd">PhD</option></select></div>
     <div class="f"><label for="year">Year</label><select id="year"><option value="">Choose one</option><option value="freshman">Freshman</option><option value="sophomore">Sophomore</option><option value="junior">Junior</option><option value="senior">Senior</option><option value="graduate">Grad student</option></select></div><div class="f"><label for="grad">Graduation month</label><input id="grad" type="month" min="2026-01" max="2035-12"></div>
-    <div class="f all"><label for="auth">Work status in the US</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Many defense and space roles are limited by law. This hides the ones you can't take.</small></div></div></section>
+    <input type="hidden" id="gpa"><div class="f all"><label for="auth">Work status in the US</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Many defense and space roles are limited by law. This hides the ones you can't take.</small></div></div></section>
   <section class="s" data-s="want" hidden><h1 tabindex="-1">What would you love to do?</h1><p class="why">Write it like you'd tell a friend. We read this first when we compare you with a job.</p><div class="g">
     <div class="f all"><label for="notes">In your own words</label><textarea id="notes" rows="5" maxlength="2000" placeholder="I want hands-on test work, not a desk job. I loved building our Baja car. No sales roles."></textarea></div>
     <div class="f"><label for="positions">Positions you want</label><input id="positions" maxlength="400" placeholder="Propulsion test, structures"></div><div class="f"><label for="dream">Dream companies</label><input id="dream" maxlength="400" placeholder="Blue Origin, Anduril"></div></div></section>
@@ -79,9 +79,9 @@
       <form class="deal" id="pay" novalidate><p class="p">$0 today</p><p>Free for 7 days, then <b>$9.99 a month</b> until you cancel.</p>
         <div class="f"><label for="email">Your email</label><input id="email" type="email" autocomplete="email" placeholder="you@school.edu"></div>
         <label class="agree"><input type="checkbox" id="agree"><span>I agree to be charged $9.99 plus any sales tax on <b id="day8"></b>, then every month until I cancel, and to the <a href="/terms.html" target="_blank">terms</a>.</span></label>
-        <p class="msg" id="pay-msg" role="alert"></p><button>Start my free week</button>
+        <p class="fine" id="invited" hidden><b>A friend invited you.</b> Use your school email (.edu) so it counts for them.</p><p class="msg" id="pay-msg" role="alert"></p><button id="pay-go">Start my free week</button>
         <p class="fine">Next: your card, on Stripe's secure page. Cancel online before <span class="d8"></span> and pay nothing. We'll email a reminder 3 days before. <a href="/privacy.html" target="_blank">Privacy</a></p></form></div>
-    <p class="round">Not ready? <a href="/?start=roundup" id="roundup">Just get the free weekly roundup</a></p></section>
+    <p class="round">Not ready for that? <a href="/?start=roundup" id="roundup">Just get the free weekly roundup</a></p></section>
   <p class="msg" id="msg" role="alert"></p>
 </main>
 <div class="acts"><button type="button" class="line" id="back">Back</button><button type="button" id="next">Continue</button><button type="button" class="text" id="skip">Skip this</button></div>
@@ -90,9 +90,10 @@ const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/match";
 const $ = id => document.getElementById(id), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const FIELDS = { mechanical:"Mechanical", electrical:"Electrical", aerospace:"Aerospace", software:"Software", systems:"Systems & test", industrial:"Industrial", civil:"Civil", chemical:"Chemical", biomedical:"Biomedical", nuclear:"Nuclear", engineering:"General (any major)" };
 const KINDS = { education:"Education", skill:"Skills and software", work:"Work experience", research:"Research", project:"Projects", class:"Classes", activity:"Clubs and teams", leadership:"Leadership", volunteer:"Volunteering", cert:"Certifications and training", award:"Honors and awards", publication:"Publications and patents", language:"Languages", other:"Anything else" };
-const TEXTS = ["states","name","school","major","level","year","grad","auth","notes","positions","dream"], GROUPS = ["fields","terms","kinds"];
+const TEXTS = ["states","name","school","major","level","year","grad","gpa","auth","notes","positions","dream"], GROUPS = ["fields","terms","kinds"];
 const checks = g => [...document.querySelectorAll("#" + g + " input")];
-let at = "fields", blocks = [], editing = -1, jobs = null;
+const store = { get: k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
+let session = store.get("is-session"), at = "fields", blocks = [], editing = -1, jobs = null;
 
 $("fields").insertAdjacentHTML("beforeend", Object.entries(FIELDS).map(([k, t]) => `<label><input type="checkbox" value="${k}"><span>${esc(t)}</span></label>`).join(""));
 { // the next five terms
@@ -130,13 +131,13 @@ addEventListener("change", save);
 async function api(body) {
   if (window.IS_DEMO) return window.IS_DEMO(body);
   let r, d;
-  try { r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); d = await r.json(); } catch (e) { throw new Error("We couldn't reach InternSignal. Check your connection and try again."); }
+  try { r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json", ...(session ? { "x-session": session } : {}) }, body: JSON.stringify(body) }); d = await r.json(); } catch (e) { throw new Error("We couldn't reach InternSignal. Check your connection and try again."); }
   if (!r.ok) throw new Error(d.error || "Something went wrong. Try again in a minute."); return d;
 }
 async function read(src) {
   $("idle").hidden = true; $("busy").hidden = false; $("msg").textContent = "";
   try {
-    const d = await api({ action: "resume", ...src }); blocks = d.blocks;
+    const d = await api({ action: "read", ...src }); blocks = d.blocks;
     for (const [k, v] of Object.entries(d.found)) if (v && $(k) && !$(k).value) $(k).value = v; // never overwrite what they typed
     go(blocks.length ? "check" : "you");
   } catch (e) { $("msg").textContent = e.message; }
@@ -182,11 +183,36 @@ $("pay").onsubmit = e => {
   e.preventDefault(); const bad = !$("email").value.trim() || !$("email").checkValidity() ? "Enter your email." : !$("agree").checked ? "Check the box to agree to the price after the free week." : "";
   $("pay-msg").textContent = bad; if (!bad) checkout($("email").value.trim());
 };
-function checkout(email) { if (window.IS_DEMO) return window.IS_DEMO({ action: "checkout", email }); }
+// Stripe payment link: $9.99 a month with a 7-day free trial. Its trial length must match the dates shown here.
+const TRIAL_LINK = "https://buy.stripe.com/7sYeVe8TY54q2347ZN1ck04", REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral";
+const invite = () => { try { const r = JSON.parse(store.get("is-ref") || "null"); return r && Date.now() - r.t < 7 * 864e5 ? r.code : ""; } catch (e) { return ""; } };
+$("invited").hidden = !invite();
+// The answers are saved for the payment to pick up; Stripe carries their id, the source and the fields:
+// "<source>__d_<draft>__f_mechanical-aerospace". playbook-webhook then makes the account.
+async function checkout(email) {
+  if (window.IS_DEMO) return window.IS_DEMO({ action: "checkout", email });
+  $("pay-go").disabled = true;
+  try {
+    const p = answers(), d = await api({ action: "draft", profile: p }), u = new URL(TRIAL_LINK);
+    store.set("is-draft", d.token);
+    let src = ""; try { src = sessionStorage.getItem("is_src") || ""; } catch (e) {} src ||= store.get("is_last_src") || "site";
+    u.searchParams.set("prefilled_email", email);
+    u.searchParams.set("client_reference_id", src.toLowerCase().replace(/[^a-z0-9_-]/g, "_").slice(0, 60) + "__d_" + d.id + "__f_" + p.fields.join("-"));
+    if (window.isTrack) isTrack("checkout_click", "trial");
+    // Came through a friend's invite link? Record it first, so the friend gets credit once this person is on the list.
+    if (invite()) await fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email, ref: invite() }), signal: AbortSignal.timeout(3000) }).catch(() => {});
+    location.href = u;
+  } catch (e) { $("pay-msg").textContent = e.message; }
+  $("pay-go").disabled = false;
+}
 
+const fill = p => { TEXTS.forEach(k => { $(k).value = p[k] || ""; }); GROUPS.forEach(g => checks(g).forEach(b => { b.checked = (p[g] || []).includes(b.value); })); $("remote").checked = p.remote; $("abroad").checked = p.abroad; blocks = p.blocks || []; };
 let was = null; try { was = JSON.parse(sessionStorage.getItem("is-start")); } catch (e) {}
-if (was && was.p) { TEXTS.forEach(k => { $(k).value = was.p[k] || ""; }); GROUPS.forEach(g => checks(g).forEach(b => { b.checked = (was.p[g] || []).includes(b.value); })); $("remote").checked = was.p.remote; $("abroad").checked = was.p.abroad; blocks = was.p.blocks || []; }
+if (was && was.p) fill(was.p);
 go(was ? was.at : "fields");
+// Already has an account but no plan: the account page links here with ?go=offer, straight to the last slide.
+if (session && new URLSearchParams(location.search).get("go") === "offer") api({ action: "me" }).then(d => { if (d.plan) location.replace("/account/"); else { fill(d.profile); $("email").value = d.email; go(d.profile.fields.length ? "offer" : "fields"); } }).catch(() => {});
 </script>
+<script src="/t.js" defer></script>
 </body>
 </html>

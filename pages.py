@@ -206,8 +206,8 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="metadata__plan" value="roundup">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
-  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email when we spot a new role, usually within minutes, for the fields you pick. Then $9.99 a month until you cancel.</p><a href="/?start=week">START MY FREE WEEK</a></div>
-  <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>. Not sure what fits you? <a href="/account/">Match your résumé to open roles</a>, free.</p>
+  <div class="now"><p><b>Or let us find the ones that fit you.</b> Your best matches from every open role, plus an email when a new one opens. Free for 7 days, then $9.99 a month until you cancel.</p><a href="/start/">FIND MY INTERNSHIP</a></div>
+  <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
   <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
 </section>
 <footer><a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
@@ -297,7 +297,7 @@ def main():
     co_fields = {k: {f for j in v for f in eng_fields(j)} for k, v in by_co.items()}
     ranked = sorted(by_co, key=lambda k: (-len(by_co[k]), names[k].lower()))
 
-    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/account/", today), (f"{SITE}/internships/", today)]
+    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/start/", today), (f"{SITE}/internships/", today)]
 
     # ---- company pages ----
     for k in ranked:

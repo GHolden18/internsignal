@@ -88,11 +88,13 @@ ${inv.html}<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sende
 }
 
 /** Free week started with a card on file: what happens next, when the first charge is, and how to stop it. */
+const ACCOUNT = "https://internsignal.com/account/";
 export function trialEmail(endsAt: string, subId?: string, code?: string) {
   const inv = invite(code, "email-trial");
   const day = fmtDate(endsAt), heading = "Your free week is on.";
   const fields = subId ? `https://internsignal.com/fields.html?s=${subId}` : null;
   const inner = `<p style="margin:0 0 16px">When a new engineering internship or co-op opens at a company we track, we'll email this address, usually within minutes. There's nothing to confirm.</p>
+<p style="margin:0 0 16px"><b>See your matches:</b> <a href="${ACCOUNT}" style="color:#1F6FEB">log in to your account</a> with this email. There's no password: we email you a link when you log in.</p>
 <div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">Free until ${day}, then $9.99 a month</p>
 <p style="margin:0">You haven't been charged. On ${day} your card will be charged $9.99 plus any sales tax, and again each month until you cancel. We'll email you 3 days before the first charge.</p>
@@ -103,6 +105,7 @@ export function trialEmail(endsAt: string, subId?: string, code?: string) {
 ` : "")
     + inv.html + `<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sender to your contacts so alerts don't land in spam.</p>`;
   const text = [heading, "", "When a new engineering internship or co-op opens at a company we track, we'll email this address, usually within minutes.", "",
+    `See your matches: ${ACCOUNT} (log in with this email; there's no password, we email you a link).`, "",
     `Free until ${day}, then $9.99 a month. You haven't been charged. On ${day} your card will be charged $9.99 plus any sales tax, and again each month until you cancel. We'll email you 3 days before the first charge.`, "",
     `Don't want to keep it? Cancel online before ${day} and you won't pay anything: ${PORTAL} (sign in with this email).`, "",
     "Unsubscribing from our emails doesn't cancel your plan.", "", ...(fields ? ["Change your fields: " + fields, ""] : []), ...inv.text, "Questions? Reply to this email.", "", FOOT].join("\n");

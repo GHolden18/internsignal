@@ -13,7 +13,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { parsePicks, withPicks } from "../_shared/alert-rules.ts";
 import { buyerEmail, endedEmail, trialEmail, trialEndingEmail } from "../_shared/emails.ts";
-import { isTrial, picksFromRef, productOf, randomToken, sha256Hex, TRIAL_DAYS, verifyStripe } from "../_shared/util.ts";
+import { draftFromRef, isTrial, picksFromRef, productOf, randomToken, sha256Hex, TRIAL_DAYS, verifyStripe } from "../_shared/util.ts";
 
 const LINK_DAYS = 7;
 const env = (k: string) => Deno.env.get(k) ?? "";
@@ -152,6 +152,10 @@ Deno.serve(async (req) => {
   const hasAlerts = product !== "playbook";
   const on: Alerts | null = hasAlerts ? await turnOnAlerts(email, picks).catch((e): Alerts => { console.error(e); return { status: "failed" }; }) : null;
   const alerts = on?.status ?? null;
+  if (hasAlerts) { // the student's account, with what they typed on /start/. A problem here must not hold up the order.
+    const { error } = await db.rpc("match_plan_started", { p_draft: draftFromRef(s.client_reference_id), p_email: email });
+    if (error) console.error("account", error);
+  }
   const trialEnds = trial ? new Date((s.created + TRIAL_DAYS * 86400) * 1000).toISOString() : null;
 
   const token = randomToken();

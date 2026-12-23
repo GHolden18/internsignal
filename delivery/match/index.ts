@@ -3,6 +3,9 @@
 // Anyone:   GET                                       -> { enabled }
 //           POST {action:"login", email}              -> emails a one-time sign-in link
 //           POST {action:"verify", token}             -> { session }
+//           POST {action:"read", pdf|text}            -> résumé blocks, before there is an account (page: docs/start/)
+//           POST {action:"draft", profile}            -> { id, token }: answers wait for the payment, 7 days at most
+//           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
 //           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark} | signout | delete
 // Scanner (headers x-ts, x-sign; see match_push.py):
@@ -25,7 +28,7 @@ const SITE = env("MATCH_SITE") || "https://internsignal.com";
 const CORS = { "Access-Control-Allow-Origin": SITE, "Vary": "Origin", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, x-session" };
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": "no-store" } });
 const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error("background", e)); (globalThis as any).EdgeRuntime?.waitUntil(q); };
-const LINK_MIN = 20, SESSION_DAYS = 60, RESUMES_A_DAY = 5, MAX_PDF = 4_000_000;
+const LINK_MIN = 20, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
 const BATCH = 10;         // roles per AI call
 const RETRY = "Something went wrong. Try again in a minute.";
@@ -117,7 +120,7 @@ async function score(a: Account, jobs: Job[], isNew: boolean): Promise<boolean> 
 
 /** New or changed profile: look through everything open and score the closest roles. Keeps saved, applied and hidden marks. */
 async function rescore(id: string) {
-  const [a] = await sql<Account[]>`update match_accounts set rescore = false, rescored_at = null where id = ${id} and ready and rescore returning *`;
+  const [a] = await sql<Account[]>`update match_accounts set rescore = false, rescored_at = null where id = ${id} and ready and rescore and plan_on returning *`;
   if (!a) return;
   const p = cleanProfile(a.profile);
   const all = await sql<Job[]>`select * from match_jobs where closed_at is null and facts is not null`;
@@ -154,14 +157,15 @@ async function work() {
   const [lock] = await sql`update match_settings set busy_until = now() + interval '3 minutes' where id = 1 and busy_until < now() returning id`;
   if (!lock) return;
   try {
-    for (const { id } of await sql`select id from match_accounts where rescore and ready limit 20`) await rescore(id);
-    const waiting = await sql<Account[]>`select a.* from match_accounts a where a.ready and exists (
+    for (const { id } of await sql`select id from match_accounts where rescore and ready and plan_on limit 20`) await rescore(id);
+    const waiting = await sql<Account[]>`select a.* from match_accounts a where a.plan_on and (a.ready and exists (
       select 1 from match_jobs j where j.closed_at is null and j.facts is not null and j.first_seen > now() - interval '24 hours' and j.first_seen > a.created_at
         and not exists (select 1 from match_results r where r.account_id = a.id and r.job_id = j.id))
-      or a.ready and exists (select 1 from match_results r where r.account_id = a.id and r.is_new and r.pinged_at is null and r.score >= a.min_score and r.created_at > now() - interval '6 hours')`;
+      or a.ready and exists (select 1 from match_results r where r.account_id = a.id and r.is_new and r.pinged_at is null and r.score >= a.min_score and r.created_at > now() - interval '6 hours'))`;
     const started = Date.now();
     const next = async () => {
       for (let a = waiting.pop(); a && Date.now() - started < 90e3; a = waiting.pop()) {
+        if (!(await planOn(a).catch(() => true))) continue; // plan ended
         const jobs = await sql<Job[]>`select * from match_jobs j where closed_at is null and facts is not null and first_seen > now() - interval '24 hours' and first_seen > (select created_at from match_accounts where id = ${a.id})
           and not exists (select 1 from match_results r where r.account_id = ${a.id} and r.job_id = j.id) order by first_seen desc limit 40`;
         try { if (jobs.length) await score(a, [...jobs], true); await ping(a); } catch (e) { console.error("match", a.id, e); }
@@ -180,6 +184,8 @@ async function sync(open: string[]) {
   const have = new Set((await sql`select id from match_jobs where facts is not null or tries >= 3`).map((r) => r.id));
   await sql`delete from match_logins where created_at < now() - interval '1 day'`;
   await sql`delete from match_sessions where expires_at < now()`;
+  await sql`delete from match_drafts where created_at < now() - make_interval(days => ${DRAFT_DAYS})`;
+  await sql`delete from match_guest_reads where created_at < now() - interval '1 day'`;
   later(work());
   return { need: open.filter((id) => !have.has(id)).slice(0, 25) };
 }
@@ -208,12 +214,69 @@ async function addJobs(raw: any[]) {
 }
 
 // ---------- students ----------
+const ipHash = async (req: Request) => (await sha256Hex(env("SUPABASE_SERVICE_ROLE_KEY") + (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim())).slice(0, 32);
+const isOpen = async () => (await sql`select enabled from match_settings where id = 1`)[0].enabled as boolean;
+const SOON = "Accounts open soon. Check back in a day or two.";
+
+/** Turn a résumé into blocks. `allowed` counts the read and returns an error to stop it. The file goes to the AI and nowhere else. */
+async function readFile(body: any, allowed: () => Promise<string | null>): Promise<Response> {
+  const pdf = typeof body.pdf === "string" ? body.pdf : "", txt = typeof body.text === "string" ? body.text.trim() : "";
+  if (pdf ? pdf.length > MAX_PDF * 1.37 || !pdf.startsWith("JVBER") : txt.length < 80 || txt.length > 30000) {
+    return json({ error: pdf ? "Upload a PDF under 4 MB. In Word or Google Docs, save it as a PDF first." : "Paste the whole résumé as text, or upload a PDF." }, 400);
+  }
+  const no = await allowed();
+  if (no) return json({ error: no }, 429);
+  if (!(await underCap())) return json({ error: "We can't read résumés right now. You can add it later, or try tomorrow." }, 503);
+  try { // the student checks the result before anything is saved
+    const { data } = await counted(readResume(pdf ? { pdf } : { text: txt }));
+    if (!data.is_resume) return json({ error: "That doesn't look like a résumé. Try another file." }, 422);
+    const p = cleanProfile(data);
+    return json({ ok: true, found: { name: p.name, school: p.school, major: p.major, level: p.level, year: p.year, grad: p.grad, gpa: p.gpa }, blocks: cleanBlocks(data.blocks) });
+  } catch (e) { console.error("resume", e); return json({ error: "We couldn't read that one. Try again, or paste the text instead." }, 502); }
+}
+
+// ---------- signing up (docs/start/) ----------
+async function guestRead(req: Request, body: any) {
+  if (!(await isOpen())) return json({ error: SOON }, 403);
+  const ip = await ipHash(req);
+  return await readFile(body, async () => {
+    const [n] = await sql`select count(*)::int as n from match_guest_reads where ip_hash = ${ip} and created_at > now() - interval '1 hour'`;
+    if (n.n >= GUEST_READS_AN_HOUR) return "That's a lot of résumés from one place. Skip this step and add yours later, or try again in an hour.";
+    await sql`insert into match_guest_reads (ip_hash) values (${ip})`;
+    return null;
+  });
+}
+async function draft(req: Request, body: any) {
+  if (!(await isOpen())) return json({ error: SOON }, 403);
+  const ip = await ipHash(req);
+  const [n] = await sql`select count(*)::int as n from match_drafts where ip_hash = ${ip} and created_at > now() - interval '1 hour'`;
+  if (n.n >= 40) return json({ error: "Too many tries from one place. Wait an hour and try again." }, 429);
+  const id = crypto.randomUUID().replaceAll("-", ""), token = randomToken();
+  await sql`insert into match_drafts (id, token_hash, profile, ip_hash) values (${id}, ${await sha256Hex(token)}, ${sql.json(cleanProfile(body.profile) as any)}, ${ip})`;
+  return json({ ok: true, id, token });
+}
+/** Back from Stripe: sign in the browser that typed the answers. Works once, and only for an account this payment created. */
+async function claim(token: unknown) {
+  const hash = await sha256Hex(String(token ?? ""));
+  const [d] = await sql`select paid_at, claimed_at, account_id from match_drafts where token_hash = ${hash}`;
+  if (!d || d.claimed_at) return json({ ok: true, login: true });
+  if (!d.paid_at) return json({ ok: true, waiting: true });
+  const [won] = await sql`update match_drafts d set claimed_at = now() from match_accounts a where d.token_hash = ${hash} and d.claimed_at is null and a.id = d.account_id and not a.verified returning a.id`;
+  if (!won) return json({ ok: true, login: true });
+  later(rescore(won.id));
+  return json({ ok: true, session: await newSession(won.id) });
+}
+async function newSession(account: string) {
+  const session = randomToken();
+  await sql`insert into match_sessions (token_hash, account_id, expires_at) values (${await sha256Hex(session)}, ${account}, now() + make_interval(days => ${SESSION_DAYS}))`;
+  return session;
+}
 async function login(req: Request, raw: unknown) {
   const email = String(raw ?? "").trim().toLowerCase();
   if (!/^[^\s@,<>]+@[^\s@,<>]+\.[a-z]{2,}$/.test(email) || email.length > 200) return json({ error: "Enter a full email address." }, 400);
   const [st] = await sql`select enabled or ${email} = any(testers) as open from match_settings where id = 1`;
-  if (!st.open) return json({ error: "Accounts open soon. Check back in a day or two." }, 403);
-  const ip = (await sha256Hex(env("SUPABASE_SERVICE_ROLE_KEY") + (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim())).slice(0, 32);
+  if (!st.open) return json({ error: SOON }, 403);
+  const ip = await ipHash(req);
   const [n] = await sql`select count(*) filter (where email = ${email})::int as mine, count(*)::int as ip from match_logins
     where created_at > now() - interval '1 hour' and (email = ${email} or ip_hash = ${ip})`;
   if (n.mine >= 4 || n.ip >= 30) return json({ error: "Too many sign-in emails. Try the last one we sent, or wait an hour." }, 429);
@@ -226,19 +289,20 @@ async function verify(token: unknown) {
   const [l] = await sql`update match_logins set used_at = now() where token_hash = ${await sha256Hex(String(token ?? ""))} and used_at is null
     and created_at > now() - make_interval(mins => ${LINK_MIN}) returning email`;
   if (!l) return json({ error: "That link has expired or was already used. Get a new one below." }, 401);
-  const [a] = await sql`insert into match_accounts (email) values (${l.email}) on conflict (email) do update set email = excluded.email returning id`;
-  const session = randomToken();
-  await sql`insert into match_sessions (token_hash, account_id, expires_at) values (${await sha256Hex(session)}, ${a.id}, now() + make_interval(days => ${SESSION_DAYS}))`;
-  return json({ ok: true, session });
+  const [was] = await sql`select id from match_accounts where email = ${l.email} and not verified`;
+  if (was) await sql`delete from match_sessions where account_id = ${was.id}`; // made by a payment: whoever holds the inbox owns it now
+  const [a] = await sql`insert into match_accounts (email, verified) values (${l.email}, true) on conflict (email) do update set verified = true returning id`;
+  return json({ ok: true, session: await newSession(a.id) });
 }
 async function me(a: Account) {
-  const matches = await sql`select r.job_id as id, r.score, r.why, r.watch, r.is_new, r.mark, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
+  const plan = await planOn(a).catch(() => a.plan_on);
+  if (plan && a.ready && a.rescore) later(rescore(a.id)); // the plan just came on
+  const matches = !plan ? [] : await sql`select r.job_id as id, r.score, r.why, r.watch, r.is_new, r.mark, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
       j.facts->>'pay' as pay, j.closed_at is not null as closed from match_results r join match_jobs j on j.id = r.job_id
     where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
     order by r.score desc, j.first_seen desc limit 100`;
   const [s] = await sql`select rescore or rescored_at is null as working, (select count(*)::int from match_jobs where closed_at is null) as roles from match_accounts where id = ${a.id}`;
-  const plan = await planOn(a).catch(() => a.plan_on);
-  return { ok: true, email: a.email, profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: a.ready && s.working, roles: s.roles, matches };
+  return { ok: true, email: a.email, profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
 }
 
 async function student(req: Request, a: Account, body: any): Promise<Response> {
@@ -250,28 +314,18 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
       if (only !== a.matches_only && !(await setMatchesOnly(a.email, only))) {
         return json({ error: only ? "We couldn't turn off the regular alerts. You need instant alerts on for that." : RETRY }, only ? 409 : 502);
       }
+      await planOn(a).catch(() => a.plan_on);
       // Only a real change to the profile is worth reading every role again.
       const [r] = await sql<Account[]>`update match_accounts set rescore = rescore or not ready or profile <> ${sql.json(profile as any)}, profile = ${sql.json(profile as any)}, ready = true,
         ping = ${body.ping !== false}, min_score = ${min}, matches_only = ${only} where id = ${a.id} returning *`;
       if (r.rescore) later(rescore(a.id));
-      return json({ ok: true, working: r.rescore });
+      return json({ ok: true, working: r.rescore && r.plan_on });
     }
-    case "resume": {
-      const pdf = typeof body.pdf === "string" ? body.pdf : "", txt = typeof body.text === "string" ? body.text.trim() : "";
-      if (pdf ? pdf.length > MAX_PDF * 1.37 || !pdf.startsWith("JVBER") : txt.length < 80 || txt.length > 30000) {
-        return json({ error: pdf ? "Upload a PDF under 4 MB. In Word or Google Docs, save it as a PDF first." : "Paste the whole résumé as text, or upload a PDF." }, 400);
-      }
+    case "resume": return await readFile(body, async () => {
       const [n] = await sql`update match_accounts set resume_reads = case when resume_day = current_date then resume_reads + 1 else 1 end, resume_day = current_date
         where id = ${a.id} and (resume_day is distinct from current_date or resume_reads < ${RESUMES_A_DAY}) returning resume_reads`;
-      if (!n) return json({ error: "That's enough résumés for today. You can still edit every block by hand." }, 429);
-      if (!(await underCap())) return json({ error: "We can't read résumés right now. You can fill in the blocks by hand, or try tomorrow." }, 503);
-      try { // the file goes to the AI and nowhere else; the student checks the result before anything is saved
-        const { data } = await counted(readResume(pdf ? { pdf } : { text: txt }));
-        if (!data.is_resume) return json({ error: "That doesn't look like a résumé. Try another file." }, 422);
-        const p = cleanProfile(data);
-        return json({ ok: true, found: { name: p.name, school: p.school, major: p.major, level: p.level, year: p.year, grad: p.grad, gpa: p.gpa }, blocks: cleanBlocks(data.blocks) });
-      } catch (e) { console.error("resume", e); return json({ error: "We couldn't read that one. Try again, or paste the text instead." }, 502); }
-    }
+      return n ? null : "That's enough résumés for today. You can still edit every block by hand.";
+    });
     case "mark": {
       const mark = ["saved", "applied", "hidden"].includes(body.mark) ? body.mark : null;
       await sql`update match_results set mark = ${mark} where account_id = ${a.id} and job_id = ${String(body.job_id)}`;
@@ -304,6 +358,9 @@ async function handler(req: Request): Promise<Response> {
   }
   if (body.action === "login") return await login(req, body.email);
   if (body.action === "verify") return await verify(body.token);
+  if (body.action === "read") return await guestRead(req, body);
+  if (body.action === "draft") return await draft(req, body);
+  if (body.action === "claim") return await claim(body.token);
   const s = req.headers.get("x-session") ?? "";
   const [a] = s ? await sql<Account[]>`select a.* from match_accounts a join match_sessions s on s.account_id = a.id where s.token_hash = ${await sha256Hex(s)} and s.expires_at > now()` : [];
   if (!a) return json({ error: "Sign in again to continue.", signin: true }, 401);
