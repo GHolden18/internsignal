@@ -363,6 +363,7 @@ ab:leland:c854023c-ca2d-4e24-9da4-7d89ad339910
 ab:light-inc:9079d1ba-a35a-4e4b-9b07-820e85d921b9
 ab:linkup:d6bc7da0-9b4e-47d1-bd2c-de6ef71e8bff
 ab:mach9:6189f940-38ab-4235-80fb-1dda13966435
+ab:machina-labs:5538c0e1-1f88-4f6e-bb37-82e517ec3761
 ab:machinacognita:c36e9f62-9bbe-45e7-8bff-d52affacbe81
 ab:makermaker.ai:735488d9-37de-4e54-bc13-a4705e200583
 ab:maya-htt:26311b2b-88a5-4829-8731-10450c223ef6
@@ -1889,6 +1890,13 @@ gh:patientpointinviteonly:4758455005
 gh:pdtpartners:8077685
 gh:pdtpartners:8083292
 gh:pdtpartners:8263031
+gh:peakenergy:4949210007
+gh:peakenergy:5185852007
+gh:peakenergy:5265015007
+gh:peakenergy:5272533007
+gh:peakenergy:5272567007
+gh:peakenergy:5317339007
+gh:peakenergy:5331353007
 gh:perpay:4076934007
 gh:perpay:4076988007
 gh:perpay:4536787007
@@ -2091,6 +2099,7 @@ gh:rtwinvestments:5164335008
 gh:ruggedrobotics:4724214005
 gh:ruggedrobotics:4730900005
 gh:ruggedrobotics:4730908005
+gh:salientmotion:5449549008
 gh:sambanovasystems:6270727004
 gh:sambanovasystems:6270729004
 gh:sambanovasystems:6271183004
