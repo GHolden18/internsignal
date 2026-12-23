@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T22:59Z",
+ "updated": "2026-12-23T23:28Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+   "title": "Research Scientist Intern",
+   "location": "NYC Office",
+   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T04:12:41.610+00:00",
+   "company": "Abridge",
+   "ck": "abridge",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T23:28Z"
+  },
   {
    "id": "wk:jcc-greater-boston:3F25773549",
    "title": "Advocate Camp Counselor, children w/disabilities, Camp Kaleidoscope, Summer 2027",

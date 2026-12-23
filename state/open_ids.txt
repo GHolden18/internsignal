@@ -53,6 +53,7 @@ ab:Talos-Trading:42cad756-c312-4142-a9b7-18ed76f61c5d
 ab:Talos-Trading:91fd5274-3b6b-43cf-b366-9f6dc2ae5977
 ab:Talos-Trading:d6d0c99a-f281-4efe-89c4-026f7f5edc2b
 ab:Talos-Trading:f2a0aaa2-af88-4715-9f2d-8f61bd5e2935
+ab:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6
 ab:abundant:1ebf7fda-c322-404d-acc3-2757bbd79996
 ab:aevius:717a22c0-0e2b-4427-8928-0c580ab85968
 ab:airspace-intelligence.com:210a7893-d9e1-4f75-9efb-cbe7879ed018
