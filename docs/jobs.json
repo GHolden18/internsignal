@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:27Z",
+ "updated": "2026-12-23T10:50Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -54158,20 +54158,6 @@
    "first_seen": "2026-08-20T00:00Z"
   },
   {
-   "id": "sr:RedBull:744000144531051",
-   "title": "2027 Red Bull Student Marketeer - Pretoria",
-   "location": "Pretoria, GP, ZA",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000144531051",
-   "posted": "2026-08-20",
-   "posted_at": "2026-08-20T11:59:24.477Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-08-20T00:00Z"
-  },
-  {
    "id": "sr:HenryFordHealth1:3743990014719606",
    "title": "Pharmacy Intern - Henry Ford Hospital Inpatient Pharmacy",
    "location": "Detroit, MI, US",
@@ -64730,6 +64716,20 @@
     "other"
    ],
    "first_seen": "2023-11-07T00:00Z"
+  },
+  {
+   "id": "sr:RedBull:743999941151308",
+   "title": "STUDENT MARKETEER - Brescia",
+   "location": "Brescia, Lombardy, IT",
+   "url": "https://jobs.smartrecruiters.com/RedBull/743999941151308",
+   "posted": "2023-10-31",
+   "posted_at": "2023-10-31T16:34:55.430Z",
+   "company": "Red Bull",
+   "ck": "redbull",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2023-10-31T00:00Z"
   },
   {
    "id": "lv:salesdemo-jr:a5070161-0ed6-4872-b34a-28f90f7fc8c3",
