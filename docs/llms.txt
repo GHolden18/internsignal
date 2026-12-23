@@ -46,8 +46,8 @@ As of Dec 23, 2026: 2,228 engineering internships and co-ops open at 551 compani
 - [Zoox](https://internsignal.com/internships/zoox/): 16 open
 - [DLR Group](https://internsignal.com/internships/dlr-group/): 14 open
 - [Reliable Robotics](https://internsignal.com/internships/reliable-robotics/): 14 open
+- [Woven](https://internsignal.com/internships/woven/): 14 open
 - [Varda Space](https://internsignal.com/internships/varda-space/): 13 open
-- [Woven](https://internsignal.com/internships/woven/): 13 open
 - [Qube Research & Technologies](https://internsignal.com/internships/qube-research-technologies/): 12 open
 - [REGENT](https://internsignal.com/internships/regent/): 12 open
 - [SambaNova Systems](https://internsignal.com/internships/sambanova-systems/): 12 open
