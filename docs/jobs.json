@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:51Z",
+ "updated": "2026-12-23T16:56Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -8433,12 +8433,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8447,12 +8447,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -32954,21 +32954,6 @@
    "ck": "zoox",
    "fields": [
     "software",
-    "systems"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
-   "id": "lv:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
-   "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
-   "location": "Devens, MA & Somerville, MA",
-   "url": "https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T16:17:16.782000+00:00",
-   "company": "Commonwealth Fusion Systems",
-   "ck": "cfsenergy",
-   "fields": [
-    "mechanical",
     "systems"
    ],
    "first_seen": "2026-10-30T00:00Z"
