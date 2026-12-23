@@ -57,7 +57,7 @@
   .companies strong { color:var(--ink); font-weight:600; }
   .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
   .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:22px; }
-  .why h3 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
+  .why h2 { margin:0 0 6px; font-size:20px; letter-spacing:-.01em; }
   .why p { margin:0; color:var(--muted); font-size:15px; }
   h2 { font-size:30px; letter-spacing:-.02em; margin:0 0 4px; }
   .bar { display:flex; justify-content:space-between; align-items:end; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
@@ -178,7 +178,7 @@
 <header class="top" id="top">
   <div class="bg" aria-hidden="true"></div>
   <div class="hw">
-    <nav class="nav">
+    <nav class="nav" aria-label="Main">
       <a class="brand" href="#top"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
       <div class="links"><a href="/account/">MY MATCHES</a><a href="#openings">OPENINGS</a><a href="/playbook/">PLAYBOOK</a><a href="#pricing">PRICING</a><a href="#openings" onclick="setTimeout(()=>document.getElementById('co').focus(),400)">COMPANIES</a></div>
       <button class="pill roundup" type="button" onclick="openSignup('roundup')">FREE&nbsp;<span class="wk">WEEKLY&nbsp;</span>ROUNDUP</button>
@@ -202,10 +202,10 @@
 
 <main class="wrap" id="main-wrap">
 
-  <section class="why">
-    <div><h3>Find it first</h3><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
-    <div><h3>Land it</h3><p>The free playbook covers what the application can't: who to reach, what to send, and how to turn a short call into a referral.</p></div>
-    <div><h3>Every engineer</h3><p>Mechanical, electrical, aerospace, software, systems and more. Filter by field or company.</p></div>
+  <section class="why" aria-label="What you get">
+    <div><h2>Find it first</h2><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
+    <div><h2>Land it</h2><p>The free playbook covers what the application can't: who to reach, what to send, and how to turn a short call into a referral.</p></div>
+    <div><h2>Every engineer</h2><p>Mechanical, electrical, aerospace, software, systems and more. Filter by field or company.</p></div>
   </section>
 
 
