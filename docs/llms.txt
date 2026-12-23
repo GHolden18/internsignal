@@ -1,26 +1,26 @@
 # InternSignal
 
-> InternSignal lists engineering internships and co-ops the moment they open on company job boards. It checks 2,164 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. Paid option: instant email alerts for $9.99 a month, cancel anytime.
+> InternSignal lists engineering internships and co-ops the moment they open on company job boards. It checks 2,164 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. Paid option: an account (https://internsignal.com/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. Free for 7 days, then $9.99 a month until cancelled.
 
-As of Dec 23, 2026: 2,228 engineering internships and co-ops open at 551 companies.
+As of Dec 23, 2026: 2,223 engineering internships and co-ops open at 551 companies.
 
 ## Open internships by field
 - [Software engineering internships](https://internsignal.com/internships/field/software/): 948 open
-- [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 373 open
+- [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 374 open
 - [General engineering internships](https://internsignal.com/internships/field/engineering/): 265 open
-- [Civil engineering internships](https://internsignal.com/internships/field/civil/): 222 open
+- [Civil engineering internships](https://internsignal.com/internships/field/civil/): 221 open
 - [Electrical engineering internships](https://internsignal.com/internships/field/electrical/): 219 open
-- [Systems and test engineering internships](https://internsignal.com/internships/field/systems/): 205 open
+- [Systems and test engineering internships](https://internsignal.com/internships/field/systems/): 204 open
 - [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 133 open
-- [Aerospace engineering internships](https://internsignal.com/internships/field/aerospace/): 86 open
-- [Chemical engineering internships](https://internsignal.com/internships/field/chemical/): 38 open
-- [Biomedical engineering internships](https://internsignal.com/internships/field/biomedical/): 33 open
+- [Aerospace engineering internships](https://internsignal.com/internships/field/aerospace/): 85 open
+- [Chemical engineering internships](https://internsignal.com/internships/field/chemical/): 37 open
+- [Biomedical engineering internships](https://internsignal.com/internships/field/biomedical/): 32 open
 - [Nuclear engineering internships](https://internsignal.com/internships/field/nuclear/): 17 open
 
 ## Companies with the most open engineering internships
 - [Langan Engineering & Environmental Services](https://internsignal.com/internships/langan-engineering-environmental-services/): 85 open
-- [Bosch](https://internsignal.com/internships/bosch/): 70 open
-- [AECOM](https://internsignal.com/internships/aecom/): 48 open
+- [Bosch](https://internsignal.com/internships/bosch/): 69 open
+- [AECOM](https://internsignal.com/internships/aecom/): 47 open
 - [Palantir](https://internsignal.com/internships/palantir/): 37 open
 - [Bask Health](https://internsignal.com/internships/bask-health/): 36 open
 - [Toyota Research Institute](https://internsignal.com/internships/toyota-research-institute/): 34 open
@@ -43,24 +43,25 @@ As of Dec 23, 2026: 2,228 engineering internships and co-ops open at 551 compani
 - [Neuralink](https://internsignal.com/internships/neuralink/): 17 open
 - [RESPEC](https://internsignal.com/internships/respec/): 17 open
 - [OHM Advisors](https://internsignal.com/internships/ohm-advisors/): 16 open
+- [Woven](https://internsignal.com/internships/woven/): 16 open
 - [Zoox](https://internsignal.com/internships/zoox/): 16 open
 - [DLR Group](https://internsignal.com/internships/dlr-group/): 14 open
 - [Reliable Robotics](https://internsignal.com/internships/reliable-robotics/): 14 open
-- [Woven](https://internsignal.com/internships/woven/): 14 open
 - [Varda Space](https://internsignal.com/internships/varda-space/): 13 open
 - [Qube Research & Technologies](https://internsignal.com/internships/qube-research-technologies/): 12 open
 - [REGENT](https://internsignal.com/internships/regent/): 12 open
 - [SambaNova Systems](https://internsignal.com/internships/sambanova-systems/): 12 open
 - [Thomas & Hutton](https://internsignal.com/internships/thomas-hutton/): 12 open
 - [Castelion](https://internsignal.com/internships/castelion/): 11 open
-- [Eurofins](https://internsignal.com/internships/eurofins/): 11 open
-- [Formlabs](https://internsignal.com/internships/formlabs/): 11 open
 - [Lightmatter](https://internsignal.com/internships/lightmatter/): 11 open
 - [PhysicsX](https://internsignal.com/internships/physicsx/): 11 open
 - [Samsung](https://internsignal.com/internships/samsung/): 11 open
+- [Secretariat](https://internsignal.com/internships/secretariat/): 11 open
+- [SOCOTEC Global](https://internsignal.com/internships/socotec-global/): 11 open
 
 ## More
 - [The Internship Playbook (free): how to land an engineering internship](https://internsignal.com/playbook/)
 - [Every company hiring engineering interns now](https://internsignal.com/internships/)
-- [Live feed and free weekly roundup signup](https://internsignal.com/)
+- [Live feed of open roles](https://internsignal.com/)
+- [Free weekly roundup signup](https://internsignal.com/?start=roundup)
 - [Raw feed of open postings (JSON)](https://internsignal.com/jobs.json)

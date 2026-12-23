@@ -13,6 +13,8 @@
   header { background:#07090d; color:#eef2f8; padding:22px 24px; }
   header a { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
   main { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
+  [hidden] { display:none !important; }
+  .go { display:inline-block; padding:15px 26px; border-radius:8px; background:#1b66dc; color:#fff; font-weight:600; text-decoration:none; }
   .lab { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.12em; color:#1b66dc; }
   h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:44px; letter-spacing:-.035em; line-height:1; margin:12px 0 8px; }
   h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:22px; letter-spacing:-.02em; margin:36px 0 8px; }
@@ -26,9 +28,8 @@
   <p class="lab" id="lab">ORDER CONFIRMED</p>
   <h1>Thanks. You're in.</h1>
   <div id="pb">
-  <p><b>Check your email.</b> Your download link for The Internship Playbook is on its way to the address you used at checkout. It usually arrives within a minute.</p>
-  <p>The link works for 7 days, so save the PDF somewhere you'll find it. Your copy is licensed to you and marked with your email, so please don't share or repost it.</p>
-  <p>Bought the bundle? Your season of instant alerts goes to that same email. Watch for a confirmation email from InternSignal and click its link so alerts can start.</p>
+  <p><b>Check your email.</b> We're sending what you ordered to the address you used at checkout. It usually arrives within a minute.</p>
+  <p>If you ordered the playbook PDF, your download link works for 7 days, so save the file somewhere you'll find it.</p>
   </div>
   <div id="season" hidden>
   <p><b>Your instant alerts are on.</b> There's nothing to confirm. You'll get an email minutes after a new engineering internship or co-op opens.</p>
@@ -43,17 +44,35 @@
   <p><b>Unsubscribing from our emails doesn't cancel your plan.</b></p>
   <p>We just sent you a welcome email from playbook@internsignal.com with all of this and a link to change your fields. If you don't see it, check your junk folder and mark it as not junk, so your alerts land in your inbox.</p>
   </div>
-  <p>Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
+  <div id="next" hidden>
+  <p id="making" role="status" hidden>Setting up your account…</p>
+  <p><a class="go" id="go" href="/account/">See my matches</a></p>
+  <p class="muted" id="how">Log in with the email you just used at checkout.</p>
+  </div>
+  <p class="muted">Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
 if (new URLSearchParams(location.search).get("p") === "trial") {
-  document.getElementById("pb").hidden = true; document.getElementById("trial").hidden = false;
+  document.getElementById("pb").hidden = true; document.getElementById("trial").hidden = document.getElementById("next").hidden = false;
   document.getElementById("lab").textContent = "FREE WEEK STARTED";
   document.getElementById("first").textContent = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" });
   try { localStorage.removeItem("is-ref"); } catch (e) {}
 }
-if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
+if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = document.getElementById("next").hidden = false; }
+// Came from /start/? Sign this browser in to the account the payment just made. Stripe's message can take a few seconds.
+(async () => {
+  let token = ""; try { token = localStorage.getItem("is-draft") || ""; } catch (e) {}
+  if (!token || document.getElementById("next").hidden) return;
+  const $ = id => document.getElementById(id); $("making").hidden = false; $("go").hidden = $("how").hidden = true;
+  let d = {};
+  for (let i = 0; i < 15 && !d.session && !d.login; i++) {
+    if (i) await new Promise(r => setTimeout(r, 2000));
+    try { d = await (await fetch("https://zlndifxflsisksppjnso.supabase.co/functions/v1/match", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "claim", token }) })).json(); } catch (e) {}
+  }
+  try { if (d.session) localStorage.setItem("is-session", d.session); if (d.session || d.login) { localStorage.removeItem("is-draft"); sessionStorage.removeItem("is-start"); } } catch (e) {}
+  $("making").hidden = true; $("go").hidden = false; $("how").hidden = !!d.session;
+})();
 </script>
 <script src="/t.js" defer></script>
 </body>

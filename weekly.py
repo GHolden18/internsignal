@@ -58,7 +58,7 @@ def opened(j):
 older = sum(1 for j in week if (today - dt.date.fromisoformat(j["posted"][:10])).days >= 3)
 alert_pitch = [
     f"**{older} of them {'have' if older != 1 else 'has'} already been open 3 days or more.** Instant alerts email you when we spot a new role, usually within minutes of it opening, "
-    "$9.99 a month, cancel anytime. [Get instant alerts](https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-weekly-top)",
+    "free for 7 days, then $9.99 a month until you cancel. [Find my internship](https://internsignal.com/start/?src=em-weekly-top)",
     "",
 ] if older else []
 lines = [
@@ -78,7 +78,7 @@ lines += [
     "---",
     "",
     "**Want these as soon as we spot them?** Instant alerts email you when we spot a new role, usually within minutes of it opening, "
-    "$9.99 a month, cancel anytime. [Get the alerts](https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-weekly-end)",
+    "and we point out the ones that fit your résumé. Free for 7 days, then $9.99 a month until you cancel. [Find my internship](https://internsignal.com/start/?src=em-weekly-end)",
     "",
     "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
     "by networking first. [Read it free](https://internsignal.com/playbook/)",

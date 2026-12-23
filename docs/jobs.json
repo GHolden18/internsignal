@@ -1,20 +1,231 @@
 {
- "updated": "2026-12-23T09:00Z",
+ "updated": "2026-12-23T17:16Z",
  "tracked": 2164,
  "jobs": [
   {
-   "id": "wk:weekday-1:23F42F23E8",
-   "title": "Research Intern",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://apply.workable.com/j/23F42F23E8",
+   "id": "gh:samsungresearchamericainternship:8994178002",
+   "title": "2027 Summer Intern, Agentic Browser Research Engineer",
+   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002",
    "posted": "2026-12-23",
-   "posted_at": "",
-   "company": "Weekday AI",
-   "ck": "weekday1",
+   "posted_at": "2026-12-23T12:14:30-05:00",
+   "company": "Samsung Research America",
+   "ck": "samsungresearchamericainternship",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-23T17:16Z"
+  },
+  {
+   "id": "gh:cssmerge:8998925002",
+   "title": "Internship – Real Estate Junior Analyst",
+   "location": "Madrid, ESP",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8998925002",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T11:47:40-05:00",
+   "company": "Atoms",
+   "ck": "cssmerge",
    "fields": [
     "other"
    ],
-   "first_seen": "2026-12-23T09:00Z"
+   "first_seen": "2026-12-23T16:51Z"
+  },
+  {
+   "id": "lv:cfsenergy:51746042-0fec-4a04-844e-0eb575a42e9a",
+   "title": "Intern - Fusion Technology Commercialization - Summer 2027",
+   "location": "Milpitas, CA",
+   "url": "https://jobs.lever.co/cfsenergy/51746042-0fec-4a04-844e-0eb575a42e9a",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:47:58.547000+00:00",
+   "company": "Commonwealth Fusion Systems",
+   "ck": "cfsenergy",
+   "fields": [
+    "nuclear"
+   ],
+   "first_seen": "2026-12-23T16:48Z"
+  },
+  {
+   "id": "sr:AECOM2:744000168771364",
+   "title": "Fire Protection Engineering Intern",
+   "location": "Arlington, VA, US",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T15:26:50.772Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-23T16:25Z"
+  },
+  {
+   "id": "gh:engelhart:8267059",
+   "title": "Quantitative Research Internship",
+   "location": "Houston, Texas",
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T11:08:16-05:00",
+   "company": "Engelhart",
+   "ck": "engelhart",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T16:13Z"
+  },
+  {
+   "id": "gh:quberesearchandtechnologies:8998828002",
+   "title": "2027 - Internship, Quantitative Research",
+   "location": "Houston",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T10:45:04-05:00",
+   "company": "Qube Research & Technologies",
+   "ck": "quberesearchandtechnologies",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T15:49Z"
+  },
+  {
+   "id": "gh:engelhart:8511545",
+   "title": "NA Power & Gas Research Internship",
+   "location": "Houston, Texas",
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8511545",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T10:33:04-05:00",
+   "company": "Engelhart",
+   "ck": "engelhart",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T15:36Z"
+  },
+  {
+   "id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130",
+   "title": "Hydrodynamics Engineering Intern",
+   "location": "North Kingstown, Rhode Island, USA",
+   "url": "https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T14:52:38.327+00:00",
+   "company": "REGENT",
+   "ck": "regent",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-23T14:55Z"
+  },
+  {
+   "id": "gh:detroitlions:4765447005",
+   "title": "Equipment Intern",
+   "location": "Allen Park, MI 48101",
+   "url": "https://job-boards.greenhouse.io/detroitlions/jobs/4765447005",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T09:25:48-05:00",
+   "company": "Detroit Lions",
+   "ck": "detroitlions",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T14:26Z"
+  },
+  {
+   "id": "gh:detroitlions:4765085005",
+   "title": "Summer Video Intern",
+   "location": "Allen Park, MI 48101",
+   "url": "https://job-boards.greenhouse.io/detroitlions/jobs/4765085005",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T09:20:28-05:00",
+   "company": "Detroit Lions",
+   "ck": "detroitlions",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T14:21Z"
+  },
+  {
+   "id": "gh:queracomputinginc:5519208008",
+   "title": "Applied AI Engineer-Intern",
+   "location": "Boston, MA, USA",
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T08:17:04-05:00",
+   "company": "QuEra Computing",
+   "ck": "queracomputinginc",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T13:20Z"
+  },
+  {
+   "id": "lv:woven-by-toyota:13635aa3-4b1a-4f1e-bed4-4669034dd82b",
+   "title": "Software Engineer, Backend & Frontend & Facility (Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T07:50:04.953000+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T10:02Z"
+  },
+  {
+   "id": "lv:woven-by-toyota:0cd59209-bd8e-4632-a2a4-815d51592b1b",
+   "title": "Software Engineer, Arene Tooling (FY27 Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/0cd59209-bd8e-4632-a2a4-815d51592b1b",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T07:50:13.151000+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "mechanical",
+    "software"
+   ],
+   "first_seen": "2026-12-23T09:57Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168697379",
+   "title": "Working Student - Design & Communication",
+   "location": "Timișoara, TM, RO",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168697379",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T08:44:41.243Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T09:29Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168674009",
+   "title": "Intern, Sales Excellence Data Analyst",
+   "location": "Singapore, SG",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168674009",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T02:20:30.724Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-23T09:29Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168589749",
+   "title": "IT APPLICATION TECHNICAL SUPPORT INTERN (PASANTIA 6 MESES)",
+   "location": "San Francisco, Heredia, CR",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168589749",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T17:55:44.608Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T09:29Z"
   },
   {
    "id": "gh:applovin:4738367006",
@@ -229,20 +440,6 @@
    "first_seen": "2026-12-22T22:03Z"
   },
   {
-   "id": "lv:kepler:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-   "location": "Toronto, Ontario",
-   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "posted": "2026-12-22",
-   "posted_at": "2026-12-22T21:48:39.851000+00:00",
-   "company": "Kepler Communications",
-   "ck": "kepler",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-22T22:00Z"
-  },
-  {
    "id": "gh:dlhcorporation:5318777007",
    "title": "Fire Protection Engineer Intern (1555)",
    "location": "Bethesda, Maryland",
@@ -257,12 +454,12 @@
    "first_seen": "2026-12-22T21:43Z"
   },
   {
-   "id": "gh:mongodb:8446166",
-   "title": "2027 - Sales Intern, US",
-   "location": "Austin; New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+   "id": "gh:mongodb:8446170",
+   "title": "2027 - Sales Intern, Toronto",
+   "location": "Toronto",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
    "posted": "2026-12-22",
-   "posted_at": "2026-12-22T16:33:43-05:00",
+   "posted_at": "2026-12-22T16:33:46-05:00",
    "company": "MongoDB",
    "ck": "mongodb",
    "fields": [
@@ -271,12 +468,12 @@
    "first_seen": "2026-12-22T21:34Z"
   },
   {
-   "id": "gh:mongodb:8446170",
-   "title": "Sales Intern",
-   "location": "Toronto",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+   "id": "gh:mongodb:8446166",
+   "title": "2027 - Sales Intern, US",
+   "location": "Austin; New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
    "posted": "2026-12-22",
-   "posted_at": "2026-12-22T16:33:46-05:00",
+   "posted_at": "2026-12-22T16:33:43-05:00",
    "company": "MongoDB",
    "ck": "mongodb",
    "fields": [
@@ -535,20 +732,6 @@
    "ck": "boschgroup",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-22T14:05Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000168506840",
-   "title": "Working Student - Design & Communication",
-   "location": "Timișoara, TM, RO",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168506840",
-   "posted": "2026-12-22",
-   "posted_at": "2026-12-22T11:54:42.741Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-22T14:05Z"
   },
@@ -1350,20 +1533,6 @@
     "other"
    ],
    "first_seen": "2026-12-21T15:37Z"
-  },
-  {
-   "id": "wk:weekday-1:7E8954C33A",
-   "title": "Marketing Intern",
-   "location": "Mumbai, Maharashtra, India",
-   "url": "https://apply.workable.com/j/7E8954C33A",
-   "posted": "2026-12-21",
-   "posted_at": "",
-   "company": "Weekday AI",
-   "ck": "weekday1",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-21T15:24Z"
   },
   {
    "id": "gh:oscar:8484120",
@@ -4728,20 +4897,6 @@
    "first_seen": "2026-12-16T00:00Z"
   },
   {
-   "id": "ab:clera:10907156-2dec-4897-b016-747cd05a41e8",
-   "title": "Founder Associate Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/10907156-2dec-4897-b016-747cd05a41e8",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T17:11:26.002+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
    "id": "ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27",
    "title": "AI Research Engineer Intern",
    "location": "Seattle",
@@ -6064,20 +6219,6 @@
    "first_seen": "2026-12-15T00:00Z"
   },
   {
-   "id": "lv:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9",
-   "title": "Robotics Engineering Intern",
-   "location": "Burlingame, California",
-   "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
-   "posted": "2026-12-15",
-   "posted_at": "2026-12-15T22:32:59.440000+00:00",
-   "company": "Bright Machines",
-   "ck": "brightmachines",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-12-15T00:00Z"
-  },
-  {
    "id": "gh:instacart:8487902",
    "title": "Machine Learning Engineer, PhD Intern",
    "location": "United States - Remote",
@@ -6381,20 +6522,6 @@
    "posted_at": "2026-12-15T15:47:41-05:00",
    "company": "Oscar Health",
    "ck": "oscar",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-15T00:00Z"
-  },
-  {
-   "id": "gh:rebuildmanufacturing:4764449005",
-   "title": "High School Intern – Welding & Fabrication",
-   "location": "Rochester, NY",
-   "url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764449005",
-   "posted": "2026-12-15",
-   "posted_at": "2026-12-15T14:51:11-05:00",
-   "company": "Re:Build Manufacturing",
-   "ck": "rebuildmanufacturing",
    "fields": [
     "other"
    ],
@@ -7622,34 +7749,6 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
-   "id": "sr:Eurofins:744000167044339",
-   "title": "Laboratory Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167044339",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T22:18:44.139Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000167039619",
-   "title": "Chemistry Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167039619",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T21:31:31.238Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "chemical"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
    "id": "sr:Eurofins:744000167039189",
    "title": "Stability Intern",
    "location": "Lancaster, PA, US",
@@ -7670,20 +7769,6 @@
    "url": "https://jobs.smartrecruiters.com/Eurofins/744000167036920",
    "posted": "2026-12-14",
    "posted_at": "2026-12-14T21:15:41.827Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "biomedical"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000167035203",
-   "title": "BioSafety Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167035203",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T20:58:55.359Z",
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
@@ -8348,12 +8433,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8362,12 +8447,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8798,20 +8883,6 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:woolpert:4507306009",
-   "title": "Urban Planning & Design Intern (Summer 2027)",
-   "location": "Cincinnati, OH",
-   "url": "https://job-boards.greenhouse.io/woolpert/jobs/4507306009",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T11:50:35-05:00",
-   "company": "Woolpert",
-   "ck": "woolpert",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
    "id": "sr:NBCUniversal3:744000166575809",
    "title": "Sales Ops Intern - TVD (Shanghai)",
    "location": "Shanghai, Shanghai, CN",
@@ -8820,20 +8891,6 @@
    "posted_at": "2026-12-11T02:50:04.303Z",
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000166583489",
-   "title": "【2WP/MBC】Internship at Two-Wheeler & Powersports Marketing and Business Communication",
-   "location": "Yokohama-shi, Kanagawa, JP",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166583489",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T05:50:00.442Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
    "fields": [
     "business"
    ],
@@ -8878,20 +8935,6 @@
    "ck": "aecom2",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000166733920",
-   "title": "Civil Engineering Intern",
-   "location": "Grand Rapids, MI, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166733920",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T20:22:18.084Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -9767,20 +9810,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "lv:matchgroup:7986e420-3d6c-40e3-af1b-f065a54298c3",
-   "title": "Communications Internship",
-   "location": "London, England",
-   "url": "https://jobs.lever.co/matchgroup/7986e420-3d6c-40e3-af1b-f065a54298c3",
-   "posted": "2026-12-10",
-   "posted_at": "2026-12-10T08:30:25.939000+00:00",
-   "company": "Tinder",
-   "ck": "matchgroup",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-10T00:00Z"
-  },
-  {
    "id": "lv:until:42ef2e0b-9320-40f6-80fd-dfd87bb90d46",
    "title": "Hardware Intern, Instrument Fabrication",
    "location": "Bay Area",
@@ -10162,12 +10191,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -10176,12 +10205,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -12269,204 +12298,6 @@
    "first_seen": "2026-12-07T00:00Z"
   },
   {
-   "id": "ab:austinsensing:d22b37f7-0d13-406b-a7aa-527f824d036d",
-   "title": "Software Test Engineer Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/d22b37f7-0d13-406b-a7aa-527f824d036d",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:01:40.226+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "mechanical",
-    "software",
-    "systems"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:99374ddc-17b7-40be-9f8e-0826b879bab7",
-   "title": "Social Media Marketing Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/99374ddc-17b7-40be-9f8e-0826b879bab7",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:17:53.528+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:a027cff6-a1ac-4938-9453-8e0c23e44d61",
-   "title": "Finance Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/a027cff6-a1ac-4938-9453-8e0c23e44d61",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:22:13.345+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:07d8cf6d-e626-4eb9-87a2-2d55e64a96ab",
-   "title": "Finance & Business Operations, MBA Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/07d8cf6d-e626-4eb9-87a2-2d55e64a96ab",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:04:12.821+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:60a21bc5-9830-439b-a8c5-839d688b1f97",
-   "title": "Business Development Representative Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/60a21bc5-9830-439b-a8c5-839d688b1f97",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:05:29.112+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:98987d83-d479-4df6-9a5c-5e85dbbe3bab",
-   "title": "Radio frequency (RF) Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/98987d83-d479-4df6-9a5c-5e85dbbe3bab",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:07:03.460+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:98c75a0c-6e91-4149-98cb-35ae653ce2b2",
-   "title": "Mechanical Engineering Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/98c75a0c-6e91-4149-98cb-35ae653ce2b2",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T21:15:31.228+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:d0cc582d-3050-4a8c-abd9-4eaeab35a611",
-   "title": "Marketing Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/d0cc582d-3050-4a8c-abd9-4eaeab35a611",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:10:45.652+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:b0945ce8-1064-40c1-9715-2ea9cee12e4f",
-   "title": "Electrical Engineering Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:12:54.620+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:6b2029ad-8cbd-45ab-a614-0c53b8192a3d",
-   "title": "Digital Signal Processing (DSP) Engineering Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/6b2029ad-8cbd-45ab-a614-0c53b8192a3d",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:14:35.759+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:67d7327b-8808-4030-bfeb-e7760e397c1e",
-   "title": "Printed Circuit Board (PCB) Engineering Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/67d7327b-8808-4030-bfeb-e7760e397c1e",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:08:31.113+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:98795c4c-e2a2-4d89-87db-8cb6d901e9fc",
-   "title": "Production Assembly Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/98795c4c-e2a2-4d89-87db-8cb6d901e9fc",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:20:45.755+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:9cd4f698-790a-4c90-886d-3c1696400f6b",
-   "title": "Supply Chain Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/9cd4f698-790a-4c90-886d-3c1696400f6b",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:23:21.458+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
-   "id": "ab:austinsensing:abaff9ac-1f80-49de-b56d-fd776b74e3e6",
-   "title": "R&D Special Projects Engineering Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6",
-   "posted": "2026-12-07",
-   "posted_at": "2026-12-07T20:15:58.187+00:00",
-   "company": "Austin Sensing Company",
-   "ck": "austinsensing",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-07T00:00Z"
-  },
-  {
    "id": "gh:centerforstrategicandinternationalstudiesinc:4534485009",
    "title": "Spring Intern, Project on Nuclear Issues",
    "location": "Washington, D.C.",
@@ -14086,20 +13917,6 @@
    "first_seen": "2026-12-04T00:00Z"
   },
   {
-   "id": "wk:we-are-social-1:F27E982604",
-   "title": "Content Creation Intern",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "url": "https://apply.workable.com/j/F27E982604",
-   "posted": "2026-12-04",
-   "posted_at": "",
-   "company": "We Are Social",
-   "ck": "wearesocial1",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
    "id": "wk:fuku:A10008A52F",
    "title": "Data Engineer Intern",
    "location": "Singapore, Singapore, Singapore",
@@ -14575,34 +14392,6 @@
    "ck": "boschgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000165018169",
-   "title": "[BST] Embedded Software Intern",
-   "location": "Hanoi, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018169",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T11:54:09.000Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000165018059",
-   "title": "Data Engineer Intern",
-   "location": "Hanoi, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165018059",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T11:53:32.843Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -16685,20 +16474,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4731594006",
-   "title": "Spring 2027: HR Operations & AI Intern",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T14:00:27-05:00",
-   "company": "SharkNinja",
-   "ck": "sharkninjaoperatingllc",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:sharkninjaoperatingllc:4730382006",
    "title": "Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August)",
    "location": "Needham, MA, United States",
@@ -18486,20 +18261,6 @@
    "first_seen": "2026-11-26T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5306584007",
-   "title": "Logistics Operation Intern",
-   "location": "Amsterdam, NH",
-   "url": "https://lucidmotors.com/careers/search/5306584007?gh_jid=5306584007",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T07:44:58-05:00",
-   "company": "Lucid Motors",
-   "ck": "lucid",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
    "id": "gh:lucidmotors:5306590007",
    "title": "Marketing Operations, Retail & Experiential Intern",
    "location": "Amsterdam, NH",
@@ -18892,20 +18653,6 @@
    "first_seen": "2026-11-26T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000163901089",
-   "title": "Workshop Intern (Balikpapan)",
-   "location": "Balikpapan, ID",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163901089",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T16:03:32.697Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000163876010",
    "title": "Internship Global Portfolio and Strategy – Outdoor Garden",
    "location": "Leinfelden-Echterdingen, BW, DE",
@@ -18976,20 +18723,6 @@
    "first_seen": "2026-11-26T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000163802249",
-   "title": "[CTG] Financial Data Analyst Intern",
-   "location": "Hồ Chí Minh, Tân Binh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163802249",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T03:03:19.830Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
    "id": "sr:BoschGroup:744000163801139",
    "title": "Undergraduate Sales and Marketing Student",
    "location": "Auckland, Auckland, NZ",
@@ -19056,20 +18789,6 @@
    "ck": "waymo",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "gh:formlabs:8416639",
-   "title": "Software Engineer Intern (Full stack)",
-   "location": "Budapest, Hungary",
-   "url": "https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T05:33:51-05:00",
-   "company": "Formlabs",
-   "ck": "formlabs",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -20508,20 +20227,6 @@
    "ck": "thebrattlegroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
-   "id": "gh:uberfreight:5493831008",
-   "title": "Accounting Intern",
-   "location": "Monterrey, NL 64640, Mexico",
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5493831008",
-   "posted": "2026-11-24",
-   "posted_at": "2026-11-24T14:35:52-05:00",
-   "company": "Uber Freight",
-   "ck": "uberfreight",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -23358,20 +23063,6 @@
    "first_seen": "2026-11-19T00:00Z"
   },
   {
-   "id": "sr:AECOM2:744000162558310",
-   "title": "High School Water Intern",
-   "location": "Denver, CO, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000162558310",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T16:30:57.853Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
    "id": "sr:LLNL:3743990016984696",
    "title": "Cybersecurity Undergraduate Intern - Cyber and Critical Infrastructure Summer Institute - Summer 2027",
    "location": "Livermore, CA, US",
@@ -24426,20 +24117,6 @@
    "first_seen": "2026-11-17T00:00Z"
   },
   {
-   "id": "gh:cloudflare:8383449",
-   "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
-   "location": "In-Office",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T06:48:04-05:00",
-   "company": "Cloudflare",
-   "ck": "cloudflare",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
    "id": "ab:basis-research:efc50ca5-c190-4ef7-ab8a-6b7310b5dd0c",
    "title": "Research Intern, Summer 2027",
    "location": "New York Office",
@@ -25001,20 +24678,6 @@
    "fields": [
     "software",
     "systems"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "wk:thorlabs:5D42612F30",
-   "title": "Summer 2027 Marketing Internship",
-   "location": "Newton, New Jersey, United States",
-   "url": "https://apply.workable.com/j/5D42612F30",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -31417,20 +31080,6 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "sr:TTP1:744000159824285",
-   "title": "Summer Internship – Chemical Engineering Consultant – 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000159824285",
-   "posted": "2026-11-05",
-   "posted_at": "2026-11-05T10:00:33.254Z",
-   "company": "TTP",
-   "ck": "ttp1",
-   "fields": [
-    "chemical"
-   ],
-   "first_seen": "2026-11-05T00:00Z"
-  },
-  {
    "id": "sr:Keenfinity:744000159799363",
    "title": "Business Operation Support Intern (6 Months Internship)",
    "location": "Hanoi, Hanoi, VN",
@@ -32998,12 +32647,12 @@
    "first_seen": "2026-11-02T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919154002",
+   "id": "gh:knowbe4:8919174002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Clearwater, FL",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:21:41-05:00",
+   "posted_at": "2026-11-01T14:20:46-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -33012,12 +32661,12 @@
    "first_seen": "2026-11-01T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919174002",
+   "id": "gh:knowbe4:8919154002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
+   "location": "Clearwater, FL",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:20:46-05:00",
+   "posted_at": "2026-11-01T14:21:41-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -33305,21 +32954,6 @@
    "ck": "zoox",
    "fields": [
     "software",
-    "systems"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
-   "id": "lv:cfsenergy:41725c72-2242-4ae4-815a-21064d7d7d05",
-   "title": "Intern - R&D Test Engineer - Spring or Summer 2027",
-   "location": "Devens, MA & Somerville, MA",
-   "url": "https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T16:17:16.782000+00:00",
-   "company": "Commonwealth Fusion Systems",
-   "ck": "cfsenergy",
-   "fields": [
-    "mechanical",
     "systems"
    ],
    "first_seen": "2026-10-30T00:00Z"
@@ -34958,20 +34592,6 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "lv:cfsenergy:32e62a79-eff5-4a58-83fd-51a60eb57707",
-   "title": "Intern - Systems Engineer - Summer 2027",
-   "location": "Devens, MA",
-   "url": "https://jobs.lever.co/cfsenergy/32e62a79-eff5-4a58-83fd-51a60eb57707",
-   "posted": "2026-10-27",
-   "posted_at": "2026-10-27T17:12:56.181000+00:00",
-   "company": "Commonwealth Fusion Systems",
-   "ck": "cfsenergy",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-10-27T00:00Z"
-  },
-  {
    "id": "gh:formlabs:8319490",
    "title": "Legal Intern (Summer 2027)",
    "location": "Somerville, MA",
@@ -35197,12 +34817,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720208006",
+   "id": "gh:sharkninjaoperatingllc:4720294006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:39:23-04:00",
+   "posted_at": "2026-10-27T12:51:59-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
@@ -35211,12 +34831,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720294006",
+   "id": "gh:sharkninjaoperatingllc:4720208006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:51:59-04:00",
+   "posted_at": "2026-10-27T12:39:23-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
@@ -38221,20 +37841,6 @@
    "first_seen": "2026-10-19T00:00Z"
   },
   {
-   "id": "gh:fourhands:4458276009",
-   "title": "Key Account Product Development Intern",
-   "location": "Austin, TX",
-   "url": "https://job-boards.greenhouse.io/fourhands/jobs/4458276009",
-   "posted": "2026-10-19",
-   "posted_at": "2026-10-19T16:45:34-04:00",
-   "company": "Four Hands",
-   "ck": "fourhands",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-19T00:00Z"
-  },
-  {
    "id": "gh:gravitonresearchcapital:8899671002",
    "title": "Quantitative Researcher PhD - 2027 Internship",
    "location": "Amsterdam, North Holland, Netherlands; London, England, United Kingdom; Singapore",
@@ -39294,34 +38900,6 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
-   "id": "lv:atomcomputing:f17f16bc-d448-4a24-8449-281d660fdbfc",
-   "title": "Research Intern",
-   "location": "Berkeley, CA",
-   "url": "https://jobs.lever.co/atomcomputing/f17f16bc-d448-4a24-8449-281d660fdbfc",
-   "posted": "2026-10-14",
-   "posted_at": "2026-10-14T19:04:59.445000+00:00",
-   "company": "Atom Computing",
-   "ck": "atomcomputing",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-14T00:00Z"
-  },
-  {
-   "id": "gh:capstoneinvestmentadvisors:8888090002",
-   "title": "Summer 2027 - Tech Enterprise Internship",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8888090002",
-   "posted": "2026-10-14",
-   "posted_at": "2026-10-14T10:12:31-04:00",
-   "company": "Capstone Investment Advisors",
-   "ck": "capstoneinvestmentadvisors",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-14T00:00Z"
-  },
-  {
    "id": "gh:eqtcorporation:5450028008",
    "title": "Civil Engineering Services Intern",
    "location": "Canonsburg, PA",
@@ -40216,20 +39794,6 @@
    "posted_at": "2026-10-12T04:37:34.470Z",
    "company": "Red Bull",
    "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
-   "id": "sr:TTP1:744000154984439",
-   "title": "Summer Internship - Physics - 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000154984439",
-   "posted": "2026-10-12",
-   "posted_at": "2026-10-12T10:40:52.336Z",
-   "company": "TTP",
-   "ck": "ttp1",
    "fields": [
     "other"
    ],
@@ -41178,12 +40742,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41192,12 +40756,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -42946,16 +42510,16 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441775008",
-   "title": "Civil Engineering Intern | Summer 2027",
-   "location": "Orlando, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441775008",
+   "id": "gh:dlrgroup:5441194008",
+   "title": "Electrical Engineering Intern | Summer 2027",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T17:35:01-04:00",
+   "posted_at": "2026-10-01T12:25:57-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
-    "civil"
+    "electrical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -42966,20 +42530,6 @@
    "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441880008",
    "posted": "2026-10-01",
    "posted_at": "2026-10-01T19:35:47-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:dlrgroup:5441194008",
-   "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:25:57-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43002,20 +42552,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441148008",
-   "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:04:42-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:dlrgroup:5441863008",
    "title": "Mechanical Engineering Intern | Summer 2027",
    "location": "Dallas, Texas, United States; Houston, Texas, United States",
@@ -43030,12 +42566,26 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441778008",
+   "id": "gh:dlrgroup:5441148008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Orlando, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441778008",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T17:39:56-04:00",
+   "posted_at": "2026-10-01T12:04:42-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:dlrgroup:5441262008",
+   "title": "Mechanical Engineering Intern | Summer 2027",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T13:00:21-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -43058,12 +42608,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441262008",
+   "id": "gh:dlrgroup:5441778008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+   "location": "Orlando, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441778008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T13:00:21-04:00",
+   "posted_at": "2026-10-01T17:39:56-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -44351,20 +43901,6 @@
    "ck": "moloco",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-09-28T00:00Z"
-  },
-  {
-   "id": "gh:nationallifeinsurancecompany:4405054009",
-   "title": "Financial Reporting Intern – Summer 2027",
-   "location": "Addison, TX; Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009",
-   "posted": "2026-09-28",
-   "posted_at": "2026-09-28T11:22:13-04:00",
-   "company": "National Life",
-   "ck": "nationallifeinsurancecompany",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-09-28T00:00Z"
   },
@@ -46633,12 +46169,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46647,12 +46183,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46689,20 +46225,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990138003",
    "title": "Systems Engineering Intern Summer 2027",
    "location": "Pasadena, CA",
@@ -46723,6 +46245,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:58:26-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990270003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -49736,20 +49272,6 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "sr:TTP1:744000149038758",
-   "title": "Summer Internship - Software Engineering Consultant - 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000149038758",
-   "posted": "2026-09-11",
-   "posted_at": "2026-09-11T14:23:13.029Z",
-   "company": "TTP",
-   "ck": "ttp1",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-09-11T00:00Z"
-  },
-  {
    "id": "sr:Socotec:744000148921759",
    "title": "Data Monitoring Analyst Intern",
    "location": "Cầu Giấy, Hà Nội, VN",
@@ -50298,20 +49820,6 @@
     "aerospace",
     "mechanical",
     "systems"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "ab:barnes:c77ef2c2-6aeb-4350-9fd4-842931c14177",
-   "title": "2027 BT RISE Internship - Information Security",
-   "location": "Indianapolis",
-   "url": "https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T20:17:25.702+00:00",
-   "company": "Barnes & Thornburg",
-   "ck": "barnes",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51273,12 +50781,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51287,12 +50795,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -53285,20 +52793,6 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:integra:5406084008",
-   "title": "(SUMMER) Business Development Research Intern",
-   "location": "Austin, Texas",
-   "url": "https://job-boards.greenhouse.io/integra/jobs/5406084008",
-   "posted": "2026-08-31",
-   "posted_at": "2026-08-31T14:08:21-04:00",
-   "company": "Integra FEC",
-   "ck": "integra",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-08-31T00:00Z"
-  },
-  {
    "id": "gh:integra:5406109008",
    "title": "(SUMMER) Data Analyst Intern",
    "location": "Austin, Texas",
@@ -53550,20 +53044,6 @@
     "civil"
    ],
    "first_seen": "2026-08-27T00:00Z"
-  },
-  {
-   "id": "gh:compeerfinancial:5399937008",
-   "title": "Intern Ag Lending",
-   "location": "IL-Sycamore",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5399937008",
-   "posted": "2026-08-26",
-   "posted_at": "2026-08-26T08:09:34-04:00",
-   "company": "Compeer Financial",
-   "ck": "compeerfinancial",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-08-26T00:00Z"
   },
   {
    "id": "gh:compeerfinancial:5399883008",
@@ -53818,12 +53298,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404994008",
+   "id": "gh:compeerfinancial:5404850008",
    "title": "Intern Engineering",
-   "location": "WI-Sun Prairie; IL-Bloomington",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
+   "location": "IL-Bloomington; WI-SunPrairie",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:26:30-04:00",
+   "posted_at": "2026-08-25T10:18:47-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
@@ -53832,12 +53312,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404850008",
+   "id": "gh:compeerfinancial:5404994008",
    "title": "Intern Engineering",
-   "location": "IL-Bloomington; WI-SunPrairie",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
+   "location": "WI-Sun Prairie; IL-Bloomington",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:18:47-04:00",
+   "posted_at": "2026-08-25T10:26:30-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
@@ -54251,20 +53731,6 @@
    "ck": "tandh",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-08-20T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000144531051",
-   "title": "2027 Red Bull Student Marketeer - Pretoria",
-   "location": "Pretoria, GP, ZA",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000144531051",
-   "posted": "2026-08-20",
-   "posted_at": "2026-08-20T11:59:24.477Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-08-20T00:00Z"
   },
@@ -59237,62 +58703,6 @@
    "posted_at": "2026-04-30T15:31:19.862Z",
    "company": "Red Bull",
    "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-04-30T00:00Z"
-  },
-  {
-   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
-   "title": "2027 Trading and Research Summer Internship",
-   "location": "London, England, United Kingdom",
-   "url": "https://apply.workable.com/j/A15A62A8BE",
-   "posted": "2026-04-30",
-   "posted_at": "",
-   "company": "Capula",
-   "ck": "capulainvestmentmanagementltd",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-04-30T00:00Z"
-  },
-  {
-   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
-   "title": "2027 Trading and Research Summer Internship",
-   "location": "New York, New York, United States",
-   "url": "https://apply.workable.com/j/A15A62A8BE",
-   "posted": "2026-04-30",
-   "posted_at": "",
-   "company": "Capula",
-   "ck": "capulainvestmentmanagementltd",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-04-30T00:00Z"
-  },
-  {
-   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
-   "title": "2027 Trading and Research Summer Internship",
-   "location": "Singapore, Singapore, Singapore",
-   "url": "https://apply.workable.com/j/A15A62A8BE",
-   "posted": "2026-04-30",
-   "posted_at": "",
-   "company": "Capula",
-   "ck": "capulainvestmentmanagementltd",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-04-30T00:00Z"
-  },
-  {
-   "id": "wk:capula-investment-management-ltd:A15A62A8BE",
-   "title": "2027 Trading and Research Summer Internship",
-   "location": "Hong Kong, Hong Kong, Hong Kong",
-   "url": "https://apply.workable.com/j/A15A62A8BE",
-   "posted": "2026-04-30",
-   "posted_at": "",
-   "company": "Capula",
-   "ck": "capulainvestmentmanagementltd",
    "fields": [
     "other"
    ],

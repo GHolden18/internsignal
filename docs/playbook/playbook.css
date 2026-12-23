@@ -60,6 +60,7 @@ td p, th p { margin:0; } tr:last-child td { border-bottom:0; }
 .end .lab { color:#cfe0ff; margin:0; }
 .end h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(52px,8vw,104px); line-height:.95; letter-spacing:-.05em; margin:14px 0 18px; }
 .end p { color:#b6c4d9; font-size:18px; max-width:52ch; }
+.end p a { color:#c8d3e3; }
 .end .cta { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 18px; }
 .end .fine { font-size:13px; color:#8ea3c2; } .end .fine a { color:#c8d3e3; }
 footer { max-width:1180px; margin:0 auto; padding:24px 24px 48px; font-size:13px; color:var(--muted); }

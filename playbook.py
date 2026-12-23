@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "playbook", "playbook.xml")
 OUT = os.path.join(ROOT, "docs", "playbook", "index.html")
 SITE = "https://internsignal.com"
-SEASON = "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03"
+WEEK = "/start/"  # setting up an account, then the free week
 PORTAL = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00"
 E = html.escape
 
@@ -109,8 +109,8 @@ def block(el):
 ALERT_BOX = f"""<aside class="alert-box">
   <p class="lab">INSTANT ALERTS</p>
   <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
-  <p>An email minutes after a new engineering internship opens, from 2,000+ company job boards. $9.99 a month. Cancel anytime.</p>
-  <a class="btn" href="{SEASON}">Get the alerts</a>
+  <p>An email minutes after a new engineering internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
+  <a class="btn" href="{WEEK}">Find my internship</a>
 </aside>"""
 
 
@@ -145,7 +145,7 @@ def main():
 <header class="top">
   <div class="bg" aria-hidden="true"></div>
   <div class="in">
-    <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{SEASON}">GET THE ALERTS</a></nav>
+    <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
     <p class="lab">THE INTERNSHIP PLAYBOOK · FREE</p>
     <h1>Land it.</h1>
     <p class="lede">{lede}</p>
@@ -162,9 +162,9 @@ def main():
   <div class="in">
     <p class="lab">KNOW THE SECOND IT OPENS</p>
     <h2>Get the alerts.</h2>
-    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new engineering internships and co-ops right away.</p>
-    <div class="cta"><a class="pill solid" href="{SEASON}">GET THE ALERTS · $9.99 / MONTH ↗</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
-    <p class="fine">Renews monthly. Cancel anytime from <a href="{PORTAL}">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
+    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new engineering internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
+    <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
+    <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </div>
 </section>
 <footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>

@@ -1,11 +1,11 @@
 {
  "window_days": 30,
- "postings_measured": 208,
+ "postings_measured": 224,
  "median_min": 4,
- "p90_min": 330,
- "within_60_min_pct": 67,
+ "p90_min": 342,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
-  "AECOM": 342,
+  "AECOM": 86,
   "AbbVie": 50,
   "Accor": 786,
   "AccuWeather": 2,
@@ -17,10 +17,11 @@
   "AppLovin": 2,
   "Astera": 3,
   "Astranis": 0,
+  "Atoms": 3,
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
-  "Bosch": 168,
+  "Bosch": 188,
   "Boskalis": 3,
   "Braze": 4,
   "Celonis": 2,
@@ -28,6 +29,7 @@
   "Clera": 2,
   "Cloudflare": 0,
   "Collaborative Robotics": 5,
+  "Commonwealth Fusion Systems": 0,
   "Continental": 829,
   "Cortica": 3,
   "Cortland": 4,
@@ -35,7 +37,9 @@
   "Crusoe": 7,
   "Crystal Dynamics": 1,
   "DLH": 2,
+  "Detroit Lions": 1,
   "Divergent": 1,
+  "Engelhart": 5,
   "Eulerity": 5,
   "Eurofins": 116,
   "Exowatt": 1,
@@ -66,6 +70,9 @@
   "Pacific Fusion": 0,
   "Phoenix Contact": 3,
   "Planet": 1,
+  "QuEra Computing": 3,
+  "Qube Research & Technologies": 4,
+  "REGENT": 2,
   "Ramboll": 1,
   "Red Bull": 134,
   "Renaissance": 0,
@@ -93,5 +100,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T09:00Z"
+ "updated": "2026-12-23T17:16Z"
 }

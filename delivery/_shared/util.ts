@@ -37,6 +37,9 @@ export const isTrial = (s: Session) => s.mode === "subscription" && s.payment_st
 /** The signup pop-up sends "<source>__f_mechanical-aerospace" (or "__f_all") to Stripe. Returns "mechanical,aerospace", or null if no fields came along. */
 export const picksFromRef = (ref?: string | null) => (ref?.includes("__f_") ? ref.split("__f_").pop()!.replaceAll("-", ",") : null);
 
+/** The /start/ page adds "__d_<draft id>" ahead of the fields, so a payment can find the answers typed before it. */
+export const draftFromRef = (ref?: string | null) => ref?.match(/__d_([a-f0-9]{32})__f_/)?.[1] ?? null;
+
 /** Which product a Checkout Session bought: payment-link metadata first, then the amount. */
 export function productOf(session: Session & { metadata?: Record<string, string> | null; amount_total?: number | null; amount_subtotal?: number | null }): string | null {
   const m = session.metadata?.product;

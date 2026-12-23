@@ -5,7 +5,7 @@ Runs at the end of every notify.py. It tells the function which engineering role
 it hasn't read yet, fetches those descriptions from the companies' own public boards, and posts them.
 Requests are signed with MATCH_KEY, or BUTTONDOWN_API_KEY when that isn't set. Off until alerts.json has "matching": true.
 """
-import hashlib, hmac, html, json, os, re, sys, time, urllib.error, urllib.request
+import functools, hashlib, hmac, html, json, os, re, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +13,7 @@ API = os.environ.get("MATCH_API", "https://zlndifxflsisksppjnso.supabase.co/func
 STATE = os.path.join(ROOT, "out", "match.json")
 UA = "InternSignal/1.0 (+https://internsignal.com)"
 QUIET = 600       # with nothing new, still check in every 10 minutes so anything left waiting gets finished
-BUDGET = 40       # seconds; the scanner loop is waiting
+BUDGET = 25       # seconds of fetching descriptions; whatever is left waits for the next run
 
 
 def call(body, key):
@@ -25,8 +25,14 @@ def call(body, key):
 
 
 def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=20) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"}), timeout=10) as r:
         return json.load(r)
+
+
+@functools.lru_cache(maxsize=None)
+def board(url):
+    """Ashby and Workable return a company's whole board, so ask once per company."""
+    return get(url)
 
 
 def plain(s):
@@ -46,13 +52,13 @@ def describe(job_id):
         d = get(f"https://api.lever.co/v0/postings/{slug}/{jid}")
         return plain("\n".join([d.get("descriptionPlain", "")] + [f"{x['text']}\n{x['content']}" for x in d.get("lists", [])] + [d.get("additionalPlain", "")]))
     if kind == "ab":
-        board = get(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
-        return plain(next(j for j in board["jobs"] if j["id"] == jid)["descriptionPlain"])
+        d = board(f"https://api.ashbyhq.com/posting-api/job-board/{slug}")
+        return plain(next(j for j in d["jobs"] if j["id"] == jid)["descriptionPlain"])
     if kind == "sr":
         parts = get(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{jid}")["jobAd"]["sections"]
         return plain("\n".join(f"{p.get('title', '')}\n{p.get('text', '')}" for p in parts.values() if p))
     if kind == "wk":
-        d = get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
+        d = board(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true")
         return plain(next(j for j in d["jobs"] if j["shortcode"] == jid)["description"])
     raise ValueError(f"no reader for {kind}")
 
@@ -74,6 +80,8 @@ def main():
     started, need = time.time(), call({"action": "sync", "open": ids}, key)["need"]
 
     def load(i):
+        if time.time() - started > BUDGET:
+            return i, None  # not tried yet
         try:
             return i, describe(i)
         except Exception as e:
@@ -82,10 +90,10 @@ def main():
     with ThreadPoolExecutor(4) as pool:
         texts = dict(pool.map(load, need))
     # A role with no readable description still goes in: its title, place and field can be matched.
-    send = [{**{k: jobs[i][k] for k in ("id", "company", "title", "location", "url", "fields", "first_seen")}, "text": texts[i]} for i in need if i in jobs]
-    read = call({"action": "jobs", "jobs": send}, key)["read"] if send and time.time() - started < BUDGET else 0
+    send = [{**{k: jobs[i][k] for k in ("id", "company", "title", "location", "url", "fields", "first_seen")}, "text": texts[i]} for i in need if i in jobs and texts[i] is not None]
+    read = call({"action": "jobs", "jobs": send}, key)["read"] if send else 0
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    json.dump({"mark": mark, "more": len(need) >= 25, "at": time.time()}, open(STATE, "w"))
+    json.dump({"mark": mark, "more": len(need) >= 25 or None in texts.values(), "at": time.time()}, open(STATE, "w"))
     if send:
         print(f"match: sent {len(send)}, read {read}")
 
