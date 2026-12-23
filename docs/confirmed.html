@@ -42,21 +42,15 @@
   <h1>You're in.</h1>
   <p>You're on the list for the free weekly roundup: new engineering internships and co-ops from 2,000+ company job boards.</p>
   <section class="offer" id="offer" aria-labelledby="offer-h">
-    <p class="lab">ONE UPGRADE</p>
-    <h2 id="offer-h">Don't wait for Monday.</h2>
-    <p>Your free roundup comes once a week. Instant alerts email you minutes after a role opens.</p>
-    <p class="price">$9.99 <small>a month, cancel anytime</small></p>
+    <p class="lab">NEW HERE?</p>
+    <h2 id="offer-h">Your free week is on.</h2>
+    <p>For the next 7 days you'll get an email minutes after a role opens. No card, and it ends on its own.</p>
     <ul>
-      <li>2,000+ company job boards, checked every few minutes</li>
-      <li>Engineering internships and co&#8209;ops only</li>
-      <li>A direct link to apply for every role</li>
-      <li>You still get the free weekly roundup</li>
+      <li>We just emailed you a link to pick or change your fields</li>
+      <li>We'll remind you 2 days before the week ends</li>
+      <li>Keep the alerts after that for $9.99 a month, only if you want to</li>
     </ul>
-    <div class="cta">
-      <a class="yes" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Yes, get instant alerts</a>
-      <a href="/playbook/">No thanks, read the free playbook</a>
-    </div>
-    <p class="fine">Renews at $9.99 a month until you cancel on <a href="/billing/">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
+    <div class="cta"><a class="yes" href="/?src=site-confirmed#pricing">See what alerts include</a><a href="/playbook/">Read the free playbook</a></div>
   </section>
   <h2>Land the ones you find</h2>
   <p>The Internship Playbook is free: the step-by-step way to turn an opening into an offer, from who to reach and what to send to getting ready before the posting goes up.</p>
@@ -64,7 +58,7 @@
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
-// Club members just got a free month of alerts, so don't offer to sell it to them.
+// Club members just got a free month of alerts, so the free week isn't for them.
 try { if (Date.now() - Number(localStorage.getItem("is-club") || 0) < 30 * 864e5) document.getElementById("offer").hidden = true; } catch (e) {}
 // Club codes: a confirmed member's free month starts on the next sweep; nudge it now (harmless, rate-limited).
 fetch("https://zlndifxflsisksppjnso.supabase.co/functions/v1/club", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "sweep" }) }).catch(() => {});

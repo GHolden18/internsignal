@@ -203,9 +203,9 @@ def page(path, title, desc, h1, lab, body, index=True):
   <form action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
     <input type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
     <input type="hidden" name="tag" value="weekly">
-    <button type="submit">FREE WEEKLY ROUNDUP</button>
+    <button type="submit">START MY FREE WEEK</button>
   </form>
-  <div class="now"><p><b>Don't wait for Monday.</b> Get an email minutes after a role opens. $9.99 a month, cancel anytime.</p><a href="/#pricing">GET INSTANT ALERTS</a></div>
+  <div class="now"><p><b>Starts with 7 free days of instant alerts.</b> An email minutes after a role opens, for the fields you pick. No card.</p><a href="/#pricing">SEE PRICING</a></div>
   <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
 </section>
 <footer><a href="/terms.html">Terms and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>

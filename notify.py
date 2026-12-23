@@ -6,25 +6,31 @@ ALERT_MODE=send once the alerts look right to send automatically.
 Needs the BUTTONDOWN_API_KEY secret; does nothing without it.
 Sends only to subscribers tagged paid-season (bought alerts) or referral-month
 (a free month earned by inviting 3 friends; see delivery/referral) or club-month
-(a free month from a student club code; see delivery/club).
+(a free month from a student club code; see delivery/club) or free-week (a new
+subscriber's free first week; see delivery/alerts).
+People who picked fields (tags f-mechanical, f-aerospace, ...) only hear about those fields.
 """
 import json, os, sys, time, urllib.error, urllib.request
 
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
 new = json.load(open(os.path.join(root, "out", "new.json")))
-# Alerts Buttondown refused on an earlier run wait here (out/ stays on the scanner's disk) and go out
+# Mailings Buttondown refused on an earlier run wait here (out/ stays on the scanner's disk) and go out
 # with the next one. Anything older than 6 hours is dropped: it isn't "just opened" any more.
 UNSENT = os.path.join(root, "out", "unsent.json")
 try:
-    waiting = [p for p in json.load(open(UNSENT)) if time.time() - p["queued_at"] < 6 * 3600]
+    waiting = [m for m in json.load(open(UNSENT)) if time.time() - m["queued_at"] < 6 * 3600]
 except (FileNotFoundError, ValueError):
     waiting = []
-ids_now = {p["id"] for p in new}
-new += [p for p in waiting if p["id"] not in ids_now]
 # Paid alerts are for engineering roles: skip postings tagged only "other" or "business"
 # (the big company list also carries accounting, sales, HR and similar internships).
-new = [p for p in new if set(p.get("fields") or ["other"]) - {"other", "business"}]
+def eng_fields(p):
+    return sorted(set(p.get("fields") or ["other"]) - {"other", "business"})
+# (Files queued before field picks existed hold bare postings, not mailings: treat those as new.)
+ids_now = {p["id"] for p in new}
+new += [m for m in waiting if "roles" not in m and m["id"] not in ids_now]
+waiting = [m for m in waiting if "roles" in m]
+new = [p for p in new if eng_fields(p)]
 # Mode: alerts.json in the repo (so every scanner picks it up on its next pull), else ALERT_MODE.
 try:
     MODE = json.load(open(os.path.join(root, "alerts.json"))).get("mode", "draft")
@@ -34,19 +40,9 @@ except FileNotFoundError:
 if len(new) > 150:
     print(f"{len(new)} new at once looks like a glitch; saving as draft instead of sending")
     MODE = "draft"
-if not key or not new:
+if not key or not (new or waiting):
     print("nothing to send" if key else "no BUTTONDOWN_API_KEY set; skipping")
     sys.exit(0)
-
-lines = [f"{len(new)} new engineering internship{'s' if len(new) != 1 else ''} or co-op{'s' if len(new) != 1 else ''} just opened.", ""]
-for p in new:
-    lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
-# Buttondown puts its own "unsubscribe" link under every email, and that never touches Stripe billing.
-lines += ["", "---", "", "**Paying for alerts?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
-          "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/)."]
-body = "\n".join(lines)
-first = new[0]
-subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{len(new) - 1} more)" if len(new) > 1 else "")
 
 H = {"Authorization": f"Token {key}", "Content-Type": "application/json"}
 # Buttondown refuses (400 sending_requires_confirmation) a key's first about_to_send without this header.
@@ -63,29 +59,83 @@ def tag_ids():
         url = page.get("next")
     return ids
 
-ids = tag_ids()
-alert_tags = [ids[n] for n in ("paid-season", "referral-month", "club-month") if n in ids]
-if not alert_tags:
-    print("no paid-season, referral-month or club-month tag yet (nobody has alerts); skipping")
-    sys.exit(0)
+def plan(new, waiting):
+    """One mailing per audience. fields == [] is everyone who picked no fields: one email with every role.
+    Pickers get one email per set of fields, so a mechanical student never sees a software-only role."""
+    groups = {(): list(new)} if new else {}
+    for p in new:
+        groups.setdefault(tuple(eng_fields(p)), []).append(p)
+    out = [{"fields": list(f), "roles": r, "queued_at": time.time()} for f, r in groups.items()]
+    for m in waiting:  # add an earlier refused mailing to the same audience's new one
+        same = next((o for o in out if o["fields"] == m["fields"]), None)
+        if same:
+            have = {p["id"] for p in same["roles"]}
+            same["roles"] += [p for p in m["roles"] if p["id"] not in have]
+            same["queued_at"] = min(same["queued_at"], m["queued_at"])
+        else:
+            out.append(m)
+    return out
 
+def audience(fields, ids):
+    """Buttondown filter for a mailing, or None when nobody can match (a tag nobody has doesn't exist)."""
+    has = lambda t, op="contains": {"field": "subscriber.tags", "operator": op, "value": t}
+    alerts = [ids[n] for n in ("paid-season", "referral-month", "club-month", "free-week") if n in ids]
+    if fields:
+        picked = [ids["f-" + f] for f in fields if "f-" + f in ids]
+        if not alerts or not picked:
+            return None
+        rule = {"predicate": "or", "groups": [], "filters": [has(t) for t in picked]}
+    else:
+        if not alerts:
+            return None
+        rule = {"predicate": "and", "groups": [], "filters": [has(t, "not_contains") for n, t in sorted(ids.items()) if n.startswith("f-")]}
+    who = {"predicate": "or", "groups": [], "filters": [has(t) for t in alerts]}
+    return {"predicate": "and", "filters": [], "groups": [who, rule]} if rule["filters"] else who
+
+def write_email(roles):
+    n = len(roles)
+    lines = [f"{n} new engineering internship{'s' if n != 1 else ''} or co-op{'s' if n != 1 else ''} just opened.", ""]
+    for p in roles:
+        lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
+    # {{ subscriber.id }} is filled in by Buttondown: each reader's own private settings link.
+    lines += ["", "---", "", "**Too many, or the wrong kind?** "
+              "[Pick the fields you want](https://internsignal.com/fields.html?s={{ subscriber.id }})", "",
+              "**On your free week?** It ends on its own. To keep the alerts, they're $9.99 a month: "
+              "[keep instant alerts](https://internsignal.com/?src=em-alert#pricing)", "",
+              # Buttondown puts its own "unsubscribe" link under every email, and that never touches Stripe billing.
+              "**Paying for alerts?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
+              "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/)."]
+    first = roles[0]
+    subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{n - 1} more)" if n > 1 else "")
+    return subject[:140], "\n".join(lines)
+
+ids = tag_ids()
 status = "about_to_send" if MODE == "send" else "draft"
-req = urllib.request.Request(
-    "https://api.buttondown.com/v1/emails",
-    # Instant alerts go only to paying buyers (season pass or bundle, tagged by the playbook webhook)
-    # and to anyone in a free month earned through invites (tagged by the referral function).
-    data=json.dumps({"subject": subject[:140], "body": body, "status": status,
-                     "filters": {"predicate": "or", "groups": [], "filters": [
-                         {"field": "subscriber.tags", "operator": "contains", "value": t} for t in alert_tags]}}).encode(),
-    headers=SEND_H if status == "about_to_send" else H,
-)
-try:
-    with urllib.request.urlopen(req, timeout=30) as r:
-        print("buttondown", r.status, status)
-except urllib.error.HTTPError as e:
-    # A refusal means nothing was sent, so it's safe to try these again on the next run.
-    json.dump([{**p, "queued_at": p.get("queued_at", time.time())} for p in new], open(UNSENT, "w"))
-    print(f"ALERT NOT SENT: buttondown {e.code} {e.read().decode(errors='replace')[:500]}")
+failed = []
+for m in plan(new, waiting):
+    who = audience(m["fields"], ids)
+    label = "+".join(m["fields"]) or "no fields picked"
+    if not who:
+        print(f"nobody to send to ({label}); skipping")
+        continue
+    subject, body = write_email(m["roles"])
+    req = urllib.request.Request(
+        "https://api.buttondown.com/v1/emails",
+        data=json.dumps({"subject": subject, "body": body, "status": status, "filters": who}).encode(),
+        headers=SEND_H if status == "about_to_send" else H,
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print("buttondown", r.status, status, label)
+    except urllib.error.HTTPError as e:
+        # A refusal means nothing was sent to this audience, so it's safe to try it again on the next run.
+        failed.append(m)
+        print(f"ALERT NOT SENT ({label}): buttondown {e.code} {e.read().decode(errors='replace')[:500]}")
+    except urllib.error.URLError as e:
+        # No answer: it may or may not have gone out, so don't risk sending it twice. Carry on with the rest.
+        print(f"no answer from buttondown ({label}): {e.reason}")
+if failed:
+    json.dump(failed, open(UNSENT, "w"))
     sys.exit(1)
 if os.path.exists(UNSENT):
     os.remove(UNSENT)
