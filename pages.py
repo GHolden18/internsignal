@@ -297,7 +297,7 @@ def main():
     co_fields = {k: {f for j in v for f in eng_fields(j)} for k, v in by_co.items()}
     ranked = sorted(by_co, key=lambda k: (-len(by_co[k]), names[k].lower()))
 
-    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/internships/", today)]
+    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/account/", today), (f"{SITE}/internships/", today)]
 
     # ---- company pages ----
     for k in ranked:
