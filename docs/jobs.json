@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:26Z",
+ "updated": "2026-12-23T14:39Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -16638,20 +16638,6 @@
    "posted_at": "2026-12-01T16:44:43-05:00",
    "company": "Samsung Research America",
    "ck": "samsungresearchamericainternship",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sharkninjaoperatingllc:4731594006",
-   "title": "Spring 2027: HR Operations & AI Intern",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T14:00:27-05:00",
-   "company": "SharkNinja",
-   "ck": "sharkninjaoperatingllc",
    "fields": [
     "software"
    ],
@@ -35072,12 +35058,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720208006",
+   "id": "gh:sharkninjaoperatingllc:4720294006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "Needham, MA, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:39:23-04:00",
+   "posted_at": "2026-10-27T12:51:59-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
@@ -35086,12 +35072,12 @@
    "first_seen": "2026-10-27T00:00Z"
   },
   {
-   "id": "gh:sharkninjaoperatingllc:4720294006",
+   "id": "gh:sharkninjaoperatingllc:4720208006",
    "title": "Spring 2027: Industrial Design Co-op (January through June)",
-   "location": "New York, New York, United States",
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720294006",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720208006",
    "posted": "2026-10-27",
-   "posted_at": "2026-10-27T12:51:59-04:00",
+   "posted_at": "2026-10-27T12:39:23-04:00",
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
