@@ -497,7 +497,8 @@ def main():
         "> InternSignal lists engineering internships and co-ops the moment they open on company job boards. "
         f"It checks {int(tracked):,} company job boards every few minutes and sends a free weekly roundup by email. "
         "It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. "
-        "Paid option: instant email alerts for $9.99 a month, cancel anytime.",
+        f"Paid option: an account ({SITE}/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. "
+        "Free for 7 days, then $9.99 a month until cancelled.",
         "",
         f"As of {as_of}: {len(jobs):,} engineering internships and co-ops open at {len(by_co):,} companies.",
         "",
@@ -510,7 +511,8 @@ def main():
         "## More",
         f"- [The Internship Playbook (free): how to land an engineering internship]({SITE}/playbook/)",
         f"- [Every company hiring engineering interns now]({SITE}/internships/)",
-        f"- [Live feed and free weekly roundup signup]({SITE}/)",
+        f"- [Live feed of open roles]({SITE}/)",
+        f"- [Free weekly roundup signup]({SITE}/?start=roundup)",
         f"- [Raw feed of open postings (JSON)]({SITE}/jobs.json)",
         "",
     ]
