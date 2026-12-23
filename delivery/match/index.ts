@@ -237,10 +237,14 @@ async function work() {
 }
 
 // ---------- scanner ----------
-async function sync(open: string[]) {
+async function sync(open: string[], fields: Record<string, string[]> | null) {
   if (open.length > 200) { // a short list means the scanner had a bad run; don't close everything
     await sql`update match_jobs set closed_at = now() where closed_at is null and id <> all(${open})`;
     await sql`update match_jobs set closed_at = null where closed_at is not null and id = any(${open})`;
+  }
+  if (fields) { // sent when the scanner's field rules changed
+    await sql`update match_jobs j set fields = v.f from (select key as id, array(select jsonb_array_elements_text(value)) as f from jsonb_each(${sql.json(fields)})) v
+      where j.id = v.id and j.fields is distinct from v.f`;
   }
   const have = new Set((await sql`select id from match_jobs where facts is not null or tries >= 3`).map((r) => r.id));
   await sql`delete from match_logins where created_at < now() - interval '1 day'`;
@@ -505,7 +509,7 @@ async function handler(req: Request): Promise<Response> {
   if (body.action === "sync" || body.action === "jobs") {
     const key = env("MATCH_KEY") || env("BUTTONDOWN_API_KEY"); // the scanner already holds the Buttondown key, so it can sign with that
     if (!key || !(await verifyStripe(raw, `t=${req.headers.get("x-ts")},v1=${req.headers.get("x-sign")}`, key))) return json({ error: "not allowed" }, 401);
-    if (body.action === "sync") return json(await sync((Array.isArray(body.open) ? body.open : []).map(String).slice(0, 20000)));
+    if (body.action === "sync") return json(await sync((Array.isArray(body.open) ? body.open : []).map(String).slice(0, 20000), body.fields && typeof body.fields === "object" ? body.fields : null));
     return json(await addJobs(Array.isArray(body.jobs) ? body.jobs : []));
   }
   if (body.action === "login") return await login(req, body.email);
