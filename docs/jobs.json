@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:29Z",
+ "updated": "2026-12-23T09:48Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -19014,20 +19014,6 @@
    "ck": "waymo",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "gh:formlabs:8416639",
-   "title": "Software Engineer Intern (Full stack)",
-   "location": "Budapest, Hungary",
-   "url": "https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T05:33:51-05:00",
-   "company": "Formlabs",
-   "ck": "formlabs",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
