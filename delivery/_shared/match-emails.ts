@@ -1,6 +1,6 @@
 // Emails for accounts: the sign-in link and the high alert. withFooter() adds the mailing address and opt-out line.
 import { esc } from "./util.ts";
-import { STRONG } from "./match-rules.ts";
+import { GOOD, STRONG } from "./match-rules.ts";
 
 const BRAND = "InternSignal by Calstead Studios";
 export const ACCOUNT = "https://internsignal.com/account/";
@@ -35,14 +35,14 @@ export function planCancelledEmail(until: string) {
   };
 }
 
-export type Hit = { company: string; title: string; location: string; url: string; score: number; why: string[]; watch: string[] };
+export type Hit = { company: string; title: string; location: string; url: string; score: number; why: string[]; watch: string[]; fix: string };
 export function highAlertEmail(hits: Hit[]) {
   const [first] = hits, strong = first.score >= STRONG, more = hits.length - 1;
-  const label = (h: Hit) => `${h.score >= STRONG ? "Strong match" : "Good match"} · ${h.score}`;
+  const label = (h: Hit) => `${h.score >= STRONG ? "Strong match" : h.score >= GOOD ? "Good match" : "Possible match"} · ${h.score}`;
   return {
-    subject: `${strong ? "High alert" : "Good match"}: ${first.company}, ${first.title}`.slice(0, 120) + (more ? ` (+${more} more)` : ""),
+    subject: `${strong ? "High alert" : first.score >= GOOD ? "Good match" : "Possible match"}: ${first.company}, ${first.title}`.slice(0, 120) + (more ? ` (+${more} more)` : ""),
     text: `${strong ? "This one looks like you." : "This one could fit."}\n\n` + hits.map((h) =>
-      `${label(h)}\n${h.title}\n${h.company}, ${h.location || "location not listed"}\n${h.why.map((w) => `+ ${w}`).join("\n")}${h.watch.length ? "\n" + h.watch.map((w) => `! ${w}`).join("\n") : ""}\nApply: ${h.url}`).join("\n\n")
+      `${label(h)}\n${h.title}\n${h.company}, ${h.location || "location not listed"}\n${h.why.map((w) => `+ ${w}`).join("\n")}${h.watch.length ? "\n" + h.watch.map((w) => `! ${w}`).join("\n") : ""}${h.fix ? `\nFix this first: ${h.fix}` : ""}\nApply: ${h.url}`).join("\n\n")
       + `\n\nScores come from AI comparing your profile with the posting. It can miss things, so read the posting before you apply.\nSee all your matches or change what you get: ${ACCOUNT}`,
     html: page(`<h1 style="font-size:26px;letter-spacing:-.02em;margin:0 0 18px">${strong ? "This one looks like you." : "This one could fit."}</h1>
 ` + hits.map((h) => `<div style="margin:0 0 16px;padding:20px;background:#fff;border:1px solid #dbe3ef;border-radius:12px">
@@ -51,6 +51,7 @@ export function highAlertEmail(hits: Hit[]) {
 <p style="margin:2px 0 12px;color:#475569">${esc(h.company)} · ${esc(h.location || "location not listed")}</p>
 ${h.why.map((w) => `<p style="margin:0 0 6px"><span style="color:#0a7a3e;font-weight:700">&#10003;</span> ${esc(w)}</p>`).join("")}
 ${h.watch.map((w) => `<p style="margin:0 0 6px;color:#7a4b00"><b>Check:</b> ${esc(w)}</p>`).join("")}
+${h.fix ? `<p style="margin:12px 0 0;padding:12px 14px;background:#eef4ff;border-radius:8px"><b>Fix this before you apply:</b> ${esc(h.fix)}</p>` : ""}
 <p style="margin:16px 0 0">${button(h.url, "See the posting")}</p></div>`).join("\n")
       + `<p style="margin:0 0 10px;color:#5b6475;font-size:14px">Scores come from AI comparing your profile with the posting. It can miss things, so read the posting before you apply.</p>
 <p style="margin:0;font-size:14px"><a href="${ACCOUNT}" style="color:#1b66dc">See all your matches, or change what you get</a></p>`),
