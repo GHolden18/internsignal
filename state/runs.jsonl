@@ -424,3 +424,4 @@
 {"at": "2026-12-23T06:18Z", "companies_ok": 13, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T06:19Z", "companies_ok": 6, "companies_failed": 3, "new": 3, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T07:18Z", "companies_ok": 12, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
+{"at": "2026-12-23T07:26Z", "companies_ok": 10, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}

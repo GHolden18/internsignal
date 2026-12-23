@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 206,
+ "postings_measured": 207,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 67,
@@ -20,6 +20,7 @@
   "BGE": 3,
   "Bertelsmann": 354,
   "Bosch": 168,
+  "Boskalis": 3,
   "Braze": 4,
   "Celonis": 2,
   "Centerfield": 0,
@@ -91,5 +92,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T07:18Z"
+ "updated": "2026-12-23T07:26Z"
 }

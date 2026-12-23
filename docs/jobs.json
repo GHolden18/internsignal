@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T07:18Z",
+ "updated": "2026-12-23T07:26Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "sr:Boskalis:744000168686229",
+   "title": "Internship Boskalis Academy",
+   "location": "Papendrecht, ZH, NL",
+   "url": "https://jobs.smartrecruiters.com/Boskalis/744000168686229",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T07:23:21.255Z",
+   "company": "Boskalis",
+   "ck": "boskalis",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T07:26Z"
+  },
   {
    "id": "sr:Continental:744000168682319",
    "title": "Working Student - Administration & Internal Communications for Quality Management (m/f/d) - REF101393Y",
@@ -7926,20 +7940,6 @@
    "posted_at": "2026-12-14T08:08:39.898Z",
    "company": "Colliers",
    "ck": "colliersinternationalemea",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Boskalis:744000166970459",
-   "title": "Internship Learning & Development",
-   "location": "Papendrecht, ZH, NL",
-   "url": "https://jobs.smartrecruiters.com/Boskalis/744000166970459",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T14:58:14.188Z",
-   "company": "Boskalis",
-   "ck": "boskalis",
    "fields": [
     "other"
    ],
