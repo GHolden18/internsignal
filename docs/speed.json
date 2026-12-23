@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 245,
+ "postings_measured": 246,
  "median_min": 3,
  "p90_min": 304,
  "within_60_min_pct": 71,
@@ -108,5 +108,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T21:53Z"
+ "updated": "2026-12-23T22:04Z"
 }

@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T21:53Z",
+ "updated": "2026-12-23T22:04Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:sharkninjaoperatingllc:4723161006",
+   "title": "Summer 2027 Electrical Engineering Intern (May to August)",
+   "location": "Needham, MA, United States",
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T17:04:03-05:00",
+   "company": "SharkNinja",
+   "ck": "sharkninjaoperatingllc",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T22:04Z"
+  },
   {
    "id": "sr:AECOM2:744000168814919",
    "title": "Civil/Transportation Engineering Intern/Co-op",
