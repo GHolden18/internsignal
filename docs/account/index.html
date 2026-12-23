@@ -23,7 +23,6 @@
   .top .wrap { position:relative; }
   nav { display:flex; align-items:center; gap:14px; padding:26px 0; }
   .brand { display:flex; align-items:center; gap:10px; margin-right:auto; color:#eef2f8; text-decoration:none; font:700 20px "Inter Tight",Inter,sans-serif; }
-  nav .who { color:#c8d3e3; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   button, .btn { font:600 15px/1.2 Inter,sans-serif; padding:12px 18px; min-height:44px; border-radius:8px; border:1px solid transparent; background:var(--ink); color:#fff; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center; gap:8px; }
   button:disabled { opacity:.55; cursor:default; }
   .blue { background:var(--accent); } .line { background:#fff; color:var(--ink); border-color:#b6c2d2; } .line:hover { border-color:var(--ink); }
@@ -68,17 +67,20 @@
   .blk .hd { display:flex; gap:12px; align-items:start; } .blk .hd > div { flex:1; min-width:0; } .blk b { font-weight:600; } .blk .meta { color:var(--muted); font-size:14.5px; } .blk ul { margin:8px 0 0; padding-left:20px; color:#334155; font-size:15px; } .blk .hd button { padding:8px 14px; min-height:38px; font-size:14px; }
   .toggle { display:flex; gap:12px; align-items:flex-start; padding:12px 0; cursor:pointer; } .toggle input { flex:none; width:22px; height:22px; margin:1px 0 0; accent-color:var(--accent); } .toggle span { font-weight:600; } .toggle small { display:block; color:#5f6f86; font-weight:400; font-size:14px; }
   .bar { position:sticky; bottom:0; display:flex; align-items:center; gap:16px; margin:0 -20px; padding:14px 20px; background:rgba(247,248,250,.95); border-top:1px solid var(--line); } .bar .msg { margin:0; }
+  #menu { position:absolute; z-index:5; top:78px; right:max(20px,calc((100% - 1040px) / 2)); width:min(380px,calc(100% - 40px)); box-shadow:0 24px 60px -16px rgba(7,9,13,.55); } #menu p { margin:0 0 14px; color:#334155; font-size:15px; } #menu p.as { color:var(--muted); font-size:14px; overflow-wrap:anywhere; } #menu .msg { margin:0; min-height:0; } #menu .msg:not(:empty) { margin:0 0 12px; } #menu .msg.bad { color:#b42318; } #menu .msg.good { color:#0a7a3e; }
+  .plan { border:1px solid var(--line); border-radius:12px; padding:16px; margin:0 0 12px; background:#f7faff; } .plan b.t { display:block; font:700 20px "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; margin:0 0 4px; } .plan button, .plan .btn, #del button { width:100%; margin-top:8px; } #menu .plan p { margin:0 0 6px; }
+  .rows button { display:flex; width:100%; justify-content:flex-start; background:none; color:var(--ink); border-radius:8px; padding:12px 10px; font-weight:500; } .rows button:hover { background:#eef2f8; } .rows .red { color:#b42318; } .stop { background:#b42318; } #del { border-top:1px solid var(--line); padding-top:14px; margin-top:6px; }
   footer { padding:28px 0 48px; color:#5f6f86; font-size:13.5px; } footer button { font-size:13.5px; padding:4px 0; min-height:0; color:#b42318; }
   .spin { width:16px; height:16px; border-radius:50%; border:2px solid currentColor; border-right-color:transparent; animation:s .8s linear infinite; display:inline-block; vertical-align:-2px; } @keyframes s { to { transform:rotate(1turn); } }
   @media (max-width:820px) { .out { grid-template-columns:1fr; gap:32px; align-items:start; padding-top:16px; } }
-  @media (max-width:640px) { nav { padding:18px 0; } nav .who { display:none; } .g { grid-template-columns:1fr; } .card { padding:18px; } .match { grid-template-columns:1fr; gap:8px; } .match .sc { display:flex; align-items:baseline; gap:10px; } .match .num { font-size:34px; } .stats div { padding-left:12px; } .stats .num { font-size:26px; } .stats .mono { font-size:10px; letter-spacing:.04em; } .tabs button { flex:1; } }
+  @media (max-width:640px) { nav { padding:18px 0; } .g { grid-template-columns:1fr; } .card { padding:18px; } .match { grid-template-columns:1fr; gap:8px; } .match .sc { display:flex; align-items:baseline; gap:10px; } .match .num { font-size:34px; } .stats div { padding-left:12px; } .stats .num { font-size:26px; } .stats .mono { font-size:10px; letter-spacing:.04em; } .tabs button { flex:1; } }
   @media (prefers-reduced-motion:reduce) { .spin { animation-duration:3s; } }
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap">
   <nav aria-label="Account"><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
-    <span class="who" id="who"></span><button class="pill" id="signout" type="button" hidden>LOG OUT</button></nav>
+    <button class="pill" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu" hidden>ACCOUNT <span aria-hidden="true">▾</span></button></nav>
   <div class="out" id="out" role="main" hidden>
     <div><h1>Welcome back.</h1>
       <p>Log in to see your matches, update your résumé or change what you're looking for.</p>
@@ -99,11 +101,17 @@
   <div id="in-top" hidden><div class="hello"><h1 id="hi">Welcome.</h1><p id="state" role="status"></p></div>
     <div class="stats"><div><span class="num" id="n-strong">0</span><span class="mono">Strong matches</span></div><div><span class="num" id="n-roles">0</span><span class="mono">Open roles</span></div><div><span class="num" id="n-alert">Off</span><span class="mono">High alerts</span></div></div></div>
 </div></div>
+<section class="card" id="menu" aria-label="Account" tabindex="-1" hidden>
+  <p class="as">Logged in as <b id="who"></b></p>
+  <div class="plan" id="plan"></div><p class="msg" id="plan-msg" role="status"></p>
+  <div class="rows"><button type="button" id="signout">Log out</button><button type="button" class="red" id="delete">Delete my account</button></div>
+  <div id="del" hidden><b>Delete your account?</b><p>Your profile, résumé and matches are erased for good. If you have a plan, it stops today and you won't be charged again. Past charges aren't refunded.</p><button type="button" class="stop" id="del-yes">Delete my account</button><button type="button" class="line" id="del-no">Keep it</button><p class="msg bad" id="del-msg" role="alert"></p></div>
+</section>
 <main class="wrap" id="in" hidden>
   <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
-    <div class="note" id="owes" hidden><div><b>Your last payment didn't go through.</b><span>Update your card and your matches come back. Your profile is safe.</span></div><a class="btn" href="/billing/">Update my card</a></div>
-    <div class="note" id="upsell" hidden><div><b>Your matches come with a plan.</b><span>Free for 7 days, then $9.99 a month until you cancel.</span><span>Already paying? You're logged in as <b id="as"></b>. Log out and use the email on your receipt.</span></div><a class="btn" href="/start/?go=offer">Start my free week</a></div>
+    <div class="note" id="owes" hidden><div><b>Your last payment didn't go through.</b><span>Update your card and your matches come back. Your profile is safe.</span></div><button type="button" data-plan="card">Update my card</button></div>
+    <div class="note" id="upsell" hidden><div><b>Your matches come with premium.</b><span id="up-price"></span><span>Already paying? You're logged in as <b id="as"></b>. Log out and use the email on your receipt.</span></div><a class="btn" id="up-go" href="/start/?go=offer">Upgrade to premium</a></div>
     <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="strong"><span>Strong only</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label></fieldset>
     <div id="list"></div><p class="hint">Scores come from AI comparing your profile with each posting. It can miss things, so read the posting before you apply.</p>
   </section>
@@ -134,8 +142,7 @@
       <label class="toggle"><input type="checkbox" id="only"><span>Send only high alerts<small>Stops the regular alert for every new role in your fields.</small></span></label></section>
     <div class="bar"><button class="blue" id="save">Save and find my matches</button><p class="msg" id="save-msg" role="status"></p></div>
   </form>
-  <footer><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/billing/">Billing</a> · <a href="/privacy.html">Privacy</a> · <button class="text" type="button" id="delete">Delete my account</button>
-    <div class="card" id="del" style="margin-top:12px" hidden><b>Delete your profile, résumé blocks and matches?</b><p>This can't be undone. It doesn't cancel a paid plan: do that on <a href="/billing/">your billing page</a>.</p><button type="button" id="del-yes" style="background:#b42318;color:#fff;padding:12px 18px;min-height:44px">Delete it all</button> <button type="button" class="line" id="del-no" style="color:var(--ink);padding:12px 18px;min-height:44px">Keep it</button><p class="msg bad" id="del-msg" role="alert"></p></div></footer>
+  <footer><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/privacy.html">Privacy</a></footer>
 </main>
 <script>
 const API = window.IS_API || "https://zlndifxflsisksppjnso.supabase.co/functions/v1/match";
@@ -172,7 +179,7 @@ async function api(body) {
 const say = (id, m, kind) => { $(id).className = "msg " + (kind || ""); $(id).textContent = m || ""; };
 
 // ---- signed out ----
-function showOut(part) { $("out").hidden = false; $("in").hidden = $("in-top").hidden = $("signout").hidden = true; $("who").textContent = ""; for (const p of ["login", "sent", "arrive"]) $(p).hidden = p !== (part || "login"); }
+function showOut(part) { $("out").hidden = false; $("in").hidden = $("in-top").hidden = $("menu-btn").hidden = $("menu").hidden = true; $("who").textContent = ""; for (const p of ["login", "sent", "arrive"]) $(p).hidden = p !== (part || "login"); }
 $("login").onsubmit = async e => {
   e.preventDefault(); say("login-msg"); const email = $("email").value.trim(); $("login-go").disabled = true;
   try { await api({ action: "login", email }); waiting.set(email); showSent(email); } catch (x) { say("login-msg", x.message, "bad"); }
@@ -205,7 +212,54 @@ $("arrive-go").onclick = async () => {
   }
   $("arrive-go").disabled = false;
 };
-$("signout").onclick = async () => { try { await api({ action: "signout" }); } catch (e) {} session = ""; store.set(""); location.reload(); };
+$("signout").onclick = async () => { dirty = false; try { await api({ action: "signout" }); } catch (e) {} session = ""; store.set(""); location.reload(); };
+
+// ---- the Account menu: plan, card, log out, delete ----
+let wantBilling = location.hash === "#billing", plan = null;
+if (wantBilling) history.replaceState(null, "", location.pathname);
+// The free week is for a first plan. Someone coming back goes straight to the monthly plan.
+const offer = again => again
+  ? { price: "$9.99 a month until you cancel.", label: "Turn premium back on", href: "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?prefilled_email=" + encodeURIComponent(me.email) }
+  : { price: "Free for 7 days, then $9.99 a month until you cancel.", label: "Upgrade to premium", href: "/start/?go=offer" };
+function menu(open) {
+  $("menu").hidden = !open; $("menu-btn").setAttribute("aria-expanded", open); $("del").hidden = true;
+  if (open) { $("menu").focus({ preventScroll: true }); getPlan({ action: "billing" }); }
+}
+const day = iso => iso ? new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric" }) : "";
+function drawPlan(sure) {
+  const d = plan, till = day(d.until), o = offer(d.again), b = (k, t, c) => `<button type="button" class="${c || "line"}" data-plan="${k}">${t}</button>`;
+  const manage = b("card", "Update my card") + b("receipts", "See my receipts");
+  const [title, text, acts] = sure ? ["Cancel your plan?", d.state === "owes" ? "It stops today, and we won't try your card again." : `You keep your matches and alerts until ${till}. After that they stop, and you won't be charged again.`, b("cancel", "Yes, cancel my plan", "stop") + b("back", "Keep my plan")]
+    : d.state === "trial" ? ["Premium: free week", `Your first $9.99 charge, plus any sales tax, is on ${till}. Cancel before then and pay nothing.`, manage + b("ask", "Cancel my plan")]
+    : d.state === "active" ? ["Premium", `$9.99 a month plus any sales tax. Next charge: ${till}.`, manage + b("ask", "Cancel my plan")]
+    : d.state === "ending" ? ["Premium, cancelled", `You keep it until ${till}. You won't be charged again.`, b("keep", "Keep my plan after all", "blue") + b("receipts", "See my receipts")]
+    : d.state === "owes" ? ["Your payment didn't go through", "Your matches and high alerts are paused until your card is updated.", b("card", "Update my card", "blue") + b("receipts", "See my receipts") + b("ask", "Cancel my plan")]
+    : d.state === "free" ? ["Premium, free for now", "You're not being charged.", ""]
+    : d.state === "none" ? ["You're not on premium", "Get your matches, high alerts and instant alerts. " + o.price, `<a class="btn blue" href="${esc(o.href)}">${o.label}</a>`]
+    : ["We couldn't load your plan", "Try again in a minute, or manage it on our payment company's page.", b("retry", "Try again") + b("receipts", "Open the payment page")];
+  $("plan").innerHTML = `<b class="t">${title}</b><p>${esc(text)}</p>${acts}`;
+}
+async function getPlan(body, done) {
+  say("plan-msg"); if (!plan || body.action === "billing") $("plan").innerHTML = '<p style="margin:0"><span class="spin"></span> Loading your plan</p>'; else $("plan").querySelectorAll("button").forEach(b => { b.disabled = true; });
+  try { plan = await api(body); drawPlan(); if (done) { say("plan-msg", done, "good"); $("menu").focus({ preventScroll: true }); refresh(); } }
+  catch (x) { if (!me) return; plan ||= { state: "unknown" }; drawPlan(); say("plan-msg", x.message, "bad"); }
+}
+async function refresh() { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan, owes: d.owes, again: d.again }); head(); drawMatches(); } catch (e) {} }
+$("menu-btn").onclick = () => menu($("menu").hidden);
+addEventListener("keydown", e => { if (e.key === "Escape" && !$("menu").hidden) { menu(false); $("menu-btn").focus(); } });
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-plan]"), k = b && b.dataset.plan;
+  if (!k) { if (!$("menu").hidden && !e.target.closest("#menu, #menu-btn") && document.contains(e.target)) menu(false); return; }
+  if (k === "ask" || k === "back") { drawPlan(k === "ask"); $("plan").querySelector("button").focus(); }
+  if (k === "retry") getPlan({ action: "billing" });
+  if (k === "cancel") getPlan({ action: "cancel" }, "Your plan is cancelled.");
+  if (k === "keep") getPlan({ action: "keep" }, "Your plan is back on.");
+  if (k === "card" || k === "receipts") {
+    b.disabled = true;
+    try { location.href = (await api({ action: "portal", card: k === "card" })).url; } catch (x) { menu(true); say("plan-msg", x.message, "bad"); }
+    setTimeout(() => { b.disabled = false; }, 4000);
+  }
+});
 
 // ---- signed in ----
 function tab(t) { for (const k of ["m", "p"]) { $("t-" + k).setAttribute("aria-selected", k === t); $("t-" + k).tabIndex = k === t ? 0 : -1; $("p-" + k).hidden = k !== t; } }
@@ -214,18 +268,18 @@ document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.tes
 
 async function load() {
   me = await api({ action: "me" });
-  $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("signout").hidden = false; $("who").textContent = me.email;
+  $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("menu-btn").hidden = false; $("who").textContent = me.email; if (wantBilling) { wantBilling = false; menu(true); }
   fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait();
 }
 function head() {
   const name = me.profile.name.split(" ")[0], strong = me.matches.filter(m => m.score >= 80 && m.mark !== "applied").length;
   $("hi").textContent = name ? "Hi, " + name + "." : "Welcome.";
-  $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : me.owes ? "Your matches are paused until your card is updated." : !me.plan ? (me.ready ? "Your profile is saved. Start your free week to see your matches." : "This email doesn't have a plan yet.") : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
+  $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : me.owes ? "Your matches are paused until your card is updated." : !me.plan ? (me.again ? "Your plan has ended. Turn it back on to see your matches." : me.ready ? "Your profile is saved. Upgrade to see your matches." : "This email isn't on premium yet.") : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
   $("n-strong").textContent = strong; $("n-roles").textContent = me.roles.toLocaleString("en-US"); $("n-alert").textContent = me.ready && me.ping && me.plan ? "On" : "Off";
-  $("upsell").hidden = me.plan || me.owes; $("owes").hidden = !me.owes; $("as").textContent = me.email;
-  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : me.owes ? 'High alerts are paused until <a href="/billing/">your card is updated</a>.' : 'High alerts come with a plan: free for 7 days, then $9.99 a month until you cancel. <a href="/start/?go=offer">Start my free week</a>';
+  $("upsell").hidden = me.plan || me.owes; $("owes").hidden = !me.owes; $("as").textContent = me.email; const o = offer(me.again); $("up-price").textContent = o.price; $("up-go").textContent = o.label; $("up-go").href = o.href;
+  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : me.owes ? 'High alerts are paused until <button type="button" class="text" data-plan="card" style="padding:0;min-height:0">your card is updated</button>.' : `High alerts come with premium. ${esc(offer(me.again).price)} <a href="${esc(offer(me.again).href)}">${offer(me.again).label}</a>`;
 }
-function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan, owes: d.owes }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
+function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan, owes: d.owes, again: d.again }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
 
 function drawMatches() {
   const show = document.querySelector("[name=show]:checked").value;
@@ -316,7 +370,7 @@ $("p-p").onsubmit = async e => {
   $("save").disabled = false;
 };
 $("delete").onclick = () => { $("del").hidden = false; $("del-no").focus(); }; $("del-no").onclick = () => { $("del").hidden = true; $("delete").focus(); };
-$("del-yes").onclick = async () => { try { await api({ action: "delete" }); session = ""; store.set(""); dirty = false; location.href = "/"; } catch (x) { say("del-msg", x.message, "bad"); } };
+$("del-yes").onclick = async () => { say("del-msg"); $("del-yes").disabled = true; try { await api({ action: "delete" }); session = ""; store.set(""); dirty = false; location.href = "/"; } catch (x) { say("del-msg", x.message, "bad"); } $("del-yes").disabled = false; };
 
 const token = (location.hash.match(/^#t=([\w-]{20,})$/) || [])[1];
 if (token) { history.replaceState(null, "", location.pathname); showOut("arrive"); }

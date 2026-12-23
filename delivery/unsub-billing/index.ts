@@ -17,12 +17,12 @@ const WEEK = 7 * 864e5;
 export function stillBilledEmail() {
   return {
     subject: "Your InternSignal plan is still active",
-    text: `You unsubscribed, so we've stopped sending you internship alerts. Your $9.99 a month plan is separate, and it's still active.\n\nTo stop being charged, cancel on your billing page: ${PORTAL}\nSign in with this email address. You'll get a sign-in link from Calstead Studios, our parent company.\n\nAlready cancelled? You can ignore this.\nUnsubscribed by accident? Reply to this email and we'll turn your alerts back on.\n\nInternSignal by Calstead Studios · internsignal.com`,
+    text: `You unsubscribed, so we've stopped sending you internship alerts. Your $9.99 a month plan is separate, and it's still active.\n\nTo stop being charged, cancel on your account page: ${PORTAL}\nLog in with this email address. We'll email you a code.\n\nAlready cancelled? You can ignore this.\nUnsubscribed by accident? Reply to this email and we'll turn your alerts back on.\n\nInternSignal by Calstead Studios · internsignal.com`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">Your paid plan is still active.</p>
 <p>You unsubscribed, so we've stopped sending you internship alerts. Your $9.99 a month plan is separate, and <b>you'll keep being charged until you cancel it</b>.</p>
-<p style="margin:20px 0"><a href="${PORTAL}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Cancel on your billing page</a></p>
-<p>Sign in with this email address. You'll get a sign-in link from Calstead Studios, our parent company.</p>
+<p style="margin:20px 0"><a href="${PORTAL}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Cancel on your account page</a></p>
+<p>Log in with this email address. We'll email you a code.</p>
 <p>Already cancelled? You can ignore this.<br>Unsubscribed by accident? Reply to this email and we'll turn your alerts back on.</p>
 <p style="color:#64748b;font-size:13px;margin-top:28px">InternSignal by Calstead Studios · internsignal.com</p></div>`,
   };

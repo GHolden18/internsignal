@@ -76,13 +76,13 @@ export function monthlyEmail(code?: string) {
   const inner = `<p style="margin:0 0 16px">Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes. No confirmation step needed.</p>
 <div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">$9.99 a month, cancel anytime</p>
-<p style="margin:0">Your plan renews each month until you cancel. To cancel or update your card, go to <a href="${PORTAL}" style="color:#1F6FEB">your billing page</a> and sign in with this email. Alerts keep coming until the end of the month you've paid for.</p>
-<p style="margin:10px 0 0"><b>Unsubscribing from our emails doesn't cancel your plan.</b> It stops the alerts, but you'd still be charged until you cancel on the billing page.</p></div>
+<p style="margin:0">Your plan renews each month until you cancel. To cancel or update your card, go to <a href="${PORTAL}" style="color:#1F6FEB">your account page</a> and log in with this email. Alerts keep coming until the end of the month you've paid for.</p>
+<p style="margin:10px 0 0"><b>Unsubscribing from our emails doesn't cancel your plan.</b> It stops the alerts, but you'd still be charged until you cancel on your account page.</p></div>
 ${inv.html}<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sender to your contacts so alerts don't land in spam.</p>`;
   const text = [heading, "",
     "Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes.", "",
-    "$9.99 a month, renews monthly until you cancel. Cancel or update your card anytime: " + PORTAL + " (sign in with this email).", "",
-    "Unsubscribing from our emails doesn't cancel your plan. It stops the alerts, but you'd still be charged until you cancel on the billing page.", "", ...inv.text,
+    "$9.99 a month, renews monthly until you cancel. Cancel or update your card anytime: " + PORTAL + " (log in with this email).", "",
+    "Unsubscribing from our emails doesn't cancel your plan. It stops the alerts, but you'd still be charged until you cancel on your account page.", "", ...inv.text,
     "Questions? Reply to this email.", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
   return { subject: "Your InternSignal instant alerts are on", html: shell(heading, inner, NAMES.monthly), text };
 }
@@ -99,7 +99,7 @@ export function trialEmail(endsAt: string, subId?: string, code?: string) {
 <p style="margin:0 0 6px;font-weight:600">Free until ${day}, then $9.99 a month</p>
 <p style="margin:0">You haven't been charged. On ${day} your card will be charged $9.99 plus any sales tax, and again each month until you cancel. We'll email you 3 days before the first charge.</p>
 <p style="margin:10px 0 0"><b>Don't want to keep it?</b> Cancel online before ${day} and you won't pay anything. You keep the alerts for the rest of the week.</p>
-<p style="margin:14px 0 0"><a href="${PORTAL}" style="color:#1F6FEB;font-weight:600">Cancel or manage your plan</a> (sign in with this email)</p>
+<p style="margin:14px 0 0"><a href="${PORTAL}" style="color:#1F6FEB;font-weight:600">Cancel or manage your plan</a> (log in with this email)</p>
 <p style="margin:10px 0 0"><b>Unsubscribing from our emails doesn't cancel your plan.</b></p></div>
 ` + (fields ? `<p style="margin:0 0 16px">Too many, or the wrong kind? <a href="${esc(fields)}" style="color:#1F6FEB">Change your fields</a> anytime.</p>
 ` : "")
@@ -107,7 +107,7 @@ export function trialEmail(endsAt: string, subId?: string, code?: string) {
   const text = [heading, "", "When a new engineering internship or co-op opens at a company we track, we'll email this address, usually within minutes.", "",
     `See your matches: ${ACCOUNT} (log in with this email; there's no password, we email you a link).`, "",
     `Free until ${day}, then $9.99 a month. You haven't been charged. On ${day} your card will be charged $9.99 plus any sales tax, and again each month until you cancel. We'll email you 3 days before the first charge.`, "",
-    `Don't want to keep it? Cancel online before ${day} and you won't pay anything: ${PORTAL} (sign in with this email).`, "",
+    `Don't want to keep it? Cancel online before ${day} and you won't pay anything: ${PORTAL} (log in with this email).`, "",
     "Unsubscribing from our emails doesn't cancel your plan.", "", ...(fields ? ["Change your fields: " + fields, ""] : []), ...inv.text, "Questions? Reply to this email.", "", FOOT].join("\n");
   return { subject: `Your free week is on. First charge ${day} unless you cancel`, html: shell(heading, inner, null), text };
 }
@@ -119,9 +119,9 @@ export function trialEndingEmail(endsAt: string, free: "week" | "month" = "week"
 <p style="margin:0 0 16px"><b>Want to keep them?</b> You don't need to do anything.</p>
 <p style="margin:0 0 16px"><b>Don't want to?</b> Cancel before ${day} and you won't be charged. You'll still get the free roundup every Monday.</p>
 <p style="margin:24px 0"><a href="${PORTAL}" style="background:#1F6FEB;color:#fff;text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:600;display:inline-block">Cancel or manage my plan</a></p>
-<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Sign in with this email address. You'll get a sign-in link from Calstead Studios, our parent company. Unsubscribing from our emails doesn't cancel your plan.</p>`;
+<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Log in with this email address. Unsubscribing from our emails doesn't cancel your plan.</p>`;
   const text = [heading, "", `On ${day} your card will be charged $9.99 plus any sales tax for a month of instant alerts, and again each month until you cancel.`, "",
-    "Want to keep them? You don't need to do anything.", "", `Don't want to? Cancel before ${day} and you won't be charged: ${PORTAL} (sign in with this email).`, "",
+    "Want to keep them? You don't need to do anything.", "", `Don't want to? Cancel before ${day} and you won't be charged: ${PORTAL} (log in with this email).`, "",
     "Unsubscribing from our emails doesn't cancel your plan.", "", "Questions? Reply to this email.", "", FOOT].join("\n");
   return { subject: `Reminder: your free ${free} ends ${day}, then $9.99 a month`, html: shell(heading, inner, null), text };
 }
@@ -129,9 +129,9 @@ export function trialEndingEmail(endsAt: string, free: "week" | "month" = "week"
 /** Sent when a monthly plan ends (cancelled, or payment failed for good). */
 export function endedEmail() {
   const heading = "Your InternSignal plan has ended.";
-  const inner = `<p style="margin:0 0 16px">Your matches and instant alerts are off, and you won't be charged again. Your profile is still saved.</p>
+  const inner = `<p style="margin:0 0 16px">Your matches and instant alerts are off, and you won't be charged again.</p>
 <p style="margin:0 0 16px">Want them back? <a href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03" style="color:#1F6FEB">Restart your plan</a> anytime, with this email address.</p>`;
-  const text = [heading, "", "Your matches and instant alerts are off, and you won't be charged again. Your profile is still saved.", "",
+  const text = [heading, "", "Your matches and instant alerts are off, and you won't be charged again.", "",
     "Restart anytime, with this email address: https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
   return { subject: "Your InternSignal plan has ended", html: shell(heading, inner, NAMES.monthly), text };
 }

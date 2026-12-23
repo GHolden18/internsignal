@@ -182,6 +182,10 @@ they want. Each new role is compared with every profile, and a strong fit sends 
   (`STRIPE_API_KEY`), so a failed card or a cancelled plan hides the matches even if a webhook is missed. Checked again
   every 30 minutes, or at once when Stripe says a plan ended. Free months and club months are Buttondown tags. To give
   someone an account, set `plan_on = true, plan_checked = '2099-01-01'`.
+- **Account menu** (top right of `docs/account/`; `/billing/` opens it): upgrade, next charge, cancel, undo a cancel, card,
+  receipts, log out, delete. Cancelling runs to the end of what's paid for. Deleting an account stops the plan at once
+  first, and refuses to delete if Stripe doesn't confirm. Card and receipts open Stripe's page already signed in, which
+  needs "Customer portal: write" on the restricted `STRIPE_API_KEY`; without it people sign in there with an emailed code.
 - **Résumé**: the file goes to the AI once and is not stored. The student checks the blocks before anything is saved.
 - **Jobs**: `match_push.py` runs at the end of every `notify.py`. It signs its requests with `MATCH_KEY`, or with
   `BUTTONDOWN_API_KEY` if that isn't set, which the scanner and the function both already have (they must be the same key).
