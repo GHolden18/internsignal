@@ -231,3 +231,4 @@
 {"id": "gh:detroitlions:4765447005", "company": "Detroit Lions", "title": "Equipment Intern", "posted_at": "2026-12-23T09:25:48-05:00", "first_seen": "2026-12-23T14:26Z", "lag_min": 0, "suspect": false}
 {"id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130", "company": "REGENT", "title": "Hydrodynamics Engineering Intern", "posted_at": "2026-12-23T14:52:38.327+00:00", "first_seen": "2026-12-23T14:55Z", "lag_min": 2, "suspect": false}
 {"id": "lv:kepler:cffcc83a-eae1-4a8e-bbf7-f7b81a35b803", "company": "Kepler Communications", "title": "Flight Software Engineering Intern (May 2027) (4 months)", "posted_at": "2026-12-09T16:16:37.019000+00:00", "first_seen": "2026-12-23T15:00Z", "lag_min": 20083, "suspect": true}
+{"id": "gh:engelhart:8511545", "company": "Engelhart", "title": "NA Power & Gas Research Internship", "posted_at": "2026-12-23T10:33:04-05:00", "first_seen": "2026-12-23T15:36Z", "lag_min": 3, "suspect": false}

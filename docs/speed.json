@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 217,
+ "postings_measured": 218,
  "median_min": 4,
  "p90_min": 354,
  "within_60_min_pct": 67,
@@ -37,6 +37,7 @@
   "DLH": 2,
   "Detroit Lions": 1,
   "Divergent": 1,
+  "Engelhart": 3,
   "Eulerity": 5,
   "Eurofins": 116,
   "Exowatt": 1,
@@ -96,5 +97,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T15:34Z"
+ "updated": "2026-12-23T15:36Z"
 }
