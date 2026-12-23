@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:56Z",
+ "updated": "2026-12-23T16:02Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -411,20 +411,6 @@
     "software"
    ],
    "first_seen": "2026-12-22T22:00Z"
-  },
-  {
-   "id": "gh:dlhcorporation:5318777007",
-   "title": "Fire Protection Engineer Intern (1555)",
-   "location": "Bethesda, Maryland",
-   "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5318777007",
-   "posted": "2026-12-22",
-   "posted_at": "2026-12-22T16:40:36-05:00",
-   "company": "DLH",
-   "ck": "dlhcorporation",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-22T21:43Z"
   },
   {
    "id": "gh:mongodb:8446170",
