@@ -1,5 +1,5 @@
 /* Shared look for the generated /internships/ pages (pages.py). Matches the home page. */
-:root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1f6feb; }
+:root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1b66dc; }
 * { box-sizing:border-box; }
 body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:var(--ink); background:var(--bg); }
 a { color:var(--accent); }
@@ -44,3 +44,5 @@ footer { margin-top:40px; font-size:13px; color:var(--muted); }
   .row { grid-template-columns:minmax(0,1fr) auto; } .loc { grid-column:1; grid-row:2; } .age { grid-row:1 / span 2; grid-column:2; }
   .cta { grid-template-columns:1fr; } .cta input { flex:1 1 100%; width:auto; }
 }
+
+:focus-visible { outline:3px solid var(--accent); outline-offset:2px; } .top :focus-visible, .cta :focus-visible { outline-color:#fff; }

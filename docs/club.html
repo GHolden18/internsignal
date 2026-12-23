@@ -37,13 +37,13 @@
   .left { font-size:17px; margin:0; } .left b { font-weight:600; }
   .steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:#475569; }
   .steps li { counter-increment:s; border-top:2px solid #1f6feb; padding-top:10px; }
-  .steps li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:#1f6feb; margin-bottom:4px; }
+  .steps li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:#1b66dc; margin-bottom:4px; }
   .steps b { color:#0f172a; font-weight:600; }
   .done { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 90% at 100% 0%,rgba(59,130,246,.55),transparent 70%); }
   .done .big { font-family:"Inter Tight",Inter,sans-serif; font-size:26px; font-weight:700; letter-spacing:-.02em; margin:0 0 6px; }
   .done p { margin:0 0 12px; color:#cbd5e1; } .done a.btn { border-color:#eef2f8; background:#eef2f8; color:#07090d; }
-  .fine { font-size:14px; color:#64748b; } .fine li { margin:4px 0; }
-  a { color:#1f6feb; }
+  .fine { font-size:14px; color:#5f6f86; } .fine li { margin:4px 0; }
+  a { color:#1b66dc; }
   [hidden] { display:none !important; }
   @media (max-width:560px) { .steps { grid-template-columns:1fr; } input.code { flex:1 1 100%; } }
 </style>
@@ -71,6 +71,7 @@
       <button class="btn" id="go" type="submit">Claim my month</button>
       <p id="msg" role="status"></p>
     </form>
+    <p class="fine" style="margin:12px 0 0">By joining you agree to get our emails: the alerts and the free weekly roundup. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
   </div>
 
   <div class="card done" id="confirm" hidden>
@@ -97,7 +98,7 @@
   <ul class="fine">
     <li>One free month per person. After it ends you keep the free weekly roundup, or keep instant alerts for $9.99 a month, cancel anytime.</li>
     <li>Instant alerts cover 2,000+ company job boards, checked every few minutes. <a href="./">See what's open now</a>.</li>
-    <li>InternSignal by Calstead Studios · <a href="terms.html">Terms</a></li>
+    <li>InternSignal by Calstead Studios · <a href="terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></li>
   </ul>
 </main>
 <script>

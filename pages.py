@@ -205,9 +205,10 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="tag" value="weekly">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
+  <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
   <p class="more">Want them the minute they open? <a href="/#pricing">Get instant alerts</a>. Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
 </section>
-<footer><a href="/terms.html">Terms and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
+<footer><a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </main>
 <script src="/t.js" defer></script>
 </body>
