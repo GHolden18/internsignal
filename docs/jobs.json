@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:39Z",
+ "updated": "2026-12-23T14:53Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -23243,20 +23243,6 @@
    "ck": "westerndigital",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000162558310",
-   "title": "High School Water Intern",
-   "location": "Denver, CO, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000162558310",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T16:30:57.853Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },

@@ -450,3 +450,4 @@
 {"at": "2026-12-23T14:21Z", "companies_ok": 15, "companies_failed": 5, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 2, "keys": ["jeffreymconsulting", "cascadeengineeringservices1"]}}}
 {"at": "2026-12-23T14:26Z", "companies_ok": 8, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T14:39Z", "companies_ok": 14, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
+{"at": "2026-12-23T14:53Z", "companies_ok": 10, "companies_failed": 5, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 2, "keys": ["scitec", "paxtonaccess"]}}}
