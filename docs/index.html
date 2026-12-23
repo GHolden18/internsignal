@@ -331,7 +331,7 @@ function openSignup(which) {
   return false;
 }
 // Stripe payment link: $9.99 a month with a 7-day free trial. Its trial length must match the dates shown here.
-const TRIAL_LINK = "TRIAL_LINK_GOES_HERE";
+const TRIAL_LINK = "https://buy.stripe.com/7sYeVe8TY54q2347ZN1ck04";
 // Email and picks ride along to Stripe as "<source>__f_mechanical-aerospace" (or "__f_all").
 function goToCheckout() {
   const email = $id("email").value.trim(), u = new URL(TRIAL_LINK);
