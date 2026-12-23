@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:26Z",
+ "updated": "2026-12-23T17:35Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -54927,20 +54927,6 @@
    "fields": [
     "mechanical",
     "industrial"
-   ],
-   "first_seen": "2026-08-07T00:00Z"
-  },
-  {
-   "id": "gh:vardaspace:7824814003",
-   "title": "Site Reliability Internship - Spring 2027",
-   "location": "El Segundo, California, United States",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824814003?gh_jid=7824814003",
-   "posted": "2026-08-07",
-   "posted_at": "2026-08-07T12:47:25-04:00",
-   "company": "Varda Space",
-   "ck": "varda",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-08-07T00:00Z"
   },
