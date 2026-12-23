@@ -2589,7 +2589,6 @@ lv:allegiantair:c53a133e-b93c-4b6b-aaa7-d6622b5c84cb
 lv:allegiantair:e3de3667-7288-46b2-b004-f4777f75f6de
 lv:atomcomputing:f17f16bc-d448-4a24-8449-281d660fdbfc
 lv:bosonai:3b66f322-55eb-4c4b-9b36-028dfcdd85e9
-lv:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9
 lv:camstex:20d232eb-986a-449c-aff4-e50086aed060
 lv:camstex:b4aac4f1-7f7e-4851-948b-bb61a30bc4d9
 lv:cfsenergy:32987ab7-59ed-4364-a012-91cbece8877a

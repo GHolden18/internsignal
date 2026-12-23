@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:44Z",
+ "updated": "2026-12-23T15:47Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -6202,20 +6202,6 @@
    "ck": "lucid",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-15T00:00Z"
-  },
-  {
-   "id": "lv:brightmachines:0e8e9262-0597-4068-ac9d-42d06664fff9",
-   "title": "Robotics Engineering Intern",
-   "location": "Burlingame, California",
-   "url": "https://jobs.lever.co/brightmachines/0e8e9262-0597-4068-ac9d-42d06664fff9",
-   "posted": "2026-12-15",
-   "posted_at": "2026-12-15T22:32:59.440000+00:00",
-   "company": "Bright Machines",
-   "ck": "brightmachines",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
