@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:01Z",
+ "updated": "2026-12-23T08:17Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -29187,20 +29187,6 @@
    "url": "https://job-boards.greenhouse.io/dept/jobs/8364817",
    "posted": "2026-11-10",
    "posted_at": "2026-11-10T05:17:39-05:00",
-   "company": "DEPT",
-   "ck": "dept",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "gh:dept:8364818",
-   "title": "Intern Frontend Developer",
-   "location": "Amsterdam, Rotterdam",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8364818",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T05:21:09-05:00",
    "company": "DEPT",
    "ck": "dept",
    "fields": [
