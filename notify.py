@@ -103,9 +103,15 @@ def audience(fields, ids):
     groups = [who, rule] if rule["filters"] else [who]
     return {"predicate": "and", "filters": skip, "groups": groups} if skip or len(groups) > 1 else who
 
-def write_email(roles):
+FIELD_NAMES = {"systems": "Systems & test", "engineering": "General (any major)"}  # the rest are just capitalized
+
+def write_email(roles, fields=()):
     n = len(roles)
     lines = [f"{n} new engineering internship{'s' if n != 1 else ''} or co-op{'s' if n != 1 else ''} just opened.", ""]
+    if fields:
+        # Buttondown refuses an email whose subject and body match one it already has, and pickers often get the same
+        # single role as everyone else. This line says why they got it, and makes their copy different.
+        lines += [f"For students who picked {' or '.join(FIELD_NAMES.get(f, f.capitalize()) for f in fields)}.", ""]
     for p in roles:
         lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
     # {{ subscriber.id }} is filled in by Buttondown: each reader's own private settings link.
@@ -133,7 +139,7 @@ for m in plan(new, waiting):
     if not who:
         print(f"nobody to send to ({label}); skipping")
         continue
-    subject, body = write_email(m["roles"])
+    subject, body = write_email(m["roles"], m["fields"])
     req = urllib.request.Request(
         "https://api.buttondown.com/v1/emails",
         data=json.dumps({"subject": subject, "body": body, "status": status, "filters": who}).encode(),
