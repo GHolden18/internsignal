@@ -8,7 +8,7 @@
 //           POST {action:"draft", profile, email}          -> { id, token }: answers wait for the payment, 7 days at most
 //           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
-//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark, reason} | alerts {min_score} | signout
+//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark, reason} | alerts {min_score} | message {job_id, again} | signout
 //           billing -> { state, until, again } | cancel | keep | portal {card} -> { url } | delete (stops the plan first)
 // Scanner (headers x-ts, x-sign; see match_push.py):
 //           sync {open:[job ids]} -> { need:[ids whose descriptions we want] }, and scores anything waiting
@@ -20,8 +20,8 @@ import postgres from "npm:postgres@4";
 import { randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 import { withFooter } from "../_shared/mail-footer.ts";
 import { OTHER_ALERT_TAGS, WEEK_TAG } from "../_shared/alert-rules.ts";
-import { alertScore, blocked, cleanBlocks, cleanFacts, cleanProfile, finish, forAI, type Job, lessons, type Mark, type Profile, REASONS, rough, SHOW, skipped } from "../_shared/match-rules.ts";
-import { isOutage, readPostings, readResume, scoreRoles, type Usage } from "../_shared/match-ai.ts";
+import { alertScore, blocked, cleanBlocks, cleanFacts, cleanOutreach, cleanProfile, finish, forAI, GOOD, type Job, lessons, type Mark, type Profile, REASONS, rough, SHOW, skipped } from "../_shared/match-rules.ts";
+import { isOutage, readPostings, readResume, scoreRoles, type Usage, writeOutreach } from "../_shared/match-ai.ts";
 import { type Hit, highAlertEmail, planCancelledEmail, signInEmail } from "../_shared/match-emails.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
@@ -33,6 +33,7 @@ const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error(
 const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
 const LEARN_AFTER = 3;    // new Save / I applied / Not for me marks before old matches are scored again
+const MESSAGES_A_DAY = 25;
 const BATCH = 10;         // roles per AI call
 // Works without us: Stripe emails its own code. Used if the key can't open the page directly.
 const PORTAL_LOGIN = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00";
@@ -179,6 +180,7 @@ async function rescore(id: string) {
     and not exists (select 1 from match_results r where r.account_id = ${id} and r.job_id = j.id and r.mark = 'hidden')`;
   const top = all.filter((j) => !skip.has(j.company) && !blocked(p, j)).map((j) => ({ j, r: rough(p, j) })).sort((x, y) => y.r - x.r).slice(0, OPEN_READ).map((x) => x.j);
   await sql`delete from match_results where account_id = ${id} and mark is null and pinged_at is null`;
+  await sql`update match_results set message = null where account_id = ${id} and message is not null`; // written from the old profile
   // Four calls at once, so a new student waits seconds instead of a minute.
   const parts: Job[][] = [];
   for (let i = 0; i < top.length; i += BATCH) parts.push(top.slice(i, i + BATCH));
@@ -375,7 +377,7 @@ async function verify(req: Request, body: any) {
 async function me(a: Account) {
   const plan = await planOn(a).catch(() => a.plan_on);
   if (plan && a.ready && a.rescore) later(rescore(a.id)); // the plan just came on
-  const matches = !plan ? [] : await sql`select r.job_id as id, r.score, r.why, r.watch, r.fix, r.is_new, r.mark, r.reason, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
+  const matches = !plan ? [] : await sql`select r.job_id as id, r.score, r.why, r.watch, r.fix, r.message, r.is_new, r.mark, r.reason, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
       j.facts->>'pay' as pay, j.closed_at is not null as closed from match_results r join match_jobs j on j.id = r.job_id
     where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark = 'hidden' and j.closed_at is null) or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
     order by r.mark is not distinct from 'hidden', r.score desc, j.first_seen desc limit 150`;
@@ -407,6 +409,26 @@ async function stopPlans(email: string, now: boolean): Promise<{ ok: boolean; un
   return { ok, until };
 }
 
+/** A note and a message to send someone at the company, written from this student's profile. Kept, so reopening it is free. */
+async function outreach(a: Account, job: string, again: boolean): Promise<Response> {
+  if (!(await planOn(a))) return json({ error: "Messages come with premium." }, 403);
+  const [j] = await sql<(Job & { message: any })[]>`select j.*, r.message from match_results r join match_jobs j on j.id = r.job_id where r.account_id = ${a.id} and r.job_id = ${job} and r.score >= ${GOOD}`;
+  if (!j) return json({ error: "That match isn't on your list anymore. Refresh the page." }, 404);
+  if (j.message && !again) return json({ ok: true, message: j.message });
+  const [n] = await sql`update match_accounts set message_count = case when message_day = current_date then message_count + 1 else 1 end, message_day = current_date
+    where id = ${a.id} and (message_day is distinct from current_date or message_count < ${MESSAGES_A_DAY}) returning message_count`;
+  if (!n) return json({ error: "That's enough new messages for today. Personal ones work better than many, so send these first." }, 429);
+  if (!(await underCap())) return json({ error: "We can't write messages right now. The playbook has templates you can use." }, 503);
+  const p = cleanProfile(a.profile), { id: _i, url: _u, message: _m, facts, company, title, location } = j as any;
+  try {
+    let m = null;
+    for (let i = 0; i < 2 && !m; i++) m = cleanOutreach((await counted(writeOutreach(forAI(p), { company, title, location, ...facts }))).data, p, company);
+    if (!m) throw new Error("unusable outreach");
+    await sql`update match_results set message = ${sql.json(m as any)} where account_id = ${a.id} and job_id = ${job}`;
+    return json({ ok: true, message: m });
+  } catch (e) { console.error("outreach", e); return json({ error: "We couldn't write that one. Try again in a minute." }, 502); }
+}
+
 async function student(req: Request, a: Account, body: any): Promise<Response> {
   switch (body.action) {
     case "me": return json(await me(a));
@@ -434,6 +456,7 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
       await sql`update match_results set mark = ${mark}, reason = ${reason}, marked_at = ${mark ? sql`now()` : null} where account_id = ${a.id} and job_id = ${String(body.job_id)}`;
       return json({ ok: true });
     }
+    case "message": return await outreach(a, String(body.job_id), body.again === true);
     case "alerts": {
       const min = alertScore(body.min_score);
       if (min === null) return json({ error: RETRY }, 400);
