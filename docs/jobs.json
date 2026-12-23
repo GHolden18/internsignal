@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:02Z",
+ "updated": "2026-12-23T10:03Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -8921,20 +8921,6 @@
    "ck": "aecom2",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000166733920",
-   "title": "Civil Engineering Intern",
-   "location": "Grand Rapids, MI, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166733920",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T20:22:18.084Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
