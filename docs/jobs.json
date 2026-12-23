@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T23:49Z",
- "tracked": 2162,
+ "updated": "2026-12-23T00:26Z",
+ "tracked": 2164,
  "jobs": [
   {
    "id": "gh:astranis:4706026006",
@@ -588,10 +588,23 @@
    "company": "Divergent",
    "ck": "divergent",
    "fields": [
-    "aerospace",
     "business"
    ],
    "first_seen": "2026-12-22T00:52Z"
+  },
+  {
+   "id": "ab:iceye:46e14931-12f9-4d9a-a5b0-943251e89397",
+   "title": "Intern - AIT Engineering",
+   "location": "Athens",
+   "url": "https://jobs.ashbyhq.com/iceye/46e14931-12f9-4d9a-a5b0-943251e89397",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T12:58:15.816+00:00",
+   "company": "ICEYE",
+   "ck": "iceye",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-22T00:00Z"
   },
   {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4356865009",
@@ -856,7 +869,7 @@
    "company": "Nuro",
    "ck": "nuro",
    "fields": [
-    "civil"
+    "software"
    ],
    "first_seen": "2026-12-21T22:07Z"
   },
@@ -1178,7 +1191,7 @@
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-21T16:54Z"
   },
@@ -1448,6 +1461,20 @@
     "software"
    ],
    "first_seen": "2026-12-21T07:30Z"
+  },
+  {
+   "id": "ab:iceye:e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
+   "title": "Intern - Subsystem Assembly Engineering",
+   "location": "Athens",
+   "url": "https://jobs.ashbyhq.com/iceye/e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T15:12:36.147+00:00",
+   "company": "ICEYE",
+   "ck": "iceye",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-21T00:00Z"
   },
   {
    "id": "sr:AbbVie:3743990017553036",
@@ -2471,7 +2498,7 @@
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-18T18:44Z"
   },
@@ -3174,7 +3201,7 @@
    "company": "BGE",
    "ck": "bgeinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -19777,6 +19804,20 @@
    "first_seen": "2026-11-25T00:00Z"
   },
   {
+   "id": "ab:iceye:68505c4a-7251-4f06-90d4-51da45c27cce",
+   "title": "ICEYE Intern Lab: Product Design",
+   "location": "Espoo",
+   "url": "https://jobs.ashbyhq.com/iceye/68505c4a-7251-4f06-90d4-51da45c27cce",
+   "posted": "2026-11-25",
+   "posted_at": "2026-11-25T18:25:55.584+00:00",
+   "company": "ICEYE",
+   "ck": "iceye",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
    "id": "gh:neuralink:8197808003",
    "title": "Electrical Test Engineer Intern",
    "location": "South San Francisco, California, United States",
@@ -20581,6 +20622,20 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
+   "id": "gh:senrasystems:5492275008",
+   "title": "Emerging Talent - Industrial Engineering Intern Summer 2027",
+   "location": "Cypress, California, United States",
+   "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5492275008",
+   "posted": "2026-11-24",
+   "posted_at": "2026-11-24T13:37:27-05:00",
+   "company": "Senra Systems",
+   "ck": "senra",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-11-24T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5290844007",
    "title": "Intern, Automotive Interior Design, Summer 2027",
    "location": "Newark, CA",
@@ -21339,6 +21394,21 @@
    "ck": "fuku",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "gh:senrasystems:5482256008",
+   "title": "Emerging Talent - Manufacturing Engineering Intern Summer 2027",
+   "location": "Cypress, California, United States",
+   "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5482256008",
+   "posted": "2026-11-23",
+   "posted_at": "2026-11-23T12:40:10-05:00",
+   "company": "Senra Systems",
+   "ck": "senra",
+   "fields": [
+    "mechanical",
+    "industrial"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -32128,7 +32198,6 @@
    "company": "REGENT",
    "ck": "regent",
    "fields": [
-    "software",
     "business"
    ],
    "first_seen": "2026-11-03T00:00Z"
@@ -50761,6 +50830,21 @@
    "ck": "henryfordhealth1",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:chargepoint:8716808002",
+   "title": "Power Systems Control Intern",
+   "location": "US-CA-Campbell-254",
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8716808002",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T12:23:15-04:00",
+   "company": "ChargePoint",
+   "ck": "chargepoint",
+   "fields": [
+    "electrical",
+    "systems"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },

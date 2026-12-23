@@ -229,5 +229,16 @@
   ],
   "every": 5,
   "note": "Not active: Ashby board ai-bio 404 on Dec 20, 2026; no board found under aibio/substratebio (ashby \"substrate\" is a different company, the chip startup)."
+ },
+ {
+  "key": "apiphany",
+  "name": "Apiphany",
+  "ats": "ashby",
+  "slug": "apiphany",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Ashby board apiphany 404 on Dec 22, 2026; no Greenhouse/Lever/Ashby board found under apiphany/apiphanyai/apiphany-ai."
  }
 ]
