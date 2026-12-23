@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 200,
+ "postings_measured": 202,
  "median_min": 4,
- "p90_min": 304,
+ "p90_min": 301,
  "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 342,
@@ -90,5 +90,5 @@
   "Western Digital": 116,
   "stow Group": 720
  },
- "updated": "2026-12-23T01:51Z"
+ "updated": "2026-12-23T02:01Z"
 }

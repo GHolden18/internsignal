@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-23T01:51Z",
+ "updated": "2026-12-23T02:01Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1",
+   "title": "Intern, Electronics Design Engineer, Spring 2028",
+   "location": "Scotts Valley",
+   "url": "https://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T01:58:33.206+00:00",
+   "company": "Heron Power",
+   "ck": "heronpower",
+   "fields": [
+    "mechanical",
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T02:01Z"
+  },
+  {
+   "id": "ab:heron-power:2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+   "title": "Intern, Electronics Design Engineer, Fall 2027",
+   "location": "Scotts Valley",
+   "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T01:55:44.000+00:00",
+   "company": "Heron Power",
+   "ck": "heronpower",
+   "fields": [
+    "mechanical",
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T02:01Z"
+  },
   {
    "id": "gh:axontalentcommunity:7837252003",
    "title": "2027 US Electrical Engineering Internship",
