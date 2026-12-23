@@ -8,9 +8,12 @@ Sends only to subscribers tagged paid-season (bought alerts) or referral-month
 (a free month earned by inviting 3 friends; see delivery/referral) or club-month
 (a free month from a student club code; see delivery/club) or free-week (a new
 subscriber's free first week; see delivery/alerts).
-People who picked fields (tags f-mechanical, f-aerospace, ...) only hear about those fields.
+People who picked fields (tags f-mechanical, f-finance, ...) only hear about those fields. People who never picked
+joined when this was engineering only, so they hear about every engineering role.
 """
 import atexit, json, os, subprocess, sys, time, urllib.error, urllib.request
+
+from fields import LABEL, is_eng
 
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
@@ -25,15 +28,14 @@ try:
     waiting = [m for m in json.load(open(UNSENT)) if time.time() - m["queued_at"] < 6 * 3600]
 except (FileNotFoundError, ValueError):
     waiting = []
-# Paid alerts are for engineering roles: skip postings tagged only "other" or "business"
-# (the big company list also carries accounting, sales, HR and similar internships).
-def eng_fields(p):
-    return sorted(set(p.get("fields") or ["other"]) - {"other", "business"})
+# Roles whose title names no field ("other") reach students through their matches, not here.
+def role_fields(p):
+    return sorted(set(p.get("fields") or []) & set(LABEL))
 # (Files queued before field picks existed hold bare postings, not mailings: treat those as new.)
 ids_now = {p["id"] for p in new}
 new += [m for m in waiting if "roles" not in m and m["id"] not in ids_now]
 waiting = [m for m in waiting if "roles" in m]
-new = [p for p in new if eng_fields(p)]
+new = [p for p in new if role_fields(p)]
 # Mode: alerts.json in the repo (so every scanner picks it up on its next pull), else ALERT_MODE.
 try:
     MODE = json.load(open(os.path.join(root, "alerts.json"))).get("mode", "draft")
@@ -68,11 +70,12 @@ def tag_ids():
     return ids
 
 def plan(new, waiting):
-    """One mailing per audience. fields == [] is everyone who picked no fields: one email with every role.
+    """One mailing per audience. fields == [] is everyone who picked no fields: one email with every engineering role.
     Pickers get one email per set of fields, so a mechanical student never sees a software-only role."""
-    groups = {(): list(new)} if new else {}
+    eng = [p for p in new if is_eng(p["fields"])]
+    groups = {(): eng} if eng else {}
     for p in new:
-        groups.setdefault(tuple(eng_fields(p)), []).append(p)
+        groups.setdefault(tuple(role_fields(p)), []).append(p)
     out = [{"fields": list(f), "roles": r, "queued_at": time.time()} for f, r in groups.items()]
     for m in waiting:  # add an earlier refused mailing to the same audience's new one
         same = next((o for o in out if o["fields"] == m["fields"]), None)
@@ -103,15 +106,13 @@ def audience(fields, ids):
     groups = [who, rule] if rule["filters"] else [who]
     return {"predicate": "and", "filters": skip, "groups": groups} if skip or len(groups) > 1 else who
 
-FIELD_NAMES = {"systems": "Systems & test", "engineering": "General (any major)"}  # the rest are just capitalized
-
 def write_email(roles, fields=()):
     n = len(roles)
-    lines = [f"{n} new engineering internship{'s' if n != 1 else ''} or co-op{'s' if n != 1 else ''} just opened.", ""]
+    lines = [f"{n} new internship{'s' if n != 1 else ''} or co-op{'s' if n != 1 else ''} just opened.", ""]
     if fields:
         # Buttondown refuses an email whose subject and body match one it already has, and pickers often get the same
         # single role as everyone else. This line says why they got it, and makes their copy different.
-        lines += [f"For students who picked {' or '.join(FIELD_NAMES.get(f, f.capitalize()) for f in fields)}.", ""]
+        lines += [f"For students who picked {' or '.join(LABEL[f] for f in fields)}.", ""]
     for p in roles:
         lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
     # {{ subscriber.id }} is filled in by Buttondown: each reader's own private settings link.

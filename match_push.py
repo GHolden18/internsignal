@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Send new job descriptions to the `match` function, which compares them with student profiles (delivery/match).
 
-Runs at the end of every notify.py. It tells the function which engineering roles are open, gets back the ids
+Runs at the end of every notify.py. It tells the function which roles are open, gets back the ids
 it hasn't read yet, fetches those descriptions from the companies' own public boards, and posts them.
 Requests are signed with MATCH_KEY, or BUTTONDOWN_API_KEY when that isn't set. Off until alerts.json has "matching": true.
 """
@@ -67,7 +67,7 @@ def main():
     key = os.environ.get("MATCH_KEY") or os.environ.get("BUTTONDOWN_API_KEY")
     if not key or not json.load(open(os.path.join(ROOT, "alerts.json"))).get("matching"):
         return
-    jobs = {j["id"]: j for j in json.load(open(os.path.join(ROOT, "docs", "jobs.json")))["jobs"] if set(j["fields"]) - {"other", "business"}}
+    jobs = {j["id"]: j for j in json.load(open(os.path.join(ROOT, "docs", "jobs.json")))["jobs"]}
     # Newest first, so a role that just opened is read before the backlog.
     ids = sorted(jobs, key=lambda i: jobs[i]["first_seen"], reverse=True)
     mark = hashlib.sha256("\n".join(sorted(ids)).encode()).hexdigest()

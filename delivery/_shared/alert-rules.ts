@@ -6,18 +6,27 @@ export const WEEK_TAG = "free-week";
 /** Tags that already turn instant alerts on. Anyone with one doesn't need a free week. */
 export const OTHER_ALERT_TAGS = ["paid-season", "referral-month", "club-month"];
 
-/** Fields a student can pick. Keys match the scanner's field tags; Buttondown tag = "f-" + key. */
+/** Fields a student can pick. The same list as fields.py (check with: python fields.py); Buttondown tag = "f-" + key. */
 export const FIELDS: Record<string, string> = {
+  // fields:start
   mechanical: "Mechanical", electrical: "Electrical", aerospace: "Aerospace", software: "Software",
   systems: "Systems & test", industrial: "Industrial", civil: "Civil", chemical: "Chemical",
-  biomedical: "Biomedical", nuclear: "Nuclear", engineering: "General (any major)",
+  biomedical: "Biomedical", nuclear: "Nuclear", engineering: "General engineering",
+  data: "Data & analytics", finance: "Finance & accounting", business: "Business & operations",
+  marketing: "Marketing & communications", sales: "Sales & customer success", people: "Human resources",
+  law: "Law & policy", design: "Design & creative", media: "Media & writing",
+  science: "Science & research", health: "Health & medicine", education: "Education & social impact",
+  environment: "Environment & agriculture", hospitality: "Hospitality, events & sports",
+  // fields:end
 };
 
-/** "mechanical,aerospace" or ["mechanical", ...] -> known fields only, no repeats. Empty = every field. */
+/** "mechanical,aerospace" or ["mechanical", ...] -> known fields only, no repeats. Empty = every engineering field (people who joined before other majors). */
 export function parsePicks(raw: unknown): string[] {
   const parts = (Array.isArray(raw) ? raw : String(raw ?? "").split(",")).map((x) => String(x).trim().toLowerCase());
   return Object.keys(FIELDS).filter((f) => parts.includes(f));
 }
+/** The engineering ones, for roles open to any kind of engineer. */
+export const ENGINEERING = ["mechanical", "electrical", "aerospace", "software", "systems", "industrial", "civil", "chemical", "biomedical", "nuclear", "engineering"];
 export const picksFromTags = (tags: string[]) => Object.keys(FIELDS).filter((f) => tags.includes(`f-${f}`));
 /** Replace someone's field tags, leaving every other tag alone. */
 export const withPicks = (tags: string[], picks: string[]) => [...tags.filter((t) => !t.startsWith("f-")), ...picks.map((f) => `f-${f}`)];

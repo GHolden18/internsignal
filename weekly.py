@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Free weekly roundup: new engineering internships and co-ops from the past 7 days.
+"""Free weekly roundup: new internships and co-ops from the past 7 days.
 
 Goes to subscribers tagged "weekly" (everyone who signs up on the site).
 alerts.json "weekly_mode": "draft" saves a draft for a person to approve; "send" sends it.
@@ -7,20 +7,21 @@ Needs the BUTTONDOWN_API_KEY secret. Run by .github/workflows/weekly.yml.
 """
 import datetime as dt, json, os, sys, urllib.parse, urllib.request
 
+from fields import ENGINEERING
+
 root = os.path.dirname(os.path.abspath(__file__))
 key = os.environ.get("BUTTONDOWN_API_KEY")
 cfg = json.load(open(os.path.join(root, "alerts.json")))
 MODE = cfg.get("weekly_mode", "draft")
-SHOW = 20
 
 jobs = json.load(open(os.path.join(root, "docs", "jobs.json")))["jobs"]
 today = dt.datetime.now(dt.timezone.utc).date()
 since = today - dt.timedelta(days=7)
-eng = [j for j in jobs if set(j.get("fields") or ["other"]) - {"other", "business"}]
-week = [j for j in eng if (j.get("posted") or "") >= since.isoformat()]
+week = [j for j in jobs if (j.get("posted") or "") >= since.isoformat()]
 week.sort(key=lambda j: j.get("posted_at") or j.get("posted") or "", reverse=True)
 
-# The list shows US/remote roles first, hardware fields first, at most 2 per company.
+# The list has a short section per area, so every major finds something: US/remote roles first,
+# spread across the fields in the section, at most 2 per company.
 STATES = set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split())
 def in_us(loc):
     loc = loc.strip()
@@ -30,22 +31,32 @@ def in_us(loc):
         return True
     parts = [p.strip() for p in loc.split(",")]
     return len(parts) == 2 and parts[1] in STATES  # "City, ST"
-RANK = ["aerospace", "mechanical", "electrical", "systems", "industrial", "civil", "chemical", "biomedical", "nuclear", "engineering", "software"]
-def score(j):
-    loc = j.get("location") or ""
-    us = in_us(loc)
-    best = min((RANK.index(f) for f in (j.get("fields") or []) if f in RANK), default=len(RANK))
-    return (0 if us else 1, best)
-picks, per = [], {}
-for j in sorted(week, key=score):
-    if per.get(j["company"], 0) >= 2:
-        continue
-    per[j["company"]] = per.get(j["company"], 0) + 1
-    picks.append(j)
-    if len(picks) == SHOW:
-        break
+SECTIONS = [  # heading, fields, most roles to show
+    ("Engineering and tech", [*ENGINEERING, "data"], 8),
+    ("Business", ["finance", "business", "marketing", "sales", "people"], 6),
+    ("Creative and media", ["design", "media"], 4),
+    ("Science and health", ["science", "health", "environment"], 4),
+    ("Law, education and hospitality", ["law", "education", "hospitality"], 4),
+]
+picks, per = [], {}  # picks: (heading, roles)
+for name, fields, most in SECTIONS:
+    # A role belongs to the section of its first field, so it's listed once.
+    pool = sorted((j for j in week if (j.get("fields") or [""])[0] in fields), key=lambda j: not in_us(j.get("location") or ""))
+    chosen, used = [], {}
+    while len(chosen) < most:
+        left = [j for j in pool if j not in chosen and per.get(j["company"], 0) < 2]
+        if not left:
+            break
+        # Next: a US role in the field shown least so far (min keeps the newest first).
+        j = min(left, key=lambda j: (not in_us(j.get("location") or ""), used.get(j["fields"][0], 0)))
+        chosen.append(j)
+        used[j["fields"][0]] = used.get(j["fields"][0], 0) + 1
+        per[j["company"]] = per.get(j["company"], 0) + 1
+    if chosen:
+        picks.append((name, chosen))
+shown = sum(len(c) for _, c in picks)
 if not week:
-    print("no new engineering roles this week; nothing to send")
+    print("no new roles this week; nothing to send")
     sys.exit(0)
 
 coops = sum(1 for j in week if "co-op" in j["title"].lower() or "coop" in j["title"].lower())
@@ -62,16 +73,17 @@ alert_pitch = [
     "",
 ] if older else []
 lines = [
-    f"**{len(week)} new engineering internships and co-ops** opened this week at {companies} companies"
+    f"**{len(week)} new internships and co-ops** opened this week at {companies} companies"
     + (f", including {coops} co-op{'s' if coops != 1 else ''}." if coops else "."),
     "",
     *alert_pitch,
-    f"{len(picks)} worth a look:",
-    "",
+    f"{shown} worth a look:" if shown else "",
 ]
-for j in picks:
-    lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j.get('location') or 'location not listed'}, opened {opened(j)})")
-if len(week) > SHOW:
+for name, chosen in picks:
+    lines += ["", f"### {name}", ""]
+    for j in chosen:
+        lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j.get('location') or 'location not listed'}, opened {opened(j)})")
+if len(week) > shown:
     lines += ["", f"[See all {len(week)} on internsignal.com](https://internsignal.com/#openings)"]
 lines += [
     "",
@@ -102,7 +114,7 @@ if cfg.get("referrals"):
         "[See your progress](https://internsignal.com/invite.html?ref={{ subscriber.referral_code }})",
     ]
 body = "\n".join(lines)
-subject = f"This week: {len(week)} new engineering internships and co-ops"
+subject = f"This week: {len(week)} new internships and co-ops"
 print(subject)
 if os.environ.get("PRINT_ONLY"):
     print(body)

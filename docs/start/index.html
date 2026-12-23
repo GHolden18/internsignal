@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <title>Find my internship · InternSignal</title>
-<meta name="description" content="Tell us what you study and what you want. InternSignal finds the engineering internships and co-ops that fit you. Free for 7 days, then $9.99 a month.">
+<meta name="description" content="Tell us your major and what you want. InternSignal finds the internships and co-ops that fit you, in any field. Free for 7 days, then $9.99 a month.">
 <link rel="canonical" href="https://internsignal.com/start/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,8 @@
   .chips input:checked + span { background:var(--text); border-color:var(--text); color:var(--night); font-weight:500; } .chips input:focus-visible + span { outline:3px solid #5b9bff; outline-offset:2px; }
   .g { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; } .all { grid-column:1/-1; }
   .f input, .f select, .f textarea { width:100%; min-height:50px; padding:12px 14px; border:1px solid rgba(238,242,248,.5); border-radius:8px; background:rgba(7,9,13,.6); color:#fff; font:inherit; color-scheme:dark; } .f ::placeholder { color:#93a4bd; } .f small { display:block; margin-top:6px; color:#b6c4d9; font-size:14px; }
+  .n { margin-left:8px; font:500 13px "JetBrains Mono",monospace; font-style:normal; color:#b6c4d9; } .n:empty { display:none; } .chips input:checked + span .n { color:#475569; }
+  details { margin:0 0 24px; border-top:1px solid rgba(238,242,248,.2); } summary { padding:16px 0; font-weight:600; cursor:pointer; min-height:44px; } details[open] summary { margin-bottom:8px; } .tally { margin:0; font-weight:600; } .none { color:var(--soft); margin:0; }
   .drop { padding:44px 20px; text-align:center; border:2px dashed var(--edge); border-radius:16px; background:rgba(7,9,13,.45); } .drop.over { border-color:#5b9bff; background:rgba(31,111,235,.2); } .drop b { display:block; font:700 24px "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; } .drop p { margin:4px 0 18px; color:var(--soft); } .drop .text { display:block; margin:8px auto 0; }
   .spin { width:18px; height:18px; border-radius:50%; border:2px solid currentColor; border-right-color:transparent; animation:s .8s linear infinite; display:inline-block; vertical-align:-2px; } @keyframes s { to { transform:rotate(1turn); } }
   .grp { margin:0 0 20px; } .grp h2 { font-size:18px; letter-spacing:-.02em; margin:0 0 8px; color:var(--soft); }
@@ -58,7 +60,9 @@
 <div class="prog" id="prog" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
 <main id="main">
   <p class="step" id="step"></p>
-  <section class="s" data-s="fields"><h1 tabindex="-1">What kind of engineering?</h1><p class="why">Pick every field you'd take a role in.</p><fieldset class="chips" id="fields"><legend hidden>Fields</legend></fieldset></section>
+  <section class="s" data-s="major"><h1 tabindex="-1">What's your major?</h1><p class="why">Any major works. We'll suggest where it can take you.</p><div class="f" style="margin-bottom:20px"><label for="major">Search or type your major</label><input id="major" maxlength="120" autocomplete="off" placeholder="Marketing, nursing, mechanical engineering"></div><fieldset class="chips" id="majors"><legend id="majors-h">Common majors</legend></fieldset><p class="none" id="majors-none" role="status" hidden></p></section>
+  <section class="s" data-s="fields" hidden><h1 tabindex="-1">What would you like to work in?</h1><p class="why" id="fields-why"></p><div id="fields"></div><p class="tally" id="tally" role="status"></p></section>
+  <section class="s" data-s="positions" hidden><h1 tabindex="-1">Which jobs sound good?</h1><p class="why">Tap any that interest you, or add your own. We look for these first.</p><div id="pos"></div><div class="f"><label for="positions">Your list</label><input id="positions" maxlength="400" placeholder="Type any job, separated by commas"></div></section>
   <section class="s" data-s="when" hidden><h1 tabindex="-1">When do you want to work?</h1><p class="why">Pick as many as you like, or skip it if you're open.</p><fieldset class="chips" id="terms"><legend>Term</legend></fieldset><fieldset class="chips" id="kinds"><legend>Type</legend><label><input type="checkbox" value="internship"><span>Internships</span></label><label><input type="checkbox" value="coop"><span>Co-ops</span></label></fieldset></section>
   <section class="s" data-s="where" hidden><h1 tabindex="-1">Where would you go?</h1><p class="why">We favor these places. Strong matches elsewhere in the US still show up.</p><div class="f" style="margin-bottom:24px"><label for="states">Places you'd like</label><input id="states" maxlength="300" placeholder="Texas, Colorado, Chicago"></div><fieldset class="chips"><legend>Also fine with me</legend><label><input type="checkbox" id="remote"><span>Remote roles</span></label><label><input type="checkbox" id="abroad"><span>Roles outside the US</span></label></fieldset></section>
   <section class="s" data-s="resume" hidden><h1 tabindex="-1">Add your résumé.</h1><p class="why">We sort it into sections you can edit, and use it to judge what fits. We read the file once and don't keep it. If you stop before the end, nothing is saved.</p>
@@ -67,15 +71,15 @@
   <section class="s" data-s="check" hidden><h1 tabindex="-1">Did we get it right?</h1><p class="why" id="check-why"></p><div id="blocks"></div></section>
   <section class="s" data-s="you" hidden><h1 tabindex="-1">A little about you.</h1><p class="why">This rules out roles you can't apply for. Leave anything blank.</p><div class="g">
     <div class="f"><label for="name">First name</label><input id="name" autocomplete="given-name" maxlength="80"></div><div class="f"><label for="school">School</label><input id="school" maxlength="120"></div>
-    <div class="f"><label for="major">Major</label><input id="major" maxlength="120" placeholder="Mechanical engineering"></div><div class="f"><label for="level">Working toward</label><select id="level"><option value="">Choose one</option><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="phd">PhD</option></select></div>
+    <div class="f"><label for="level">Working toward</label><select id="level"><option value="">Choose one</option><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="phd">PhD</option></select></div>
     <div class="f"><label for="year">Year</label><select id="year"><option value="">Choose one</option><option value="freshman">Freshman</option><option value="sophomore">Sophomore</option><option value="junior">Junior</option><option value="senior">Senior</option><option value="graduate">Grad student</option></select></div><div class="f"><label for="grad">Graduation month</label><input id="grad" type="month" min="2026-01" max="2035-12"></div>
-    <input type="hidden" id="gpa"><div class="f all"><label for="auth">Work status in the US</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Many defense and space roles are limited by law. This hides the ones you can't take.</small></div></div></section>
+    <input type="hidden" id="gpa"><div class="f all"><label for="auth">Work status in the US</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Some roles, like many in defense and space, are limited by law. This hides the ones you can't take.</small></div></div></section>
   <section class="s" data-s="want" hidden><h1 tabindex="-1">What would you love to do?</h1><p class="why">Write it like you'd tell a friend. We read this first when we compare you with a job.</p><div class="g">
-    <div class="f all"><label for="notes">In your own words</label><textarea id="notes" rows="5" maxlength="2000" placeholder="I want hands-on test work, not a desk job. I loved building our Baja car. No sales roles."></textarea></div>
-    <div class="f"><label for="positions">Positions you want</label><input id="positions" maxlength="400" placeholder="Propulsion test, structures"></div><div class="f"><label for="dream">Dream companies</label><input id="dream" maxlength="400" placeholder="Blue Origin, Anduril"></div></div></section>
+    <div class="f all"><label for="notes">In your own words</label><textarea id="notes" rows="5" maxlength="2000" placeholder="I want real projects and a team I can learn from. I loved running our club's budget. No sales roles."></textarea></div>
+    <div class="f all"><label for="dream">Dream companies</label><input id="dream" maxlength="400" placeholder="Nike, NASA, Goldman Sachs"></div></div></section>
   <section class="s" data-s="offer" hidden><h1 tabindex="-1" id="offer-h">You're set up.</h1><p class="why" id="offer-p"></p>
     <div class="two"><div><h2 id="roles-h" hidden>Newest in your fields</h2><ul class="roles" id="roles"></ul>
-        <ul class="get"><li>Your matches, scored, with the reasons why</li><li>A high alert when a strong match opens</li><li>Instant alerts for new roles in your fields</li></ul></div>
+        <ul class="get"><li>Your matches, scored, with the reasons why</li><li>A high alert when a role clears the fit score you set</li><li>One résumé fix to make before you apply, on each good match</li><li>Scores that learn from what you save, apply to and pass on</li><li>A message ready to send on your stronger matches</li><li>Instant alerts for new roles in your fields</li></ul></div>
       <form class="deal" id="pay" novalidate><p class="p">$0 today</p><p>Free for 7 days, then <b>$9.99 a month</b> until you cancel.</p>
         <div class="f"><label for="email">Your email</label><input id="email" type="email" autocomplete="email" placeholder="you@school.edu"></div>
         <label class="agree"><input type="checkbox" id="agree"><span>I agree to be charged $9.99 plus any sales tax on <b id="day8"></b>, then every month until I cancel, and to the <a href="/terms.html" target="_blank">terms</a>.</span></label>
@@ -85,17 +89,54 @@
   <p class="msg" id="msg" role="alert"></p>
 </main>
 <div class="acts"><button type="button" class="line" id="back">Back</button><button type="button" id="next">Continue</button><button type="button" class="text" id="skip">Skip this</button></div>
+<script src="/majors.js"></script>
 <script>
 const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/match";
 const $ = id => document.getElementById(id), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
-const FIELDS = { mechanical:"Mechanical", electrical:"Electrical", aerospace:"Aerospace", software:"Software", systems:"Systems & test", industrial:"Industrial", civil:"Civil", chemical:"Chemical", biomedical:"Biomedical", nuclear:"Nuclear", engineering:"General (any major)" };
 const KINDS = { education:"Education", skill:"Skills and software", work:"Work experience", research:"Research", project:"Projects", class:"Classes", activity:"Clubs and teams", leadership:"Leadership", volunteer:"Volunteering", cert:"Certifications and training", award:"Honors and awards", publication:"Publications and patents", language:"Languages", other:"Anything else" };
 const TEXTS = ["states","name","school","major","level","year","grad","gpa","auth","notes","positions","dream"], GROUPS = ["fields","terms","kinds"];
 const checks = g => [...document.querySelectorAll("#" + g + " input")];
 const store = { get: k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
-let session = store.get("is-session"), at = "fields", blocks = [], editing = -1, jobs = null;
+let session = store.get("is-session"), at = "major", blocks = [], editing = -1, jobs = null;
 
-$("fields").insertAdjacentHTML("beforeend", Object.entries(FIELDS).map(([k, t]) => `<label><input type="checkbox" value="${k}"><span>${esc(t)}</span></label>`).join(""));
+// ---- major, fields, positions ----
+let offered = ""; // the major the picked fields were suggested for
+function drawMajors() {
+  const q = $("major").value.trim().toLowerCase(), all = Object.keys(MAJORS), exact = all.find(m => m.toLowerCase() === q);
+  const hits = q && !exact ? all.filter(m => m.toLowerCase().includes(q)).sort((a, b) => b.toLowerCase().startsWith(q) - a.toLowerCase().startsWith(q)).slice(0, 14) : all.filter(m => MAJORS[m].top || m === exact);
+  $("majors").hidden = !hits.length; $("majors-h").textContent = q && !exact ? "Matches" : "Common majors";
+  $("majors").querySelectorAll("label").forEach(x => x.remove());
+  $("majors").insertAdjacentHTML("beforeend", hits.map(m => `<label><input type="radio" name="major" value="${esc(m)}"${m === exact ? " checked" : ""}><span>${esc(m)}</span></label>`).join(""));
+  $("majors-none").hidden = !!hits.length; $("majors-none").textContent = hits.length ? "" : "Not on our list, and that's fine. Keep what you typed and pick your fields next.";
+}
+$("major").oninput = drawMajors;
+$("majors").onchange = e => { $("major").value = e.target.value; };
+const picked = () => checks("fields").filter(b => b.checked).map(b => b.value);
+const chip = (k, on) => `<label><input type="checkbox" value="${k}"${on ? " checked" : ""}><span>${esc(FIELDS[k])}<i class="n" data-n="${k}"></i></span></label>`;
+/** Fields that suit the major come first and picked; every other field is one tap away. */
+function drawFields(on) {
+  const major = $("major").value.trim(), fit = major ? fieldsForMajor(major) : [];
+  if (major !== offered) { on = fit; offered = major; }
+  const rest = FIELD_GROUPS.map(([g, ks]) => [g, ks.filter(k => !fit.includes(k))]).filter(([, ks]) => ks.length);
+  const groups = rest.map(([g, ks]) => `<fieldset class="chips"><legend>${g}</legend>${ks.map(k => chip(k, on.includes(k))).join("")}</fieldset>`).join("");
+  $("fields-why").textContent = fit.length ? "We picked these for your major. Drop any you don't want, and add any others you'd take." : "Pick every field you'd take a role in.";
+  $("fields").innerHTML = fit.length ? `<fieldset class="chips"><legend>Good fits for ${esc(major)}</legend>${fit.map(k => chip(k, on.includes(k))).join("")}</fieldset><details${on.some(k => !fit.includes(k)) ? " open" : ""}><summary>See every other field</summary>${groups}</details>` : groups;
+  tally();
+}
+async function tally() {
+  if (!(await getJobs())) return;
+  document.querySelectorAll("[data-n]").forEach(x => { x.textContent = jobs.filter(j => j.fields.includes(x.dataset.n)).length.toLocaleString("en-US"); });
+  const p = picked(), n = jobs.filter(j => j.fields.some(f => p.includes(f))).length;
+  $("tally").textContent = p.length ? `${n.toLocaleString("en-US")} open role${n === 1 ? "" : "s"} in the fields you picked.` : `${jobs.length.toLocaleString("en-US")} roles open right now.`;
+}
+$("fields").onchange = tally;
+const typed = () => $("positions").value.split(",").map(x => x.trim()).filter(Boolean);
+function drawPositions() {
+  const have = typed().map(x => x.toLowerCase());
+  $("pos").innerHTML = picked().filter(k => POSITIONS[k]).map(k => `<fieldset class="chips"><legend>${esc(FIELDS[k])}</legend>${POSITIONS[k].map(x => `<label><input type="checkbox" value="${esc(x)}"${have.includes(x.toLowerCase()) ? " checked" : ""}><span>${esc(x)}</span></label>`).join("")}</fieldset>`).join("");
+}
+$("pos").onchange = e => { const x = e.target.value, list = typed().filter(t => t.toLowerCase() !== x.toLowerCase()); if (e.target.checked) list.push(x); $("positions").value = list.join(", ").slice(0, 400); };
+$("positions").onchange = drawPositions;
 { // the next five terms
   const now = new Date(), S = ["spring", "summer", "fall"]; let y = now.getFullYear(), i = [0,0,0,0,1,1,1,1,2,2,2,2][now.getMonth()] + 1;
   for (let n = 0; n < 5; n++, i++) { if (i > 2) { i = 0; y++; } const t = S[i] + " " + y; $("terms").insertAdjacentHTML("beforeend", `<label><input type="checkbox" value="${t}"><span>${t[0].toUpperCase() + t.slice(1)}</span></label>`); }
@@ -104,22 +145,23 @@ const day8 = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { mont
 $("day8").textContent = day8; document.querySelector(".d8").textContent = day8;
 
 // ---- moving between slides ----
-const STEPS = ["fields", "when", "where", "resume", "check", "you", "want", "offer"];
+const STEPS = ["major", "fields", "positions", "when", "where", "resume", "check", "you", "want", "offer"];
 const slides = () => STEPS.filter(s => s !== "check" || blocks.length); // nothing to check without a résumé
 function go(s) {
-  const all = slides(); at = all.includes(s) ? s : "fields"; const n = all.indexOf(at);
+  const all = slides(); at = all.includes(s) ? s : "major"; const n = all.indexOf(at);
   document.querySelectorAll(".s").forEach(x => { x.hidden = x.dataset.s !== at; });
   $("step").textContent = at === "offer" ? "LAST STEP" : `STEP ${STEPS.indexOf(at) + 1} OF ${STEPS.length}`;
   const pc = Math.round((STEPS.indexOf(at) + 1) / STEPS.length * 100); $("prog").firstChild.style.width = pc + "%"; $("prog").setAttribute("aria-valuenow", pc);
   document.querySelector(".acts").classList.toggle("last", at === "offer");
-  $("back").hidden = !n; $("next").hidden = at === "offer" || (at === "resume" && !blocks.length); $("skip").hidden = !["when", "where", "resume", "you", "want"].includes(at) || (at === "resume" && blocks.length > 0);
-  $("skip").textContent = at === "resume" ? "I'll add it later" : "Skip this"; $("msg").textContent = "";
+  $("back").hidden = !n; $("next").hidden = at === "offer" || (at === "resume" && !blocks.length); $("skip").hidden = !["major", "positions", "when", "where", "resume", "you", "want"].includes(at) || (at === "resume" && blocks.length > 0);
+  $("skip").textContent = at === "resume" ? "I'll add it later" : at === "major" ? "I'm undecided" : "Skip this"; $("msg").textContent = "";
+  if (at === "major") drawMajors(); if (at === "fields") drawFields(picked()); if (at === "positions") drawPositions();
   if (at === "check") drawBlocks(); if (at === "offer") offer();
   save(); scrollTo(0, 0); document.querySelector(`.s[data-s=${at}] h1`).focus({ preventScroll: true });
 }
 const step = d => { const all = slides(); go(all[all.indexOf(at) + d]); };
-$("next").onclick = () => { if (at === "fields" && !checks("fields").some(b => b.checked)) { $("msg").textContent = "Pick at least one field."; return; } keep(); step(1); };
-$("back").onclick = () => { keep(); step(-1); }; $("skip").onclick = () => step(1);
+$("next").onclick = () => { if (at === "major" && !$("major").value.trim()) { $("msg").textContent = "Pick or type your major, or choose “I'm undecided”."; return; } if (at === "fields" && !checks("fields").some(b => b.checked)) { $("msg").textContent = "Pick at least one field."; return; } keep(); step(1); };
+$("back").onclick = () => { keep(); step(-1); }; $("skip").onclick = () => { if (at === "major") $("major").value = ""; step(1); };
 document.querySelector("main").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("input:not([type=file])") && !e.target.closest("form,.ed")) { e.preventDefault(); $("next").click(); } });
 
 // Answers stay in this tab, so a refresh or a trip back from Stripe doesn't lose them.
@@ -138,7 +180,7 @@ async function read(src) {
   $("idle").hidden = true; $("busy").hidden = false; $("msg").textContent = "";
   try {
     const d = await api({ action: "read", ...src }); blocks = d.blocks;
-    for (const [k, v] of Object.entries(d.found)) if (v && $(k) && !$(k).value) $(k).value = v; // never overwrite what they typed
+    for (const [k, v] of Object.entries(d.found)) if (v && $(k) && !$(k).value) { $(k).value = v; if (k === "major") offered = v; } // never overwrite what they typed or picked
     go(blocks.length ? "check" : "you");
   } catch (e) { $("msg").textContent = e.message; }
   $("idle").hidden = false; $("busy").hidden = true;
@@ -169,10 +211,12 @@ $("blocks").onclick = e => {
 };
 
 // ---- the offer ----
+let loading = null;
+const getJobs = () => loading ||= fetch(window.IS_JOBS || "/jobs.json").then(r => r.json()).then(d => jobs = d.jobs).catch(() => { loading = null; });
 async function offer() {
   const p = answers(); $("offer-h").textContent = p.name ? `You're set up, ${p.name.split(" ")[0]}.` : "You're set up.";
   $("offer-p").textContent = "Start your free week and we'll compare you with every open role.";
-  try { jobs ||= (await (await fetch(window.IS_JOBS || "/jobs.json")).json()).jobs; } catch (e) { return; }
+  if (!(await getJobs())) return;
   const coop = j => /co-?op/i.test(j.title), one = p.kinds.length === 1 && p.kinds[0];
   const mine = jobs.filter(j => (j.fields || []).some(f => p.fields.includes(f)) && (!one || (one === "coop") === coop(j))).sort((a, b) => a.first_seen < b.first_seen ? 1 : -1);
   if (!mine.length) return;
@@ -188,16 +232,17 @@ const TRIAL_LINK = "https://buy.stripe.com/7sYeVe8TY54q2347ZN1ck04", REF_API = "
 const invite = () => { try { const r = JSON.parse(store.get("is-ref") || "null"); return r && Date.now() - r.t < 7 * 864e5 ? r.code : ""; } catch (e) { return ""; } };
 $("invited").hidden = !invite();
 // The answers are saved for the payment to pick up; Stripe carries their id, the source and the fields:
-// "<source>__d_<draft>__f_mechanical-aerospace". playbook-webhook then makes the account.
+// "<source>__d_<draft>__f_mechanical-aerospace". Stripe allows 200 characters, so a long list stays in the draft only.
+// playbook-webhook then makes the account.
 async function checkout(email) {
   if (window.IS_DEMO) return window.IS_DEMO({ action: "checkout", email });
   $("pay-go").disabled = true;
   try {
-    const p = answers(), d = await api({ action: "draft", profile: p, email }), u = new URL(TRIAL_LINK);
+    const p = answers(), d = await api({ action: "draft", profile: p, email }), u = new URL(TRIAL_LINK), f = p.fields.join("-");
     store.set("is-draft", d.token);
     let src = ""; try { src = sessionStorage.getItem("is_src") || ""; } catch (e) {} src ||= store.get("is_last_src") || "site";
     u.searchParams.set("prefilled_email", email);
-    u.searchParams.set("client_reference_id", src.toLowerCase().replace(/[^a-z0-9_-]/g, "_").slice(0, 60) + "__d_" + d.id + "__f_" + p.fields.join("-"));
+    u.searchParams.set("client_reference_id", src.toLowerCase().replace(/[^a-z0-9_-]/g, "_").slice(0, 60) + "__d_" + d.id + "__f_" + (f.length > 90 ? "draft" : f));
     if (window.isTrack) isTrack("checkout_click", "trial");
     // Came through a friend's invite link? Record it first, so the friend gets credit once this person is on the list.
     if (invite()) await fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email, ref: invite() }), signal: AbortSignal.timeout(3000) }).catch(() => {});
@@ -206,12 +251,12 @@ async function checkout(email) {
   $("pay-go").disabled = false;
 }
 
-const fill = p => { TEXTS.forEach(k => { $(k).value = p[k] || ""; }); GROUPS.forEach(g => checks(g).forEach(b => { b.checked = (p[g] || []).includes(b.value); })); $("remote").checked = p.remote; $("abroad").checked = p.abroad; blocks = p.blocks || []; };
+const fill = p => { TEXTS.forEach(k => { $(k).value = p[k] || ""; }); offered = $("major").value.trim(); drawFields(p.fields || []); GROUPS.forEach(g => checks(g).forEach(b => { b.checked = (p[g] || []).includes(b.value); })); $("remote").checked = p.remote; $("abroad").checked = p.abroad; blocks = p.blocks || []; };
 let was = null; try { was = JSON.parse(sessionStorage.getItem("is-start")); } catch (e) {}
 if (was && was.p) fill(was.p);
-go(was ? was.at : "fields");
+go(was ? was.at : "major");
 // Logged in with a plan? Go to the account, so nobody pays twice. No plan: the account page links here with ?go=offer, straight to the last slide.
-if (session) api({ action: "me" }).then(d => { if (d.plan || d.owes) location.replace("/account/"); else if (new URLSearchParams(location.search).get("go") === "offer") { fill(d.profile); $("email").value = d.email; go(d.profile.fields.length ? "offer" : "fields"); } }).catch(() => {});
+if (session) api({ action: "me" }).then(d => { if (d.plan || d.owes) location.replace("/account/"); else if (new URLSearchParams(location.search).get("go") === "offer") { fill(d.profile); $("email").value = d.email; go(d.profile.fields.length ? "offer" : "major"); } }).catch(() => {});
 </script>
 <script src="/t.js" defer></script>
 </body>

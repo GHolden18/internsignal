@@ -1,6 +1,6 @@
-# InternSignal (working name): engineering internship alerts
+# InternSignal: internship alerts for every major
 
-An always-on computer (Orgo, about once a minute) and a backup GitHub Action (every 5 minutes) check over 2,000 engineering employers' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
+An always-on computer (Orgo, about once a minute) and a backup GitHub Action (every 5 minutes) check over 2,000 employers' public job boards. It finds new intern and co-op postings, updates the website's list, and drafts an alert email.
 
 ## What's here
 - `scanner.py`: checks the boards in `companies.json` and writes `docs/jobs.json` (the site list), `state/seen.json` (what we've already seen) and `out/new.json` (new since the last run).

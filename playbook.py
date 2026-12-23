@@ -93,7 +93,7 @@ def block(el):
     if t == "blockquote":
         inner = "".join(block(c) for c in el)
         txt = "".join(el.itertext())
-        cls = "note" if re.match(r"\s*(Every consortium|From the author|From my experience)", txt) else "tpl"
+        cls = "note" if re.match(r"\s*(Every funder|From the author|From my experience)", txt) else "tpl"
         return f'<blockquote class="{cls}">{inner}</blockquote>'
     if t == "table":
         rows = []
@@ -109,7 +109,7 @@ def block(el):
 ALERT_BOX = f"""<aside class="alert-box">
   <p class="lab">INSTANT ALERTS</p>
   <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
-  <p>An email minutes after a new engineering internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
+  <p>An email minutes after a new internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
   <a class="btn" href="{WEEK}">Find my internship</a>
 </aside>"""
 
@@ -120,17 +120,17 @@ def main():
     lede = inline(kids[1])
     body = "".join(block(c) for c in kids[2:])
     toc = "".join(f'<li><a href="#{cid}"><span>{E(lab)}</span>{E(title)}</a></li>' for lab, title, cid in chapters)
-    desc = ("A free, step-by-step guide to landing engineering internships and co-ops: who to reach, what to send, "
+    desc = ("A free, step-by-step guide to landing internships and co-ops in any major: who to reach, what to send, "
             "the 15-minute call, applying early and the résumé that gets read. From a student with two NASA internships.")
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Internship Playbook: how to land an engineering internship (free) · InternSignal</title>
+<title>The Internship Playbook: how to land an internship in any major (free) · InternSignal</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}/playbook/">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an engineering internship","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","isAccessibleForFree":true,"author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an internship in any major","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","isAccessibleForFree":true,"author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="The Internship Playbook (free)">
 <meta property="og:description" content="{E(desc)}">
@@ -162,12 +162,12 @@ def main():
   <div class="in">
     <p class="lab">KNOW THE SECOND IT OPENS</p>
     <h2>Get the alerts.</h2>
-    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new engineering internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
+    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
     <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
     <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </div>
 </section>
-<footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>
+<footer>InternSignal by Calstead Studios · This playbook shares one student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>

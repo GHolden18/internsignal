@@ -66,8 +66,8 @@ const wrap = (inner: string) => `<div style="font:16px/1.6 Inter,Arial,sans-seri
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
 export const unlockEmail = (club: string, endsAt: string) => ({
   subject: "Your free month of instant alerts is on",
-  text: `Thanks for joining through ${club}. Instant alerts are on for you, free, until ${fmtDate(endsAt)}.\n\nYou'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.\n\nIf it's useful, a follow on LinkedIn helps a lot: ${LINKEDIN}`,
-  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month is on.</p><p>Thanks for joining through ${esc(club)}. <b>Instant alerts are on for you, free, until ${fmtDate(endsAt)}</b>.</p><p>You'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.</p><p>If it's useful, a <a href="${LINKEDIN}" style="color:#1f6feb">follow on LinkedIn</a> helps a lot.</p>`),
+  text: `Thanks for joining through ${club}. Instant alerts are on for you, free, until ${fmtDate(endsAt)}.\n\nYou'll get an email minutes after a new internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.\n\nIf it's useful, a follow on LinkedIn helps a lot: ${LINKEDIN}`,
+  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month is on.</p><p>Thanks for joining through ${esc(club)}. <b>Instant alerts are on for you, free, until ${fmtDate(endsAt)}</b>.</p><p>You'll get an email minutes after a new internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.</p><p>If it's useful, a <a href="${LINKEDIN}" style="color:#1f6feb">follow on LinkedIn</a> helps a lot.</p>`),
 });
 export const endingEmail = (endsAt: string) => ({
   subject: `Your free instant alerts end ${fmtDate(endsAt)}`,

@@ -88,8 +88,8 @@ const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { mon
 const wrap = (inner: string) => `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">${inner}<p style="color:#64748b;font-size:13px;margin-top:28px">InternSignal by Calstead Studios</p></div>`;
 export const unlockEmail = (endsAt: string) => ({
   subject: "Your free month of instant alerts is on",
-  text: `Three of your friends joined InternSignal with their school email, so instant alerts are on for you, free, until ${fmtDate(endsAt)}.\n\nYou'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.\n\nThanks for spreading the word.`,
-  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month is on.</p><p>Three of your friends joined InternSignal with their school email, so <b>instant alerts are on for you, free, until ${fmtDate(endsAt)}</b>.</p><p>You'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.</p><p>Thanks for spreading the word.</p>`),
+  text: `Three of your friends joined InternSignal with their school email, so instant alerts are on for you, free, until ${fmtDate(endsAt)}.\n\nYou'll get an email minutes after a new internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.\n\nThanks for spreading the word.`,
+  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month is on.</p><p>Three of your friends joined InternSignal with their school email, so <b>instant alerts are on for you, free, until ${fmtDate(endsAt)}</b>.</p><p>You'll get an email minutes after a new internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.</p><p>Thanks for spreading the word.</p>`),
 });
 export const planEmail = (nextCharge: string) => ({
   subject: "Your next month of instant alerts is on us",

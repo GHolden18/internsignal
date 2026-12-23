@@ -1,6 +1,6 @@
 // Pure rules for accounts and AI matching: cleaning what a student typed, and the plain checks that
 // run before any AI does. No network.
-import { FIELDS } from "./alert-rules.ts";
+import { ENGINEERING, FIELDS } from "./alert-rules.ts";
 
 export const LEVELS = ["bachelors", "masters", "phd"] as const;
 export const YEARS = ["freshman", "sophomore", "junior", "senior", "graduate"] as const;
@@ -78,7 +78,9 @@ const isCoop = (t: string) => /co-?op/i.test(t);
 export function blocked(p: Profile, j: Job): string | null {
   const f = j.facts;
   if (names(p.avoid, j.company)) return "company you asked to skip";
-  if (p.fields.length && !j.fields.includes("engineering") && !p.fields.some((x) => j.fields.includes(x)) && !titleHits(p.positions, j.title)) return "different field";
+  // "other" = the title names no field, so the AI decides. "engineering" = any kind of engineer.
+  const open = j.fields.includes("other") || (j.fields.includes("engineering") && p.fields.some((x) => ENGINEERING.includes(x)));
+  if (p.fields.length && !open && !p.fields.some((x) => j.fields.includes(x)) && !titleHits(p.positions, j.title)) return "different field";
   if (p.kinds.length === 1) {
     if (p.kinds[0] === "coop" && !isCoop(j.title)) return "not a co-op";
     if (p.kinds[0] === "internship" && isCoop(j.title) && !/intern/i.test(j.title)) return "co-op only";
