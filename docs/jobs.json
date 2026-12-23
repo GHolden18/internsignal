@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:19Z",
+ "updated": "2026-12-23T07:18Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -16793,6 +16793,20 @@
    "ck": "syntax",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:thirdbridge:5055712101",
+   "title": "Associate, Client Service - Summer 2027 Start",
+   "location": "Dubai",
+   "url": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5055712101?gh_jid=5055712101",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T00:21:50-05:00",
+   "company": "Third Bridge Group",
+   "ck": "thirdbridge",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
