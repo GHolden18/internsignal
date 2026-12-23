@@ -9,14 +9,14 @@ export const AUTH = ["citizen", "resident", "visa"] as const;
 export const STRONG = 80, GOOD = 65, SHOW = 50;
 
 /** The résumé, broken into parts the student can edit. */
-export const BLOCKS = ["work", "project", "class", "activity", "award"] as const;
+export const BLOCKS = ["education", "skill", "work", "research", "project", "class", "activity", "leadership", "volunteer", "cert", "award", "publication", "language", "other"] as const;
 export type Block = { kind: string; title: string; org: string; dates: string; text: string };
 
 export type Profile = {
   name: string; school: string; major: string; level: string; year: string; grad: string; gpa: string;
   fields: string[]; positions: string; terms: string[]; kinds: string[];
   states: string; remote: boolean; abroad: boolean; auth: string;
-  skills: string; dream: string; avoid: string; notes: string; blocks: Block[];
+  dream: string; avoid: string; notes: string; blocks: Block[];
 };
 export type Facts = {
   summary: string; skills: string[]; majors: string[]; levels: string[]; grad_from: string; grad_to: string; gpa_min: number;
@@ -28,8 +28,8 @@ const text = (v: unknown, max: number) => String(v ?? "").replace(/[\u0000-\u000
 const some = (v: unknown, from: readonly string[]) => (Array.isArray(v) ? from.filter((x) => v.includes(x)) : []);
 const one = (v: unknown, from: readonly string[]) => (from.includes(String(v)) ? String(v) : "");
 
-export const cleanBlocks = (v: unknown): Block[] => (Array.isArray(v) ? v : []).slice(0, 40)
-  .map((b: any) => ({ kind: one(b?.kind, BLOCKS) || "activity", title: text(b?.title, 140), org: text(b?.org, 140), dates: text(b?.dates, 60), text: text(b?.text, 1200) }))
+export const cleanBlocks = (v: unknown): Block[] => (Array.isArray(v) ? v : []).slice(0, 60)
+  .map((b: any) => ({ kind: one(b?.kind, BLOCKS) || "other", title: text(b?.title, 140), org: text(b?.org, 140), dates: text(b?.dates, 60), text: text(b?.text, 1200) }))
   .filter((b) => b.title || b.org || b.text);
 
 /** Whatever the browser sent -> only known keys, known choices and sane lengths. */
@@ -45,7 +45,7 @@ export function cleanProfile(raw: any): Profile {
     terms: (Array.isArray(r.terms) ? r.terms : []).map(String).filter((t: string) => /^(summer|fall|spring|winter) 20\d\d$/.test(t)).slice(0, 8),
     kinds: some(r.kinds, ["internship", "coop"]),
     states: text(r.states, 300), remote: r.remote !== false, abroad: r.abroad === true, auth: one(r.auth, AUTH),
-    skills: text(r.skills, 1200), dream: text(r.dream, 400), avoid: text(r.avoid, 400), notes: text(r.notes, 2000), blocks: cleanBlocks(r.blocks),
+    dream: text(r.dream, 400), avoid: text(r.avoid, 400), notes: text(r.notes, 2000), blocks: cleanBlocks(r.blocks),
   };
 }
 
@@ -79,12 +79,14 @@ export function blocked(p: Profile, j: Job): string | null {
   return null;
 }
 
+const skillText = (p: Profile) => plain(p.blocks.filter((b) => b.kind === "skill").map((b) => `${b.title} ${b.text}`).join(" "));
+
 /** Rough order for picking which open roles the AI reads first when a profile is new or changed. */
 export function rough(p: Profile, j: Job): number {
   return (names(p.dream, j.company) ? 6 : 0) + 3 * titleHits(p.positions, j.title)
     + 2 * p.fields.filter((x) => j.fields.includes(x)).length
     + (list(p.states).some((s) => plain(j.location).includes(plain(s)) || plain(j.location).endsWith(plain(s))) ? 2 : 0)
-    + Math.min(3, (j.facts?.skills ?? []).filter((s) => plain(p.skills).includes(plain(s))).length);
+    + Math.min(3, (j.facts?.skills ?? []).filter((s) => skillText(p).includes(plain(s))).length);
 }
 
 /** Facts the AI pulled from a posting, checked before they can block anyone. */

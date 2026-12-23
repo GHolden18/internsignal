@@ -64,6 +64,8 @@
   .drop { position:relative; border:2px dashed #94a3b8; border-radius:14px; padding:30px 20px; text-align:center; background:#f8fafc; } .drop.over { border-color:var(--accent); background:#eef4ff; } .drop b { font:700 20px "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; display:block; } .drop p { margin:4px 0 16px; color:var(--muted); font-size:14.5px; } .drop .text { display:block; margin:6px auto 0; }
   .grp { margin:26px 0 0; } .grp > div:first-child { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); margin-bottom:12px; } .grp h3 { margin:0; font-size:19px; letter-spacing:-.02em; }
   .blk { border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:0 0 10px; background:#fff; } .blk.new { border-color:#9cc0fb; background:#f7faff; }
+  .blk .ln { margin:4px 0 0; color:#334155; font-size:15px; }
+  .adds { display:flex; flex-wrap:wrap; gap:8px; } .adds button { font-size:14.5px; font-weight:500; padding:9px 14px; border-radius:999px; }
   .blk .hd { display:flex; gap:12px; align-items:start; } .blk .hd > div { flex:1; min-width:0; } .blk b { font-weight:600; } .blk .meta { color:var(--muted); font-size:14.5px; } .blk ul { margin:8px 0 0; padding-left:20px; color:#334155; font-size:15px; } .blk .hd button { padding:8px 14px; min-height:38px; font-size:14px; }
   .toggle { display:flex; gap:12px; align-items:flex-start; padding:12px 0; cursor:pointer; } .toggle input { flex:none; width:22px; height:22px; margin:1px 0 0; accent-color:var(--accent); } .toggle span { font-weight:600; } .toggle small { display:block; color:#5f6f86; font-weight:400; font-size:14px; }
   .bar { position:sticky; bottom:0; display:flex; align-items:center; gap:16px; margin:0 -20px; padding:14px 20px; background:rgba(247,248,250,.95); border-top:1px solid var(--line); } .bar .msg { margin:0; }
@@ -112,7 +114,7 @@
       <div class="f"><label for="major">Major</label><input id="major" maxlength="120" placeholder="Mechanical engineering"></div><div class="f"><label for="level">Working toward</label><select id="level"><option value="">Choose one</option><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="phd">PhD</option></select></div>
       <div class="f"><label for="year">Year</label><select id="year"><option value="">Choose one</option><option value="freshman">Freshman</option><option value="sophomore">Sophomore</option><option value="junior">Junior</option><option value="senior">Senior</option><option value="graduate">Grad student</option></select></div><div class="f"><label for="grad">Graduation month</label><input id="grad" type="month" min="2026-01" max="2035-12"></div>
       <div class="f"><label for="gpa">GPA (optional)</label><input id="gpa" inputmode="decimal" maxlength="4"></div><div class="f"><label for="auth">Work status in the US (optional)</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Many defense and space roles are limited by law. This hides the ones you can't take.</small></div>
-      <div class="f all"><label for="skills">Skills and tools</label><textarea id="skills" rows="2" maxlength="1200" placeholder="SolidWorks, MATLAB, GD&T, soldering"></textarea></div></div></section>
+      </div></section>
     <section class="card sec"><h2>What you're looking for</h2><p>The more specific, the better the matches.</p><div class="g">
       <fieldset class="chips all" id="fields"><legend>Fields</legend></fieldset>
       <div class="f all"><label for="positions">Positions you want</label><input id="positions" maxlength="400" placeholder="Propulsion test, structures, manufacturing engineering"></div>
@@ -135,8 +137,23 @@
 const API = window.IS_API || "https://zlndifxflsisksppjnso.supabase.co/functions/v1/match";
 const $ = id => document.getElementById(id), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
 const FIELDS = { mechanical:"Mechanical", electrical:"Electrical", aerospace:"Aerospace", software:"Software", systems:"Systems & test", industrial:"Industrial", civil:"Civil", chemical:"Chemical", biomedical:"Biomedical", nuclear:"Nuclear", engineering:"General (any major)" };
-const KINDS = [["work","Work experience","a job"],["project","Projects","a project"],["class","Classes","a class"],["activity","Clubs and leadership","a club"],["award","Awards and certifications","an award"]];
-const TEXTS = ["name","school","major","level","year","grad","gpa","auth","skills","positions","states","dream","avoid","notes"];
+// Résumé sections: kind, heading, "Add ...", then the labels for title, org and text ("" leaves that box out).
+const KINDS = [
+  ["education","Education","a school","Degree and major","School","GPA, minor, honors, study abroad"],
+  ["skill","Skills and software","skills","Group, like CAD or Programming","","Skills, separated by commas"],
+  ["work","Work experience","a job","Role","Company","What you did"],
+  ["research","Research","research","Role or topic","Lab or professor","What you did"],
+  ["project","Projects","a project","Name","School, team or group","What you did"],
+  ["class","Classes","a class","Class","School or course number","What you covered"],
+  ["activity","Clubs and teams","a club","Role or club","Club or team","What you did"],
+  ["leadership","Leadership","a role","Role","Organization","What you led"],
+  ["volunteer","Volunteering","volunteering","Role","Organization","What you did"],
+  ["cert","Certifications and training","a certification","Name","Given by","Details"],
+  ["award","Honors and awards","an award","Name","Given by","Details"],
+  ["publication","Publications and patents","a publication","Title","Journal, conference or office","Details"],
+  ["language","Languages","a language","Language","","How well you speak it"],
+  ["other","Anything else","something else","Name","Organization","Details"]];
+const TEXTS = ["name","school","major","level","year","grad","gpa","auth","positions","states","dream","avoid","notes"];
 const store = { get: () => { try { return localStorage.getItem("is-session") || ""; } catch (e) { return ""; } }, set: v => { try { v ? localStorage.setItem("is-session", v) : localStorage.removeItem("is-session"); } catch (e) {} } };
 let session = store.get(), me = null, blocks = [], editing = -1, dirty = false, poll = 0;
 
@@ -205,13 +222,15 @@ $("list").onclick = async e => {
 };
 
 // ---- résumé blocks ----
-const inp = (i, k, label, v, area) => `<div class="f${area ? " all" : ""}"><label for="b-${k}">${label}</label>${area ? `<textarea id="b-${k}" rows="5" maxlength="1200">${esc(v)}</textarea><small>One point per line.</small>` : `<input id="b-${k}" value="${esc(v)}" maxlength="140">`}</div>`;
+const inp = (i, k, label, v, area, hint) => `<div class="f${area ? " all" : ""}"><label for="b-${k}">${label}</label>${area ? `<textarea id="b-${k}" rows="5" maxlength="1200">${esc(v)}</textarea>${hint ? `<small>${hint}</small>` : ""}` : `<input id="b-${k}" value="${esc(v)}" maxlength="140">`}</div>`;
 function drawBlocks() {
-  $("blocks").innerHTML = KINDS.map(([kind, name, one]) => `<div class="grp"><div><h3>${name}</h3><button type="button" class="text" data-add="${kind}">Add ${one}</button></div>` + (blocks.map((b, i) => b.kind !== kind ? "" : i === editing
-    ? `<div class="blk new"><div class="g">${inp(i, "title", kind === "class" ? "Class" : kind === "work" ? "Role" : "Name", b.title)}${inp(i, "org", kind === "work" ? "Company" : "School, team or group", b.org)}${inp(i, "dates", "Dates", b.dates)}<div class="f"><label for="b-kind">Category</label><select id="b-kind">${KINDS.map(k => `<option value="${k[0]}"${k[0] === kind ? " selected" : ""}>${k[1]}</option>`).join("")}</select></div>${inp(i, "text", "What you did", b.text, true)}</div><div class="acts" style="margin-top:14px"><button type="button" data-done="${i}">Done</button><button type="button" class="line" data-del="${i}">Delete</button></div></div>`
-    : `<div class="blk"><div class="hd"><div><b>${esc(b.title || b.org || "Untitled")}</b><div class="meta">${esc([b.title ? b.org : "", b.dates].filter(Boolean).join(" · "))}</div></div><button type="button" class="line" data-edit="${i}" aria-label="Edit ${esc(b.title || b.org)}">Edit</button></div>${b.text ? `<ul>${b.text.split("\n").filter(t => t.trim()).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</div>`).join("") || `<p class="hint" style="margin:0">Nothing here yet.</p>`) + `</div>`).join("");
+  const empty = KINDS.filter(k => !blocks.some(b => b.kind === k[0]));
+  $("blocks").innerHTML = KINDS.filter(k => !empty.includes(k)).map(([kind, name, one, title, org, what]) => `<div class="grp"><div><h3>${name}</h3><button type="button" class="text" data-add="${kind}">Add ${one}</button></div>` + (blocks.map((b, i) => b.kind !== kind ? "" : i === editing
+    ? `<div class="blk new"><div class="g">${inp(i, "title", title, b.title)}${org ? inp(i, "org", org, b.org) + inp(i, "dates", "Dates", b.dates) : ""}<div class="f"><label for="b-kind">Category</label><select id="b-kind">${KINDS.map(k => `<option value="${k[0]}"${k[0] === kind ? " selected" : ""}>${k[1]}</option>`).join("")}</select></div>${inp(i, "text", what, b.text, true, org ? "One point per line." : "")}</div><div class="acts" style="margin-top:14px"><button type="button" data-done="${i}">Done</button><button type="button" class="line" data-del="${i}">Delete</button></div></div>`
+    : `<div class="blk"><div class="hd"><div><b>${esc(b.title || b.org || "Untitled")}</b><div class="meta">${esc([b.title ? b.org : "", b.dates].filter(Boolean).join(" · "))}</div></div><button type="button" class="line" data-edit="${i}" aria-label="Edit ${esc(b.title || b.org)}">Edit</button></div>${b.text && !org ? `<p class="ln">${esc(b.text)}</p>` : b.text ? `<ul>${b.text.split("\n").filter(t => t.trim()).map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</div>`).join("")) + `</div>`).join("")
+    + (empty.length ? `<div class="grp"><div><h3>${blocks.length ? "Add a section" : "Or build it by hand"}</h3></div><div class="adds">${empty.map(k => `<button type="button" class="line" data-add="${k[0]}">+ ${k[1]}</button>`).join("")}</div></div>` : "");
 }
-const keep = () => { if (editing < 0 || !blocks[editing]) return; for (const k of ["kind", "title", "org", "dates", "text"]) blocks[editing][k] = $("b-" + k).value.trim(); if (!blocks[editing].title && !blocks[editing].org && !blocks[editing].text) blocks.splice(editing, 1); editing = -1; };
+const keep = () => { if (editing < 0 || !blocks[editing]) return; for (const k of ["kind", "title", "org", "dates", "text"]) if ($("b-" + k)) blocks[editing][k] = $("b-" + k).value.trim(); if (!blocks[editing].title && !blocks[editing].org && !blocks[editing].text) blocks.splice(editing, 1); editing = -1; };
 $("blocks").onclick = e => {
   const d = e.target.dataset; if (!("add" in d || "edit" in d || "done" in d || "del" in d)) return;
   const target = blocks[d.edit]; // keep() can drop an empty block and shift the rest

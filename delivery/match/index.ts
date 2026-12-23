@@ -16,7 +16,7 @@ import { randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 import { withFooter } from "../_shared/mail-footer.ts";
 import { OTHER_ALERT_TAGS, WEEK_TAG } from "../_shared/alert-rules.ts";
 import { blocked, cleanBlocks, cleanFacts, cleanProfile, finish, forAI, GOOD, type Job, type Profile, rough, SHOW, STRONG } from "../_shared/match-rules.ts";
-import { readPostings, readResume, scoreRoles, type Usage } from "../_shared/match-ai.ts";
+import { isOutage, readPostings, readResume, scoreRoles, type Usage } from "../_shared/match-ai.ts";
 import { type Hit, highAlertEmail, signInEmail } from "../_shared/match-emails.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
@@ -40,9 +40,9 @@ async function underCap(): Promise<boolean> {
   return !!r?.ok;
 }
 async function counted<T extends { usage: Usage }>(p: Promise<T>): Promise<T> {
-  let u: Usage = { in: 0, out: 0 };
-  try { const r = await p; u = r.usage; return r; } finally {
-    await sql`insert into match_usage (day, calls, tokens_in, tokens_out) values ((now() at time zone 'utc')::date, 1, ${u.in}, ${u.out})
+  let u: Usage = { in: 0, out: 0 }, free = false;
+  try { const r = await p; u = r.usage; return r; } catch (e) { free = isOutage(e); throw e; } finally {
+    if (!free) await sql`insert into match_usage (day, calls, tokens_in, tokens_out) values ((now() at time zone 'utc')::date, 1, ${u.in}, ${u.out})
       on conflict (day) do update set calls = match_usage.calls + 1, tokens_in = match_usage.tokens_in + ${u.in}, tokens_out = match_usage.tokens_out + ${u.out}`;
   }
 }
@@ -86,8 +86,8 @@ async function setMatchesOnly(email: string, on: boolean): Promise<boolean> {
 const today = () => new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Chicago" });
 const role = (j: Job) => ({ id: j.id, company: j.company, title: j.title, location: j.location, ...j.facts });
 
-/** Score these roles for one student and save the results. Roles whose call fails are simply left for the next run. */
-async function score(a: Account, jobs: Job[], isNew: boolean) {
+/** Score these roles for one student and save the results. False if the AI was unavailable, so the caller can try again later. */
+async function score(a: Account, jobs: Job[], isNew: boolean): Promise<boolean> {
   const p = cleanProfile(a.profile);
   const saveRow = (j: Job, s: number, why: string[], watch: string[]) => sql`
     insert into match_results (account_id, job_id, score, why, watch, is_new)
@@ -96,7 +96,7 @@ async function score(a: Account, jobs: Job[], isNew: boolean) {
   const open: Job[] = [];
   for (const j of jobs) { const why = blocked(p, j); if (!why) open.push(j); else if (isNew) await saveRow(j, 0, [], [why]); }
   for (let i = 0; i < open.length; i += BATCH) {
-    if (!(await underCap())) return;
+    if (!(await underCap())) return false;
     const batch = open.slice(i, i + BATCH);
     try {
       const { data } = await counted(scoreRoles(forAI(p), today(), batch.map(role)));
@@ -106,8 +106,9 @@ async function score(a: Account, jobs: Job[], isNew: boolean) {
         const f = finish(p, j, r.score, r.why, r.watch);
         await saveRow(j, f.score, f.why, f.watch);
       }
-    } catch (e) { console.error("score", e); }
+    } catch (e) { console.error("score", e); if (isOutage(e)) return false; }
   }
+  return true;
 }
 
 /** New or changed profile: look through everything open and score the closest roles. Keeps saved, applied and hidden marks. */
@@ -121,7 +122,8 @@ async function rescore(id: string) {
   // Four calls at once, so a new student waits seconds instead of a minute.
   const parts: Job[][] = [];
   for (let i = 0; i < top.length; i += BATCH) parts.push(top.slice(i, i + BATCH));
-  await Promise.all(parts.map((x) => score(a, x, false)));
+  const done = await Promise.all(parts.map((x) => score(a, x, false)));
+  if (done.includes(false)) { await sql`update match_accounts set rescore = true where id = ${id}`; return; } // work() picks it up again
   await sql`update match_accounts set rescored_at = now() where id = ${id}`;
 }
 
@@ -195,7 +197,7 @@ async function addJobs(raw: any[]) {
         if (!part.some((j) => j.id === f.id)) continue;
         await sql`update match_jobs set facts = ${sql.json(cleanFacts(f) as any)} where id = ${f.id}`; read++;
       }
-    } catch (e) { console.error("postings", e); await sql`update match_jobs set tries = tries + 1 where id in ${sql(part.map((j) => j.id))}`; }
+    } catch (e) { console.error("postings", e); if (!isOutage(e)) await sql`update match_jobs set tries = tries + 1 where id in ${sql(part.map((j) => j.id))}`; }
   }));
   later(work());
   return { read };
@@ -263,7 +265,7 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
         const { data } = await counted(readResume(pdf ? { pdf } : { text: txt }));
         if (!data.is_resume) return json({ error: "That doesn't look like a résumé. Try another file." }, 422);
         const p = cleanProfile(data);
-        return json({ ok: true, found: { name: p.name, school: p.school, major: p.major, level: p.level, year: p.year, grad: p.grad, gpa: p.gpa, skills: p.skills }, blocks: cleanBlocks(data.blocks) });
+        return json({ ok: true, found: { name: p.name, school: p.school, major: p.major, level: p.level, year: p.year, grad: p.grad, gpa: p.gpa }, blocks: cleanBlocks(data.blocks) });
       } catch (e) { console.error("resume", e); return json({ error: "We couldn't read that one. Try again, or paste the text instead." }, 502); }
     }
     case "mark": {
