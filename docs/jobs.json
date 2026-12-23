@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-23T19:48Z",
+ "updated": "2026-12-23T20:00Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "lv:kepler:0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+   "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
+   "location": "Toronto, Ontario",
+   "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T19:58:24.097000+00:00",
+   "company": "Kepler Communications",
+   "ck": "kepler",
+   "fields": [
+    "aerospace",
+    "software"
+   ],
+   "first_seen": "2026-12-23T20:00Z"
+  },
   {
    "id": "lv:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25",
    "title": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
