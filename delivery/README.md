@@ -168,3 +168,25 @@ create table public.email_optouts (email text primary key check (email = lower(e
 alter table public.mail_settings enable row level security;
 alter table public.email_optouts enable row level security;
 ```
+
+## Student accounts and AI matching (`match` function, `match_push.py`, `docs/account/`)
+
+Gabe, Dec 23, 2026: every student can make an account, add a résumé that gets broken into editable blocks, and say what
+they want. Each new role is compared with every profile, and a strong fit sends a high alert.
+
+- **Sign-in** is an emailed one-time link (20 minutes, one use), kept in our own tables. Supabase Auth on this project
+  belongs to the Calstead client portal, so students never get mixed in with portal clients.
+- **Résumé**: the file goes to the AI once and is not stored. The student checks the blocks before anything is saved.
+- **Jobs**: `match_push.py` runs at the end of every `notify.py`. It signs its requests with `MATCH_KEY`, or with
+  `BUTTONDOWN_API_KEY` if that isn't set, which the scanner and the function both already have (they must be the same key).
+- **Matching**: plain rules first (`_shared/match-rules.ts`: citizenship, degree, graduation, term, country, field, skipped
+  companies), then the AI scores what's left. A new profile gets its 40 closest open roles read. 80+ is strong, 65+ is good.
+- **Emails** go only to people whose instant alerts are on (Buttondown tags). Everyone else sees matches on the page.
+  "Send only high alerts" adds the tag `matches-only`, which `notify.py` leaves out of the regular alerts.
+- **Cost**: Claude Haiku 5.5 (`MATCH_MODEL` changes it). `match_settings.daily_ai_calls` is a hard daily stop.
+  `select * from match_usage order by day desc;` shows calls and tokens.
+
+Launch: 1) run `delivery/match/schema.sql`; 2) add the secret `ANTHROPIC_API_KEY`; 3) deploy `match` with verify_jwt off;
+4) try it with your own address: `update match_settings set testers = '{you@school.edu}', emails_on = true;`
+5) merge, and set `"matching": true` in `alerts.json` (loading every open role takes about 90 minutes at 25 a minute, and cost about $1 in Dec 2026);
+6) `update match_settings set enabled = true;`. Pause everything: `enabled = false, emails_on = false`.

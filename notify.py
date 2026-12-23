@@ -10,11 +10,14 @@ Sends only to subscribers tagged paid-season (bought alerts) or referral-month
 subscriber's free first week; see delivery/alerts).
 People who picked fields (tags f-mechanical, f-aerospace, ...) only hear about those fields.
 """
-import json, os, sys, time, urllib.error, urllib.request
+import atexit, json, os, subprocess, sys, time, urllib.error, urllib.request
 
 key = os.environ.get("BUTTONDOWN_API_KEY")
 root = os.path.dirname(os.path.abspath(__file__))
 new = json.load(open(os.path.join(root, "out", "new.json")))
+# Once the alerts are out (or there were none), pass new roles on to the AI matching. It hangs off this script
+# because the Orgo runner loop only picks up a changed runner.sh when someone restarts it.
+atexit.register(lambda: subprocess.run([sys.executable, os.path.join(root, "match_push.py")], timeout=120, check=False))
 # Mailings Buttondown refused on an earlier run wait here (out/ stays on the scanner's disk) and go out
 # with the next one. Anything older than 6 hours is dropped: it isn't "just opened" any more.
 UNSENT = os.path.join(root, "out", "unsent.json")
@@ -36,6 +39,11 @@ try:
     MODE = json.load(open(os.path.join(root, "alerts.json"))).get("mode", "draft")
 except FileNotFoundError:
     MODE = os.environ.get("ALERT_MODE", "draft")
+# Student accounts are open: mention them in alerts.
+try:
+    ACCOUNTS = json.load(open(os.path.join(root, "alerts.json"))).get("matching", False)
+except FileNotFoundError:
+    ACCOUNTS = False
 # Guard: a burst this big is almost always a glitch (e.g. a board re-listing everything), not real news.
 if len(new) > 150:
     print(f"{len(new)} new at once looks like a glitch; saving as draft instead of sending")
@@ -90,7 +98,10 @@ def audience(fields, ids):
             return None
         rule = {"predicate": "and", "groups": [], "filters": [has(t, "not_contains") for n, t in sorted(ids.items()) if n.startswith("f-")]}
     who = {"predicate": "or", "groups": [], "filters": [has(t) for t in alerts]}
-    return {"predicate": "and", "filters": [], "groups": [who, rule]} if rule["filters"] else who
+    # Students who asked for only their high alerts (delivery/match) don't get these.
+    skip = [has(ids["matches-only"], "not_contains")] if "matches-only" in ids else []
+    groups = [who, rule] if rule["filters"] else [who]
+    return {"predicate": "and", "filters": skip, "groups": groups} if skip or len(groups) > 1 else who
 
 def write_email(roles):
     n = len(roles)
@@ -98,7 +109,11 @@ def write_email(roles):
     for p in roles:
         lines.append(f"- **{p['company']}**: [{p['title']}]({p['url']}) ({p['location'] or 'location not listed'})")
     # {{ subscriber.id }} is filled in by Buttondown: each reader's own private settings link.
-    lines += ["", "---", "", "**Too many, or the wrong kind?** "
+    lines += ["", "---", ""]
+    if ACCOUNTS:
+        lines += ["**Only want the ones that fit you?** "
+                  "[Add your résumé and get high alerts](https://internsignal.com/account/?src=em-alert)", ""]
+    lines += ["**Too many, or the wrong kind?** "
               "[Pick the fields you want](https://internsignal.com/fields.html?s={{ subscriber.id }})", "",
               "**On a free week or month with no card?** It ends on its own. To keep the alerts, they're $9.99 a month: "
               "[keep instant alerts](https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-alert)", "",
