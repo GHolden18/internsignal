@@ -73,8 +73,8 @@ export function monthlyEmail() {
 export function endedEmail() {
   const heading = "Your instant alerts have ended.";
   const inner = `<p style="margin:0 0 16px">Your InternSignal monthly plan has ended, so instant alerts are off and you won't be charged again.</p>
-<p style="margin:0 0 16px">Want them back? <a href="https://internsignal.com/#pricing" style="color:#1F6FEB">Restart instant alerts</a> anytime.</p>`;
+<p style="margin:0 0 16px">Want them back? <a href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03" style="color:#1F6FEB">Restart instant alerts</a> anytime.</p>`;
   const text = [heading, "", "Your InternSignal monthly plan has ended, so instant alerts are off and you won't be charged again.", "",
-    "Restart anytime: https://internsignal.com/#pricing", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
+    "Restart anytime: https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
   return { subject: "Your InternSignal instant alerts have ended", html: shell(heading, inner, NAMES.monthly), text };
 }

@@ -24,7 +24,7 @@ const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { mon
 export function inviteEmail(code: string, subId: string, picks: string[], weekEnds: string | null) {
   const link = `https://internsignal.com/?ref=${code}&src=email-invite-welcome`;
   const progress = `https://internsignal.com/invite.html?ref=${code}`;
-  const alerts = "https://internsignal.com/?src=em-welcome#pricing";
+  const alerts = "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-welcome";
   const fields = `https://internsignal.com/fields.html?s=${subId}`;
   const day = weekEnds ? fmtDate(weekEnds) : "";
   const about = picksText(picks);
