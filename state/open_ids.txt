@@ -204,6 +204,7 @@ ab:cowboyspace:06f14785-8e1d-48fe-b4ca-4885801bb90b
 ab:cowboyspace:56d1d7e4-fa7e-4c25-aa8b-6828447fc64a
 ab:cowboyspace:785956e4-2d57-4b5a-9621-c2e54e99ccc0
 ab:crusoe:8d1d162e-7bed-44fb-aff8-6af75b62937b
+ab:crusoe:ace18f53-5eb1-4701-8d94-08d0bdd6bc80
 ab:crusoe:e8033569-9faa-4432-9668-6d8e11d6b23e
 ab:crusoe:ffe60cf3-0ddc-4227-9f51-72794e36f4e6
 ab:ctgt:f657c2f5-125e-42b6-a68a-646bbea3d155
@@ -2089,6 +2090,7 @@ gh:rocketlab:8042092003
 gh:rocketlab:8042094003
 gh:rocketlab:8208976003
 gh:rocketlab:8232634003
+gh:rocketlab:8241098003
 gh:rotheramarketsllc:4510762009
 gh:rtwinvestments:5164335008
 gh:ruggedrobotics:4724214005
