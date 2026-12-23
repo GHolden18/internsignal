@@ -212,3 +212,4 @@
 {"id": "ab:hadrian-automation:5925a75f-1022-4ea0-8564-9a5ebbbe9210", "company": "Hadrian", "title": "Strategy & Operations Intern", "posted_at": "2026-12-22T22:47:20.983+00:00", "first_seen": "2026-12-22T22:52Z", "lag_min": 5, "suspect": false}
 {"id": "gh:samsungresearchamericainternship:8989888002", "company": "Samsung Research America", "title": "2027 Summer Intern, SoC Modeling", "posted_at": "2026-12-22T18:01:27-05:00", "first_seen": "2026-12-22T23:06Z", "lag_min": 5, "suspect": false}
 {"id": "gh:astranis:4706026006", "company": "Astranis", "title": "Avionics Intern (Spring 2027)", "posted_at": "2026-12-22T18:48:59-05:00", "first_seen": "2026-12-22T23:49Z", "lag_min": 0, "suspect": false}
+{"id": "gh:axontalentcommunity:7837252003", "company": "Axon", "title": "2027 US Electrical Engineering Internship", "posted_at": "2026-08-07T17:45:23-04:00", "first_seen": "2026-12-23T01:04Z", "lag_min": 197479, "suspect": true}

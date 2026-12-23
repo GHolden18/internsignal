@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T00:26Z",
+ "updated": "2026-12-23T01:04Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:axontalentcommunity:7837252003",
+   "title": "2027 US Electrical Engineering Internship",
+   "location": "Scottsdale, Arizona, United States",
+   "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003",
+   "posted": "2026-08-07",
+   "posted_at": "2026-08-07T17:45:23-04:00",
+   "company": "Axon",
+   "ck": "axontalentcommunity",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T01:04Z"
+  },
   {
    "id": "gh:astranis:4706026006",
    "title": "Avionics Intern (Spring 2027)",
