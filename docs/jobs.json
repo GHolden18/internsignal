@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:45Z",
+ "updated": "2026-12-23T19:48Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -29599,20 +29599,6 @@
    "ck": "kpler",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-09T00:00Z"
-  },
-  {
-   "id": "gh:lilasciences:4477308009",
-   "title": "Co-Op, IT/OT Security Analyst",
-   "location": "Cambridge, MA USA",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477308009",
-   "posted": "2026-11-09",
-   "posted_at": "2026-11-09T13:31:16-05:00",
-   "company": "Lila Sciences",
-   "ck": "lilasciences",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-09T00:00Z"
   },
