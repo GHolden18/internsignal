@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:25Z",
+ "updated": "2026-12-23T16:46Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -13889,20 +13889,6 @@
    "first_seen": "2026-12-04T00:00Z"
   },
   {
-   "id": "wk:we-are-social-1:F27E982604",
-   "title": "Content Creation Intern",
-   "location": "Dubai, Dubai, United Arab Emirates",
-   "url": "https://apply.workable.com/j/F27E982604",
-   "posted": "2026-12-04",
-   "posted_at": "",
-   "company": "We Are Social",
-   "ck": "wearesocial1",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
    "id": "wk:fuku:A10008A52F",
    "title": "Data Engineer Intern",
    "location": "Singapore, Singapore, Singapore",
@@ -24664,20 +24650,6 @@
    "fields": [
     "software",
     "systems"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "wk:thorlabs:5D42612F30",
-   "title": "Summer 2027 Marketing Internship",
-   "location": "Newton, New Jersey, United States",
-   "url": "https://apply.workable.com/j/5D42612F30",
-   "posted": "2026-11-17",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
@@ -46198,20 +46170,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
-   "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
    "location": "Middle River, MD",
@@ -46226,12 +46184,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990063003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "id": "gh:rocketlab:7990378003",
+   "title": "Supply Chain Intern Spring 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:41-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46254,16 +46212,16 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "id": "gh:rocketlab:7990063003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T12:04:41-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "systems"
+    "industrial"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -46274,6 +46232,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T14:15:29-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990270003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46731,12 +46703,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7987020003",
+   "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
+   "posted_at": "2026-09-16T15:02:01-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -46746,12 +46718,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
+   "id": "gh:rocketlab:7987020003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
+   "posted_at": "2026-09-16T15:02:20-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [

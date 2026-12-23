@@ -4711,7 +4711,6 @@ wk:scout-clean-energy:30CCB1602D
 wk:sophinea:1CDAAA0252
 wk:sophinea:B392177653
 wk:sorting-robotics:05B01A3981
-wk:thorlabs:5D42612F30
 wk:thorlabs:FD5D518250
 wk:trexquant:C08D3575FF
 wk:utilisave-llc-1:6638DD2261
@@ -4722,7 +4721,6 @@ wk:we-are-social-1:C74A0E887F
 wk:we-are-social-1:C91E4CDC56
 wk:we-are-social-1:D330D55B19
 wk:we-are-social-1:E00F223160
-wk:we-are-social-1:F27E982604
 wk:weekday-1:59B92D4922
 wk:weekday-1:5E88A31664
 wk:weekday-1:865B1AB341
