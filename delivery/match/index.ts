@@ -8,7 +8,7 @@
 //           POST {action:"draft", profile, email}          -> { id, token }: answers wait for the payment, 7 days at most
 //           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
-//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark} | signout
+//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark, reason} | alerts {min_score} | signout
 //           billing -> { state, until, again } | cancel | keep | portal {card} -> { url } | delete (stops the plan first)
 // Scanner (headers x-ts, x-sign; see match_push.py):
 //           sync {open:[job ids]} -> { need:[ids whose descriptions we want] }, and scores anything waiting
@@ -20,7 +20,7 @@ import postgres from "npm:postgres@4";
 import { randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 import { withFooter } from "../_shared/mail-footer.ts";
 import { OTHER_ALERT_TAGS, WEEK_TAG } from "../_shared/alert-rules.ts";
-import { blocked, cleanBlocks, cleanFacts, cleanProfile, finish, forAI, GOOD, type Job, type Profile, rough, SHOW, STRONG } from "../_shared/match-rules.ts";
+import { alertScore, blocked, cleanBlocks, cleanFacts, cleanProfile, finish, forAI, type Job, lessons, type Mark, type Profile, REASONS, rough, SHOW, skipped } from "../_shared/match-rules.ts";
 import { isOutage, readPostings, readResume, scoreRoles, type Usage } from "../_shared/match-ai.ts";
 import { type Hit, highAlertEmail, planCancelledEmail, signInEmail } from "../_shared/match-emails.ts";
 
@@ -32,6 +32,7 @@ const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { sta
 const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error("background", e)); (globalThis as any).EdgeRuntime?.waitUntil(q); };
 const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
+const LEARN_AFTER = 3;    // new Save / I applied / Not for me marks before old matches are scored again
 const BATCH = 10;         // roles per AI call
 // Works without us: Stripe emails its own code. Used if the key can't open the page directly.
 const PORTAL_LOGIN = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00";
@@ -135,30 +136,33 @@ async function setMatchesOnly(email: string, on: boolean): Promise<boolean> {
 
 // ---------- matching ----------
 const today = () => new Date().toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Chicago" });
+/** What they saved, applied to or passed on, newest first. */
+const marksOf = (id: string) => sql<Mark[]>`select r.mark, r.reason, j.company, j.title, j.location, array(select jsonb_array_elements_text(j.facts->'skills')) as skills
+  from match_results r join match_jobs j on j.id = r.job_id where r.account_id = ${id} and r.mark is not null order by r.marked_at desc nulls last limit 60`;
 const role = (j: Job) => ({ id: j.id, company: j.company, title: j.title, location: j.location, ...j.facts });
 
 /** Score these roles for one student and save the results. False if the AI was unavailable, so the caller can try again later. */
 async function score(a: Account, jobs: Job[], isNew: boolean): Promise<boolean> {
-  const p = cleanProfile(a.profile);
-  const saveRow = (j: Job, s: number, why: string[], watch: string[]) => sql`
-    insert into match_results (account_id, job_id, score, why, watch, is_new)
-    select id, ${j.id}, ${s}, ${why}, ${watch}, ${isNew} from match_accounts where id = ${a.id}
-    on conflict (account_id, job_id) do update set score = excluded.score, why = excluded.why, watch = excluded.watch`;
+  const p = cleanProfile(a.profile), marks = [...await marksOf(a.id)], skip = skipped(marks), history = lessons(marks);
+  const saveRow = (j: Job, s: number, why: string[], watch: string[], fix = "") => sql`
+    insert into match_results (account_id, job_id, score, why, watch, fix, is_new)
+    select id, ${j.id}, ${s}, ${why}, ${watch}, ${fix}, ${isNew} from match_accounts where id = ${a.id}
+    on conflict (account_id, job_id) do update set score = excluded.score, why = excluded.why, watch = excluded.watch, fix = excluded.fix`;
   const open: Job[] = [];
-  for (const j of jobs) { const why = blocked(p, j); if (!why) open.push(j); else if (isNew) await saveRow(j, 0, [], [why]); }
+  for (const j of jobs) { const why = skip.has(j.company) ? "company you asked to skip" : blocked(p, j); if (!why) open.push(j); else if (isNew) await saveRow(j, 0, [], [why]); }
   for (let i = 0; i < open.length; i += BATCH) {
     if (!(await underCap())) return false;
     const batch = open.slice(i, i + BATCH);
     try {
       // The AI sometimes skips a role in a long list, so ask once more about any it left out.
       for (let left = batch, tries = 0; left.length && tries < 2; tries++) {
-        const { data } = await counted(scoreRoles(forAI(p), today(), left.map(role)));
+        const { data } = await counted(scoreRoles(forAI(p), today(), left.map(role), history));
         for (const r of data.roles) {
           const j = left.find((x) => x.id === r.id);
           if (!j) continue;
           left = left.filter((x) => x !== j);
-          const f = finish(p, j, r.score, r.why, r.watch);
-          await saveRow(j, f.score, f.why, f.watch);
+          const f = finish(p, j, r.score, r.why, r.watch, r.fix);
+          await saveRow(j, f.score, f.why, f.watch, f.fix);
         }
       }
     } catch (e) { console.error("score", e); if (isOutage(e)) return false; }
@@ -168,11 +172,12 @@ async function score(a: Account, jobs: Job[], isNew: boolean): Promise<boolean> 
 
 /** New or changed profile: look through everything open and score the closest roles. Keeps saved, applied and hidden marks. */
 async function rescore(id: string) {
-  const [a] = await sql<Account[]>`update match_accounts set rescore = false, rescored_at = null where id = ${id} and ready and rescore and plan_on returning *`;
+  const [a] = await sql<Account[]>`update match_accounts set rescore = false, rescored_at = null, learned_at = now() where id = ${id} and ready and rescore and plan_on returning *`;
   if (!a) return;
-  const p = cleanProfile(a.profile);
-  const all = await sql<Job[]>`select * from match_jobs where closed_at is null and facts is not null`;
-  const top = all.filter((j) => !blocked(p, j)).map((j) => ({ j, r: rough(p, j) })).sort((x, y) => y.r - x.r).slice(0, OPEN_READ).map((x) => x.j);
+  const p = cleanProfile(a.profile), skip = skipped([...await marksOf(id)]);
+  const all = await sql<Job[]>`select * from match_jobs j where closed_at is null and facts is not null
+    and not exists (select 1 from match_results r where r.account_id = ${id} and r.job_id = j.id and r.mark = 'hidden')`;
+  const top = all.filter((j) => !skip.has(j.company) && !blocked(p, j)).map((j) => ({ j, r: rough(p, j) })).sort((x, y) => y.r - x.r).slice(0, OPEN_READ).map((x) => x.j);
   await sql`delete from match_results where account_id = ${id} and mark is null and pinged_at is null`;
   // Four calls at once, so a new student waits seconds instead of a minute.
   const parts: Job[][] = [];
@@ -192,7 +197,7 @@ async function ping(a: Account) {
   const ids = (await sql`update match_results set pinged_at = now() where account_id = ${a.id} and is_new and pinged_at is null
     and score >= ${a.min_score} and created_at > now() - interval '6 hours' and mark is null returning job_id`).map((r) => r.job_id);
   if (!ids.length) return;
-  const hits = await sql<Hit[]>`select j.company, j.title, j.location, j.url, r.score, r.why, r.watch from match_results r join match_jobs j on j.id = r.job_id
+  const hits = await sql<Hit[]>`select j.company, j.title, j.location, j.url, r.score, r.why, r.watch, r.fix from match_results r join match_jobs j on j.id = r.job_id
     where r.account_id = ${a.id} and r.job_id in ${sql(ids)} and j.closed_at is null order by r.score desc limit 6`;
   if (hits.length && !(await send(a.email, withFooter(highAlertEmail([...hits]), st.address)))) {
     await sql`update match_results set pinged_at = null where account_id = ${a.id} and job_id in ${sql(ids)}`;
@@ -208,6 +213,9 @@ async function work() {
     // A plan that stopped for a failed card may be paid again: look, so its high alerts come back without a visit.
     for (const a of await sql<Account[]>`select a.* from match_accounts a where not plan_on and plan_checked < now() - interval '6 hours'
       and exists (select 1 from playbook_orders o where o.email = a.email and o.stripe_subscription is not null and o.alerts is distinct from 'ended') limit 10`) await planOn(a);
+    // Enough new marks, and they've stopped clicking: score the open roles again with what we learned.
+    await sql`update match_accounts a set rescore = true where a.ready and a.plan_on and not a.rescore and (select count(*) filter (where r.marked_at > coalesce(a.learned_at, a.created_at)) >= ${LEARN_AFTER}
+      and max(r.marked_at) < now() - interval '10 minutes' from match_results r where r.account_id = a.id and r.mark is not null)`;
     for (const { id } of await sql`select id from match_accounts where rescore and ready and plan_on limit 20`) await rescore(id);
     const waiting = await sql<Account[]>`select a.* from match_accounts a where a.plan_on and (a.ready and exists (
       select 1 from match_jobs j where j.closed_at is null and j.facts is not null and j.first_seen > now() - interval '24 hours' and j.first_seen > a.created_at
@@ -367,10 +375,10 @@ async function verify(req: Request, body: any) {
 async function me(a: Account) {
   const plan = await planOn(a).catch(() => a.plan_on);
   if (plan && a.ready && a.rescore) later(rescore(a.id)); // the plan just came on
-  const matches = !plan ? [] : await sql`select r.job_id as id, r.score, r.why, r.watch, r.is_new, r.mark, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
+  const matches = !plan ? [] : await sql`select r.job_id as id, r.score, r.why, r.watch, r.fix, r.is_new, r.mark, r.reason, r.created_at, j.company, j.title, j.location, j.url, j.fields, j.first_seen,
       j.facts->>'pay' as pay, j.closed_at is not null as closed from match_results r join match_jobs j on j.id = r.job_id
-    where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
-    order by r.score desc, j.first_seen desc limit 100`;
+    where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark = 'hidden' and j.closed_at is null) or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
+    order by r.mark is not distinct from 'hidden', r.score desc, j.first_seen desc limit 150`;
   const [s] = await sql`select rescore or rescored_at is null as working, (select count(*)::int from match_jobs where closed_at is null) as roles from match_accounts where id = ${a.id}`;
   const owes = !plan && (await chargeable(a.email)).subs.length > 0; // a plan that Stripe says isn't being paid
   return { ok: true, email: a.email, owes, again: !plan && !owes && await hadPlan(a.email), profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
@@ -404,7 +412,7 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
     case "me": return json(await me(a));
     case "save": {
       const profile: Profile = cleanProfile(body.profile);
-      const min = body.min_score === GOOD ? GOOD : STRONG, only = body.matches_only === true;
+      const min = alertScore(body.min_score) ?? a.min_score, only = body.matches_only === true;
       if (only !== a.matches_only && !(await setMatchesOnly(a.email, only))) {
         return json({ error: only ? "We couldn't turn off the regular alerts. You need instant alerts on for that." : RETRY }, only ? 409 : 502);
       }
@@ -422,8 +430,15 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
     });
     case "mark": {
       const mark = ["saved", "applied", "hidden"].includes(body.mark) ? body.mark : null;
-      await sql`update match_results set mark = ${mark} where account_id = ${a.id} and job_id = ${String(body.job_id)}`;
+      const reason = mark === "hidden" && Object.hasOwn(REASONS, String(body.reason)) ? String(body.reason) : null;
+      await sql`update match_results set mark = ${mark}, reason = ${reason}, marked_at = ${mark ? sql`now()` : null} where account_id = ${a.id} and job_id = ${String(body.job_id)}`;
       return json({ ok: true });
+    }
+    case "alerts": {
+      const min = alertScore(body.min_score);
+      if (min === null) return json({ error: RETRY }, 400);
+      await sql`update match_accounts set min_score = ${min} where id = ${a.id}`;
+      return json({ ok: true, min_score: min });
     }
     case "signout":
       await sql`delete from match_sessions where token_hash = ${await sha256Hex(req.headers.get("x-session")!)}`;

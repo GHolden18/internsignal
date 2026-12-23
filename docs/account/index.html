@@ -55,6 +55,9 @@
   .match h3 { margin:0; font-size:21px; letter-spacing:-.02em; line-height:1.2; } .match .co { color:var(--muted); margin:3px 0 12px; } .match ul { list-style:none; margin:0 0 14px; padding:0; } .match li { padding:3px 0 3px 24px; position:relative; }
   .match li::before { content:"✓"; position:absolute; left:0; color:#0a7a3e; font-weight:700; } .match li.w { color:#7a4b00; } .match li.w::before { content:"!"; left:4px; color:#7a4b00; }
   .acts { display:flex; flex-wrap:wrap; gap:8px; } .acts button[aria-pressed=true] { background:#dbe7fd; border-color:#9cc0fb; color:#0b3d91; }
+  .fix { margin:0 0 14px; padding:12px 14px; border-radius:10px; background:#eef4ff; font-size:15px; } .fix b { display:block; } .fix a { font-size:14px; }
+  .pick { margin:0 0 20px; } .pick label { display:block; font:700 21px/1.25 "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; } .pick output { color:var(--accent); } .pick input { width:100%; height:44px; margin:4px 0 0; accent-color:var(--accent); cursor:pointer; } .pick .ends { display:flex; justify-content:space-between; color:#5f6f86; font-size:13.5px; } .pick p { margin:10px 0 0; color:var(--muted); font-size:15px; } .pick p:empty { display:none; }
+  .gone { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 12px; padding:16px 20px; } .gone p { flex:1 1 100%; margin:0; } .gone button { font-size:14.5px; font-weight:500; padding:9px 14px; } .gone button[aria-pressed=true] { background:#dbe7fd; border-color:#9cc0fb; color:#0b3d91; }
   .empty { text-align:center; padding:48px 24px; } .empty h2 { margin:0 0 8px; font-size:28px; } .empty p { color:var(--muted); margin:0 auto 18px; max-width:50ch; }
   .sec { margin:0 0 16px; } .sec > h2 { font-size:27px; margin:0 0 4px; } .sec > p { color:var(--muted); margin:0 0 20px; }
   .g { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; } .g .all { grid-column:1/-1; }
@@ -112,7 +115,10 @@
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
     <div class="note" id="owes" hidden><div><b>Your last payment didn't go through.</b><span>Update your card and your matches come back. Your profile is safe.</span></div><button type="button" data-plan="card">Update my card</button></div>
     <div class="note" id="upsell" hidden><div><b>Your matches come with premium.</b><span id="up-price"></span><span>Already paying? You're logged in as <b id="as"></b>. Log out and use the email on your receipt.</span></div><a class="btn" id="up-go" href="/start/?go=offer">Upgrade to premium</a></div>
-    <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="strong"><span>Strong only</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label></fieldset>
+    <section class="card pick" id="pick-score" aria-label="Your alert score" hidden><label for="min">Email me when a role scores <output id="min-n" for="min">80</output> or higher</label>
+      <input type="range" id="min" min="50" max="95" step="5" value="80" aria-describedby="min-say"><div class="ends" aria-hidden="true"><span>50, more emails</span><span>95, only the closest fits</span></div>
+      <p id="min-say" role="status"></p><p id="learn"></p></section>
+    <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="mine"><span id="mine">80 and up</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label><label><input type="radio" name="show" value="hidden"><span>Not for me</span></label></fieldset>
     <div id="list"></div><p class="hint">Scores come from AI comparing your profile with each posting. It can miss things, so read the posting before you apply.</p>
   </section>
   <form id="p-p" role="tabpanel" aria-labelledby="t-p" novalidate hidden>
@@ -138,7 +144,7 @@
     <section class="card sec"><h2>Notes for your matcher</h2><p>Write it like you'd tell a friend. The AI reads this first when it compares you with a job.</p><div class="f"><label for="notes">What should we know?</label><textarea id="notes" rows="6" maxlength="2000" placeholder="I want hands-on test work, not a desk job. I loved building our Baja car. I'd take less pay to work on rockets. No sales roles."></textarea></div></section>
     <section class="card sec"><h2>High alerts</h2><p id="plan-line"></p>
       <label class="toggle"><input type="checkbox" id="ping"><span>Email me when a role fits<small>Usually within a few minutes of us spotting it.</small></span></label>
-      <fieldset class="chips" id="min" style="margin:10px 0"><legend>How picky should we be?</legend><label><input type="radio" name="min" value="80"><span>Strong matches only</span></label><label><input type="radio" name="min" value="65"><span>Strong and good matches</span></label></fieldset>
+      <p style="margin:4px 0 8px">You choose how high a role has to score with the slider on the <button type="button" class="text" id="to-min" style="padding:0;min-height:0">Matches tab</button>.</p>
       <label class="toggle"><input type="checkbox" id="only"><span>Send only high alerts<small>Stops the regular alert for every new role in your fields.</small></span></label></section>
     <div class="bar"><button class="blue" id="save">Save and find my matches</button><p class="msg" id="save-msg" role="status"></p></div>
   </form>
@@ -269,10 +275,11 @@ document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.tes
 async function load() {
   me = await api({ action: "me" });
   $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("menu-btn").hidden = false; $("who").textContent = me.email; if (wantBilling) { wantBilling = false; menu(true); }
-  fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait();
+  fresh.clear(); fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait();
 }
 function head() {
-  const name = me.profile.name.split(" ")[0], strong = me.matches.filter(m => m.score >= 80 && m.mark !== "applied").length;
+  const name = me.profile.name.split(" ")[0], strong = me.matches.filter(m => m.score >= 80 && m.mark !== "applied" && m.mark !== "hidden").length;
+  drawPick();
   $("hi").textContent = name ? "Hi, " + name + "." : "Welcome.";
   $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : me.owes ? "Your matches are paused until your card is updated." : !me.plan ? (me.again ? "Your plan has ended. Turn it back on to see your matches." : me.ready ? "Your profile is saved. Upgrade to see your matches." : "This email isn't on premium yet.") : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
   $("n-strong").textContent = strong; $("n-roles").textContent = me.roles.toLocaleString("en-US"); $("n-alert").textContent = me.ready && me.ping && me.plan ? "On" : "Off";
@@ -281,22 +288,43 @@ function head() {
 }
 function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan, owes: d.owes, again: d.again }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
 
+// ---- the alert score slider, and what we've learned ----
+let minTimer = 0;
+function drawPick(saved) {
+  const n = +$("min").value, fits = me.matches.filter(m => m.score >= n && m.mark !== "hidden" && !m.closed).length, count = k => me.matches.filter(m => m.mark === k).length;
+  $("pick-score").hidden = !me.plan || !me.ready; $("min-n").textContent = n; $("mine").textContent = n + " and up";
+  $("min-say").innerHTML = (saved || "") + (!me.ping ? "Alert emails are off. Turn them on in your profile." : `${n >= 90 ? "Only roles that are almost exactly what you asked for." : n >= 80 ? "Strong matches only." : n >= 65 ? "Strong and good matches." : "Anything that could fit."} ${fits} of your matches ${fits === 1 ? "is" : "are"} at ${n} or higher today.`);
+  const up = count("applied") + count("saved"), down = count("hidden");
+  $("learn").textContent = up + down ? `Learning from ${[up ? `${up} you saved or applied to` : "", down ? `${down} you passed on` : ""].filter(Boolean).join(" and ")}. New scores take that into account.` : "Press Save, I applied or Not for me, and future scores learn what you like.";
+}
+$("min").oninput = () => { drawPick(); clearTimeout(minTimer); minTimer = setTimeout(async () => {
+  const n = +$("min").value; if (n === me.min_score) return;
+  try { await api({ action: "alerts", min_score: n }); me.min_score = n; if (+$("min").value === n) drawPick("Saved. "); if (document.querySelector("[name=show]:checked").value === "mine") drawMatches(); }
+  catch (x) { if (!me) return; $("min").value = me.min_score; drawPick(esc(x.message) + " "); }
+}, 500); };
+$("to-min").onclick = () => { tab("m"); $("min").focus(); };
+
+const REASONS = [["work", "Wrong kind of work"], ["place", "Wrong place"], ["level", "Asks for too much"], ["company", "Not this company"]];
+const fresh = new Set(); // marked "Not for me" on this visit: they stay as a strip, so it can be undone or explained
+const gone = m => `<div class="card gone" data-strip="${esc(m.id)}"><p><b>Not for you:</b> ${esc(m.title)}, ${esc(m.company)}. ${m.reason === "company" ? "We won't show you new roles from them." : m.reason ? "Got it. We'll use that." : "What was off? It helps us score the next ones."}</p>${REASONS.map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-why="${k}" aria-pressed="${m.reason === k}">${t}</button>`).join("")}<button type="button" class="text" data-id="${esc(m.id)}" data-mark="hidden">Undo</button></div>`;
 function drawMatches() {
-  const show = document.querySelector("[name=show]:checked").value;
-  const list = me.matches.filter(m => show === "all" ? true : show === "strong" ? m.score >= 80 : m.mark === show);
+  const show = document.querySelector("[name=show]:checked").value, n = +$("min").value;
+  const list = me.matches.filter(m => show === "all" ? m.mark !== "hidden" || fresh.has(m.id) : show === "mine" ? m.score >= n && (m.mark !== "hidden" || fresh.has(m.id)) : m.mark === show);
   $("show").hidden = !me.matches.length; $("list").hidden = !me.plan;
-  $("list").innerHTML = list.map(m => `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="mono">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
+  $("list").innerHTML = list.map(m => m.mark === "hidden" ? gone(m) : `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="mono">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
     <ul>${m.why.map(w => `<li>${esc(w)}</li>`).join("")}${m.watch.map(w => `<li class="w">${esc(w)}</li>`).join("")}</ul>
+    ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="/playbook/#chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
     <div class="acts">${m.closed ? "" : `<a class="btn blue" href="${/^https:/.test(m.url) ? esc(m.url) : "#"}" target="_blank" rel="noopener">See the posting</a>`}${[["saved","Save"],["applied","I applied"],["hidden","Not for me"]].map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-mark="${k}"${k === "hidden" ? "" : ` aria-pressed="${m.mark === k}"`} aria-label="${t}: ${esc(m.title)}">${t}</button>`).join("")}</div></div></article>`).join("")
     || `<div class="card empty"><h2>${me.working ? "Finding your matches" : !me.ready ? "Tell us what you want first" : show !== "all" ? "Nothing here yet" : "No good fits open right now"}</h2><p>${me.working ? "We're looking through every open role and reading the closest ones. They'll show up here." : !me.ready ? "Your matches show up here once you save your profile." : show !== "all" ? "Pick another filter to see the rest." : "We won't pad this list. Loosen your fields or terms, or wait for the next opening."}</p>${me.working ? "" : '<button type="button" onclick="tab(\'p\')">Go to my profile</button>'}</div>`;
 }
 $("show").onchange = drawMatches;
 $("list").onclick = async e => {
-  const b = e.target.closest("[data-mark]"); if (!b) return;
-  const m = me.matches.find(x => x.id === b.dataset.id), old = m.mark, mark = m.mark === b.dataset.mark ? null : b.dataset.mark, at = me.matches.indexOf(m);
-  m.mark = mark; if (mark === "hidden") me.matches.splice(at, 1); drawMatches(); head();
-  document.querySelector(`[data-id="${CSS.escape(m.id)}"][data-mark="${b.dataset.mark}"]`)?.focus();
-  try { await api({ action: "mark", job_id: m.id, mark }); } catch (x) { m.mark = old; if (mark === "hidden") me.matches.splice(at, 0, m); drawMatches(); head(); }
+  const b = e.target.closest("[data-mark], [data-why]"); if (!b) return;
+  const m = me.matches.find(x => x.id === b.dataset.id), old = [m.mark, m.reason], why = b.dataset.why;
+  if (why) m.reason = m.reason === why ? null : why; else { m.mark = m.mark === b.dataset.mark ? null : b.dataset.mark; m.reason = null; }
+  if (m.mark === "hidden") fresh.add(m.id); drawMatches(); head();
+  const at = `[data-id="${CSS.escape(m.id)}"]`; ($("list").querySelector(why ? `${at}[data-why="${why}"]` : m.mark === "hidden" ? `${at}[data-why]` : `${at}[data-mark="${b.dataset.mark}"]`) || $("list").querySelector(at))?.focus();
+  try { await api({ action: "mark", job_id: m.id, mark: m.mark, reason: m.reason }); } catch (x) { if (!me) return; [m.mark, m.reason] = old; drawMatches(); head(); }
 };
 
 // ---- résumé blocks ----
@@ -349,7 +377,7 @@ $("fields").insertAdjacentHTML("beforeend", Object.entries(FIELDS).map(([k, v]) 
 const checks = id => [...$(id).querySelectorAll("input")];
 function fill(p) {
   TEXTS.forEach(k => $(k).value = p[k]); for (const g of ["fields", "terms", "kinds"]) checks(g).forEach(b => b.checked = p[g].includes(b.value));
-  $("remote").checked = p.remote; $("abroad").checked = p.abroad; $("ping").checked = me.ping; $("only").checked = me.matches_only; checks("min").forEach(b => b.checked = +b.value === me.min_score);
+  $("remote").checked = p.remote; $("abroad").checked = p.abroad; $("ping").checked = me.ping; $("only").checked = me.matches_only; $("min").value = me.min_score;
 }
 function read() {
   const p = Object.fromEntries(TEXTS.map(k => [k, $(k).value.trim()])); for (const g of ["fields", "terms", "kinds"]) p[g] = checks(g).filter(b => b.checked).map(b => b.value);
@@ -363,7 +391,7 @@ $("p-p").onsubmit = async e => {
   if (!profile.fields.length && !profile.positions && !profile.notes) { say("save-msg", "Pick a field, or say what you're looking for.", "bad"); $("positions").focus(); return; }
   $("save").disabled = true; say("save-msg", "Saving…");
   try {
-    const d = await api({ action: "save", profile, ping: $("ping").checked, min_score: +document.querySelector("[name=min]:checked").value, matches_only: $("only").checked });
+    const d = await api({ action: "save", profile, ping: $("ping").checked, matches_only: $("only").checked });
     dirty = false; Object.assign(me, { profile, ready: true, ping: $("ping").checked, matches_only: $("only").checked, working: d.working });
     say("save-msg", "Saved.", "good"); head(); drawMatches(); wait(); if (d.working) { tab("m"); scrollTo({ top: 0 }); $("t-m").focus({ preventScroll: true }); }
   } catch (x) { say("save-msg", x.message, "bad"); }

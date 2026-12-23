@@ -7,6 +7,21 @@ export const YEARS = ["freshman", "sophomore", "junior", "senior", "graduate"] a
 export const SEASONS = ["summer", "fall", "spring", "winter"] as const;
 export const AUTH = ["citizen", "resident", "visa"] as const;
 export const STRONG = 80, GOOD = 65, SHOW = 50;
+/** The score slider: email me at this score or higher. null if it isn't a number. */
+export const alertScore = (v: unknown) => (typeof v === "number" && Number.isFinite(v) ? Math.max(SHOW, Math.min(95, Math.round(v / 5) * 5)) : null);
+
+/** Why a role was "Not for me", in words the AI can use. */
+export const REASONS = { work: "wrong kind of work", place: "wrong place", company: "not this company", level: "asks for more than they have" } as const;
+export type Mark = { mark: string; reason: string | null; company: string; title: string; location: string; skills: string[] | null };
+/** Companies they told us to stop showing. */
+export const skipped = (marks: Mark[]) => new Set(marks.filter((m) => m.mark === "hidden" && m.reason === "company").map((m) => m.company));
+/** What a student did with earlier matches, newest first, as the AI sees it. null when there is nothing to learn from. */
+export function lessons(marks: Mark[]) {
+  const pick = (mark: string, n: number) => marks.filter((m) => m.mark === mark).slice(0, n)
+    .map((m) => ({ title: m.title, company: m.company, location: m.location, skills: (m.skills ?? []).slice(0, 5), ...(m.reason ? { reason: REASONS[m.reason as keyof typeof REASONS] } : {}) }));
+  const out = { applied: pick("applied", 10), saved: pick("saved", 8), not_for_me: pick("hidden", 12) };
+  return out.applied.length + out.saved.length + out.not_for_me.length ? out : null;
+}
 
 /** The résumé, broken into parts the student can edit. */
 export const BLOCKS = ["education", "skill", "work", "research", "project", "class", "activity", "leadership", "volunteer", "cert", "award", "publication", "language", "other"] as const;
@@ -105,7 +120,7 @@ export function cleanFacts(r: any): Facts {
 }
 
 /** GPA is the one hard number worth a visible warning instead of a silent block: schools and companies round it. */
-export function finish(p: Profile, j: Job, score: number, why: string[], watch: string[]) {
+export function finish(p: Profile, j: Job, score: number, why: string[], watch: string[], fix = "") {
   let s = Math.max(0, Math.min(100, Math.round(Number(score) || 0)));
   const w = watch.map((x) => text(x, 160)).filter(Boolean);
   const min = j.facts?.gpa_min ?? 0;
@@ -114,7 +129,7 @@ export function finish(p: Profile, j: Job, score: number, why: string[], watch: 
     w.unshift(j.facts.citizenship === "citizen" ? "Needs US citizenship." : "Needs a US citizen or permanent resident.");
   }
   if (p.auth === "visa" && j.facts?.no_sponsorship && !w.some((x) => /sponsor|visa/i.test(x))) w.unshift("Says it doesn't sponsor visas.");
-  return { score: s, why: why.map((x) => text(x, 160)).filter(Boolean).slice(0, 3), watch: w.slice(0, 3) };
+  return { score: s, why: why.map((x) => text(x, 160)).filter(Boolean).slice(0, 3), watch: w.slice(0, 3), fix: s >= SHOW && p.blocks.length ? text(fix, 260) : "" };
 }
 
 /** What the AI sees about a student: never their name or email. */
