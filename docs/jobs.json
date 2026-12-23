@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T21:05Z",
+ "updated": "2026-12-23T21:10Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:silnahealth.com:adee4411-305e-4eac-9a31-d0554295f1a4",
+   "title": "AI Deployment Analyst Intern",
+   "location": "NYC",
+   "url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T21:08:15.980+00:00",
+   "company": "Silna Health",
+   "ck": "silnahealthcom",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T21:10Z"
+  },
   {
    "id": "gh:samsungresearchamericainternship:8993554002",
    "title": "2027 Summer Intern, Security Research Engineer (KNOX)",

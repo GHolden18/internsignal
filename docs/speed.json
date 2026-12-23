@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 241,
+ "postings_measured": 242,
  "median_min": 3,
  "p90_min": 304,
  "within_60_min_pct": 70,
@@ -87,6 +87,7 @@
   "SPLC": 4,
   "Samsung Research America": 2,
   "SharkNinja": 3,
+  "Silna Health": 2,
   "Société Générale de Surveillance (SGS)": 421,
   "Strava": 1,
   "Superhuman": 2,
@@ -105,5 +106,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T21:05Z"
+ "updated": "2026-12-23T21:10Z"
 }
