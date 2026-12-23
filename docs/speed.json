@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 222,
+ "postings_measured": 223,
  "median_min": 4,
  "p90_min": 342,
  "within_60_min_pct": 68,
@@ -17,6 +17,7 @@
   "AppLovin": 2,
   "Astera": 3,
   "Astranis": 0,
+  "Atoms": 3,
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
@@ -99,5 +100,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T16:48Z"
+ "updated": "2026-12-23T16:51Z"
 }
