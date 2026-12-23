@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:03Z",
+ "updated": "2026-12-23T15:07Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -31109,20 +31109,6 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "sr:TTP1:744000159824285",
-   "title": "Summer Internship – Chemical Engineering Consultant – 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000159824285",
-   "posted": "2026-11-05",
-   "posted_at": "2026-11-05T10:00:33.254Z",
-   "company": "TTP",
-   "ck": "ttp1",
-   "fields": [
-    "chemical"
-   ],
-   "first_seen": "2026-11-05T00:00Z"
-  },
-  {
    "id": "sr:Keenfinity:744000159799363",
    "title": "Business Operation Support Intern (6 Months Internship)",
    "location": "Hanoi, Hanoi, VN",
@@ -39894,20 +39880,6 @@
    "posted_at": "2026-10-12T04:37:34.470Z",
    "company": "Red Bull",
    "ck": "redbull",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-12T00:00Z"
-  },
-  {
-   "id": "sr:TTP1:744000154984439",
-   "title": "Summer Internship - Physics - 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000154984439",
-   "posted": "2026-10-12",
-   "posted_at": "2026-10-12T10:40:52.336Z",
-   "company": "TTP",
-   "ck": "ttp1",
    "fields": [
     "other"
    ],
@@ -49410,20 +49382,6 @@
    "ck": "pilotcompany",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-11T00:00Z"
-  },
-  {
-   "id": "sr:TTP1:744000149038758",
-   "title": "Summer Internship - Software Engineering Consultant - 2027",
-   "location": "Melbourn, England, GB",
-   "url": "https://jobs.smartrecruiters.com/TTP1/744000149038758",
-   "posted": "2026-09-11",
-   "posted_at": "2026-09-11T14:23:13.029Z",
-   "company": "TTP",
-   "ck": "ttp1",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
