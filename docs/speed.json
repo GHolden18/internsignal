@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 237,
+ "postings_measured": 238,
  "median_min": 4,
  "p90_min": 330,
  "within_60_min_pct": 70,
@@ -47,6 +47,7 @@
   "Formlabs": 0,
   "Forward Networks": 4,
   "GoFundMe": 1,
+  "GuidePoint Security": 2,
   "Hadrian": 5,
   "Happyrobot": 1,
   "Hearst": 2,
@@ -104,5 +105,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T19:28Z"
+ "updated": "2026-12-23T19:32Z"
 }

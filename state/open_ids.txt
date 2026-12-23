@@ -1359,6 +1359,7 @@ gh:groupon:5036623101
 gh:grvty:4404766009
 gh:gsacapital:8570661002
 gh:gsacapital:8570668002
+gh:guidepointsecurity:6306082004
 gh:hawkeye360:4413158009
 gh:hearst:4466174009
 gh:hearst:4466175009
@@ -2518,7 +2519,6 @@ gh:waymo:8237997
 gh:waymo:8243556
 gh:waymo:8243732
 gh:waymo:8244128
-gh:waymo:8257006
 gh:waymo:8257205
 gh:waymo:8257801
 gh:waymo:8262154
