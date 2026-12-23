@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:49Z",
+ "updated": "2026-12-23T15:51Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -427,12 +427,12 @@
    "first_seen": "2026-12-22T21:43Z"
   },
   {
-   "id": "gh:mongodb:8446166",
-   "title": "2027 - Sales Intern, US",
-   "location": "Austin; New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
+   "id": "gh:mongodb:8446170",
+   "title": "2027 - Sales Intern, Toronto",
+   "location": "Toronto",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
    "posted": "2026-12-22",
-   "posted_at": "2026-12-22T16:33:43-05:00",
+   "posted_at": "2026-12-22T16:33:46-05:00",
    "company": "MongoDB",
    "ck": "mongodb",
    "fields": [
@@ -441,12 +441,12 @@
    "first_seen": "2026-12-22T21:34Z"
   },
   {
-   "id": "gh:mongodb:8446170",
-   "title": "Sales Intern",
-   "location": "Toronto",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+   "id": "gh:mongodb:8446166",
+   "title": "2027 - Sales Intern, US",
+   "location": "Austin; New York City",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8446166",
    "posted": "2026-12-22",
-   "posted_at": "2026-12-22T16:33:46-05:00",
+   "posted_at": "2026-12-22T16:33:43-05:00",
    "company": "MongoDB",
    "ck": "mongodb",
    "fields": [
@@ -37881,20 +37881,6 @@
    "ck": "doordashusa",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-10-19T00:00Z"
-  },
-  {
-   "id": "gh:fourhands:4458276009",
-   "title": "Key Account Product Development Intern",
-   "location": "Austin, TX",
-   "url": "https://job-boards.greenhouse.io/fourhands/jobs/4458276009",
-   "posted": "2026-10-19",
-   "posted_at": "2026-10-19T16:45:34-04:00",
-   "company": "Four Hands",
-   "ck": "fourhands",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-19T00:00Z"
   },
