@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Find my internship · InternSignal</title>
+<meta name="description" content="Tell us what you study and what you want. InternSignal finds the engineering internships and co-ops that fit you. Free for 7 days, then $9.99 a month.">
+<link rel="canonical" href="https://internsignal.com/start/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --night:#07090d; --text:#eef2f8; --soft:#c8d3e3; --blue:#1b66dc; --edge:rgba(238,242,248,.4); }
+  * { box-sizing:border-box; } [hidden] { display:none !important; }
+  body { margin:0; min-height:100dvh; display:flex; flex-direction:column; font:16px/1.55 Inter,system-ui,sans-serif; color:var(--text); background:var(--night); }
+  body::before { content:""; position:fixed; inset:0; z-index:-1; background:radial-gradient(50% 60% at 92% 0%,rgba(59,130,246,.55),transparent 70%),radial-gradient(45% 50% at 0% 105%,rgba(30,64,175,.75),transparent 70%),var(--night); }
+  h1, h2 { font-family:"Inter Tight",Inter,sans-serif; letter-spacing:-.04em; line-height:1; margin:0; }
+  a { color:#cfe0ff; } :focus-visible { outline:3px solid #5b9bff; outline-offset:2px; } h1:focus { outline:0; }
+  header { display:flex; align-items:center; gap:16px; padding:22px 28px; }
+  .brand { display:flex; align-items:center; gap:10px; margin-right:auto; color:var(--text); text-decoration:none; font:700 20px "Inter Tight",Inter,sans-serif; }
+  header span { color:var(--soft); font-size:14px; }
+  .prog { height:4px; background:rgba(238,242,248,.16); } .prog i { display:block; height:100%; width:0; background:#5b9bff; transition:width .3s; }
+  main { flex:1; width:100%; max-width:760px; margin:0 auto; padding:48px 24px 32px; }
+  .step { font:500 12px "JetBrains Mono",monospace; letter-spacing:.1em; color:var(--soft); margin:0 0 14px; }
+  .s h1 { font-size:clamp(36px,6.4vw,60px); text-wrap:balance; } .s > .why { color:var(--soft); font-size:17px; max-width:56ch; margin:14px 0 30px; }
+  .s { animation:in .28s ease-out; } @keyframes in { from { opacity:0; transform:translateX(18px); } }
+  button, .btn { font:600 16px/1.2 Inter,sans-serif; min-height:50px; padding:13px 26px; border-radius:8px; border:1px solid transparent; cursor:pointer; color:#fff; background:var(--blue); }
+  button:disabled { opacity:.55; cursor:default; } .line { background:transparent; border-color:var(--edge); } .line:hover { border-color:#fff; }
+  .text { background:none; min-height:44px; padding:8px 4px; font-weight:500; color:#cfe0ff; text-decoration:underline; text-underline-offset:4px; }
+  fieldset { border:0; margin:0 0 28px; padding:0; } legend, .f label { display:block; padding:0; margin:0 0 10px; font-weight:600; }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; } .chips legend { float:left; width:100%; } .chips label { position:relative; }
+  .chips input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+  .chips span { display:block; padding:12px 20px; border:1px solid var(--edge); border-radius:999px; background:rgba(7,9,13,.45); font-size:16px; } .chips input:hover + span { border-color:#fff; }
+  .chips input:checked + span { background:var(--text); border-color:var(--text); color:var(--night); font-weight:500; } .chips input:focus-visible + span { outline:3px solid #5b9bff; outline-offset:2px; }
+  .g { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; } .all { grid-column:1/-1; }
+  .f input, .f select, .f textarea { width:100%; min-height:50px; padding:12px 14px; border:1px solid rgba(238,242,248,.5); border-radius:8px; background:rgba(7,9,13,.6); color:#fff; font:inherit; color-scheme:dark; } .f ::placeholder { color:#93a4bd; } .f small { display:block; margin-top:6px; color:#b6c4d9; font-size:14px; }
+  .drop { padding:44px 20px; text-align:center; border:2px dashed var(--edge); border-radius:16px; background:rgba(7,9,13,.45); } .drop.over { border-color:#5b9bff; background:rgba(31,111,235,.2); } .drop b { display:block; font:700 24px "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; } .drop p { margin:4px 0 18px; color:var(--soft); } .drop .text { display:block; margin:8px auto 0; }
+  .spin { width:18px; height:18px; border-radius:50%; border:2px solid currentColor; border-right-color:transparent; animation:s .8s linear infinite; display:inline-block; vertical-align:-2px; } @keyframes s { to { transform:rotate(1turn); } }
+  .grp { margin:0 0 20px; } .grp h2 { font-size:18px; letter-spacing:-.02em; margin:0 0 8px; color:var(--soft); }
+  .blk { display:flex; gap:14px; align-items:flex-start; padding:12px 14px 12px 16px; margin:0 0 8px; border:1px solid rgba(238,242,248,.22); border-radius:12px; background:rgba(7,9,13,.5); } .blk > div { flex:1; min-width:0; } .blk b { font-weight:600; } .blk p { margin:2px 0 0; color:#b6c4d9; font-size:14.5px; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; } .blk button { min-height:40px; padding:8px 14px; font-size:14px; }
+  .blk.ed { display:block; } .blk.ed .g { gap:12px; margin-bottom:12px; } .blk.ed .f label { font-size:14px; margin-bottom:5px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:start; margin-top:28px; }
+  .roles { list-style:none; margin:0; padding:0; } .roles li { padding:12px 0; border-top:1px solid rgba(238,242,248,.18); } .roles b { display:block; font-weight:600; line-height:1.35; } .roles span { color:#b6c4d9; font-size:14.5px; }
+  .two h2 { font-size:19px; letter-spacing:-.02em; margin:0 0 12px; } .get { list-style:none; margin:22px 0 0; padding:0; } .get li { position:relative; padding:6px 0 6px 26px; } .get li::before { content:"✓"; position:absolute; left:0; color:#8fb8ff; font-weight:700; }
+  .deal { padding:24px; border-radius:16px; background:#fff; color:#0f172a; } .deal .p { font:700 40px/1 "Inter Tight",Inter,sans-serif; letter-spacing:-.04em; margin:0; } .deal .p + p { margin:6px 0 18px; color:#334155; } .deal a { color:var(--blue); }
+  .deal .f input { background:#fff; color:#0f172a; border-color:#94a3b8; color-scheme:light; } .deal .f ::placeholder { color:#64748b; } .deal button { width:100%; margin-top:16px; } .deal .fine { font-size:14px; color:#475569; margin:14px 0 0; }
+  .agree { display:flex; gap:10px; align-items:flex-start; margin-top:16px; font-size:14.5px; cursor:pointer; } .agree input { flex:none; width:22px; height:22px; margin:0; accent-color:var(--blue); }
+  .msg { min-height:24px; margin:12px 0 0; color:#fecaca; font-weight:500; } .deal .msg { color:#b42318; } .msg:empty { display:none; }
+  .acts { position:sticky; bottom:0; display:flex; align-items:center; gap:12px; width:100%; max-width:760px; margin:0 auto; padding:14px 24px 18px; background:#07090d; box-shadow:0 0 0 100vmax #07090d; clip-path:inset(0 -100vmax); border-top:1px solid rgba(238,242,248,.16); } .acts.last { position:static; background:none; box-shadow:none; border:0; } .acts .text { margin-left:auto; }
+  .round { margin:22px 0 0; text-align:center; color:var(--soft); }
+  @media (max-width:680px) { header { padding:16px 20px; } main { padding:30px 20px 20px; } .g, .two { grid-template-columns:minmax(0,1fr); } .deal { order:-1; } .acts { padding:14px 20px 18px; } .chips span { padding:11px 16px; } }
+  @media (prefers-reduced-motion:reduce) { .s { animation:none; } .prog i { transition:none; } .spin { animation-duration:3s; } }
+</style>
+</head>
+<body>
+<header><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><span>Have an account? <a href="/account/">Log in</a></span></header>
+<div class="prog" id="prog" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+<main id="main">
+  <p class="step" id="step"></p>
+  <section class="s" data-s="fields"><h1 tabindex="-1">What kind of engineering?</h1><p class="why">Pick every field you'd take a role in.</p><fieldset class="chips" id="fields"><legend hidden>Fields</legend></fieldset></section>
+  <section class="s" data-s="when" hidden><h1 tabindex="-1">When do you want to work?</h1><p class="why">Pick as many as you like, or skip it if you're open.</p><fieldset class="chips" id="terms"><legend>Term</legend></fieldset><fieldset class="chips" id="kinds"><legend>Type</legend><label><input type="checkbox" value="internship"><span>Internships</span></label><label><input type="checkbox" value="coop"><span>Co-ops</span></label></fieldset></section>
+  <section class="s" data-s="where" hidden><h1 tabindex="-1">Where would you go?</h1><p class="why">We favor these places. Strong matches elsewhere in the US still show up.</p><div class="f" style="margin-bottom:24px"><label for="states">Places you'd like</label><input id="states" maxlength="300" placeholder="Texas, Colorado, Chicago"></div><fieldset class="chips"><legend>Also fine with me</legend><label><input type="checkbox" id="remote"><span>Remote roles</span></label><label><input type="checkbox" id="abroad"><span>Roles outside the US</span></label></fieldset></section>
+  <section class="s" data-s="resume" hidden><h1 tabindex="-1">Add your résumé.</h1><p class="why">We sort it into sections you can edit, and use it to judge what fits. We read the file once and don't keep it.</p>
+    <div class="drop" id="drop"><div id="idle"><b>Drop your résumé here</b><p>PDF, up to 4 MB</p><button type="button" id="pick">Choose a PDF</button><input type="file" id="file" accept="application/pdf,.pdf" aria-label="Résumé PDF" hidden><button type="button" class="text" id="paste">Or paste the text</button></div><div id="busy" role="status" hidden><b><span class="spin"></span> Reading your résumé</b><p style="margin-bottom:0">Usually 10 to 20 seconds.</p></div></div>
+    <div class="f" id="paste-box" style="margin-top:18px" hidden><label for="paste-text">Paste your résumé</label><textarea id="paste-text" rows="8"></textarea><button type="button" class="line" id="paste-go" style="margin-top:12px">Read it</button></div></section>
+  <section class="s" data-s="check" hidden><h1 tabindex="-1">Did we get it right?</h1><p class="why" id="check-why"></p><div id="blocks"></div></section>
+  <section class="s" data-s="you" hidden><h1 tabindex="-1">A little about you.</h1><p class="why">This rules out roles you can't apply for. Leave anything blank.</p><div class="g">
+    <div class="f"><label for="name">First name</label><input id="name" autocomplete="given-name" maxlength="80"></div><div class="f"><label for="school">School</label><input id="school" maxlength="120"></div>
+    <div class="f"><label for="major">Major</label><input id="major" maxlength="120" placeholder="Mechanical engineering"></div><div class="f"><label for="level">Working toward</label><select id="level"><option value="">Choose one</option><option value="bachelors">Bachelor's</option><option value="masters">Master's</option><option value="phd">PhD</option></select></div>
+    <div class="f"><label for="year">Year</label><select id="year"><option value="">Choose one</option><option value="freshman">Freshman</option><option value="sophomore">Sophomore</option><option value="junior">Junior</option><option value="senior">Senior</option><option value="graduate">Grad student</option></select></div><div class="f"><label for="grad">Graduation month</label><input id="grad" type="month" min="2026-01" max="2035-12"></div>
+    <div class="f all"><label for="auth">Work status in the US</label><select id="auth"><option value="">Prefer not to say</option><option value="citizen">US citizen</option><option value="resident">Permanent resident, refugee or asylee</option><option value="visa">Student visa, or need sponsorship</option></select><small>Many defense and space roles are limited by law. This hides the ones you can't take.</small></div></div></section>
+  <section class="s" data-s="want" hidden><h1 tabindex="-1">What would you love to do?</h1><p class="why">Write it like you'd tell a friend. We read this first when we compare you with a job.</p><div class="g">
+    <div class="f all"><label for="notes">In your own words</label><textarea id="notes" rows="5" maxlength="2000" placeholder="I want hands-on test work, not a desk job. I loved building our Baja car. No sales roles."></textarea></div>
+    <div class="f"><label for="positions">Positions you want</label><input id="positions" maxlength="400" placeholder="Propulsion test, structures"></div><div class="f"><label for="dream">Dream companies</label><input id="dream" maxlength="400" placeholder="Blue Origin, Anduril"></div></div></section>
+  <section class="s" data-s="offer" hidden><h1 tabindex="-1" id="offer-h">You're set up.</h1><p class="why" id="offer-p"></p>
+    <div class="two"><div><h2 id="roles-h" hidden>Newest in your fields</h2><ul class="roles" id="roles"></ul>
+        <ul class="get"><li>Your matches, scored, with the reasons why</li><li>A high alert when a strong match opens</li><li>Instant alerts for new roles in your fields</li></ul></div>
+      <form class="deal" id="pay" novalidate><p class="p">$0 today</p><p>Free for 7 days, then <b>$9.99 a month</b> until you cancel.</p>
+        <div class="f"><label for="email">Your email</label><input id="email" type="email" autocomplete="email" placeholder="you@school.edu"></div>
+        <label class="agree"><input type="checkbox" id="agree"><span>I agree to be charged $9.99 plus any sales tax on <b id="day8"></b>, then every month until I cancel, and to the <a href="/terms.html" target="_blank">terms</a>.</span></label>
+        <p class="msg" id="pay-msg" role="alert"></p><button>Start my free week</button>
+        <p class="fine">Next: your card, on Stripe's secure page. Cancel online before <span class="d8"></span> and pay nothing. We'll email a reminder 3 days before. <a href="/privacy.html" target="_blank">Privacy</a></p></form></div>
+    <p class="round">Not ready? <a href="/?start=roundup" id="roundup">Just get the free weekly roundup</a></p></section>
+  <p class="msg" id="msg" role="alert"></p>
+</main>
+<div class="acts"><button type="button" class="line" id="back">Back</button><button type="button" id="next">Continue</button><button type="button" class="text" id="skip">Skip this</button></div>
+<script>
+const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/match";
+const $ = id => document.getElementById(id), esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const FIELDS = { mechanical:"Mechanical", electrical:"Electrical", aerospace:"Aerospace", software:"Software", systems:"Systems & test", industrial:"Industrial", civil:"Civil", chemical:"Chemical", biomedical:"Biomedical", nuclear:"Nuclear", engineering:"General (any major)" };
+const KINDS = { education:"Education", skill:"Skills and software", work:"Work experience", research:"Research", project:"Projects", class:"Classes", activity:"Clubs and teams", leadership:"Leadership", volunteer:"Volunteering", cert:"Certifications and training", award:"Honors and awards", publication:"Publications and patents", language:"Languages", other:"Anything else" };
+const TEXTS = ["states","name","school","major","level","year","grad","auth","notes","positions","dream"], GROUPS = ["fields","terms","kinds"];
+const checks = g => [...document.querySelectorAll("#" + g + " input")];
+let at = "fields", blocks = [], editing = -1, jobs = null;
+
+$("fields").insertAdjacentHTML("beforeend", Object.entries(FIELDS).map(([k, t]) => `<label><input type="checkbox" value="${k}"><span>${esc(t)}</span></label>`).join(""));
+{ // the next five terms
+  const now = new Date(), S = ["spring", "summer", "fall"]; let y = now.getFullYear(), i = [0,0,0,0,1,1,1,1,2,2,2,2][now.getMonth()] + 1;
+  for (let n = 0; n < 5; n++, i++) { if (i > 2) { i = 0; y++; } const t = S[i] + " " + y; $("terms").insertAdjacentHTML("beforeend", `<label><input type="checkbox" value="${t}"><span>${t[0].toUpperCase() + t.slice(1)}</span></label>`); }
+}
+const day8 = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" });
+$("day8").textContent = day8; document.querySelector(".d8").textContent = day8;
+
+// ---- moving between slides ----
+const STEPS = ["fields", "when", "where", "resume", "check", "you", "want", "offer"];
+const slides = () => STEPS.filter(s => s !== "check" || blocks.length); // nothing to check without a résumé
+function go(s) {
+  const all = slides(); at = all.includes(s) ? s : "fields"; const n = all.indexOf(at);
+  document.querySelectorAll(".s").forEach(x => { x.hidden = x.dataset.s !== at; });
+  $("step").textContent = at === "offer" ? "LAST STEP" : `STEP ${STEPS.indexOf(at) + 1} OF ${STEPS.length}`;
+  const pc = Math.round((STEPS.indexOf(at) + 1) / STEPS.length * 100); $("prog").firstChild.style.width = pc + "%"; $("prog").setAttribute("aria-valuenow", pc);
+  document.querySelector(".acts").classList.toggle("last", at === "offer");
+  $("back").hidden = !n; $("next").hidden = at === "offer" || (at === "resume" && !blocks.length); $("skip").hidden = !["when", "where", "resume", "you", "want"].includes(at) || (at === "resume" && blocks.length > 0);
+  $("skip").textContent = at === "resume" ? "I'll add it later" : "Skip this"; $("msg").textContent = "";
+  if (at === "check") drawBlocks(); if (at === "offer") offer();
+  save(); scrollTo(0, 0); document.querySelector(`.s[data-s=${at}] h1`).focus({ preventScroll: true });
+}
+const step = d => { const all = slides(); go(all[all.indexOf(at) + d]); };
+$("next").onclick = () => { if (at === "fields" && !checks("fields").some(b => b.checked)) { $("msg").textContent = "Pick at least one field."; return; } keep(); step(1); };
+$("back").onclick = () => { keep(); step(-1); }; $("skip").onclick = () => step(1);
+document.querySelector("main").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("input:not([type=file])") && !e.target.closest("form,.ed")) { e.preventDefault(); $("next").click(); } });
+
+// Answers stay in this tab, so a refresh or a trip back from Stripe doesn't lose them.
+const answers = () => ({ ...Object.fromEntries(TEXTS.map(k => [k, $(k).value.trim()])), ...Object.fromEntries(GROUPS.map(g => [g, checks(g).filter(b => b.checked).map(b => b.value)])), remote: $("remote").checked, abroad: $("abroad").checked, blocks });
+function save() { try { sessionStorage.setItem("is-start", JSON.stringify({ at, p: answers() })); } catch (e) {} }
+addEventListener("change", save);
+
+// ---- résumé ----
+async function api(body) {
+  if (window.IS_DEMO) return window.IS_DEMO(body);
+  let r, d;
+  try { r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); d = await r.json(); } catch (e) { throw new Error("We couldn't reach InternSignal. Check your connection and try again."); }
+  if (!r.ok) throw new Error(d.error || "Something went wrong. Try again in a minute."); return d;
+}
+async function read(src) {
+  $("idle").hidden = true; $("busy").hidden = false; $("msg").textContent = "";
+  try {
+    const d = await api({ action: "resume", ...src }); blocks = d.blocks;
+    for (const [k, v] of Object.entries(d.found)) if (v && $(k) && !$(k).value) $(k).value = v; // never overwrite what they typed
+    go(blocks.length ? "check" : "you");
+  } catch (e) { $("msg").textContent = e.message; }
+  $("idle").hidden = false; $("busy").hidden = true;
+}
+function file(f) {
+  if (!f) return;
+  if (f.type !== "application/pdf" || f.size > 4e6) { $("msg").textContent = "We need a PDF under 4 MB. You can also paste the text."; return; }
+  const r = new FileReader(); r.onload = () => read({ pdf: r.result.split(",")[1] }); r.readAsDataURL(f);
+}
+$("pick").onclick = () => window.IS_DEMO ? read({ demo: 1 }) : $("file").click(); $("file").onchange = e => { file(e.target.files[0]); e.target.value = ""; };
+for (const [n, on] of [["dragover", 1], ["dragleave", 0], ["drop", 0]]) $("drop").addEventListener(n, e => { e.preventDefault(); $("drop").classList.toggle("over", !!on); if (n === "drop") file(e.dataTransfer.files[0]); });
+$("paste").onclick = () => { $("paste-box").hidden = false; $("paste-text").focus(); };
+$("paste-go").onclick = () => { const t = $("paste-text").value.trim(); t.length < 80 ? $("msg").textContent = "Paste a bit more so we have something to read." : read({ text: t }); };
+const box = (k, label, v, area) => `<div class="f${area ? " all" : ""}"><label for="b-${k}">${label}</label>${area ? `<textarea id="b-${k}" rows="4" maxlength="1200">${esc(v)}</textarea>` : `<input id="b-${k}" value="${esc(v)}" maxlength="140">`}</div>`;
+function drawBlocks() {
+  const kinds = Object.keys(KINDS).filter(k => blocks.some(b => b.kind === k));
+  $("check-why").textContent = `We sorted it into ${kinds.length} section${kinds.length === 1 ? "" : "s"}. Fix anything that's off. You can change it all later too.`;
+  $("blocks").innerHTML = kinds.map(k => `<div class="grp"><h2>${KINDS[k]}</h2>` + blocks.map((b, i) => b.kind !== k ? "" : i === editing
+    ? `<div class="blk ed"><div class="g">${box("title", "Title", b.title)}${box("org", "Where", b.org)}${box("dates", "Dates", b.dates)}<div class="f"><label for="b-kind">Section</label><select id="b-kind">${Object.entries(KINDS).map(([v, t]) => `<option value="${v}"${v === k ? " selected" : ""}>${t}</option>`).join("")}</select></div>${box("text", "Details", b.text, 1)}</div><button type="button" data-done="${i}">Done</button> <button type="button" class="line" data-del="${i}">Delete</button></div>`
+    : `<div class="blk"><div><b>${esc(b.title || b.org)}</b><p>${esc([b.title ? b.org : "", b.dates, b.text.replace(/\n/g, ". ")].filter(Boolean).join(" · "))}</p></div><button type="button" class="line" data-edit="${i}" aria-label="Edit ${esc(b.title || b.org)}">Edit</button></div>`).join("") + "</div>").join("");
+}
+function keep() { const b = blocks[editing]; if (b && $("b-title")) for (const k of ["title", "org", "dates", "text", "kind"]) b[k] = $("b-" + k).value.trim(); editing = -1; }
+$("blocks").onclick = e => {
+  const d = e.target.dataset; if (!("edit" in d || "done" in d || "del" in d)) return;
+  keep(); if (d.del) blocks.splice(+d.del, 1); if (d.edit) editing = +d.edit;
+  if (!blocks.length) return go("resume");
+  drawBlocks(); save(); const f = d.edit ? $("b-title") : $("blocks").querySelector(`[data-edit="${d.done}"]`); if (f) f.focus();
+};
+
+// ---- the offer ----
+async function offer() {
+  const p = answers(); $("offer-h").textContent = p.name ? `You're set up, ${p.name.split(" ")[0]}.` : "You're set up.";
+  $("offer-p").textContent = "Start your free week and we'll compare you with every open role.";
+  try { jobs ||= (await (await fetch(window.IS_JOBS || "/jobs.json")).json()).jobs; } catch (e) { return; }
+  const coop = j => /co-?op/i.test(j.title), one = p.kinds.length === 1 && p.kinds[0];
+  const mine = jobs.filter(j => (j.fields || []).some(f => p.fields.includes(f)) && (!one || (one === "coop") === coop(j))).sort((a, b) => a.first_seen < b.first_seen ? 1 : -1);
+  if (!mine.length) return;
+  $("offer-p").textContent = `${mine.length.toLocaleString("en-US")} role${mine.length === 1 ? " is" : "s are"} open in your fields right now. Start your free week and we'll show you which ones fit you best.`;
+  $("roles-h").hidden = false; $("roles").innerHTML = mine.slice(0, 3).map(j => `<li><b>${esc(j.title)}</b><span>${esc([j.company, j.location].filter(Boolean).join(" · "))}</span></li>`).join("");
+}
+$("pay").onsubmit = e => {
+  e.preventDefault(); const bad = !$("email").value.trim() || !$("email").checkValidity() ? "Enter your email." : !$("agree").checked ? "Check the box to agree to the price after the free week." : "";
+  $("pay-msg").textContent = bad; if (!bad) checkout($("email").value.trim());
+};
+function checkout(email) { if (window.IS_DEMO) return window.IS_DEMO({ action: "checkout", email }); }
+
+let was = null; try { was = JSON.parse(sessionStorage.getItem("is-start")); } catch (e) {}
+if (was && was.p) { TEXTS.forEach(k => { $(k).value = was.p[k] || ""; }); GROUPS.forEach(g => checks(g).forEach(b => { b.checked = (was.p[g] || []).includes(b.value); })); $("remote").checked = was.p.remote; $("abroad").checked = was.p.abroad; blocks = was.p.blocks || []; }
+go(was ? was.at : "fields");
+</script>
+</body>
+</html>

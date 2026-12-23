@@ -26,9 +26,8 @@
   <p class="lab" id="lab">ORDER CONFIRMED</p>
   <h1>Thanks. You're in.</h1>
   <div id="pb">
-  <p><b>Check your email.</b> Your download link for The Internship Playbook is on its way to the address you used at checkout. It usually arrives within a minute.</p>
-  <p>The link works for 7 days, so save the PDF somewhere you'll find it. Your copy is licensed to you and marked with your email, so please don't share or repost it.</p>
-  <p>Bought the bundle? Your season of instant alerts goes to that same email. Watch for a confirmation email from InternSignal and click its link so alerts can start.</p>
+  <p><b>Check your email.</b> We're sending what you ordered to the address you used at checkout. It usually arrives within a minute.</p>
+  <p>If you ordered the playbook PDF, your download link works for 7 days, so save the file somewhere you'll find it.</p>
   </div>
   <div id="season" hidden>
   <p><b>Your instant alerts are on.</b> There's nothing to confirm. You'll get an email minutes after a new engineering internship or co-op opens.</p>
@@ -43,17 +42,22 @@
   <p><b>Unsubscribing from our emails doesn't cancel your plan.</b></p>
   <p>We just sent you a welcome email from playbook@internsignal.com with all of this and a link to change your fields. If you don't see it, check your junk folder and mark it as not junk, so your alerts land in your inbox.</p>
   </div>
-  <p>Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
+  <div id="next" hidden>
+  <h2>Next: tell us what fits you</h2>
+  <p>Your plan includes high alerts: a separate email when a role looks like a strong match for you. They need your résumé and what you're looking for, so set those up now. Use the same email you signed up with.</p>
+  <p><a href="/account/">Set up your profile</a></p>
+  </div>
+  <p class="muted">Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
 if (new URLSearchParams(location.search).get("p") === "trial") {
-  document.getElementById("pb").hidden = true; document.getElementById("trial").hidden = false;
+  document.getElementById("pb").hidden = true; document.getElementById("trial").hidden = document.getElementById("next").hidden = false;
   document.getElementById("lab").textContent = "FREE WEEK STARTED";
   document.getElementById("first").textContent = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" });
   try { localStorage.removeItem("is-ref"); } catch (e) {}
 }
-if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
+if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = document.getElementById("next").hidden = false; }
 </script>
 <script src="/t.js" defer></script>
 </body>

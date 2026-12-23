@@ -40,7 +40,6 @@
   .signin label { display:block; font-weight:600; font-size:15px; margin-bottom:8px; }
   .signin input { width:100%; padding:13px 14px; border-radius:8px; border:1px solid rgba(238,242,248,.5); background:rgba(7,9,13,.55); color:#fff; font:inherit; }
   .signin button { width:100%; margin-top:12px; } .signin input::placeholder { color:#93a4bd; } .signin .fine { font-size:13px; color:#b6c4d9; margin:14px 0 0; } .signin a { color:#cfe0ff; } .signin .msg { color:#fecaca; } .signin .msg:empty { display:none; }
-  .steps { list-style:none; margin:0; padding:0; border-top:1px solid rgba(238,242,248,.22); } .steps li { display:flex; gap:14px; padding:13px 0; border-bottom:1px solid rgba(238,242,248,.16); font-weight:600; } .steps span { color:#8fb8ff; padding-top:3px; }
   /* signed in */
   .hello { padding:26px 0 30px; } .hello h1 { font-size:clamp(38px,6vw,64px); letter-spacing:-.045em; margin:0 0 10px; } .hello p { margin:0; color:#dbe4f1; max-width:60ch; }
   .stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); border-top:1px solid rgba(238,242,248,.25); }
@@ -81,14 +80,14 @@
   <nav><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
     <span class="who" id="who"></span><button class="pill" id="signout" type="button" hidden>SIGN OUT</button></nav>
   <div class="out" id="out" hidden>
-    <div><h1>Get matched to the ones that fit.</h1>
-      <p>Tell us who you are and what you want. We compare you with every new engineering internship and co-op, and send a high alert when one looks right.</p>
-      <ol class="steps"><li><span class="mono">01</span>Add your résumé. We sort it into blocks you can edit.</li><li><span class="mono">02</span>Say what you're looking for, in your own words.</li><li><span class="mono">03</span>Get a high alert that says why it fits.</li></ol></div>
+    <div><h1>Welcome back.</h1>
+      <p>Log in to see your matches, update your résumé or change what you're looking for.</p>
+      <p>New here? <a href="/start/" style="color:#fff;font-weight:600">Find my internship</a></p></div>
     <div class="signin">
-      <form id="login"><h2>Sign in or sign up</h2><p>No password. We'll email you a link.</p>
+      <form id="login"><h2>Log in</h2><p>No password. We'll email you a link.</p>
         <label for="email">Email</label><input id="email" type="email" autocomplete="email" required placeholder="you@school.edu">
         <button class="blue" id="login-go">Email me a link</button><p class="msg" id="login-msg" role="alert"></p>
-        <p class="fine">Use the email you get InternSignal alerts at. By signing up you agree to our <a href="/terms.html">terms</a>. Here's <a href="/privacy.html">what we do with your information</a>.</p></form>
+        <p class="fine">Use the email you signed up with.</p></form>
       <div id="sent" hidden><h2 tabindex="-1">Check your email.</h2><p>We sent a sign-in link to <b id="sent-to"></b>. It works once, for 20 minutes. Nothing there? Look in junk.</p><button class="pill" type="button" id="again">USE ANOTHER EMAIL</button></div>
       <div id="arrive" hidden><h2 tabindex="-1">One more click.</h2><p>Finish signing in on this device.</p><button class="blue" type="button" id="arrive-go">Sign me in</button><p class="msg" id="arrive-msg" role="alert"></p></div>
     </div>
@@ -99,7 +98,7 @@
 <main class="wrap" id="in" hidden>
   <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
-    <div class="note" id="upsell" hidden><div><b>Want these the minute they open?</b><span>High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel.</span></div><a class="btn" href="/?start=week&src=account">Start my free week</a></div>
+    <div class="note" id="upsell" hidden><div><b>Want these the minute they open?</b><span>High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel.</span></div><a class="btn" href="/start/">Start my free week</a></div>
     <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="strong"><span>Strong only</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label></fieldset>
     <div id="list"></div><p class="hint">Scores come from AI comparing your profile with each posting. It can miss things, so read the posting before you apply.</p>
   </section>
@@ -199,7 +198,7 @@ function head() {
   $("state").innerHTML = me.working ? '<span class="spin"></span> Looking through every open role. This takes about a minute.' : !me.ready ? "Add your résumé, say what you want, and we'll start matching." : strong ? "Here's what looks right for you today." : "Nothing strong right now. We check every new role against your profile.";
   $("n-strong").textContent = strong; $("n-roles").textContent = me.roles.toLocaleString("en-US"); $("n-alert").textContent = me.ready && me.ping && me.plan ? "On" : "Off";
   $("upsell").hidden = me.plan || !me.ready;
-  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : 'High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel. <a href="/?start=week&src=account">Start my free week</a>';
+  $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : 'High alerts come with instant alerts: free for 7 days, then $9.99 a month until you cancel. <a href="/start/">Start my free week</a>';
 }
 function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
 
