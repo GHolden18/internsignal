@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:00Z",
+ "updated": "2026-12-23T17:06Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -4883,20 +4883,6 @@
    "first_seen": "2026-12-16T00:00Z"
   },
   {
-   "id": "ab:clera:10907156-2dec-4897-b016-747cd05a41e8",
-   "title": "Founder Associate Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/10907156-2dec-4897-b016-747cd05a41e8",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T17:11:26.002+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
    "id": "ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27",
    "title": "AI Research Engineer Intern",
    "location": "Seattle",
@@ -8433,12 +8419,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8447,12 +8433,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
