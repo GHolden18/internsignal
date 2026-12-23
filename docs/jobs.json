@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:56Z",
+ "updated": "2026-12-23T16:58Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -52803,20 +52803,6 @@
    "ck": "integra",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-08-31T00:00Z"
-  },
-  {
-   "id": "gh:integra:5406084008",
-   "title": "(SUMMER) Business Development Research Intern",
-   "location": "Austin, Texas",
-   "url": "https://job-boards.greenhouse.io/integra/jobs/5406084008",
-   "posted": "2026-08-31",
-   "posted_at": "2026-08-31T14:08:21-04:00",
-   "company": "Integra FEC",
-   "ck": "integra",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-08-31T00:00Z"
   },
