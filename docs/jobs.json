@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T23:35Z",
+ "updated": "2026-12-23T23:44Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "ab:relling:26fd080c-3b53-431b-8c53-63b79873a596",
+   "title": "Electrical Engineering Intern, Control Panels",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Relling/26fd080c-3b53-431b-8c53-63b79873a596",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T23:40:24.849+00:00",
+   "company": "Relling",
+   "ck": "relling",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-23T23:44Z"
+  },
   {
    "id": "ab:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6",
    "title": "Research Scientist Intern",
