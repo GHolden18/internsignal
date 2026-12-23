@@ -337,6 +337,9 @@ ab:hyphenate:3ff6e57d-5430-4836-b6f0-19044d8ee6d8
 ab:ibotta:3a27a6fc-5d2c-4b88-8b19-8f9f7094f899
 ab:ibotta:666cac72-9e06-46ee-aea0-576f766338b2
 ab:ibotta:bc7c532d-931a-40fb-8c6c-b6939dd98582
+ab:iceye:46e14931-12f9-4d9a-a5b0-943251e89397
+ab:iceye:68505c4a-7251-4f06-90d4-51da45c27cce
+ab:iceye:e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3
 ab:illumio:09d4895b-6de4-4d22-bbc3-aa45f2b24260
 ab:illumio:1dbbc51c-ede6-4067-98df-9e4d9d06f6d3
 ab:illumio:2bcba5c3-c6e7-407c-92b2-73027594789e
@@ -977,6 +980,7 @@ gh:centerforstrategicandinternationalstudiesinc:4476570009
 gh:centerforstrategicandinternationalstudiesinc:4503266009
 gh:centerforstrategicandinternationalstudiesinc:4534485009
 gh:centerforstrategicandinternationalstudiesinc:4544613009
+gh:chargepoint:8716808002
 gh:clarityinnovates:5327575007
 gh:clenera:5320504007
 gh:cloudflare:8199958
@@ -2190,6 +2194,8 @@ gh:secretariatadvisorsllc:4408897009
 gh:secretariatadvisorsllc:4419997009
 gh:secretariatadvisorsllc:4504740009
 gh:secretariatadvisorsllc:4514822009
+gh:senrasystems:5482256008
+gh:senrasystems:5492275008
 gh:sesco:4284446009
 gh:sevenresearch:4894946008
 gh:sevenresearch:4895007008
