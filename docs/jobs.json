@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T21:10Z",
+ "updated": "2026-12-23T21:24Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:mistral.ai:c8beaf12-675c-4b63-a07c-8bad9260c08c",
+   "title": "Applied Scientist (Internship), EMEA",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T21:20:48.682+00:00",
+   "company": "Mistral AI",
+   "ck": "mistralai",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T21:24Z"
+  },
   {
    "id": "ab:silnahealth.com:adee4411-305e-4eac-9a31-d0554295f1a4",
    "title": "AI Deployment Analyst Intern",
@@ -19878,12 +19892,12 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5493962008",
+   "id": "gh:lightmatter:5474684008",
    "title": "Design Verification, Intern Summer 2027",
-   "location": "Boston, MA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
    "posted": "2026-11-24",
-   "posted_at": "2026-11-24T17:59:01-05:00",
+   "posted_at": "2026-11-24T17:58:59-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
@@ -19892,12 +19906,12 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5474684008",
+   "id": "gh:lightmatter:5493962008",
    "title": "Design Verification, Intern Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+   "location": "Boston, MA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008",
    "posted": "2026-11-24",
-   "posted_at": "2026-11-24T17:58:59-05:00",
+   "posted_at": "2026-11-24T17:59:01-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
@@ -26742,20 +26756,6 @@
    "first_seen": "2026-11-12T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5474807008",
-   "title": "Data & AI Platform, Intern - Summer 2027",
-   "location": "Boston, MA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008",
-   "posted": "2026-11-12",
-   "posted_at": "2026-11-12T17:36:03-05:00",
-   "company": "Lightmatter",
-   "ck": "lightmatter",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-12T00:00Z"
-  },
-  {
    "id": "gh:lightmatter:5473816008",
    "title": "Electrical Engineering Intern - Summer 2027",
    "location": "Boston, MA",
@@ -27666,20 +27666,6 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "gh:lightmatter:5473749008",
-   "title": "Analog Engineering Intern - Summer 2027",
-   "location": "Mountain View, CA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T13:07:08-05:00",
-   "company": "Lightmatter",
-   "ck": "lightmatter",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
    "id": "gh:lightmatter:5475081008",
    "title": "Analog Engineering Intern - Summer 2027",
    "location": "Boston, MA; Mountain View, CA",
@@ -27700,6 +27686,20 @@
    "url": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
    "posted": "2026-11-11",
    "posted_at": "2026-11-11T13:27:35-05:00",
+   "company": "Lightmatter",
+   "ck": "lightmatter",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
+   "id": "gh:lightmatter:5473749008",
+   "title": "Analog Engineering Intern - Summer 2027",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008",
+   "posted": "2026-11-11",
+   "posted_at": "2026-11-11T13:07:08-05:00",
    "company": "Lightmatter",
    "ck": "lightmatter",
    "fields": [
@@ -56953,20 +56953,6 @@
     "other"
    ],
    "first_seen": "2026-07-05T00:00Z"
-  },
-  {
-   "id": "ab:mistral.ai:de46ba8b-00cb-4618-83df-66e15a78434e",
-   "title": "Applied Scientist  (Internship)",
-   "location": "Paris",
-   "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e",
-   "posted": "2026-07-03",
-   "posted_at": "2026-07-03T16:37:30.355+00:00",
-   "company": "Mistral AI",
-   "ck": "mistralai",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-07-03T00:00Z"
   },
   {
    "id": "gh:botauto:5289440008",

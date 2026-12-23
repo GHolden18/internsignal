@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 242,
+ "postings_measured": 243,
  "median_min": 3,
  "p90_min": 304,
  "within_60_min_pct": 70,
@@ -61,6 +61,7 @@
   "Kroll Bond Rating Agency": 1,
   "Lucid Motors": 1,
   "McWane": 125,
+  "Mistral AI": 3,
   "Moloco": 5,
   "MongoDB": 0,
   "Motional": 0,
@@ -106,5 +107,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T21:10Z"
+ "updated": "2026-12-23T21:24Z"
 }
