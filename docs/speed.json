@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 224,
+ "postings_measured": 225,
  "median_min": 4,
  "p90_min": 342,
  "within_60_min_pct": 68,
@@ -26,7 +26,7 @@
   "Braze": 4,
   "Celonis": 2,
   "Centerfield": 0,
-  "Clera": 2,
+  "Clera": 3,
   "Cloudflare": 0,
   "Collaborative Robotics": 5,
   "Commonwealth Fusion Systems": 0,
@@ -100,5 +100,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T17:16Z"
+ "updated": "2026-12-23T17:26Z"
 }
