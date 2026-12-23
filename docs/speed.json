@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 203,
+ "postings_measured": 206,
  "median_min": 4,
- "p90_min": 301,
+ "p90_min": 330,
  "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 342,
@@ -26,7 +26,7 @@
   "Clera": 2,
   "Cloudflare": 0,
   "Collaborative Robotics": 5,
-  "Continental": 678,
+  "Continental": 829,
   "Cortica": 3,
   "Cortland": 4,
   "Cowboy Space": 4,
@@ -91,5 +91,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T06:18Z"
+ "updated": "2026-12-23T06:19Z"
 }
