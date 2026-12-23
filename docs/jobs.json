@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T16:13Z",
+ "updated": "2026-12-23T16:25Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "sr:AECOM2:744000168771364",
+   "title": "Fire Protection Engineering Intern",
+   "location": "Arlington, VA, US",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000168771364",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T15:26:50.772Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-23T16:25Z"
+  },
   {
    "id": "gh:engelhart:8267059",
    "title": "Quantitative Research Internship",
@@ -43,21 +57,6 @@
     "electrical"
    ],
    "first_seen": "2026-12-23T15:36Z"
-  },
-  {
-   "id": "lv:kepler:cffcc83a-eae1-4a8e-bbf7-f7b81a35b803",
-   "title": "Flight Software Engineering Intern (May 2027) (4 months)",
-   "location": "Toronto, Ontario",
-   "url": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T16:16:37.019000+00:00",
-   "company": "Kepler Communications",
-   "ck": "kepler",
-   "fields": [
-    "aerospace",
-    "software"
-   ],
-   "first_seen": "2026-12-23T15:00Z"
   },
   {
    "id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130",
@@ -399,18 +398,18 @@
    "first_seen": "2026-12-22T22:03Z"
   },
   {
-   "id": "lv:kepler:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-   "location": "Toronto, Ontario",
-   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
+   "id": "gh:dlhcorporation:5318777007",
+   "title": "Fire Protection Engineer Intern (1555)",
+   "location": "Bethesda, Maryland",
+   "url": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5318777007",
    "posted": "2026-12-22",
-   "posted_at": "2026-12-22T21:48:39.851000+00:00",
-   "company": "Kepler Communications",
-   "ck": "kepler",
+   "posted_at": "2026-12-22T16:40:36-05:00",
+   "company": "DLH",
+   "ck": "dlhcorporation",
    "fields": [
-    "software"
+    "engineering"
    ],
-   "first_seen": "2026-12-22T22:00Z"
+   "first_seen": "2026-12-22T21:43Z"
   },
   {
    "id": "gh:mongodb:8446170",
