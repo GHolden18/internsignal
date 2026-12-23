@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:04Z",
+ "updated": "2026-12-23T01:26Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -52065,21 +52065,6 @@
    "ck": "secretariatadvisorsllc",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-09-04T00:00Z"
-  },
-  {
-   "id": "ab:skydio:3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "title": "Flight Test Intern - Summer 2027",
-   "location": "San Mateo, California, United States",
-   "url": "https://jobs.ashbyhq.com/skydio/3eb06d6e-b6f0-4814-a80a-f1c43075873b",
-   "posted": "2026-09-04",
-   "posted_at": "2026-09-04T19:01:54.953+00:00",
-   "company": "Skydio",
-   "ck": "skydio",
-   "fields": [
-    "aerospace",
-    "systems"
    ],
    "first_seen": "2026-09-04T00:00Z"
   },
