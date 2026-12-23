@@ -921,7 +921,6 @@ gh:capitaltg:5281563007
 gh:capitaltg:5307074007
 gh:capitaltg:5307090007
 gh:capitaltg:5307095007
-gh:capstoneinvestmentadvisors:8888090002
 gh:carta:8154341003
 gh:carta:8213839003
 gh:cartesiansystems:4525981009

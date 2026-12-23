@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:58Z",
+ "updated": "2026-12-23T17:00Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -38896,20 +38896,6 @@
    "ck": "inversionspace",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-10-14T00:00Z"
-  },
-  {
-   "id": "gh:capstoneinvestmentadvisors:8888090002",
-   "title": "Summer 2027 - Tech Enterprise Internship",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8888090002",
-   "posted": "2026-10-14",
-   "posted_at": "2026-10-14T10:12:31-04:00",
-   "company": "Capstone Investment Advisors",
-   "ck": "capstoneinvestmentadvisors",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-14T00:00Z"
   },
