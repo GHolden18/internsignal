@@ -5,7 +5,7 @@ Goes to subscribers tagged "weekly" (everyone who signs up on the site).
 alerts.json "weekly_mode": "draft" saves a draft for a person to approve; "send" sends it.
 Needs the BUTTONDOWN_API_KEY secret. Run by .github/workflows/weekly.yml.
 """
-import datetime as dt, json, os, sys, urllib.request
+import datetime as dt, json, os, sys, urllib.parse, urllib.request
 
 root = os.path.dirname(os.path.abspath(__file__))
 key = os.environ.get("BUTTONDOWN_API_KEY")
@@ -111,6 +111,26 @@ def tag_id(name):
                 return t["id"]
         url = page.get("next")
     return None
+
+def already_sent():
+    """The roundup that already went out in the last 5 days, if any. GitHub can start a scheduled run
+    hours late, so a by-hand run plus the late one would otherwise email everyone twice (Dec 21, 2026).
+    If this lookup fails the script stops, so nothing is sent on a guess."""
+    q = urllib.parse.urlencode({"subject": "This week:", "excluded_fields": "body", "ordering": "-creation_date",
+                                "creation_date__start": (today - dt.timedelta(days=5)).isoformat()})
+    with urllib.request.urlopen(urllib.request.Request(f"https://api.buttondown.com/v1/emails?{q}", headers=H), timeout=30) as r:
+        found = json.load(r)["results"]
+    unsent = {"draft", "deleted", "errored"}
+    return next((e for e in found if e["subject"].startswith("This week:") and e["status"] not in unsent), None)
+
+if MODE == "send":
+    dup = already_sent()
+    if dup:
+        print(f"already sent this week ({dup['subject']!r}, {dup['creation_date']}); skipping")
+        sys.exit(0)
+if os.environ.get("CHECK_ONLY") == "true":
+    print("check only: no roundup sent in the last 5 days, so a normal run would send this one")
+    sys.exit(0)
 
 tid = tag_id("weekly")
 if not tid:

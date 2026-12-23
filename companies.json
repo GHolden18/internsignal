@@ -1890,16 +1890,6 @@
   "every": 5
  },
  {
-  "key": "apiphany",
-  "name": "Apiphany",
-  "ats": "ashby",
-  "slug": "apiphany",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "appen2",
   "name": "Appen",
   "ats": "lever",
@@ -22181,6 +22171,39 @@
    "mechanical",
    "electrical",
    "software"
+  ]
+ },
+ {
+  "key": "senra",
+  "name": "Senra Systems",
+  "ats": "greenhouse",
+  "slug": "senrasystems",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "industrial"
+  ]
+ },
+ {
+  "key": "iceye",
+  "name": "ICEYE",
+  "ats": "ashby",
+  "slug": "iceye",
+  "fields": [
+   "aerospace",
+   "electrical",
+   "systems"
+  ]
+ },
+ {
+  "key": "chargepoint",
+  "name": "ChargePoint",
+  "ats": "greenhouse",
+  "slug": "chargepoint",
+  "fields": [
+   "electrical",
+   "software",
+   "energy"
   ]
  }
 ]

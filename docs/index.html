@@ -75,7 +75,7 @@
   .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
   .tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
   .t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
-  .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-engineering { background:#e8edf5; color:#0f172a; }
+  .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-chemical { background:#fde8ef; color:#8f1d48; } .t-biomedical { background:#fde9e7; color:#912018; } .t-nuclear { background:#e9f5d8; color:#3f6212; } .t-engineering { background:#e8edf5; color:#0f172a; }
   .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
   .age.fresh { color:#0a7a3e; font-weight:600; }
@@ -224,7 +224,7 @@
         <a class="pbtn solid" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Get the alerts</a>
       </div>
     </div>
-    <p class="pr-fine">InternSignal by Calstead Studios · Secure checkout by Stripe · Renews monthly · Cancel anytime from <a href="https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00">your billing page</a> (unsubscribing from emails doesn't cancel billing) · All sales final · <a href="terms.html">Terms</a></p>
+    <p class="pr-fine">InternSignal by Calstead Studios · Secure checkout by Stripe · Renews monthly · Cancel anytime from <a href="/billing/">your billing page</a> (unsubscribing from emails doesn't cancel billing) · All sales final · <a href="terms.html">Terms</a></p>
   </section>
 
   <!-- Invite program: hidden until it's switched on (Supabase referral_settings.enabled). -->
@@ -269,7 +269,7 @@ function joinList(tag) {
   setTimeout(() => e.focus({ preventScroll: true }), 350);
   return false;
 }
-const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"],["engineering","General eng."]];
+const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"],["chemical","Chemical"],["biomedical","Biomedical"],["nuclear","Nuclear"],["engineering","General eng."]];
 const LABEL = Object.fromEntries(FIELDS);
 let jobs = [], field = "all", company = "", kind = "", shown = 25;
 const isCoop = j => /co-?op/i.test(j.title);
