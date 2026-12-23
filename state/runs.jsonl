@@ -452,3 +452,4 @@
 {"at": "2026-12-23T14:39Z", "companies_ok": 14, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T14:53Z", "companies_ok": 10, "companies_failed": 5, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 2, "keys": ["scitec", "paxtonaccess"]}}}
 {"at": "2026-12-23T14:55Z", "companies_ok": 11, "companies_failed": 4, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 1, "keys": ["nology"]}}}
+{"at": "2026-12-23T15:00Z", "companies_ok": 14, "companies_failed": 4, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "lever: TimeoutError": {"n": 1, "keys": ["sila"]}}}
