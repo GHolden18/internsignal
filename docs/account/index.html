@@ -76,10 +76,10 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <nav><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
+<div class="top"><div class="wrap">
+  <nav aria-label="Account"><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
     <span class="who" id="who"></span><button class="pill" id="signout" type="button" hidden>SIGN OUT</button></nav>
-  <div class="out" id="out" hidden>
+  <div class="out" id="out" role="main" hidden>
     <div><h1>Welcome back.</h1>
       <p>Log in to see your matches, update your résumé or change what you're looking for.</p>
       <p>New here? <a href="/start/" style="color:#fff;font-weight:600">Find my internship</a></p></div>
@@ -94,7 +94,7 @@
   </div>
   <div id="in-top" hidden><div class="hello"><h1 id="hi">Welcome.</h1><p id="state" role="status"></p></div>
     <div class="stats"><div><span class="num" id="n-strong">0</span><span class="mono">Strong matches</span></div><div><span class="num" id="n-roles">0</span><span class="mono">Open roles</span></div><div><span class="num" id="n-alert">Off</span><span class="mono">High alerts</span></div></div></div>
-</div></header>
+</div></div>
 <main class="wrap" id="in" hidden>
   <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">

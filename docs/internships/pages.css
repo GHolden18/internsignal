@@ -50,3 +50,5 @@ footer { margin-top:40px; font-size:13px; color:var(--muted); }
 }
 
 :focus-visible { outline:3px solid var(--accent); outline-offset:2px; } .top :focus-visible, .cta :focus-visible { outline-color:#fff; }
+
+@media (max-width:360px) { .cta { padding:24px 18px; } .cta > *, .cta form > * { min-width:0; max-width:100%; } .cta input, .cta button { width:100%; } .row { overflow-wrap:anywhere; } }
