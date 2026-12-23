@@ -14,6 +14,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { OTHER_ALERT_TAGS, parsePicks, picksText, WEEK_DAYS, WEEK_TAG, withPicks } from "../_shared/alert-rules.ts";
 import { addDays, normEmail } from "../_shared/referral-rules.ts";
+import { readyToSend } from "../_shared/mail-footer.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
@@ -105,10 +106,16 @@ async function handler(req: Request): Promise<Response> {
     OTHER_ALERT_TAGS.some((t) => (s.tags ?? []).includes(t)));
   // Buyers already got their invite link in the welcome email from playbook-webhook.
   if ((s.tags ?? []).includes("paid-season")) return json({ skipped: "buyer email has the link" });
+  const mail = await readyToSend(db, s.email_address, e);
+  if (mail === "optout") return json({ skipped: "asked us not to email" });
+  if (mail === "error") {
+    await db.from("invite_welcome").delete().eq("subscriber_id", s.id ?? id); // let Buttondown's retry try again
+    return json({ error: "footer unavailable" }, 502);
+  }
   const sent = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [s.email_address], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...e }),
+    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [s.email_address], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...mail }),
   });
   if (!sent.ok) {
     console.error("resend", sent.status, await sent.text());
