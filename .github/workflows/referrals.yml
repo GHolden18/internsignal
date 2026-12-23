@@ -21,3 +21,7 @@ jobs:
           # Club codes (delivery/club): same idea, off while club_settings.enabled = false.
           curl -sS -X POST https://zlndifxflsisksppjnso.supabase.co/functions/v1/club \
             -H "Content-Type: application/json" -d '{"action":"sweep"}'
+          echo
+          # Free first week of instant alerts (delivery/alerts): ends finished weeks, sends the reminder.
+          curl -sS -X POST https://zlndifxflsisksppjnso.supabase.co/functions/v1/alerts \
+            -H "Content-Type: application/json" -d '{"action":"sweep"}'

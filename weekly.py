@@ -50,23 +50,35 @@ if not week:
 
 coops = sum(1 for j in week if "co-op" in j["title"].lower() or "coop" in j["title"].lower())
 companies = len({j["company"] for j in week})
+def opened(j):
+    d = dt.date.fromisoformat(j["posted"][:10])
+    return f"{d:%a %b} {d.day}"
+
+# Say plainly how long these have been open: that wait is what the paid alerts remove.
+older = sum(1 for j in week if (today - dt.date.fromisoformat(j["posted"][:10])).days >= 3)
+alert_pitch = [
+    f"**{older} of them {'have' if older != 1 else 'has'} already been open 3 days or more.** Instant alerts email you when we spot a new role, usually within minutes of it opening, "
+    "$9.99 a month, cancel anytime. [Get instant alerts](https://internsignal.com/?src=em-weekly-top#pricing)",
+    "",
+] if older else []
 lines = [
     f"**{len(week)} new engineering internships and co-ops** opened this week at {companies} companies"
     + (f", including {coops} co-op{'s' if coops != 1 else ''}." if coops else "."),
     "",
+    *alert_pitch,
     f"{len(picks)} worth a look:",
     "",
 ]
 for j in picks:
-    lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j.get('location') or 'location not listed'})")
+    lines.append(f"- **{j['company']}**: [{j['title']}]({j['url']}) ({j.get('location') or 'location not listed'}, opened {opened(j)})")
 if len(week) > SHOW:
     lines += ["", f"[See all {len(week)} on internsignal.com](https://internsignal.com/#openings)"]
 lines += [
     "",
     "---",
     "",
-    "**Want these as soon as we spot them?** Instant alerts email you minutes after a role opens, "
-    "$9.99 a month, cancel anytime. [Get the alerts](https://internsignal.com/#pricing)",
+    "**Want these as soon as we spot them?** Instant alerts email you when we spot a new role, usually within minutes of it opening, "
+    "$9.99 a month, cancel anytime. [Get the alerts](https://internsignal.com/?src=em-weekly-end#pricing)",
     "",
     "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
     "by networking first. [Read it free](https://internsignal.com/playbook/)",

@@ -40,14 +40,12 @@
   .brand svg { width:26px; height:26px; } .yr { font-weight:400; font-size:15px; color:#93a4bd; }
   .links { display:flex; gap:30px; font-size:12px; letter-spacing:.12em; } .links a { color:#c8d3e3; text-decoration:none; } .links a:hover { color:#fff; }
   .pill { display:inline-flex; align-items:center; justify-content:center; border:1px solid #eef2f8; border-radius:6px; padding:11px 16px; font-size:12px; letter-spacing:.1em; color:#eef2f8; background:transparent; text-decoration:none; cursor:pointer; white-space:nowrap; }
+  .pill.alerts { background:var(--accent); border-color:var(--accent); color:#fff; }
   .pill.solid { background:#eef2f8; color:#07090d; } .pill:hover { background:#fff; color:#07090d; }
   .lab { font-size:13px; letter-spacing:.1em; color:#c8d3e3; margin-top:auto; padding-top:120px; }
   h1 { font-size:clamp(48px,9vw,124px); line-height:.92; letter-spacing:-.055em; margin:18px 0 0; font-weight:700; }
   .hbot { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
   .meta { margin:0; font-size:12px; letter-spacing:.08em; line-height:1.7; color:#c8d3e3; }
-  #signup { display:flex; gap:10px; flex-wrap:wrap; }
-  #signup input { width:240px; padding:11px 14px; border-radius:6px; border:1px solid rgba(238,242,248,.5); background:rgba(7,9,13,.55); color:#fff; font:inherit; font-size:14px; }
-  #signup input::placeholder { color:#93a4bd; }
   .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; padding:28px 0 4px; text-align:center; }
   .stat + .stat { border-left:1px solid var(--line); }
   .pick { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
@@ -81,6 +79,26 @@
   .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
   .age.fresh { color:#0a7a3e; font-weight:600; }
+  .start { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .plain { flex-basis:100%; padding:8px 0; border:0; background:none; color:#c8d3e3; font:inherit; font-size:15px; text-align:left; text-decoration:underline; text-underline-offset:3px; cursor:pointer; } .plain:hover { color:#fff; }
+  #join { width:min(560px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:0; border:1px solid rgba(238,242,248,.2); border-radius:18px; color:#eef2f8; background:#07090d radial-gradient(80% 50% at 90% 0%,rgba(59,130,246,.45),transparent 70%); }
+  #join::backdrop { background:rgba(7,9,13,.72); }
+  #signup { position:relative; padding:30px 28px 26px; }
+  #signup h2 { margin:0 36px 6px 0; font-size:32px; letter-spacing:-.035em; line-height:1.05; } #signup p { margin:0; color:#cbd5e1; }
+  #signup .x { position:absolute; top:14px; right:14px; width:40px; height:40px; border:0; border-radius:50%; background:none; color:#c8d3e3; font-size:26px; line-height:1; cursor:pointer; }
+  .picks legend { margin:0 0 8px; } #signup .el { margin:20px 0 8px; }
+  #signup .el, .picks legend { display:block; padding:0; font-size:15px; font-weight:600; }
+  #email { width:100%; padding:13px 14px; border-radius:8px; border:1px solid rgba(238,242,248,.5); background:rgba(7,9,13,.55); color:#fff; font:inherit; } #email::placeholder { color:#93a4bd; }
+  .picks { border:0; margin:20px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; } .picks[hidden] { display:none; }
+  .picks label { position:relative; }
+  .picks input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
+  .picks span { display:block; padding:8px 14px; border:1px solid rgba(238,242,248,.4); border-radius:999px; font-size:14px; background:rgba(7,9,13,.45); }
+  .picks input:checked + span { background:#eef2f8; border-color:#eef2f8; color:#07090d; font-weight:500; }
+  .picks input:focus-visible + span { outline:3px solid #5b9bff; outline-offset:2px; }
+  #join-go { width:100%; margin-top:18px; padding:15px; font-size:13px; } #signup .after { margin-top:12px; font-size:13px; color:#b6c4d9; }
+  .nudge { display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap; padding:18px; background:#07090d radial-gradient(60% 140% at 95% 0%,rgba(59,130,246,.5),transparent 70%); color:#eef2f8; }
+  .nudge b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:19px; letter-spacing:-.02em; line-height:1.2; }
+  .nudge span { font-size:14px; color:#b6c4d9; }
   .more { margin:20px 0 48px; text-align:center; }
   .playbook { position:relative; overflow:hidden; margin:20px 0 56px; background:#07090d; color:#eef2f8; border-radius:18px; }
   .pb-bg { position:absolute; inset:-60px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.04) 14px 16px),radial-gradient(50% 70% at 12% 20%,rgba(59,130,246,.55) 0%,transparent 60%),radial-gradient(40% 60% at 95% 95%,rgba(30,64,175,.6) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); }
@@ -111,13 +129,15 @@
   .plan li { padding:7px 0 7px 22px; position:relative; border-top:1px solid var(--line); }
   .plan li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:700; }
   .pbtn { display:block; text-align:center; padding:12px 14px; border:1px solid transparent; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  button.pbtn { width:100%; cursor:pointer; }
+  .paynow { margin-top:14px; text-align:center; font-size:14px; color:#cfe0ff; }
   .pbtn.ghost { background:transparent; color:var(--ink); border:1px solid var(--ink); }
   .plan.hot { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 60% at 90% 0%,rgba(59,130,246,.55),transparent 70%); }
   .plan.hot .pn, .plan.hot .ps, .plan.hot .pp small { color:#b6c4d9; }
   .plan.hot li { border-color:rgba(238,242,248,.15); } .plan.hot li::before { color:#5b9bff; }
   .pbtn.solid { background:#eef2f8; color:#07090d; }
   .pbadge { position:absolute; top:-11px; right:18px; background:var(--accent); color:#fff; font-family:"JetBrains Mono",monospace; font-size:10px; letter-spacing:.12em; padding:5px 9px; border-radius:999px; white-space:nowrap; }
-  .pricing .pr-head { text-align:center; } .pricing .pr-head .pr-sub { margin-left:auto; margin-right:auto; }
+  .pricing .pr-head { text-align:center; } .pricing .pr-head .pr-sub { margin-left:auto; margin-right:auto; max-width:62ch; }
   .pr-fine { text-align:center; font-size:13px; color:var(--muted); margin:18px 0 0; }
   .pr-grid.two { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:820px; margin-left:auto; margin-right:auto; }
   @media (max-width:900px) { .pr-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
@@ -126,7 +146,7 @@
   .more .btn { background:var(--ink); }
   .invited { display:none; margin:0 0 14px; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; color:#cfe0ff; background:rgba(31,111,235,.22); border:1px solid rgba(91,155,255,.45); border-radius:6px; padding:9px 12px; max-width:560px; }
   .invited b { color:#fff; font-weight:500; }
-  #signup-msg { flex-basis:100%; font-size:14px; color:#fecaca; min-height:0; margin:0; }
+  #signup #signup-msg { margin-top:14px; font-size:14px; color:#fecaca; } #signup-msg:empty { display:none; }
   .refer { display:none; margin:-28px 0 56px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 24px; grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr); gap:28px; align-items:center; }
   .refer h3 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:0; line-height:1.15; }
   .refer ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:var(--muted); }
@@ -143,7 +163,7 @@
   .chips a:hover { border-color:var(--accent); color:var(--accent); }
   @media (max-width:640px) { .bgrid { grid-template-columns:1fr; } .chips a { font-size:13.5px; padding:6px 11px; } }
   footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
-  @media (max-width:820px) { .bg { opacity:.5; } .links { display:none; } .lab { padding-top:72px; } #signup input { flex:1 1 100%; width:auto; } .why { grid-template-columns:1fr; } }
+  @media (max-width:820px) { .bg { opacity:.5; } .links { display:none; } .lab { padding-top:72px; } .why { grid-template-columns:1fr; } }
   @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick select { flex:1 1 100%; width:100%; min-width:0; max-width:none; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
 </style>
 </head>
@@ -157,20 +177,15 @@
       <div class="links"><a href="#openings">OPENINGS</a><a href="/playbook/">PLAYBOOK</a><a href="#pricing">PRICING</a><a href="#openings" onclick="setTimeout(()=>document.getElementById('co').focus(),400)">COMPANIES</a></div>
     </nav>
     <h1>Know the second<br>it opens.</h1>
-    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Then a free playbook that helps you turn an application into an offer.</p>
+    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Try instant alerts free for 7 days, or get the free roundup every Monday.</p>
     <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Join with your school email (.edu)</b> so it counts for them.</p>
     <div class="hbot">
-      <!-- Signup: Buttondown newsletter "internsignal". -->
-      <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
-        <input id="email" type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
-        <input type="hidden" name="tag" value="weekly">
-        <input type="hidden" name="tag" id="extra-tag" value="" disabled>
-        <button class="pill solid" type="submit">FREE WEEKLY ROUNDUP ↗</button>
-        <a class="pill" href="/playbook/">FREE PLAYBOOK</a>
-        <p id="signup-msg" role="status"></p>
-      </form>
+      <div class="start">
+        <button class="pill alerts" type="button" onclick="openSignup('week')">START MY FREE WEEK</button>
+        <a class="pill" href="#pricing">SEE PRICING</a>
+        <button class="plain" type="button" onclick="openSignup('roundup')">Or just get the free weekly roundup</button>
+      </div>
     </div>
-    <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
     <div class="hstats" role="group" aria-label="Live numbers">
       <div><b id="s-roles">–</b><span>Open internships and co-ops</span></div>
       <div><b id="s-cos">–</b><span>Companies tracked</span></div>
@@ -214,18 +229,19 @@
   </section>
 
   <section class="pricing" id="pricing">
-    <div class="pr-head"><div class="pr-lab">• [PRICING]</div><h2>The advice is free. Speed is $9.99.</h2><p class="pr-sub">The playbook and a weekly roundup are free for everyone. Instant alerts are $9.99 a month. Cancel anytime.</p></div>
+    <div class="pr-head"><div class="pr-lab">• [PRICING]</div><h2>The advice is free. Speed is $9.99.</h2><p class="pr-sub">The playbook and a weekly roundup are free for everyone. Your first 7 days of instant alerts are free too, no card. After that they're $9.99 a month, only if you choose to keep them.</p></div>
     <div class="pr-grid two">
       <div class="plan">
         <div class="pn">Free</div><div class="pp">$0</div><div class="ps">free forever</div>
         <ul><li>The full Internship Playbook, templates and tracker</li><li>Every open internship on this site</li><li>Weekly roundup email</li><li>Filter by field and company</li></ul>
-        <a class="pbtn ghost" href="#signup" onclick="return joinList('')">Get the free roundup</a>
+        <button class="pbtn ghost" type="button" onclick="openSignup('roundup')">Get the free version</button>
       </div>
       <div class="plan hot">
         <div class="pbadge">KNOW THE SECOND IT OPENS</div>
-        <div class="pn">Instant alerts</div><div class="pp">$9.99</div><div class="ps">a month, cancel anytime</div>
-        <ul><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Engineering internships and co-ops only</li><li>Renews monthly. Cancel online anytime</li></ul>
-        <a class="pbtn solid" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Get the alerts</a>
+        <div class="pn">Instant alerts</div><div class="pp">$9.99</div><div class="ps">a month, after a free week</div>
+        <ul><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Only the engineering fields you pick</li><li>First 7 days free. No card, ends on its own</li></ul>
+        <button class="pbtn solid" type="button" onclick="openSignup('week')">Start my free week</button>
+        <a class="paynow" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Or start paying now, $9.99 a month</a>
       </div>
     </div>
     <p class="pr-fine">InternSignal by Calstead Studios · Secure checkout by Stripe · Renews monthly · Cancel anytime from <a href="/billing/">your billing page</a> (unsubscribing from emails doesn't cancel billing) · All sales final · <a href="terms.html">Terms</a></p>
@@ -267,15 +283,71 @@
   <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · <a href="/privacy.html" style="color:inherit">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </div>
 
+<!-- Signup: Buttondown newsletter "internsignal". One form, two plans: "week" (free week of instant alerts, with
+     field picks) and "roundup" (the free version). metadata__plan tells invite-welcome which one was chosen. -->
+<dialog id="join" aria-labelledby="join-h">
+  <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
+    <button class="x" type="button" aria-label="Close" onclick="document.getElementById('join').close()">×</button>
+    <h2 id="join-h">Start your free week.</h2>
+    <p id="join-p">7 days of instant alerts. No card, and it ends on its own.</p>
+    <label class="el" for="email">Your email</label>
+    <input id="email" type="email" name="email" placeholder="you@school.edu" autocomplete="email" required>
+    <fieldset class="picks" id="picks">
+      <legend>What do you want alerts for?</legend>
+      <label><input type="checkbox" value="all"><span>All fields</span></label><label><input type="checkbox" value="mechanical"><span>Mechanical</span></label><label><input type="checkbox" value="electrical"><span>Electrical</span></label><label><input type="checkbox" value="aerospace"><span>Aerospace</span></label><label><input type="checkbox" value="software"><span>Software</span></label><label><input type="checkbox" value="systems"><span>Systems &amp; test</span></label><label><input type="checkbox" value="industrial"><span>Industrial</span></label><label><input type="checkbox" value="civil"><span>Civil</span></label><label><input type="checkbox" value="chemical"><span>Chemical</span></label><label><input type="checkbox" value="biomedical"><span>Biomedical</span></label><label><input type="checkbox" value="nuclear"><span>Nuclear</span></label><label><input type="checkbox" value="engineering"><span>General (any major)</span></label>
+    </fieldset>
+    <input type="hidden" name="tag" value="weekly">
+    <input type="hidden" name="tag" id="extra-tag" value="" disabled>
+    <input type="hidden" name="metadata__plan" id="plan-in" value="week">
+    <input type="hidden" name="metadata__fields" id="fields-in" value="" disabled>
+    <p id="signup-msg" role="alert"></p>
+    <button class="pill alerts" id="join-go" type="submit">START MY FREE WEEK</button>
+    <p class="after" id="join-after">You can change your fields anytime. After the week you keep the free Monday roundup.</p>
+    <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html" target="_blank">Privacy</a></p>
+  </form>
+</dialog>
+
 <script>
-function joinList(tag) {
-  const t = document.getElementById("extra-tag");
-  if (tag) { t.value = tag; t.disabled = false; } else { t.value = ""; t.disabled = true; }
-  const e = document.getElementById("email");
-  e.scrollIntoView({ behavior: "smooth", block: "center" });
-  setTimeout(() => e.focus({ preventScroll: true }), 350);
+const $id = x => document.getElementById(x);
+const picks = [...document.querySelectorAll("#picks input")];
+let plan = "week";
+function openSignup(which) {
+  plan = which;
+  const week = plan === "week";
+  $id("join-h").textContent = week ? "Start your free week." : "Get the free roundup.";
+  $id("join-p").textContent = week ? "7 days of instant alerts. No card, and it ends on its own." : "New engineering internships and co-ops, one email every Monday.";
+  $id("join-go").textContent = week ? "START MY FREE WEEK" : "GET THE FREE ROUNDUP";
+  $id("join-after").hidden = !week;
+  $id("picks").hidden = $id("picks").disabled = !week;
+  $id("plan-in").value = plan;
+  $id("signup-msg").textContent = "";
+  syncPicks();
+  if (!$id("join").open) $id("join").showModal();
+  $id("email").focus();
   return false;
 }
+// Picks ride along as "mechanical,aerospace", or "all". "All fields" and single fields switch each other off.
+function syncPicks() {
+  const v = picks.filter(x => x.checked).map(x => x.value).join(","), f = $id("fields-in");
+  f.value = v; f.disabled = plan !== "week" || !v;
+}
+$id("picks").addEventListener("change", e => {
+  if (e.target.checked) picks.forEach(x => { if ((x.value === "all") !== (e.target.value === "all")) x.checked = false; });
+  $id("signup-msg").textContent = ""; syncPicks();
+});
+$id("join").addEventListener("click", e => { if (e.target === $id("join")) $id("join").close(); });
+// Runs before the invite code's and the tracker's submit handlers.
+document.addEventListener("submit", e => {
+  if (e.target.id !== "signup") return;
+  if (plan === "week" && !picks.some(x => x.checked)) {
+    e.preventDefault(); e.stopImmediatePropagation();
+    $id("signup-msg").textContent = "Pick at least one field, or All fields.";
+    return;
+  }
+  try { localStorage.setItem("is-plan", plan); } catch (x) {} // lets the next two pages say the right thing
+  setTimeout(() => { if (!e.defaultPrevented) $id("join").close(); }); // signup carries on in a new tab
+}, true);
+if (new URLSearchParams(location.search).get("start") === "week") openSignup("week");
 const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"],["chemical","Chemical"],["biomedical","Biomedical"],["nuclear","Nuclear"],["engineering","General eng."]];
 const LABEL = Object.fromEntries(FIELDS);
 let jobs = [], field = "all", company = "", kind = "", shown = 25;
@@ -294,11 +366,14 @@ function ago(t) {
 }
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
+// Shown inside the list, after the first few roles.
+const NUDGE = `<div class="nudge"><div><b>Hear about these first by email.</b><span>Alerts usually land within minutes of a role opening. Free for 7 days, no card. Just the fields you pick.</span></div><button class="pill solid" type="button" onclick="openSignup('week')">START MY FREE WEEK</button></div>`;
+
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
-  document.getElementById("rows").innerHTML = list.slice(0, shown).map(j => {
+  document.getElementById("rows").innerHTML = list.slice(0, shown).map((j, i) => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
-    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
+    return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>` + (i === 4 ? NUDGE : "");
   }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
   document.getElementById("count").textContent = `${list.length} open roles, showing ${Math.min(shown, list.length)}`;
@@ -362,7 +437,7 @@ const REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral"
     form.addEventListener("submit", e => {
       e.preventDefault();
       msg.textContent = "";
-      const btn = form.querySelector("button"); btn.disabled = true;
+      const btn = document.getElementById("join-go"); btn.disabled = true;
       fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email: document.getElementById("email").value, ref: code }) })
         .then(r => r.json().then(d => [r.status, d])).then(([status, d]) => {
           if (d.ok && d.subscribe) { // invite recorded: sign up through the normal form, tagged as invited

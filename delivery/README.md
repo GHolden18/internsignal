@@ -92,3 +92,30 @@ values ('aiaa-purdue', 'AIAA Purdue', 'Purdue University', 'purdue.edu', 'office
 Switch on: `update club_settings set enabled = true, emails_on = true where id = 1;`
 Pause one club: `update club_codes set active = false where code = '...';`
 Who claimed: `select code, status, count(*) from club_redemptions group by 1, 2 order by 1;`
+
+## Field picks and the free first week (`alerts` function, plus `invite-welcome`)
+
+New subscribers can choose 7 days of instant alerts, no card, or just the free weekly roundup (Gabe, Dec 22, 2026).
+The form sends the choice as `metadata__plan` = `week` or `roundup`; only `week` starts one. Everyone can choose which
+engineering fields they hear about.
+
+- Picks: the signup form sends `metadata__fields` ("mechanical,aerospace"). On confirm, `invite-welcome` turns them
+  into Buttondown tags `f-mechanical`, `f-aerospace`, and so on. No `f-` tag means every field. People change
+  them at `internsignal.com/fields.html?s=<subscriber id>`, linked from the welcome email and every alert.
+- `notify.py` sends people without picks one email with every new role, and pickers one email per set of fields.
+- Week: `invite-welcome` adds the tag `free-week` and a `free_weeks` row (one per person ever; not for club members or
+  anyone who already has alerts). `alerts` `{action:"sweep"}` (hourly, `referrals.yml`) emails a reminder 2 days before
+  the end and takes the tag off at the end.
+- Stop new weeks: `update free_week_settings set enabled = false where id = 1;` and also change the site copy that
+  promises it (index, subscribed, confirmed, terms, pages.py).
+- Deploy both with verify_jwt off.
+
+```sql
+create table public.free_week_settings (id int primary key default 1 check (id = 1), enabled boolean not null default false, last_sweep timestamptz);
+insert into public.free_week_settings (id) values (1);
+create table public.free_weeks (
+  email text primary key, subscriber_id text not null, started_at timestamptz not null default now(),
+  ends_at timestamptz not null, ending_emailed_at timestamptz, ended_at timestamptz);
+alter table public.free_week_settings enable row level security;
+alter table public.free_weeks enable row level security;
+```

@@ -32,6 +32,7 @@
   .cta a.yes { background:#eef2f8; border-color:#eef2f8; color:#07090d; }
   .cta a:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; }
   .offer .fine { font-size:13px; color:#b6c4d9; margin-top:16px; } .offer .fine a { color:#cfe0ff; }
+  .offer[hidden] { display:none; }
 </style>
 </head>
 <body>
@@ -41,25 +42,22 @@
   <h1>Check your email.</h1>
   <p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it, and you're in.</p>
   <p class="muted">Don't see it in a minute or two? Check spam or promotions, and mark it "not spam" so our emails land in your inbox.</p>
-  <section class="offer" aria-labelledby="offer-h">
-    <p class="lab">WHILE YOU'RE HERE</p>
-    <h2 id="offer-h">Want instant alerts too?</h2>
-    <p>The free roundup comes once a week. Instant alerts come as roles open.</p>
-    <p class="price">$9.99 <small>a month, cancel anytime</small></p>
+  <section class="offer" id="offer" aria-labelledby="offer-h">
+    <p class="lab">STARTS WHEN YOU CONFIRM</p>
+    <h2 id="offer-h">7 days of instant alerts, free.</h2>
+    <p>Your free week starts as soon as you click the link in that email.</p>
     <ul>
-      <li>An email minutes after we spot a new role</li>
-      <li>2,000+ company job boards, checked every few minutes</li>
-      <li>Engineering internships and co&#8209;ops only</li>
-      <li>A direct link to apply for every role</li>
-      <li>You still get the free weekly roundup</li>
+      <li>An email when we spot a new role, usually within minutes of it opening</li>
+      <li>Only the fields you pick, and you can change them anytime</li>
+      <li>No card. It ends on its own</li>
+      <li>After that, the free roundup every Monday</li>
     </ul>
-    <div class="cta">
-      <a class="yes" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Yes, get instant alerts</a>
-      <a href="/">No thanks, just the free roundup</a>
-    </div>
-    <p class="fine">Renews at $9.99 a month until you cancel on <a href="/billing/">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </section>
 </main>
+<script>
+// Chose the free roundup only? Then no free week starts, so don't mention one.
+try { if (localStorage.getItem("is-plan") !== "week") document.getElementById("offer").hidden = true; } catch (e) {}
+</script>
 <script src="/t.js" defer></script>
 </body>
 </html>
