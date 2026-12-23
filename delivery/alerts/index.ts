@@ -10,6 +10,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { OTHER_ALERT_TAGS, parsePicks, picksFromTags, validSubId, WEEK_NOTICE_DAYS, WEEK_TAG, withPicks } from "../_shared/alert-rules.ts";
 import { CONFIRMED } from "../_shared/referral-rules.ts";
+import { readyToSend } from "../_shared/mail-footer.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
@@ -50,10 +51,12 @@ export function endingEmail(endsAt: string, subId: string) {
   };
 }
 async function sendEmail(to: string, e: { subject: string; html: string; text: string }): Promise<boolean> {
+  const mail = await readyToSend(db, to, e);
+  if (typeof mail === "string") return false;
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...e }),
+    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...mail }),
   });
   if (!r.ok) console.error("resend", r.status, await r.text());
   return r.ok;

@@ -146,3 +146,25 @@ create table public.free_weeks (
 alter table public.free_week_settings enable row level security;
 alter table public.free_weeks enable row level security;
 ```
+
+## Mailing address and opt-outs (`_shared/mail-footer.ts`)
+
+US law (CAN-SPAM) wants a postal address and an opt-out on marketing email. `club-outreach`, `club`, `referral`,
+`invite-welcome` and `alerts` add both to every email, and send nothing if the address can't be read.
+
+- The address is in `public.mail_settings`, not in this public repo. Change it:
+  `update mail_settings set postal_address = '...' where id = 1;`
+- Someone replies "unsubscribe" or "no thanks": within 10 business days, run
+  `insert into email_optouts (email) values (lower('...')) on conflict do nothing;` and unsubscribe them in Buttondown too
+  (that is what stops the roundup and alerts).
+- To deploy one of these without copying code around, deploy a one-line `index.ts` that imports the pushed file pinned to a
+  commit: `import "https://raw.githubusercontent.com/gholden18/internsignal/<full sha>/delivery/club/index.ts";`
+- `club-outreach` (verify_jwt off) sends the cold club emails: rows in `public.club_outreach` with `approved = true`.
+  Don't put the address or opt-out in `body`; the function adds them.
+
+```sql
+create table public.mail_settings (id int primary key default 1 check (id = 1), postal_address text not null);
+create table public.email_optouts (email text primary key check (email = lower(email)), note text, created_at timestamptz not null default now());
+alter table public.mail_settings enable row level security;
+alter table public.email_optouts enable row level security;
+```

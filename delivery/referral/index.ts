@@ -16,7 +16,8 @@
 // Secrets: BUTTONDOWN_API_KEY, RESEND_API_KEY, STRIPE_API_KEY (restricted key, Subscriptions: write);
 // optional REFERRAL_FROM, REPLY_TO. Without STRIPE_API_KEY, rewards for people on a plan wait; nothing is lost.
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { addDays, ENDING_NOTICE_DAYS, isStudentEmail, judgeFriend, NEEDED, normEmail, plusMonth, REWARD_DAYS, validCode, validEmail } from "../_shared/referral-rules.ts";
+import { addDays, CONFIRMED, ENDING_NOTICE_DAYS, isStudentEmail, judgeFriend, NEEDED, normEmail, plusMonth, REWARD_DAYS, validCode, validEmail } from "../_shared/referral-rules.ts";
+import { readyToSend } from "../_shared/mail-footer.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
@@ -73,10 +74,12 @@ async function skipAMonth(p: Plan, code: string): Promise<number | null> {
 
 // ---------- email ----------
 async function sendEmail(to: string, e: { subject: string; html: string; text: string }): Promise<boolean> {
+  const mail = await readyToSend(db, to, e);
+  if (typeof mail === "string") return false;
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...e }),
+    body: JSON.stringify({ from: env("REFERRAL_FROM") || "InternSignal <founder@internsignal.com>", to: [to], reply_to: env("REPLY_TO") || "founder@calsteadstudios.com", ...mail }),
   });
   if (!r.ok) console.error("resend", r.status, await r.text());
   return r.ok;
@@ -212,6 +215,9 @@ async function sweep(emailsOn: boolean) {
       continue;
     }
     if (!emailsOn) continue;
+    if (w.unlock_emailed_at && (plan || w.ending_emailed_at || ends - now >= ENDING_NOTICE_DAYS * 864e5)) continue; // nothing due
+    const s = await subscriber(w.referrer_id);
+    if (!s || s === "error" || !CONFIRMED.has(s.type)) continue; // left the list: no more email
     if (!w.unlock_emailed_at && (await sendEmail(w.referrer_email, (plan ? planEmail : unlockEmail)(w.ends_at)))) {
       await db.from("referral_rewards").update({ unlock_emailed_at: new Date().toISOString() }).eq("referrer_code", w.referrer_code); out.emails++;
     } else if (!plan && w.unlock_emailed_at && !w.ending_emailed_at && ends - now < ENDING_NOTICE_DAYS * 864e5 && (await sendEmail(w.referrer_email, endingEmail(w.ends_at)))) {
