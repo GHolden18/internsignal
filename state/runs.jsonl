@@ -512,3 +512,4 @@
 {"at": "2026-12-23T22:10Z", "companies_ok": 10, "companies_failed": 0, "new": 0}
 {"at": "2026-12-23T22:59Z", "companies_ok": 33, "companies_failed": 5, "new": 1, "fails": {"workable: HTTP 429": {"n": 5, "keys": ["neurohiredotai", "drughunter", "nexvelsolutions", "hirehawk", "cienet"]}}}
 {"at": "2026-12-23T23:28Z", "companies_ok": 12, "companies_failed": 0, "new": 1}
+{"at": "2026-12-23T23:35Z", "companies_ok": 201, "companies_failed": 32, "new": 0, "fails": {"workable: HTTP 429": {"n": 32, "keys": ["enfosinc", "mindex", "tecsys", "bmlltech", "costellomedical"]}}}
