@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:50Z",
+ "updated": "2026-12-23T11:18Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -24325,20 +24325,6 @@
    "ck": "zoox",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "gh:cloudflare:8383449",
-   "title": "People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)",
-   "location": "In-Office",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8383449?gh_jid=8383449",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T06:48:04-05:00",
-   "company": "Cloudflare",
-   "ck": "cloudflare",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },

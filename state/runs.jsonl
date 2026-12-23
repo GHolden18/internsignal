@@ -439,3 +439,4 @@
 {"at": "2026-12-23T10:06Z", "companies_ok": 15, "companies_failed": 29, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}, "workable: HTTP 429": {"n": 26, "keys": ["datavisorjobs", "baskhealth1", "digitalcontrol", "validusriskmanagement", "geoprobe"]}}}
 {"at": "2026-12-23T10:27Z", "companies_ok": 11, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
 {"at": "2026-12-23T10:50Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
+{"at": "2026-12-23T11:18Z", "companies_ok": 7, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["adelphirealworld", "omnicomhealth", "unlimitedtechnology"]}}}
