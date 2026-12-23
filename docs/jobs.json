@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T17:35Z",
+ "updated": "2026-12-23T17:39Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "lv:pentagrp:f4894e8d-9c43-42ad-bde2-d84b6f45e64a",
+   "title": "Media Intelligence Internship",
+   "location": "Washington, D.C, New York City, and Remote",
+   "url": "https://jobs.lever.co/pentagrp/f4894e8d-9c43-42ad-bde2-d84b6f45e64a",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T17:36:37.618000+00:00",
+   "company": "Penta Group",
+   "ck": "pentagrp",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T17:39Z"
+  },
   {
    "id": "ab:clera:e7f0b930-50a7-46cf-b926-aa2d6df39851",
    "title": "Growth & Marketing Intern / New Graduate",
@@ -54914,21 +54928,6 @@
     "business"
    ],
    "first_seen": "2026-08-10T00:00Z"
-  },
-  {
-   "id": "gh:vardaspace:7824767003",
-   "title": "Manufacturing Engineering Internship - Spring 2027",
-   "location": "El Segundo, California, United States",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/7824767003?gh_jid=7824767003",
-   "posted": "2026-08-07",
-   "posted_at": "2026-08-07T12:47:02-04:00",
-   "company": "Varda Space",
-   "ck": "varda",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-08-07T00:00Z"
   },
   {
    "id": "gh:vardaspace:7824772003",
