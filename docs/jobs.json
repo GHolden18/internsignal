@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:32Z",
+ "updated": "2026-12-23T13:45Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -53427,20 +53427,6 @@
    "first_seen": "2026-08-27T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5399937008",
-   "title": "Intern Ag Lending",
-   "location": "IL-Sycamore",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5399937008",
-   "posted": "2026-08-26",
-   "posted_at": "2026-08-26T08:09:34-04:00",
-   "company": "Compeer Financial",
-   "ck": "compeerfinancial",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-08-26T00:00Z"
-  },
-  {
    "id": "gh:compeerfinancial:5399883008",
    "title": "Intern Sales",
    "location": "MN-Mankato",
@@ -53693,12 +53679,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404994008",
+   "id": "gh:compeerfinancial:5404850008",
    "title": "Intern Engineering",
-   "location": "WI-Sun Prairie; IL-Bloomington",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
+   "location": "IL-Bloomington; WI-SunPrairie",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:26:30-04:00",
+   "posted_at": "2026-08-25T10:18:47-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
@@ -53707,12 +53693,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404850008",
+   "id": "gh:compeerfinancial:5404994008",
    "title": "Intern Engineering",
-   "location": "IL-Bloomington; WI-SunPrairie",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
+   "location": "WI-Sun Prairie; IL-Bloomington",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:18:47-04:00",
+   "posted_at": "2026-08-25T10:26:30-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
