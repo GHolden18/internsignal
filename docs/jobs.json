@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T12:31Z",
+ "updated": "2026-12-23T13:20Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:queracomputinginc:5519208008",
+   "title": "Applied AI Engineer-Intern",
+   "location": "Boston, MA, USA",
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T08:17:04-05:00",
+   "company": "QuEra Computing",
+   "ck": "queracomputinginc",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T13:20Z"
+  },
   {
    "id": "lv:woven-by-toyota:13635aa3-4b1a-4f1e-bed4-4669034dd82b",
    "title": "Software Engineer, Backend & Frontend & Facility (Internship)",
