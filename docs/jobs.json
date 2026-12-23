@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:49Z",
+ "updated": "2026-12-23T19:01Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -425,23 +425,8 @@
    "first_seen": "2026-12-23T04:52Z"
   },
   {
-   "id": "ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1",
-   "title": "Intern, Electronics Design Engineer, Spring 2028",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/70df16c4-05c5-412a-a329-8db3c77991f1",
-   "posted": "2026-12-23",
-   "posted_at": "2026-12-23T01:58:33.206+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "mechanical",
-    "electrical"
-   ],
-   "first_seen": "2026-12-23T02:01Z"
-  },
-  {
    "id": "ab:heron-power:2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
-   "title": "Intern, Electronics Design Engineer, Fall 2027",
+   "title": "Intern, Electronics Design Engineer (Fall 2027, Spring/Summer 2028)",
    "location": "Scotts Valley",
    "url": "https://jobs.ashbyhq.com/heron-power/2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48",
    "posted": "2026-12-23",
@@ -1271,7 +1256,7 @@
   },
   {
    "id": "ab:heron-power:2289ac70-b237-4500-b429-76a725fdbb6a",
-   "title": "Intern, Power Electronics Engineer, Fall 2027",
+   "title": "Intern, Power Electronics Engineer (Fall 2027, Spring/Summer 2028)",
    "location": "Scotts Valley",
    "url": "https://jobs.ashbyhq.com/heron-power/2289ac70-b237-4500-b429-76a725fdbb6a",
    "posted": "2026-12-21",
@@ -57752,20 +57737,6 @@
     "other"
    ],
    "first_seen": "2026-06-15T00:00Z"
-  },
-  {
-   "id": "ab:heron-power:b220d7a4-19a9-416b-85cf-9dc8f9f46f40",
-   "title": "Intern, Power Electronics Engineer, Spring/Summer 2027",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/b220d7a4-19a9-416b-85cf-9dc8f9f46f40",
-   "posted": "2026-06-12",
-   "posted_at": "2026-06-12T18:16:33.341+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-06-12T00:00Z"
   },
   {
    "id": "lv:ifm-us:3eec355c-6dde-4a3e-8cdf-b2a8930d5678",
