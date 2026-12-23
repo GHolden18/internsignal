@@ -93,9 +93,27 @@ Switch on: `update club_settings set enabled = true, emails_on = true where id =
 Pause one club: `update club_codes set active = false where code = '...';`
 Who claimed: `select code, status, count(*) from club_redemptions group by 1, 2 order by 1;`
 
-## Field picks and the free first week (`alerts` function, plus `invite-welcome`)
+## Free week with a card (`playbook-webhook`)
 
-New subscribers can choose 7 days of instant alerts, no card, or just the free weekly roundup (Gabe, Dec 22, 2026).
+Gabe, Dec 23, 2026: the free week takes a card and becomes $9.99 a month unless cancelled. It replaces the no-card week below.
+
+- The pop-up shows the price, the first charge date and an unticked consent box, then opens a Stripe payment link
+  ($9.99 monthly price, 7-day trial, redirect `https://internsignal.com/thanks.html?p=trial`) with the email and
+  `client_reference_id=<source>__f_<fields>`. Trial length lives in three places: the link, `TRIAL_DAYS`, the site copy.
+- `checkout.session.completed` with `payment_status: no_payment_required` turns alerts on (tag `paid-season` + field tags),
+  saves `trial_ends_at`, and emails the terms, first charge date and cancel link.
+- `customer.subscription.trial_will_end` (Stripe sends it 3 days before) emails the reminder. **The Stripe webhook must be
+  subscribed to this event**, and to `customer.subscription.deleted`, which turns alerts off.
+- California also wants a yearly reminder for plans that keep renewing: due from December 2027, not built.
+
+```sql
+alter table public.playbook_orders add column if not exists trial_ends_at timestamptz, add column if not exists trial_reminded_at timestamptz;
+```
+
+## Field picks and the no-card free week (`alerts` function, plus `invite-welcome`)
+
+Offered Dec 22-23, 2026 only. The site no longer starts these; the code stays so people who signed up for one still get it.
+Once `free_weeks` has no open rows, `free_week_settings.enabled` can go off.
 The form sends the choice as `metadata__plan` = `week` or `roundup`; only `week` starts one. Everyone can choose which
 engineering fields they hear about.
 

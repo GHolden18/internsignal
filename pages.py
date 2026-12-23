@@ -206,7 +206,7 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="metadata__plan" value="roundup">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
-  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email when we spot a new role, usually within minutes, for the fields you pick. No card.</p><a href="/?start=week">START MY FREE WEEK</a></div>
+  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email when we spot a new role, usually within minutes, for the fields you pick. Then $9.99 a month until you cancel.</p><a href="/?start=week">START MY FREE WEEK</a></div>
   <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
   <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
 </section>

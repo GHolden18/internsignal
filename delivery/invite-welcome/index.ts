@@ -21,7 +21,7 @@ const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { sta
 const CONFIRMED = ["regular", "premium", "gifted", "trialed"];
 
 const fmtDate = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "America/Chicago" });
-export function inviteEmail(code: string, subId: string, picks: string[], weekEnds: string | null) {
+export function inviteEmail(code: string, subId: string, picks: string[], weekEnds: string | null, hasAlerts = false) {
   const link = `https://internsignal.com/?ref=${code}&src=email-invite-welcome`;
   const progress = `https://internsignal.com/invite.html?ref=${code}`;
   const alerts = "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-welcome";
@@ -34,7 +34,7 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
     subject: weekEnds ? "You're in. Your free week of instant alerts is on" : "You're in. Here's your invite link",
     text: `You're on the InternSignal list. The free roundup of new engineering internships and co-ops comes every Monday.\n\n` + (weekEnds
       ? `Instant alerts are on for you, free, until ${day}. You'll get an email when we spot a new role, usually within minutes of it opening. No card, and it ends on its own.\n\nYou'll hear about: ${about}.\n${change}: ${fields}\n\n`
-      : `Don't want to wait for Monday? Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime:\n${alerts}\n\n`)
+      : hasAlerts ? "" : `Don't want to wait for Monday? Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime:\n${alerts}\n\n`)
       + `Know other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free. It starts on its own and there's nothing to cancel.\n\nSee who's joined: ${progress}`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">You're in.</p>
@@ -45,8 +45,8 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
 <p>The free roundup comes every Monday, and you keep that after the week ends.</p>
 `
       : `<p>The free roundup of new engineering internships and co-ops comes every Monday.</p>
-<p><b>Don't want to wait for Monday?</b> Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
-`) + `<p style="margin-top:28px"><b>Invite 3 friends, get a month of instant alerts free.</b> It starts when 3 engineering students join with their school email and confirm it. Nothing to cancel.</p>
+` + (hasAlerts ? "" : `<p><b>Don't want to wait for Monday?</b> Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
+`)) + `<p style="margin-top:28px"><b>Invite 3 friends, get a month of instant alerts free.</b> It starts when 3 engineering students join with their school email and confirm it. Nothing to cancel.</p>
 <p style="margin:18px 0 6px;color:#475569;font-size:14px">Your invite link</p>
 <p style="margin:0 0 18px"><a href="${link}" style="font-family:Menlo,Consolas,monospace;color:#1f6feb">internsignal.com/?ref=${code}</a></p>
 <p><a href="${progress}" style="color:#1f6feb">See who's joined</a></p>
@@ -101,7 +101,8 @@ async function handler(req: Request): Promise<Response> {
   const { error: claim } = await db.from("invite_welcome").insert({ subscriber_id: s.id ?? id, email: s.email_address, referral_code: s.referral_code });
   if (claim) return json({ skipped: "already sent" });
   const picks = parsePicks(s.metadata?.fields);
-  const e = inviteEmail(String(s.referral_code).toLowerCase(), s.id ?? id, picks, await setUpAlerts({ ...s, id: s.id ?? id }, picks, s.metadata?.plan === "week"));
+  const e = inviteEmail(String(s.referral_code).toLowerCase(), s.id ?? id, picks, await setUpAlerts({ ...s, id: s.id ?? id }, picks, s.metadata?.plan === "week"),
+    OTHER_ALERT_TAGS.some((t) => (s.tags ?? []).includes(t)));
   const sent = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
