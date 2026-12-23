@@ -509,3 +509,4 @@
 {"at": "2026-12-23T21:52Z", "companies_ok": 14, "companies_failed": 0, "new": 0}
 {"at": "2026-12-23T21:53Z", "companies_ok": 12, "companies_failed": 0, "new": 1}
 {"at": "2026-12-23T22:04Z", "companies_ok": 13, "companies_failed": 22, "new": 1, "fails": {"workable: HTTP 429": {"n": 22, "keys": ["datavisorjobs", "bmlltech", "newflyer", "soliriusconsulting1", "rovextechnologiescorporation"]}}}
+{"at": "2026-12-23T22:10Z", "companies_ok": 10, "companies_failed": 0, "new": 0}
