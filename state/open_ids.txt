@@ -4738,8 +4738,6 @@ wk:rmf-engineering-inc:A57E9C8BAE
 wk:rmf-engineering-inc:BD5080C814
 wk:rmf-engineering-inc:D46FEB915A
 wk:rmf-engineering-inc:E8159624C8
-wk:rystad-energy:4EFB2E64E7
-wk:rystad-energy:FF05133D0E
 wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scitec:3650732037

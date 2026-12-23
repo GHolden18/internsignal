@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:01Z",
+ "updated": "2026-12-23T02:21Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -8278,12 +8278,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980589002",
+   "id": "gh:cssmerge:8980509002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:08:48-05:00",
+   "posted_at": "2026-12-11T14:02:10-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -8292,12 +8292,12 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:cssmerge:8980509002",
+   "id": "gh:cssmerge:8980589002",
    "title": "MBA Technical Strategy and Operations Intern",
    "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980509002",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980589002",
    "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:02:10-05:00",
+   "posted_at": "2026-12-11T14:08:48-05:00",
    "company": "Atoms",
    "ck": "cssmerge",
    "fields": [
@@ -26615,20 +26615,6 @@
    "first_seen": "2026-11-13T00:00Z"
   },
   {
-   "id": "wk:rystad-energy:4EFB2E64E7",
-   "title": "Graduate Analyst - Summer 2027",
-   "location": "Jakarta, Jakarta, Indonesia",
-   "url": "https://apply.workable.com/j/4EFB2E64E7",
-   "posted": "2026-11-13",
-   "posted_at": "",
-   "company": "Rystad Energy",
-   "ck": "rystadenergy",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
    "id": "wk:bask-health-1:F97DED6047",
    "title": "Customer Success Intern",
    "location": "United States",
@@ -27436,20 +27422,6 @@
    "posted_at": "",
    "company": "Belmond",
    "ck": "belmondukltd",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-12T00:00Z"
-  },
-  {
-   "id": "wk:rystad-energy:FF05133D0E",
-   "title": "Graduate Management Consultant - Summer 2027",
-   "location": "Singapore, Singapore, Singapore",
-   "url": "https://apply.workable.com/j/FF05133D0E",
-   "posted": "2026-11-12",
-   "posted_at": "",
-   "company": "Rystad Energy",
-   "ck": "rystadenergy",
    "fields": [
     "other"
    ],
