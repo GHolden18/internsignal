@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T04:22Z",
+ "updated": "2026-12-23T04:52Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "lv:woven-by-toyota:043a9454-7fb3-47a2-8a46-c272d8948016",
+   "title": "Research Scientist (World Models), Vision AI Platform (Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/043a9454-7fb3-47a2-8a46-c272d8948016",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T02:37:16.664000+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T04:52Z"
+  },
   {
    "id": "ab:heron-power:70df16c4-05c5-412a-a329-8db3c77991f1",
    "title": "Intern, Electronics Design Engineer, Spring 2028",
@@ -20470,12 +20484,12 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
-   "id": "lv:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
-   "title": "Applied Machine Learning Engineer (Internship)",
+   "id": "lv:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
+   "title": "Junior ML Platform Engineer, AD (Internship)",
    "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
+   "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
    "posted": "2026-11-24",
-   "posted_at": "2026-11-24T05:52:25.881000+00:00",
+   "posted_at": "2026-11-24T06:42:36.033000+00:00",
    "company": "Woven",
    "ck": "wovenbytoyota",
    "fields": [
@@ -20484,12 +20498,12 @@
    "first_seen": "2026-11-24T00:00Z"
   },
   {
-   "id": "lv:woven-by-toyota:0246a3d2-2a48-4bcd-9726-876322867986",
-   "title": "Junior ML Platform Engineer, AD (Internship)",
+   "id": "lv:woven-by-toyota:32514b0d-47b7-45d8-b62a-3910e7bd22f1",
+   "title": "Machine Learning Engineer (Internship)",
    "location": "Tokyo",
-   "url": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
+   "url": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
    "posted": "2026-11-24",
-   "posted_at": "2026-11-24T06:42:36.033000+00:00",
+   "posted_at": "2026-11-24T05:52:25.881000+00:00",
    "company": "Woven",
    "ck": "wovenbytoyota",
    "fields": [
@@ -33353,12 +33367,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328662",
+   "id": "gh:stripe:8328664",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:28-04:00",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33367,12 +33381,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
+   "id": "gh:stripe:8328662",
    "title": "PhD Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:28-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53117,12 +53131,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -53131,12 +53145,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
