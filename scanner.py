@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Internship alert scanner.
 
-Checks engineering employers' public job boards for new intern and
+Checks employers' public job boards for new intern and
 co-op postings, remembers what it has already seen, and writes:
 
   state/seen.json      ids of every posting already seen
@@ -33,25 +33,10 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from fields import SAYS_INTERN, is_intern, tag_fields
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 UA = "Mozilla/5.0 (compatible; internship-alerts/0.1)"
-
-INTERN_RE = re.compile(r"\b(intern|interns|internship|co-?op|summer\s+20\d\d|student)\b", re.I)
-
-FIELDS = {
-    "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics|turbomachinery|\bdrone\b|\buav\b|spaceops",
-    "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality|turbomachinery|naval architect|acoustic|multiphysics|vehicle dynamics",
-    "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls|\bsoc (?:model|design|archit)|design verification|physical design|\bchip\b|photonic|\boptics\b|optical (?:sensing|metrology)|\blasers?\b|energy storage",
-    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile|reconstruction|computer (?:vision|science)|\bperception\b|state estimation|\bslam\b|\bautonomy\b|autonomous driving|\bswe\b|information technology|python",
-    "civil": r"civil|structural|\bconstruction|public works|hydrology|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental|\bbim\b|land/site development|land development",
-    "chemical": r"chemical|process engineer|battery|\bcells?\b|chemistry|materials science",
-    # Bare "operations" is usually a business role (sales/people/fund operations), so only engineering kinds count.
-    "industrial": r"industrial|manufacturing engineer|(?:technical|manufacturing|plant|production|space) operations|operations (?:engineer|research)|supply chain|lean|production (?:engineer|planning|control)",
-    "biomedical": r"biomedical|medical|clinical|bio",
-    "nuclear": r"nuclear|reactor|fusion|plasma",
-    "systems": r"systems|integration|test|validation|reliability|modeling (?:&|and) simulation",
-    "business": r"business|finance|marketing|sales|legal|people|recruit|communications",
-}
 
 
 class NotModified(Exception):
@@ -106,37 +91,6 @@ def http_json(url, body=None, timeout=30, gap=0):
                 time.sleep(min(wait, 30))
                 continue
             raise
-
-
-def is_intern(title):
-    return bool(INTERN_RE.search(title))
-
-
-# Words that make a role non-engineering (InternSignal is engineering-only), unless the title
-# also names engineering work: "Sales Data Analyst Intern" is sales, "Sales Engineer Intern" is not.
-NON_ENG_RE = re.compile(r"\b(legal|counsel|paralegal|marketing|sales|finance|financial|accounting|accountant|recruit\w*|"
-                        r"talent|human resources|people (?:operations|partner)|mba|medical writ\w*|middle office|"
-                        r"trade operations|creative|communications|public relations|brand|social media|investment|"
-                        r"equity|tax|audit|treasury)\b", re.I)
-ENG_WORD_RE = re.compile(r"engineer|developer|scientist|technician|programmer|robotic|hardware|software|firmware|"
-                         r"mechanical|electrical|aerospace|civil|chemical|nuclear|cyber", re.I)
-
-
-# Business roles even when the title names an engineering field ("Business Development (Aerospace) Intern").
-BIZ_RE = re.compile(r"\bbusiness development\b", re.I)
-
-
-def tag_fields(title):
-    t = title.lower()
-    if BIZ_RE.search(t) and not re.search(r"engineer", t):
-        return ["business"]
-    tags = [name for name, pat in FIELDS.items() if re.search(pat, t)]
-    # "Engineering Intern" and the like name no field but are still engineering roles.
-    if not tags and re.search(r"engineer", t):
-        tags = ["engineering"]
-    if NON_ENG_RE.search(t) and not ENG_WORD_RE.search(t):
-        tags = ["business"]
-    return tags or ["other"]
 
 
 # ---------- one fetcher per hiring system ----------
@@ -345,6 +299,7 @@ def main():
     scanned = set(load(os.path.join(ROOT, "state", "companies_scanned.json"), []))
     lag_rows = []
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    two_days_ago = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=2)).strftime("%Y-%m-%d")
     open_now, new, report = [], [], []
     fails = {}  # "hiring system: error" -> company keys, saved with the run so broken boards are easy to find
 
@@ -439,13 +394,15 @@ def main():
         for p in interns:
             p["company"] = c["name"]
             p["ck"] = c["key"]
-            p["fields"] = tag_fields(p["title"])
+            p["fields"] = tag_fields(p["title"], c.get("usual", ()))
             if p["id"] not in seen:
                 # On the first (seed) run, date old postings by when the company posted them,
                 # so they don't all look brand new on the website.
                 # A company's first scan is a seed for that company: its backlog isn't "new",
                 # so it isn't alerted and is dated by the company's own posting date.
-                first_scan = args.seed or c["key"] not in scanned
+                first_scan = args.seed or c["key"] not in scanned or (
+                    # A title we only started counting (Summer Analyst, Law Clerk) that has been up for days isn't news.
+                    not SAYS_INTERN.search(p["title"]) and (p.get("posted") or "9") < two_days_ago)
                 stamp = now
                 if first_scan and re.match(r"\d{4}-\d{2}-\d{2}$", p.get("posted", "")):
                     stamp = p["posted"] + "T00:00Z"
@@ -467,13 +424,16 @@ def main():
             open_now.append(p)
         scanned.add(c["key"])
 
+    usual = {c["key"]: c.get("usual", ()) for c in companies}
+    open_now = [p for p in open_now if is_intern(p["title"])]  # carried-over postings get the current rules too
+    for p in open_now:
+        p["fields"] = tag_fields(p["title"], usual.get(p.get("ck"), ()))
+
     if not args.only:
         live = {c["key"] for c in companies}
         end_fp = hashlib.md5(("\n".join(sorted(p["id"] for p in open_now)) + "\n").encode()).hexdigest()
         save(cache_path, {"fp": end_fp, "last": {k: v for k, v in last_at.items() if k in live}, "etags": ETAGS, "cooling": cooling})
 
-    for p in open_now:  # carried-over postings get the current tagging rules too
-        p["fields"] = tag_fields(p["title"])
     open_now.sort(key=lambda p: p["first_seen"], reverse=True)
     save(os.path.join(ROOT, "state", "seen.json"), seen)
     save(os.path.join(ROOT, "docs", "jobs.json"), {"updated": now, "tracked": len(companies), "jobs": open_now})

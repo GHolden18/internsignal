@@ -138,10 +138,16 @@ Deno.serve(async (req) => {
   const email: string | undefined = (s.customer_details?.email ?? s.customer_email)?.trim().toLowerCase();
   const product = productOf(s);
   const ref = picksFromRef(s.client_reference_id);
-  const picks = ref === null ? null : parsePicks(ref);
+  let picks = ref === null ? null : parsePicks(ref);
   if (!email || !product) { console.error("no email or product", s.id); return json({ ignored: "unknown product" }); }
 
   const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
+  // The answers typed on /start/ have the full list: Stripe's reference holds 200 characters, too few for many fields.
+  const draft = draftFromRef(s.client_reference_id);
+  if (draft) {
+    const { data: d } = await db.from("match_drafts").select("profile").eq("id", draft).maybeSingle();
+    if (d?.profile?.fields?.length) picks = parsePicks(d.profile.fields);
+  }
   const { data: existing } = await db.from("playbook_orders").select("id, emailed_at, alerts").eq("stripe_session", s.id).maybeSingle();
   if (existing?.emailed_at) {
     // Already emailed. If turning on alerts failed last time, retry just that step.
@@ -156,7 +162,7 @@ Deno.serve(async (req) => {
   const on: Alerts | null = hasAlerts ? await turnOnAlerts(email, picks).catch((e): Alerts => { console.error(e); return { status: "failed" }; }) : null;
   const alerts = on?.status ?? null;
   if (hasAlerts) { // the student's account, with what they typed on /start/. A problem here must not hold up the order.
-    const { error } = await db.rpc("match_plan_started", { p_draft: draftFromRef(s.client_reference_id), p_email: email });
+    const { error } = await db.rpc("match_plan_started", { p_draft: draft, p_email: email });
     if (error) console.error("account", error);
   }
   const trialEnds = trial ? new Date((s.created + TRIAL_DAYS * 86400) * 1000).toISOString() : null;
