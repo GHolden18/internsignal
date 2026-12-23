@@ -53,8 +53,8 @@ const hint = () => { const n = boxes.filter(b => b.checked && b.value !== "all")
 function show(d) {
   boxes.forEach(b => b.checked = b.value === "all" ? !d.fields.length : d.fields.includes(b.value));
   const day = d.week_ends ? new Date(d.week_ends).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "America/Chicago" }) : "";
-  $("state").innerHTML = day ? "Your free week of instant alerts runs until <b>" + day + "</b>. <a href='/?src=site-fields#pricing'>Keep them after that</a>."
-    : d.alerts ? "Instant alerts are on." : "Instant alerts are off right now. You can still set your fields, and <a href='/?src=site-fields#pricing'>turn alerts on</a>.";
+  $("state").innerHTML = day ? "Your free week of instant alerts runs until <b>" + day + "</b>. <a href='https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03'>Keep them after that</a>."
+    : d.alerts ? "Instant alerts are on." : "Instant alerts are off right now. You can still set your fields, and <a href='https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03'>turn alerts on</a>.";
   $("f").hidden = false; hint();
 }
 const bad = m => { $("state").textContent = m || "Something went wrong. Try again in a minute."; };
