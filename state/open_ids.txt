@@ -2127,6 +2127,7 @@ gh:samsungresearchamericainternship:8981580002
 gh:samsungresearchamericainternship:8983715002
 gh:samsungresearchamericainternship:8983802002
 gh:samsungresearchamericainternship:8989888002
+gh:samsungresearchamericainternship:8993554002
 gh:samsungresearchamericainternship:8994178002
 gh:samsungsemiconductor:8197305003
 gh:samsungsemiconductor:8197312003

@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 240,
+ "postings_measured": 241,
  "median_min": 3,
- "p90_min": 330,
+ "p90_min": 304,
  "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
@@ -85,7 +85,7 @@
   "SOCOTEC Global": 104,
   "SPAICE Technology": 0,
   "SPLC": 4,
-  "Samsung Research America": 5,
+  "Samsung Research America": 2,
   "SharkNinja": 3,
   "Société Générale de Surveillance (SGS)": 421,
   "Strava": 1,
@@ -105,5 +105,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T20:00Z"
+ "updated": "2026-12-23T20:15Z"
 }
