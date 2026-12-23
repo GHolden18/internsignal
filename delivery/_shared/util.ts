@@ -31,9 +31,9 @@ export async function verifyStripe(body: string, header: string | null, secret: 
 
 /** Length of the free week that starts at checkout. Must match the trial set on the Stripe payment link. */
 export const TRIAL_DAYS = 7;
-type Session = { mode?: string | null; payment_status?: string | null; client_reference_id?: string | null };
-/** A subscription checkout that charged nothing today: the free week. */
-export const isTrial = (s: Session) => s.mode === "subscription" && s.payment_status === "no_payment_required";
+type Session = { mode?: string | null; payment_status?: string | null; client_reference_id?: string | null; amount_subtotal?: number | null };
+/** A subscription checkout with nothing due today: the free week. Stripe can call that "paid" ($0.00) as well as "no_payment_required". */
+export const isTrial = (s: Session) => s.mode === "subscription" && (s.payment_status === "no_payment_required" || (s.payment_status === "paid" && s.amount_subtotal === 0));
 /** The signup pop-up sends "<source>__f_mechanical-aerospace" (or "__f_all") to Stripe. Returns "mechanical,aerospace", or null if no fields came along. */
 export const picksFromRef = (ref?: string | null) => (ref?.includes("__f_") ? ref.split("__f_").pop()!.replaceAll("-", ",") : null);
 
