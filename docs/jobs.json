@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:27Z",
+ "updated": "2026-12-23T21:05Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -36898,20 +36898,6 @@
    "fields": [
     "industrial",
     "business"
-   ],
-   "first_seen": "2026-10-21T00:00Z"
-  },
-  {
-   "id": "gh:vardaspace:8040897003",
-   "title": "Pharmaceutical Lab Internship (Crystallization) Summer 2027",
-   "location": "El Segundo, California, United States",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8040897003?gh_jid=8040897003",
-   "posted": "2026-10-21",
-   "posted_at": "2026-10-21T20:04:34-04:00",
-   "company": "Varda Space",
-   "ck": "varda",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
