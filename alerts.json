@@ -5,6 +5,6 @@
  "weekly_note": "Gabe OK'd (Dec 18) the free weekly roundup sending automatically, Mondays 7 AM Central (weekly.py). Set weekly_mode to draft to pause.",
  "referrals": true,
  "referrals_note": "Invite program ON (Gabe, Dec 19). Adds each reader's invite link to the weekly roundup. Set false to drop it. The site and the referral function follow Supabase table referral_settings (enabled, emails_on).",
- "matching": false,
- "matching_note": "Sends job descriptions to the AI matching for student accounts (match_push.py, delivery/match). Turn on once the match function is deployed."
+ "matching": true,
+ "matching_note": "Sends job descriptions to the AI matching for student accounts (match_push.py, delivery/match). ON since Dec 23, 2026 (Gabe: launch it). Set false to stop reading new postings."
 }

@@ -188,5 +188,5 @@ they want. Each new role is compared with every profile, and a strong fit sends 
 
 Launch: 1) run `delivery/match/schema.sql`; 2) add the secret `ANTHROPIC_API_KEY`; 3) deploy `match` with verify_jwt off;
 4) try it with your own address: `update match_settings set testers = '{you@school.edu}', emails_on = true;`
-5) merge, and set `"matching": true` in `alerts.json` (loading every open role takes about 90 minutes at 25 a minute);
+5) merge, and set `"matching": true` in `alerts.json` (loading every open role takes about 90 minutes at 25 a minute, and cost about $1 in Dec 2026);
 6) `update match_settings set enabled = true;`. Pause everything: `enabled = false, emails_on = false`.
