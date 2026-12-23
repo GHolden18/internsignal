@@ -229,3 +229,4 @@
 {"id": "gh:queracomputinginc:5519208008", "company": "QuEra Computing", "title": "Applied AI Engineer-Intern", "posted_at": "2026-12-23T08:17:04-05:00", "first_seen": "2026-12-23T13:20Z", "lag_min": 3, "suspect": false}
 {"id": "gh:detroitlions:4765085005", "company": "Detroit Lions", "title": "Summer Video Intern", "posted_at": "2026-12-23T09:20:28-05:00", "first_seen": "2026-12-23T14:21Z", "lag_min": 1, "suspect": false}
 {"id": "gh:detroitlions:4765447005", "company": "Detroit Lions", "title": "Equipment Intern", "posted_at": "2026-12-23T09:25:48-05:00", "first_seen": "2026-12-23T14:26Z", "lag_min": 0, "suspect": false}
+{"id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130", "company": "REGENT", "title": "Hydrodynamics Engineering Intern", "posted_at": "2026-12-23T14:52:38.327+00:00", "first_seen": "2026-12-23T14:55Z", "lag_min": 2, "suspect": false}

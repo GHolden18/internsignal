@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T14:53Z",
+ "updated": "2026-12-23T14:55Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130",
+   "title": "Hydrodynamics Engineering Intern",
+   "location": "North Kingstown, Rhode Island, USA",
+   "url": "https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T14:52:38.327+00:00",
+   "company": "REGENT",
+   "ck": "regent",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-23T14:55Z"
+  },
   {
    "id": "gh:detroitlions:4765447005",
    "title": "Equipment Intern",

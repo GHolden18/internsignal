@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 216,
+ "postings_measured": 217,
  "median_min": 4,
  "p90_min": 354,
  "within_60_min_pct": 67,
@@ -68,6 +68,7 @@
   "Phoenix Contact": 3,
   "Planet": 1,
   "QuEra Computing": 3,
+  "REGENT": 2,
   "Ramboll": 1,
   "Red Bull": 134,
   "Renaissance": 0,
@@ -95,5 +96,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T14:53Z"
+ "updated": "2026-12-23T14:55Z"
 }
