@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:12Z",
+ "updated": "2026-12-23T15:34Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -42582,16 +42582,16 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441775008",
-   "title": "Civil Engineering Intern | Summer 2027",
-   "location": "Orlando, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441775008",
+   "id": "gh:dlrgroup:5441194008",
+   "title": "Electrical Engineering Intern | Summer 2027",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T17:35:01-04:00",
+   "posted_at": "2026-10-01T12:25:57-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
-    "civil"
+    "electrical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -42610,20 +42610,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441194008",
-   "title": "Electrical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441194008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:25:57-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:dlrgroup:5441426008",
    "title": "Landscape Architecture Intern | Summer 2027",
    "location": "Dallas, Texas, United States; Los Angeles, California, United States; Overland Park, Kansas, United States; Phoenix, Arizona, United States",
@@ -42634,20 +42620,6 @@
    "ck": "dlrgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:dlrgroup:5441148008",
-   "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Minneapolis, Minnesota, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:04:42-04:00",
-   "company": "DLR Group",
-   "ck": "dlrgroup",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -42694,12 +42666,12 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441262008",
+   "id": "gh:dlrgroup:5441865008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+   "location": "Overland Park, Kansas, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T13:00:21-04:00",
+   "posted_at": "2026-10-01T19:16:39-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
@@ -42708,12 +42680,26 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:dlrgroup:5441865008",
+   "id": "gh:dlrgroup:5441148008",
    "title": "Mechanical Engineering Intern | Summer 2027",
-   "location": "Overland Park, Kansas, United States",
-   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441865008",
+   "location": "Minneapolis, Minnesota, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441148008",
    "posted": "2026-10-01",
-   "posted_at": "2026-10-01T19:16:39-04:00",
+   "posted_at": "2026-10-01T12:04:42-04:00",
+   "company": "DLR Group",
+   "ck": "dlrgroup",
+   "fields": [
+    "mechanical"
+   ],
+   "first_seen": "2026-10-01T00:00Z"
+  },
+  {
+   "id": "gh:dlrgroup:5441262008",
+   "title": "Mechanical Engineering Intern | Summer 2027",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441262008",
+   "posted": "2026-10-01",
+   "posted_at": "2026-10-01T13:00:21-04:00",
    "company": "DLR Group",
    "ck": "dlrgroup",
    "fields": [
