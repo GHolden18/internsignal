@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T09:59Z",
+ "updated": "2026-12-23T10:02Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "lv:woven-by-toyota:13635aa3-4b1a-4f1e-bed4-4669034dd82b",
+   "title": "Software Engineer, Backend & Frontend & Facility (Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/13635aa3-4b1a-4f1e-bed4-4669034dd82b",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T07:50:04.953000+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T10:02Z"
+  },
   {
    "id": "lv:woven-by-toyota:0cd59209-bd8e-4632-a2a4-815d51592b1b",
    "title": "Software Engineer, Arene Tooling (FY27 Internship)",
