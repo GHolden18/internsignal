@@ -105,7 +105,6 @@ ab:aurora-operations-inc:058e3b3a-dd13-4736-84a8-b19d5de2c9f5
 ab:axiommath:aa792a94-04dc-4bad-a0bf-c2dea06b6927
 ab:axiommath:bc494f2d-64d0-4f8e-a18a-3c9059d5940e
 ab:barnes:1881dbc0-846e-4805-968f-4e27d663f7b0
-ab:barnes:c77ef2c2-6aeb-4350-9fd4-842931c14177
 ab:barnes:fe259ef2-8e4b-4d43-9c2f-b2fc147fbf3e
 ab:base-power:0594dd17-1291-4802-90fb-14e0d775d2d6
 ab:base-power:0f7fefdb-7218-40c6-893f-859b08fb3935
@@ -1993,6 +1992,7 @@ gh:quberesearchandtechnologies:8926633002
 gh:quberesearchandtechnologies:8926642002
 gh:quberesearchandtechnologies:8926644002
 gh:quberesearchandtechnologies:8964939002
+gh:quberesearchandtechnologies:8998828002
 gh:queracomputinginc:4182470008
 gh:queracomputinginc:5155817008
 gh:queracomputinginc:5255320008

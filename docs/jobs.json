@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T15:47Z",
+ "updated": "2026-12-23T15:49Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:quberesearchandtechnologies:8998828002",
+   "title": "2027 - Internship, Quantitative Research",
+   "location": "Houston",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T10:45:04-05:00",
+   "company": "Qube Research & Technologies",
+   "ck": "quberesearchandtechnologies",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T15:49Z"
+  },
   {
    "id": "gh:engelhart:8511545",
    "title": "NA Power & Gas Research Internship",
@@ -49906,20 +49920,6 @@
     "aerospace",
     "mechanical",
     "systems"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "ab:barnes:c77ef2c2-6aeb-4350-9fd4-842931c14177",
-   "title": "2027 BT RISE Internship - Information Security",
-   "location": "Indianapolis",
-   "url": "https://jobs.ashbyhq.com/barnes/c77ef2c2-6aeb-4350-9fd4-842931c14177",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T20:17:25.702+00:00",
-   "company": "Barnes & Thornburg",
-   "ck": "barnes",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
