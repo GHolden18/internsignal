@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:44Z",
+ "updated": "2026-12-23T23:50Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -42515,21 +42515,6 @@
    "ck": "helion",
    "fields": [
     "nuclear"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "ab:helion:d2a1f8af-a310-44af-a5bc-c68816ebb7f6",
-   "title": "Computational Plasma Research Summer 2027 Intern",
-   "location": "Everett, WA",
-   "url": "https://jobs.ashbyhq.com/helion/d2a1f8af-a310-44af-a5bc-c68816ebb7f6",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T23:08:03.380+00:00",
-   "company": "Helion Energy",
-   "ck": "helion",
-   "fields": [
-    "software",
-    "science"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
