@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T17:39Z",
+ "updated": "2026-12-23T17:45Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:overviewenergy:6e281342-406f-4e51-be30-2790461defac",
+   "title": "GNC Intern",
+   "location": "Ashburn HQ",
+   "url": "https://jobs.ashbyhq.com/overviewenergy/6e281342-406f-4e51-be30-2790461defac",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T17:44:20.047+00:00",
+   "company": "Overview Energy",
+   "ck": "overviewenergy",
+   "fields": [
+    "aerospace"
+   ],
+   "first_seen": "2026-12-23T17:45Z"
+  },
   {
    "id": "lv:pentagrp:f4894e8d-9c43-42ad-bde2-d84b6f45e64a",
    "title": "Media Intelligence Internship",
@@ -37363,12 +37377,12 @@
    "first_seen": "2026-10-20T00:00Z"
   },
   {
-   "id": "gh:legendcareers:4745147005",
+   "id": "gh:legendcareers:4745128005",
    "title": "Intern, FFBA Analytical Development",
    "location": "Somerset, New Jersey, United States",
-   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
    "posted": "2026-10-20",
-   "posted_at": "2026-10-20T09:57:14-04:00",
+   "posted_at": "2026-10-20T10:01:58-04:00",
    "company": "Legend Biotech",
    "ck": "legendcareers",
    "fields": [
@@ -37377,12 +37391,12 @@
    "first_seen": "2026-10-20T00:00Z"
   },
   {
-   "id": "gh:legendcareers:4745128005",
+   "id": "gh:legendcareers:4745147005",
    "title": "Intern, FFBA Analytical Development",
    "location": "Somerset, New Jersey, United States",
-   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745128005",
+   "url": "https://job-boards.greenhouse.io/legendcareers/jobs/4745147005",
    "posted": "2026-10-20",
-   "posted_at": "2026-10-20T10:01:58-04:00",
+   "posted_at": "2026-10-20T09:57:14-04:00",
    "company": "Legend Biotech",
    "ck": "legendcareers",
    "fields": [

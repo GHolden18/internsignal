@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 226,
+ "postings_measured": 227,
  "median_min": 4,
  "p90_min": 342,
  "within_60_min_pct": 68,
@@ -67,6 +67,7 @@
   "Nuro": 0,
   "OpusClip": 3,
   "Oscar Health": 3,
+  "Overview Energy": 1,
   "Pacific Fusion": 0,
   "Penta Group": 2,
   "Phoenix Contact": 3,
@@ -101,5 +102,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T17:39Z"
+ "updated": "2026-12-23T17:45Z"
 }
