@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:18Z",
+ "updated": "2026-12-23T11:31Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -10135,12 +10135,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -10149,12 +10149,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -18427,20 +18427,6 @@
    "ck": "lucid",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "gh:lucidmotors:5306584007",
-   "title": "Logistics Operation Intern",
-   "location": "Amsterdam, NH",
-   "url": "https://lucidmotors.com/careers/search/5306584007?gh_jid=5306584007",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T07:44:58-05:00",
-   "company": "Lucid Motors",
-   "ck": "lucid",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },

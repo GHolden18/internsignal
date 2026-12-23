@@ -1699,7 +1699,6 @@ gh:lucidmotors:5290925007
 gh:lucidmotors:5290937007
 gh:lucidmotors:5290947007
 gh:lucidmotors:5290949007
-gh:lucidmotors:5306584007
 gh:lucidmotors:5306590007
 gh:lucidmotors:5306595007
 gh:lucidmotors:5306601007
