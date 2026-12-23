@@ -206,10 +206,11 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="metadata__plan" value="roundup">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
-  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email minutes after a role opens, for the fields you pick. No card.</p><a href="/?start=week">START MY FREE WEEK</a></div>
+  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email when we spot a new role, usually within minutes, for the fields you pick. No card.</p><a href="/?start=week">START MY FREE WEEK</a></div>
   <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
+  <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
 </section>
-<footer><a href="/terms.html">Terms and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
+<footer><a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </main>
 <script src="/t.js" defer></script>
 </body>

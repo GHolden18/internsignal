@@ -33,19 +33,19 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
   return {
     subject: weekEnds ? "You're in. Your free week of instant alerts is on" : "You're in. Here's your invite link",
     text: `You're on the InternSignal list. The free roundup of new engineering internships and co-ops comes every Monday.\n\n` + (weekEnds
-      ? `Instant alerts are on for you, free, until ${day}. You'll get an email minutes after a role opens. No card, and it ends on its own.\n\nYou'll hear about: ${about}.\n${change}: ${fields}\n\n`
-      : `Don't want to wait for Monday? Instant alerts email you minutes after a role opens. $9.99 a month, cancel anytime:\n${alerts}\n\n`)
+      ? `Instant alerts are on for you, free, until ${day}. You'll get an email when we spot a new role, usually within minutes of it opening. No card, and it ends on its own.\n\nYou'll hear about: ${about}.\n${change}: ${fields}\n\n`
+      : `Don't want to wait for Monday? Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime:\n${alerts}\n\n`)
       + `Know other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free. It starts on its own and there's nothing to cancel.\n\nSee who's joined: ${progress}`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">You're in.</p>
 ` + (weekEnds
-      ? `<p><b>Instant alerts are on for you, free, until ${day}.</b> You'll get an email minutes after a role opens. No card, and it ends on its own.</p>
+      ? `<p><b>Instant alerts are on for you, free, until ${day}.</b> You'll get an email when we spot a new role, usually within minutes of it opening. No card, and it ends on its own.</p>
 <p>You'll hear about: <b>${about.replace(/&/g, "&amp;")}</b>.</p>
 <p>${btn(fields, change)}</p>
 <p>The free roundup comes every Monday, and you keep that after the week ends.</p>
 `
       : `<p>The free roundup of new engineering internships and co-ops comes every Monday.</p>
-<p><b>Don't want to wait for Monday?</b> Instant alerts email you minutes after a role opens. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
+<p><b>Don't want to wait for Monday?</b> Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
 `) + `<p style="margin-top:28px"><b>Invite 3 friends, get a month of instant alerts free.</b> It starts when 3 engineering students join with their school email and confirm it. Nothing to cancel.</p>
 <p style="margin:18px 0 6px;color:#475569;font-size:14px">Your invite link</p>
 <p style="margin:0 0 18px"><a href="${link}" style="font-family:Menlo,Consolas,monospace;color:#1f6feb">internsignal.com/?ref=${code}</a></p>

@@ -39,11 +39,11 @@ export function endingEmail(endsAt: string, subId: string) {
   const day = fmtDate(endsAt);
   return {
     subject: `Your free instant alerts end ${day}`,
-    text: `Your free week of instant alerts ends on ${day}. Nothing will be charged, and you'll still get the free roundup every Monday.\n\nWant to keep hearing about roles minutes after they open? Instant alerts are $9.99 a month, renewing monthly until you cancel:\n${buy}\n\nGetting too many, or the wrong kind? Pick only the fields you want:\n${fields}`,
+    text: `Your free week of instant alerts ends on ${day}. Nothing will be charged, and you'll still get the free roundup every Monday.\n\nWant to keep hearing about new roles as we spot them? Instant alerts are $9.99 a month, renewing monthly until you cancel:\n${buy}\n\nGetting too many, or the wrong kind? Pick only the fields you want:\n${fields}`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free week ends ${day}.</p>
 <p>Nothing will be charged, and you'll still get the free roundup every Monday.</p>
-<p><b>Want to keep hearing about roles minutes after they open?</b> Instant alerts are $9.99 a month, renewing monthly until you cancel.</p>
+<p><b>Want to keep hearing about new roles as we spot them?</b> Instant alerts are $9.99 a month, renewing monthly until you cancel.</p>
 <p><a href="${buy}" style="display:inline-block;background:#1f6feb;color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600">Keep instant alerts</a></p>
 <p>Getting too many, or the wrong kind? <a href="${fields}" style="color:#1f6feb">Pick only the fields you want</a>.</p>
 <p style="color:#64748b;font-size:13px;margin-top:28px">InternSignal by Calstead Studios</p></div>`,

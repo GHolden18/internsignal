@@ -16,23 +16,25 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"InternSignal","url":"https://internsignal.com/","logo":"https://internsignal.com/favicon.svg","sameAs":["https://www.linkedin.com/company/internsignal"],"parentOrganization":{"@type":"Organization","name":"Calstead Studios"}},{"@context":"https://schema.org","@type":"WebSite","name":"InternSignal","url":"https://internsignal.com/","description":"Engineering internships and co-ops the second they open on company job boards."}]</script>
 <style>
-  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1f6feb; --accent2:#5b9bff; --navy-text:#b6c4d9; }
+  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1b66dc; --accent2:#5b9bff; --navy-text:#b6c4d9; }
   * { box-sizing:border-box; }
   body { margin:0; font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
   h1, h2, h3, .brand, .stat b { font-family:"Inter Tight",Inter,sans-serif; }
   .mono, .lab, .meta, .links, .pill, .yr { font-family:"JetBrains Mono",ui-monospace,monospace; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
   .top { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; min-height:min(80vh,720px); display:flex; }
-  .bg { position:absolute; inset:-80px; background:radial-gradient(60% 55% at 72% 38%,#3b82f6 0%,rgba(59,130,246,.35) 30%,transparent 62%),radial-gradient(40% 40% at 28% 72%,#1e40af 0%,transparent 70%),radial-gradient(30% 60% at 92% 82%,rgba(96,165,250,.33) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); animation:drift 18s ease-in-out infinite alternate; }
-  @keyframes drift { from { transform:skewY(-6deg) translate3d(-2%,0,0); } to { transform:skewY(-6deg) translate3d(2%,-2%,0); } }
-  @media (prefers-reduced-motion: reduce) { .bg { animation:none; } }
+  .bg { position:absolute; inset:-80px; background:radial-gradient(60% 55% at 72% 38%,#3b82f6 0%,rgba(59,130,246,.35) 30%,transparent 62%),radial-gradient(40% 40% at 28% 72%,#1e40af 0%,transparent 70%),radial-gradient(30% 60% at 92% 82%,rgba(96,165,250,.33) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg);  }
   .hw { position:relative; width:100%; max-width:1180px; margin:0 auto; padding:28px 24px 36px; display:flex; flex-direction:column; }
   .hw > h1 { margin-top:auto; padding-top:56px; max-width:8.6em; }
-  .sub { color:#b6c4d9; font-size:19px; line-height:1.5; max-width:52ch; margin:30px 0 28px; }
+  .sub { color:#dbe4f1; font-size:19px; line-height:1.5; max-width:52ch; margin:30px 0 28px; }
   .hstats { margin-top:48px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid rgba(238,242,248,.25); }
   .hstats div { padding:22px 0 0 22px; border-left:1px solid rgba(238,242,248,.2); }
   .hstats b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(34px,4.4vw,56px); font-weight:700; letter-spacing:-.04em; line-height:1; }
-  .hstats span { display:block; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.12em; color:#8ea3c2; margin-top:8px; text-transform:uppercase; }
+  .hstats span { display:block; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.12em; color:#c8d3e3; margin-top:8px; text-transform:uppercase; }
+  .skip { position:absolute; left:12px; top:-60px; z-index:9; background:#fff; color:#07090d; padding:12px 16px; border-radius:6px; } .skip:focus { top:12px; }
+  .sr { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; } .top :focus-visible, .playbook :focus-visible, .plan.hot :focus-visible { outline-color:#fff; } .row a.go:focus-visible { outline:0; } .row a.go:focus-visible::after { outline:3px solid var(--accent); outline-offset:-3px; }
+  .consent { margin:14px 0 0; font-size:13px; color:#b6c4d9; } .consent a { color:inherit; }
   .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; }
   .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:#eef2f8; text-decoration:none; }
   .brand svg { width:26px; height:26px; } .yr { font-weight:400; font-size:15px; color:#93a4bd; }
@@ -101,7 +103,7 @@
   .playbook { position:relative; overflow:hidden; margin:20px 0 56px; background:#07090d; color:#eef2f8; border-radius:18px; }
   .pb-bg { position:absolute; inset:-60px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.04) 14px 16px),radial-gradient(50% 70% at 12% 20%,rgba(59,130,246,.55) 0%,transparent 60%),radial-gradient(40% 60% at 95% 95%,rgba(30,64,175,.6) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); }
   .pb-in { position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.05fr); gap:48px; padding:56px; align-items:start; }
-  .pb-lab { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.12em; color:#cfe0ff; }
+  .pb-lab { font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.12em; color:#fff; }
   .pb-lab span { margin-left:10px; padding:3px 8px; border:1px solid rgba(238,242,248,.35); border-radius:4px; color:#eef2f8; }
   .playbook h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(48px,7vw,88px); line-height:.95; letter-spacing:-.04em; margin:18px 0 18px; font-weight:700; }
   .pb-head p { color:#b6c4d9; font-size:17px; max-width:44ch; margin:0 0 28px; }
@@ -161,11 +163,12 @@
   .chips a:hover { border-color:var(--accent); color:var(--accent); }
   @media (max-width:640px) { .bgrid { grid-template-columns:1fr; } .chips a { font-size:13.5px; padding:6px 11px; } }
   footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
-  @media (max-width:820px) { .links { display:none; } .lab { padding-top:72px; } .why { grid-template-columns:1fr; } }
+  @media (max-width:820px) { .bg { opacity:.5; } .links { display:none; } .lab { padding-top:72px; } .why { grid-template-columns:1fr; } }
   @media (max-width:640px) { .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick select { flex:1 1 100%; width:100%; min-width:0; max-width:none; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the openings</a>
 <header class="top" id="top">
   <div class="bg" aria-hidden="true"></div>
   <div class="hw">
@@ -183,7 +186,7 @@
         <button class="plain" type="button" onclick="openSignup('roundup')">Or just get the free weekly roundup</button>
       </div>
     </div>
-    <div class="hstats" aria-label="Live numbers">
+    <div class="hstats" role="group" aria-label="Live numbers">
       <div><b id="s-roles">–</b><span>Open internships and co-ops</span></div>
       <div><b id="s-cos">–</b><span>Companies tracked</span></div>
       <div><b id="s-speed">24/7</b><span id="s-speed-l">Checked every few min</span></div>
@@ -192,7 +195,7 @@
   </div>
 </header>
 
-<div class="wrap">
+<main class="wrap" id="main-wrap">
 
   <section class="why">
     <div><h3>Find it first</h3><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
@@ -236,7 +239,7 @@
       <div class="plan hot">
         <div class="pbadge">KNOW THE SECOND IT OPENS</div>
         <div class="pn">Instant alerts</div><div class="pp">$9.99</div><div class="ps">a month, after a free week</div>
-        <ul><li>An email minutes after a role opens</li><li>Every company we track, every few minutes</li><li>Only the engineering fields you pick</li><li>First 7 days free. No card, ends on its own</li></ul>
+        <ul><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Only the engineering fields you pick</li><li>First 7 days free. No card, ends on its own</li></ul>
         <button class="pbtn solid" type="button" onclick="openSignup('week')">Start my free week</button>
         <a class="paynow" href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Or start paying now, $9.99 a month</a>
       </div>
@@ -254,11 +257,12 @@
     </ol>
   </section>
 
-  <section id="openings">
+  <section id="openings" aria-labelledby="openings-h">
     <div class="bar">
-      <div><h2>Open right now</h2><div id="updated">Loading…</div></div>
+      <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
       <div class="pick"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
+    <p class="sr" id="count" role="status"></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="btn" id="moreBtn" type="button" hidden>Show more</button></p>
   </section>
@@ -274,7 +278,9 @@
     </div>
   </section>
 
-  <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
+</main>
+<div class="wrap">
+  <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · <a href="/privacy.html" style="color:inherit">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </div>
 
 <!-- Signup: Buttondown newsletter "internsignal". One form, two plans: "week" (free week of instant alerts, with
@@ -297,6 +303,7 @@
     <p id="signup-msg" role="alert"></p>
     <button class="pill alerts" id="join-go" type="submit">START MY FREE WEEK</button>
     <p class="after" id="join-after">You can change your fields anytime. After the week you keep the free Monday roundup.</p>
+    <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html" target="_blank">Privacy</a></p>
   </form>
 </dialog>
 
@@ -360,7 +367,7 @@ function ago(t) {
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
 // Shown inside the list, after the first few roles.
-const NUDGE = `<div class="nudge"><div><b>Get these minutes after they open.</b><span>Instant alerts are free for your first 7 days. No card. Just the fields you pick.</span></div><button class="pill solid" type="button" onclick="openSignup('week')">START MY FREE WEEK</button></div>`;
+const NUDGE = `<div class="nudge"><div><b>Hear about these first by email.</b><span>Alerts usually land within minutes of a role opening. Free for 7 days, no card. Just the fields you pick.</span></div><button class="pill solid" type="button" onclick="openSignup('week')">START MY FREE WEEK</button></div>`;
 
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
@@ -369,12 +376,13 @@ function render() {
     return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>` + (i === 4 ? NUDGE : "");
   }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
+  document.getElementById("count").textContent = `${list.length} open roles, showing ${Math.min(shown, list.length)}`;
 }
 
 function filters() {
   const box = document.getElementById("filters");
   box.innerHTML = FIELDS.map(([k, label]) => `<button type="button" data-k="${k}" aria-pressed="${k === field}">${label}</button>`).join("");
-  box.onclick = e => { const k = e.target.dataset.k; if (!k) return; field = k; shown = 25; filters(); render(); };
+  box.onclick = e => { const k = e.target.dataset.k; if (!k) return; field = k; shown = 25; box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k)); render(); }; // keeps keyboard focus on the button
 }
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
