@@ -51,6 +51,7 @@
   .stat + .stat { border-left:1px solid var(--line); }
   .pick { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
   .pick .filters { flex-basis:100%; }
+  #q { flex:1 1 100%; min-width:0; font:inherit; font-size:16px; padding:11px 14px; border-radius:10px; border:1px solid #7b8aa0; background:#fff; color:var(--ink); } #q::placeholder { color:#5f6f86; opacity:1; }
   .pick select { font:inherit; font-size:14px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; color:var(--ink); min-height:38px; max-width:260px; }
   .stat b { font-size:32px; letter-spacing:-.02em; display:block; line-height:1.1; }
   .stat span { color:var(--muted); font-size:14px; }
@@ -137,7 +138,7 @@
   @media (max-width:900px) { .pr-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   @media (max-width:560px) { .pr-grid, .pr-grid.two { grid-template-columns:1fr; } .plan.hot { margin-top:8px; } }
   .pr-sub { color:var(--muted); margin:-12px 0 22px; }
-  .more .btn { background:var(--ink); }
+  .more .btn { background:var(--ink); } .more .btn[hidden] { display:none; }
   .invited { display:none; margin:0 0 14px; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; color:#cfe0ff; background:rgba(31,111,235,.22); border:1px solid rgba(91,155,255,.45); border-radius:6px; padding:9px 12px; max-width:560px; }
   .invited b { color:#fff; font-weight:500; } #signup .invited { margin:14px 0 12px; }
   #signup #signup-msg { margin-top:14px; font-size:14px; color:#fecaca; } #signup-msg:empty { display:none; }
@@ -256,7 +257,7 @@
   <section id="openings" aria-labelledby="openings-h">
     <div class="bar">
       <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
-      <div class="pick"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
+      <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
     <p class="sr" id="count" role="status"></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
@@ -318,7 +319,7 @@ document.addEventListener("submit", e => {
 }
 const FIELDS = [["all","All"],["mechanical","Mechanical"],["electrical","Electrical"],["aerospace","Aerospace"],["software","Software"],["systems","Systems & test"],["industrial","Industrial"],["civil","Civil"],["chemical","Chemical"],["biomedical","Biomedical"],["nuclear","Nuclear"],["engineering","General eng."]];
 const LABEL = Object.fromEntries(FIELDS);
-let jobs = [], field = "all", company = "", kind = "", shown = 25;
+let jobs = [], field = "all", company = "", kind = "", words = [], shown = 25;
 const isCoop = j => /co-?op/i.test(j.title);
 const isIntern = j => /intern/i.test(j.title) || !isCoop(j);
 const term = j => { const m = j.title.match(/\b(summer|fall|spring|winter)\b/i); return m ? m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() : ""; };
@@ -336,11 +337,12 @@ const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (
 
 
 function render() {
-  const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));
+  const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j)))
+    && (!words.length || words.every(w => `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(w))));
   document.getElementById("rows").innerHTML = list.slice(0, shown).map((j, i) => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
     return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div></div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
-  }).join("") || `<div class="row">Nothing open here right now. Check back soon.</div>`;
+  }).join("") || `<div class="row">${words.length ? "No open roles match that search. Try fewer words or another filter." : "Nothing open here right now. Check back soon."}</div>`;
   document.getElementById("moreBtn").hidden = list.length <= shown;
   document.getElementById("count").textContent = `${list.length} open roles, showing ${Math.min(shown, list.length)}`;
 }
@@ -350,6 +352,7 @@ function filters() {
   box.innerHTML = FIELDS.map(([k, label]) => `<button type="button" data-k="${k}" aria-pressed="${k === field}">${label}</button>`).join("");
   box.onclick = e => { const k = e.target.dataset.k; if (!k) return; field = k; shown = 25; box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k)); render(); }; // keeps keyboard focus on the button
 }
+document.getElementById("q").oninput = e => { words = e.target.value.toLowerCase().split(/\s+/).filter(Boolean); shown = 25; render(); };
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
 fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {

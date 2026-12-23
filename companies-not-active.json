@@ -240,5 +240,39 @@
   ],
   "every": 5,
   "note": "Not active: Ashby board apiphany 404 on Dec 22, 2026; no Greenhouse/Lever/Ashby board found under apiphany/apiphanyai/apiphany-ai."
+ },
+ {
+  "key": "adelphirealworld",
+  "name": "Adelphi Real World",
+  "ats": "greenhouse",
+  "slug": "adelphirealworld",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Greenhouse board 404 since Dec 22, 2026; no Greenhouse/Lever/Ashby board found under adelphirealworld/adelphi/adelphigroup/adelphivalues."
+ },
+ {
+  "key": "omnicomhealth",
+  "name": "Omnicom Health",
+  "ats": "greenhouse",
+  "slug": "omnicomhealth",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Greenhouse board 404 since Dec 22, 2026; careers now on iCIMS (careers-omnicomhealthgroup.icims.com), which the scanner does not read. Mostly non-engineering roles."
+ },
+ {
+  "key": "unlimitedtechnology",
+  "name": "Unlimited Technology",
+  "ats": "greenhouse",
+  "slug": "unlimitedtechnology",
+  "fields": [
+   "electrical",
+   "mechanical"
+  ],
+  "every": 5,
+  "note": "Not active: Greenhouse board 404 since Dec 22, 2026; careers now on Workable (unlimited-technology-inc), 0 open positions in the copy read Dec 23."
  }
 ]

@@ -39,17 +39,17 @@ UA = "Mozilla/5.0 (compatible; internship-alerts/0.1)"
 INTERN_RE = re.compile(r"\b(intern|interns|internship|co-?op|summer\s+20\d\d|student)\b", re.I)
 
 FIELDS = {
-    "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics",
-    "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality",
-    "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls",
-    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile|reconstruction",
-    "civil": r"civil|structural|\bconstruction|public works|hydrology|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental",
+    "aerospace": r"aero|propulsion|flight|gnc|guidance|structures|thermal|orbital|mission|launch|rocket|spacecraft|satellite|avionics|turbomachinery|\bdrone\b|\buav\b|spaceops",
+    "mechanical": r"mechanical|mechatronic|robotic|design engineer|manufacturing|production engineer|test engineer|materials|tooling|quality|turbomachinery|naval architect|acoustic|multiphysics|vehicle dynamics",
+    "electrical": r"electrical|electronics|electronic (?:design|component|engineer|system)|\brf\b|antenna|power|hardware|pcb|fpga|asic|analog|circuit|signal processing|semiconductor|silicon|controls|\bsoc (?:model|design|archit)|design verification|physical design|\bchip\b|photonic|\boptics\b|optical (?:sensing|metrology)|\blasers?\b|energy storage",
+    "software": r"software|data|machine learning|\bml\b|\bai\b|embedded|firmware|cyber|security operations|\bit\b|front.?end|back.?end|full.?stack|devops|\bui\b|mobile|reconstruction|computer (?:vision|science)|\bperception\b|state estimation|\bslam\b|\bautonomy\b|autonomous driving|\bswe\b|information technology|python",
+    "civil": r"civil|structural|\bconstruction|public works|hydrology|geotech|transportation|traffic|\bwater\b|wastewater|hydraul|survey|environmental|\bbim\b|land/site development|land development",
     "chemical": r"chemical|process engineer|battery|\bcells?\b|chemistry|materials science",
     # Bare "operations" is usually a business role (sales/people/fund operations), so only engineering kinds count.
     "industrial": r"industrial|manufacturing engineer|(?:technical|manufacturing|plant|production|space) operations|operations (?:engineer|research)|supply chain|lean|production (?:engineer|planning|control)",
     "biomedical": r"biomedical|medical|clinical|bio",
-    "nuclear": r"nuclear|reactor|fusion",
-    "systems": r"systems|integration|test|validation|reliability",
+    "nuclear": r"nuclear|reactor|fusion|plasma",
+    "systems": r"systems|integration|test|validation|reliability|modeling (?:&|and) simulation",
     "business": r"business|finance|marketing|sales|legal|people|recruit|communications",
 }
 
