@@ -102,7 +102,7 @@ def block(el):
                 ("<th>" if c.get("header") == "true" else "<td>") + "".join(inline(p) for p in c)
                 + ("</th>" if c.get("header") == "true" else "</td>") for c in r)
             rows.append(f"<tr>{cells}</tr>")
-        return '<div class="tw"><table>' + "".join(rows) + "</table></div>"
+        return '<div class="tw" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>' + "".join(rows) + "</table></div>"
     return ""
 
 
@@ -154,9 +154,9 @@ def main():
 </header>
 <div class="wrap">
   <nav class="toc" aria-label="Contents"><p class="lab">CONTENTS</p><ol>{toc}</ol></nav>
-  <article>
+  <main><article>
 {body}
-  </article>
+  </article></main>
 </div>
 <section class="end">
   <div class="in">
@@ -167,7 +167,7 @@ def main():
     <p class="fine">Renews monthly. Cancel anytime from <a href="{PORTAL}">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </div>
 </section>
-<footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a></footer>
+<footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>
