@@ -95,6 +95,9 @@
   .picks input:checked + span { background:#eef2f8; border-color:#eef2f8; color:#07090d; font-weight:500; }
   .picks input:focus-visible + span { outline:3px solid #5b9bff; outline-offset:2px; }
   #join-go { width:100%; margin-top:18px; padding:15px; font-size:13px; } #signup .after { margin-top:12px; font-size:13px; color:#b6c4d9; }
+  .deal { margin-top:20px; padding:14px 16px; border:1px solid rgba(238,242,248,.35); border-radius:10px; background:rgba(7,9,13,.55); font-size:14.5px; line-height:1.5; } .deal[hidden] { display:none; }
+  #signup .deal p { color:#eef2f8; } .deal label { display:flex; gap:10px; align-items:flex-start; margin-top:12px; cursor:pointer; }
+  .deal input { flex:none; width:20px; height:20px; margin:1px 0 0; accent-color:#5b9bff; } .deal input:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; } .deal a { color:#a9c8ff; }
   .nudge { display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap; padding:18px; background:#07090d radial-gradient(60% 140% at 95% 0%,rgba(59,130,246,.5),transparent 70%); color:#eef2f8; }
   .nudge b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:19px; letter-spacing:-.02em; line-height:1.2; }
   .nudge span { font-size:14px; color:#b6c4d9; }
@@ -177,7 +180,7 @@
       <button class="pill roundup" type="button" onclick="openSignup('roundup')">FREE&nbsp;<span class="wk">WEEKLY&nbsp;</span>ROUNDUP</button>
     </nav>
     <h1>Know the second<br>it opens.</h1>
-    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Try instant alerts free for 7 days, or get the free roundup every Monday.</p>
+    <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Try instant alerts free for 7 days, then $9.99 a month. Or get the free roundup every Monday.</p>
     <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Join with your school email (.edu)</b> so it counts for them.</p>
     <div class="hbot">
       <div class="start">
@@ -228,7 +231,7 @@
   </section>
 
   <section class="pricing" id="pricing">
-    <div class="pr-head"><div class="pr-lab">• [PRICING]</div><h2>The advice is free. Speed is $9.99.</h2><p class="pr-sub">The playbook and a weekly roundup are free for everyone. Your first 7 days of instant alerts are free too, no card. After that they're $9.99 a month, only if you choose to keep them.</p></div>
+    <div class="pr-head"><div class="pr-lab">• [PRICING]</div><h2>The advice is free. Speed is $9.99.</h2><p class="pr-sub">The playbook and a weekly roundup are free for everyone. Your first 7 days of instant alerts are free too. After that they're $9.99 a month until you cancel, and we'll remind you before the first charge.</p></div>
     <div class="pr-grid two">
       <div class="plan">
         <div class="pn">Free</div><div class="pp">$0</div><div class="ps">free forever</div>
@@ -238,7 +241,7 @@
       <div class="plan hot">
         <div class="pbadge">KNOW THE SECOND IT OPENS</div>
         <div class="pn">Instant alerts</div><div class="pp">$9.99</div><div class="ps">a month, after a free week</div>
-        <ul><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Only the engineering fields you pick</li><li>First 7 days free. No card, ends on its own</li></ul>
+        <ul><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Only the engineering fields you pick</li><li>First 7 days free. Cancel online before they end and pay nothing</li></ul>
         <button class="pbtn solid" type="button" onclick="openSignup('week')">Start my free week</button>
       </div>
     </div>
@@ -281,13 +284,14 @@
   <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · <a href="/privacy.html" style="color:inherit">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </div>
 
-<!-- Signup: Buttondown newsletter "internsignal". One form, two plans: "week" (free week of instant alerts, with
-     field picks) and "roundup" (the free version). metadata__plan tells invite-welcome which one was chosen. -->
+<!-- One form, two plans. "roundup" (the free version) posts to the Buttondown newsletter "internsignal".
+     "week" (free week of instant alerts, then $9.99 a month) goes to Stripe for the card, carrying the email and field
+     picks; playbook-webhook turns the alerts on. Renewal terms and the consent box must stay right above the button. -->
 <dialog id="join" aria-labelledby="join-h">
   <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
     <button class="x" type="button" aria-label="Close" onclick="document.getElementById('join').close()">×</button>
     <h2 id="join-h">Start your free week.</h2>
-    <p id="join-p">7 days of instant alerts. No card, and it ends on its own.</p>
+    <p id="join-p">7 days of instant alerts, then $9.99 a month until you cancel.</p>
     <label class="el" for="email">Your email</label>
     <input id="email" type="email" name="email" placeholder="you@school.edu" autocomplete="email" required>
     <fieldset class="picks" id="picks">
@@ -296,11 +300,14 @@
     </fieldset>
     <input type="hidden" name="tag" value="weekly">
     <input type="hidden" name="tag" id="extra-tag" value="" disabled>
-    <input type="hidden" name="metadata__plan" id="plan-in" value="week">
-    <input type="hidden" name="metadata__fields" id="fields-in" value="" disabled>
+    <input type="hidden" name="metadata__plan" value="roundup">
+    <div class="deal" id="deal">
+      <p><b>$0 today. $9.99 a month from <span class="day">day 8</span>.</b> Your card is charged $9.99 plus any sales tax on <span class="day">day 8</span>, then every month until you cancel. Cancel online before then and you pay nothing. We'll email you a reminder 3 days before.</p>
+      <label><input type="checkbox" id="agree"><span>I agree to be charged $9.99 a month after the free week until I cancel, and to the <a href="/terms.html" target="_blank">terms</a>.</span></label>
+    </div>
     <p id="signup-msg" role="alert"></p>
     <button class="pill alerts" id="join-go" type="submit">START MY FREE WEEK</button>
-    <p class="after" id="join-after">You can change your fields anytime. After the week you keep the free Monday roundup.</p>
+    <p class="after" id="join-after">Next: your card details, on Stripe's secure page. You also get the free Monday roundup.</p>
     <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html" target="_blank">Privacy</a></p>
   </form>
 </dialog>
@@ -313,33 +320,47 @@ function openSignup(which) {
   plan = which;
   const week = plan === "week";
   $id("join-h").textContent = week ? "Start your free week." : "Get the free roundup.";
-  $id("join-p").textContent = week ? "7 days of instant alerts. No card, and it ends on its own." : "New engineering internships and co-ops, one email every Monday.";
+  $id("join-p").textContent = week ? "7 days of instant alerts, then $9.99 a month until you cancel." : "New engineering internships and co-ops, one email every Monday.";
   $id("join-go").textContent = week ? "START MY FREE WEEK" : "GET THE FREE ROUNDUP";
   $id("join-after").hidden = !week;
-  $id("picks").hidden = $id("picks").disabled = !week;
-  $id("plan-in").value = plan;
+  $id("picks").hidden = $id("picks").disabled = $id("deal").hidden = !week;
+  document.querySelectorAll("#deal .day").forEach(x => { x.textContent = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" }); });
   $id("signup-msg").textContent = "";
-  syncPicks();
   if (!$id("join").open) $id("join").showModal();
   $id("email").focus();
   return false;
 }
-// Picks ride along as "mechanical,aerospace", or "all". "All fields" and single fields switch each other off.
-function syncPicks() {
-  const v = picks.filter(x => x.checked).map(x => x.value).join(","), f = $id("fields-in");
-  f.value = v; f.disabled = plan !== "week" || !v;
+// Stripe payment link: $9.99 a month with a 7-day free trial. Its trial length must match the dates shown here.
+const TRIAL_LINK = "https://buy.stripe.com/7sYeVe8TY54q2347ZN1ck04";
+// Email and picks ride along to Stripe as "<source>__f_mechanical-aerospace" (or "__f_all").
+function goToCheckout() {
+  const email = $id("email").value.trim(), u = new URL(TRIAL_LINK);
+  let src = "", ref = null;
+  try { src = sessionStorage.getItem("is_src") || localStorage.getItem("is_last_src") || ""; ref = JSON.parse(localStorage.getItem("is-ref") || "null"); } catch (x) {}
+  u.searchParams.set("prefilled_email", email);
+  u.searchParams.set("client_reference_id", (src || "site").toLowerCase().replace(/[^a-z0-9_-]/g, "_").slice(0, 60) + "__f_" + picks.filter(x => x.checked).map(x => x.value).join("-"));
+  if (window.isTrack) isTrack("checkout_click", "trial");
+  // Came through a friend's invite link? Record it first, so the friend gets credit once this person is on the list.
+  const credit = ref && Date.now() - ref.t < 7 * 864e5
+    ? fetch(REF_API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "join", email, ref: ref.code }), signal: AbortSignal.timeout(3000) }).catch(() => {})
+    : Promise.resolve();
+  credit.then(() => { location.href = u; });
 }
+// "All fields" and single fields switch each other off.
 $id("picks").addEventListener("change", e => {
   if (e.target.checked) picks.forEach(x => { if ((x.value === "all") !== (e.target.value === "all")) x.checked = false; });
-  $id("signup-msg").textContent = ""; syncPicks();
+  $id("signup-msg").textContent = "";
 });
+$id("agree").addEventListener("change", () => { $id("signup-msg").textContent = ""; });
 $id("join").addEventListener("click", e => { if (e.target === $id("join")) $id("join").close(); });
 // Runs before the invite code's and the tracker's submit handlers.
 document.addEventListener("submit", e => {
   if (e.target.id !== "signup") return;
-  if (plan === "week" && !picks.some(x => x.checked)) {
+  if (plan === "week") {
     e.preventDefault(); e.stopImmediatePropagation();
-    $id("signup-msg").textContent = "Pick at least one field, or All fields.";
+    const miss = !picks.some(x => x.checked) ? "Pick at least one field, or All fields." : !$id("agree").checked ? "Check the box to agree to the price after the free week." : "";
+    $id("signup-msg").textContent = miss;
+    if (!miss) goToCheckout();
     return;
   }
   try { localStorage.setItem("is-plan", plan); } catch (x) {} // lets the next two pages say the right thing
@@ -365,7 +386,7 @@ function ago(t) {
 const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + (term(j) ? `<span class="tag t-term">${term(j)}</span>` : "") + (j.fields || []).filter(f => LABEL[f]).map(f => `<span class="tag t-${f}">${LABEL[f]}</span>`).join("");
 
 // Shown inside the list, after the first few roles.
-const NUDGE = `<div class="nudge"><div><b>Hear about these first by email.</b><span>Alerts usually land within minutes of a role opening. Free for 7 days, no card. Just the fields you pick.</span></div><button class="pill solid" type="button" onclick="openSignup('week')">START MY FREE WEEK</button></div>`;
+const NUDGE = `<div class="nudge"><div><b>Hear about these first by email.</b><span>Alerts usually land within minutes of a role opening. Free for 7 days, then $9.99 a month until you cancel. Just the fields you pick.</span></div><button class="pill solid" type="button" onclick="openSignup('week')">START MY FREE WEEK</button></div>`;
 
 function render() {
   const list = jobs.filter(j => (field === "all" || (j.fields || []).includes(field)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j))));

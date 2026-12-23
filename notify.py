@@ -100,11 +100,11 @@ def write_email(roles):
     # {{ subscriber.id }} is filled in by Buttondown: each reader's own private settings link.
     lines += ["", "---", "", "**Too many, or the wrong kind?** "
               "[Pick the fields you want](https://internsignal.com/fields.html?s={{ subscriber.id }})", "",
-              "**On your free week?** It ends on its own. To keep the alerts, they're $9.99 a month: "
+              "**On a free week or month with no card?** It ends on its own. To keep the alerts, they're $9.99 a month: "
               "[keep instant alerts](https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-alert)", "",
               # Buttondown puts its own "unsubscribe" link under every email, and that never touches Stripe billing.
-              "**Paying for alerts?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
-              "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/)."]
+              "**Paying, or on a free week with a card?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
+              "So you aren't charged, [cancel on your billing page](https://internsignal.com/billing/)."]
     first = roles[0]
     subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{n - 1} more)" if n > 1 else "")
     return subject[:140], "\n".join(lines)

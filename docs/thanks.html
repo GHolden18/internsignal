@@ -23,7 +23,7 @@
 <body data-track="purchase">
 <header><a href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a></header>
 <main>
-  <p class="lab">ORDER CONFIRMED</p>
+  <p class="lab" id="lab">ORDER CONFIRMED</p>
   <h1>Thanks. You're in.</h1>
   <div id="pb">
   <p><b>Check your email.</b> Your download link for The Internship Playbook is on its way to the address you used at checkout. It usually arrives within a minute.</p>
@@ -36,10 +36,23 @@
   <p>Your plan is $9.99 a month and renews monthly. Cancel anytime from <a href="https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00">your billing page</a>. Enter the same email you paid with, and you'll get a sign-in link by email within a few minutes. It comes from <b>Calstead Studios</b>, our parent company, with the subject "Your customer portal login link".</p>
   <p><b>Unsubscribing from our emails doesn't cancel your plan.</b> It stops the alerts, but you'd still be charged until you cancel on the billing page.</p>
   </div>
+  <div id="trial" hidden>
+  <p><b>Your free week is on.</b> There's nothing to confirm. You'll get an email when we spot a new role in the fields you picked, usually within minutes of it opening.</p>
+  <p><b>You haven't been charged.</b> Your card will be charged $9.99 plus any sales tax on <b id="first">day 8</b>, then every month until you cancel. We'll email you a reminder 3 days before.</p>
+  <p>Don't want to keep it? Cancel before then on <a href="/billing/">your billing page</a> and you won't pay anything. Enter the email you signed up with, and you'll get a sign-in link from <b>Calstead Studios</b>, our parent company.</p>
+  <p><b>Unsubscribing from our emails doesn't cancel your plan.</b></p>
+  <p>We just sent you a welcome email from playbook@internsignal.com with all of this and a link to change your fields. If you don't see it, check your junk folder and mark it as not junk, so your alerts land in your inbox.</p>
+  </div>
   <p>Nothing after 10 minutes? Check spam, then email <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a> and we'll sort it out.</p>
   <p><a href="/">Back to the openings</a></p>
 </main>
 <script>
+if (new URLSearchParams(location.search).get("p") === "trial") {
+  document.getElementById("pb").hidden = true; document.getElementById("trial").hidden = false;
+  document.getElementById("lab").textContent = "FREE WEEK STARTED";
+  document.getElementById("first").textContent = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" });
+  try { localStorage.removeItem("is-ref"); } catch (e) {}
+}
 if (new URLSearchParams(location.search).get("p") === "season" || new URLSearchParams(location.search).get("p") === "monthly") { document.getElementById("pb").hidden = true; document.getElementById("season").hidden = false; }
 </script>
 <script src="/t.js" defer></script>
