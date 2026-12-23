@@ -425,7 +425,10 @@ ab:opusclip:6906926b-eb37-4b68-ad17-5383fbda7818
 ab:outpostnow:6f63d0c8-c332-498f-ac69-08c305f5a9ee
 ab:overviewenergy:15c4733e-c3ac-43c1-8cf6-d2442b67b0aa
 ab:overviewenergy:6e281342-406f-4e51-be30-2790461defac
+ab:overviewenergy:9f956f52-1058-4bd9-ba03-7fabcac1016f
+ab:overviewenergy:a2bac66b-8d74-4f76-963c-2d193c1b4263
 ab:overviewenergy:c6f13e87-c70c-411d-9bd3-7d3484c56849
+ab:overviewenergy:fa1d2be7-8968-4ca1-b8da-84060fab8be0
 ab:pangramlabs:2d00752c-b3f2-40e1-9c50-60147c858d0b
 ab:parspec:0a897c21-0df7-40ba-85f2-694bf6678504
 ab:parspec:8fdc1258-a3f7-44d5-8249-4576878b1fb0
