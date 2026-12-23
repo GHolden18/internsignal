@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:03Z",
+ "updated": "2026-12-23T10:06Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -7679,34 +7679,6 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
-   "id": "sr:Eurofins:744000167044339",
-   "title": "Laboratory Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167044339",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T22:18:44.139Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000167039619",
-   "title": "Chemistry Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167039619",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T21:31:31.238Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "chemical"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
    "id": "sr:Eurofins:744000167039189",
    "title": "Stability Intern",
    "location": "Lancaster, PA, US",
@@ -7727,20 +7699,6 @@
    "url": "https://jobs.smartrecruiters.com/Eurofins/744000167036920",
    "posted": "2026-12-14",
    "posted_at": "2026-12-14T21:15:41.827Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "biomedical"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000167035203",
-   "title": "BioSafety Intern",
-   "location": "Lancaster, PA, US",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000167035203",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T20:58:55.359Z",
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
