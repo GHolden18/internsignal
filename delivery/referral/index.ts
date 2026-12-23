@@ -1,8 +1,10 @@
 // InternSignal invite program. Each subscriber's invite link is
 //   https://internsignal.com/?ref={{ subscriber.referral_code }}   (Buttondown's own per-subscriber code)
 // When 3 friends sign up through it with a school (.edu) email and confirm that email,
-// the inviter gets one free month of instant alerts (Buttondown tag "referral-month",
-// which notify.py sends to alongside "paid-season"). One free month per person, ever.
+// the inviter gets one free month of instant alerts. One free month per person, ever.
+//   - On the $9.99 plan or in its free week: their next charge moves back a month in Stripe (trial_end, no proration).
+//   - No plan, or one they've cancelled: Buttondown tag "referral-month" for 30 days, which notify.py sends to
+//     alongside "paid-season". No card, ends on its own.
 //
 //   GET  ?ref=CODE                      -> progress for that link (counts only, no emails)
 //   POST {action:"join", email, ref}    -> record a friend's invite; the page then submits the normal Buttondown
@@ -11,9 +13,10 @@
 //                                          (hourly from GitHub Actions; safe to call any time)
 //
 // Everything is off until referral_settings.enabled = true; reward emails also need emails_on = true.
-// Secrets: BUTTONDOWN_API_KEY, RESEND_API_KEY; optional REFERRAL_FROM, REPLY_TO.
+// Secrets: BUTTONDOWN_API_KEY, RESEND_API_KEY, STRIPE_API_KEY (restricted key, Subscriptions: write);
+// optional REFERRAL_FROM, REPLY_TO. Without STRIPE_API_KEY, rewards for people on a plan wait; nothing is lost.
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { addDays, ENDING_NOTICE_DAYS, isStudentEmail, judgeFriend, NEEDED, normEmail, REWARD_DAYS, validCode, validEmail } from "../_shared/referral-rules.ts";
+import { addDays, ENDING_NOTICE_DAYS, isStudentEmail, judgeFriend, NEEDED, normEmail, plusMonth, REWARD_DAYS, validCode, validEmail } from "../_shared/referral-rules.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
@@ -47,6 +50,27 @@ async function setTags(id: string, tags: string[]): Promise<boolean> {
   return r.ok;
 }
 
+// ---------- Stripe ----------
+type Plan = { id: string; status: string; ends: number; cancelling: boolean; rewarded?: string };
+async function stripeSub(id: string, change?: Record<string, string>): Promise<Plan | null> {
+  const key = env("STRIPE_API_KEY");
+  if (!key) { console.error("STRIPE_API_KEY not set: a reward is waiting for", id); return null; }
+  const r = await fetch(`https://api.stripe.com/v1/subscriptions/${encodeURIComponent(id)}`, {
+    method: change ? "POST" : "GET",
+    headers: { Authorization: `Bearer ${key}`, "Stripe-Version": "2026-11-18.endive", ...(change ? { "Content-Type": "application/x-www-form-urlencoded" } : {}) },
+    body: change ? new URLSearchParams(change) : undefined,
+  });
+  if (!r.ok) { console.error("stripe", r.status, await r.text()); return null; }
+  const s = await r.json();
+  return { id: s.id, status: s.status, ends: s.items?.data?.[0]?.current_period_end ?? s.current_period_end ?? s.trial_end, cancelling: !!(s.cancel_at_period_end || s.cancel_at), rewarded: s.metadata?.referral_month };
+}
+/** Move a plan's next charge back one month. The mark on the subscription makes a retry safe: it can't add a second month. */
+async function skipAMonth(p: Plan, code: string): Promise<number | null> {
+  if (p.rewarded) return p.ends;
+  const next = plusMonth(p.ends);
+  return (await stripeSub(p.id, { trial_end: String(next), proration_behavior: "none", "metadata[referral_month]": code })) ? next : null;
+}
+
 // ---------- email ----------
 async function sendEmail(to: string, e: { subject: string; html: string; text: string }): Promise<boolean> {
   const r = await fetch("https://api.resend.com/emails", {
@@ -64,6 +88,11 @@ export const unlockEmail = (endsAt: string) => ({
   text: `Three of your friends joined InternSignal with their school email, so instant alerts are on for you, free, until ${fmtDate(endsAt)}.\n\nYou'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.\n\nThanks for spreading the word.`,
   html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your free month is on.</p><p>Three of your friends joined InternSignal with their school email, so <b>instant alerts are on for you, free, until ${fmtDate(endsAt)}</b>.</p><p>You'll get an email minutes after a new engineering internship or co-op opens. Nothing to set up and nothing to cancel: it just ends on ${fmtDate(endsAt)}.</p><p>Thanks for spreading the word.</p>`),
 });
+export const planEmail = (nextCharge: string) => ({
+  subject: "Your next month of instant alerts is on us",
+  text: `Three of your friends joined InternSignal with their school email, so your next month is on us.\n\nYour next charge is now ${fmtDate(nextCharge)}, a month later than before. Your alerts keep coming, and there's nothing to set up. After that your plan carries on at $9.99 a month plus any sales tax until you cancel. We'll email you 3 days before that charge.\n\nCancel or manage your plan: https://internsignal.com/billing/\n\nThanks for spreading the word.`,
+  html: wrap(`<p style="font-size:22px;font-weight:700;margin:0 0 12px">Your next month is on us.</p><p>Three of your friends joined InternSignal with their school email, so <b>your next charge is now ${fmtDate(nextCharge)}</b>, a month later than before.</p><p>Your alerts keep coming, and there's nothing to set up. After that your plan carries on at $9.99 a month plus any sales tax until you cancel. We'll email you 3 days before that charge.</p><p><a href="https://internsignal.com/billing/" style="color:#1f6feb">Cancel or manage your plan</a></p><p>Thanks for spreading the word.</p>`),
+});
 export const endingEmail = (endsAt: string) => ({
   subject: `Your free instant alerts end ${fmtDate(endsAt)}`,
   text: `Your free month of instant alerts ends on ${fmtDate(endsAt)}. After that you'll still get the free weekly roundup.\n\nWant to keep instant alerts? They are $9.99 a month, renewing monthly until you cancel: ${ALERTS_LINK}`,
@@ -78,9 +107,9 @@ async function settings() {
 
 async function progress(code: string) {
   const { data: rows } = await db.from("referrals").select("status").eq("referrer_code", code.toLowerCase());
-  const { data: reward } = await db.from("referral_rewards").select("ends_at, ended_at").eq("referrer_code", code.toLowerCase()).maybeSingle();
+  const { data: reward } = await db.from("referral_rewards").select("ends_at, ended_at, stripe_subscription").eq("referrer_code", code.toLowerCase()).maybeSingle();
   const n = (s: string) => (rows ?? []).filter((r) => r.status === s).length;
-  return { needed: NEEDED, counted: n("counted"), pending: n("pending"), reward: reward ? { ends_at: reward.ends_at, active: !reward.ended_at } : null };
+  return { needed: NEEDED, counted: n("counted"), pending: n("pending"), reward: reward ? { ends_at: reward.ends_at, active: !reward.ended_at, plan: !!reward.stripe_subscription } : null };
 }
 
 async function join(rawEmail: string, rawCode: string, ip: string) {
@@ -141,8 +170,30 @@ async function sweep(emailsOn: boolean) {
     if (t.n < NEEDED || already.has(code)) continue;
     const s = await subscriber(t.id);
     if (!s || s === "error" || !["regular", "premium", "gifted", "trialed"].includes(s.type)) continue;
+    // On a Stripe plan? Then the free month goes on the plan.
+    const { data: order, error } = await db.from("playbook_orders").select("id, stripe_subscription").eq("email", s.email_address.toLowerCase())
+      .eq("alerts", "on").not("stripe_subscription", "is", null).order("created_at", { ascending: false }).limit(1).maybeSingle();
+    if (error) { console.error(error); continue; }
+    let from = Date.now();
+    if (order) {
+      const plan = await stripeSub(order.stripe_subscription);
+      if (!plan) continue; // try again next hour
+      if (["active", "trialing"].includes(plan.status) && !plan.cancelling) {
+        const next = await skipAMonth(plan, code);
+        if (!next) continue;
+        const ends = new Date(next * 1000).toISOString();
+        const { error: e } = await db.from("referral_rewards").insert({ referrer_code: code, referrer_id: s.id, referrer_email: s.email_address, ends_at: ends, stripe_subscription: plan.id });
+        if (e) { console.error(e); continue; }
+        // The first charge moved, so the "3 days before" reminder is due again.
+        await db.from("playbook_orders").update({ trial_ends_at: ends, trial_reminded_at: null }).eq("id", order.id);
+        out.granted++;
+        continue;
+      }
+      // Already cancelled: the free month follows the time they have left.
+      if (plan.cancelling && plan.ends * 1000 > from) from = plan.ends * 1000;
+    }
     if (!(await setTags(s.id, Array.from(new Set([...(s.tags ?? []), REWARD_TAG]))))) continue;
-    const ends = addDays(Date.now(), REWARD_DAYS);
+    const ends = addDays(from, REWARD_DAYS);
     await db.from("referral_rewards").insert({ referrer_code: code, referrer_id: s.id, referrer_email: s.email_address, ends_at: ends });
     out.granted++;
   }
@@ -150,6 +201,8 @@ async function sweep(emailsOn: boolean) {
   const { data: live } = await db.from("referral_rewards").select("*").is("ended_at", null);
   for (const w of live ?? []) {
     const now = Date.now(), ends = Date.parse(w.ends_at);
+    const plan = !!w.stripe_subscription; // Stripe ends these itself, and playbook-webhook sends the reminder
+    if (now >= ends && plan) { await db.from("referral_rewards").update({ ended_at: new Date().toISOString() }).eq("referrer_code", w.referrer_code); out.ended++; continue; }
     if (now >= ends) {
       const s = await subscriber(w.referrer_id);
       if (s === "error") continue;
@@ -159,9 +212,9 @@ async function sweep(emailsOn: boolean) {
       continue;
     }
     if (!emailsOn) continue;
-    if (!w.unlock_emailed_at && (await sendEmail(w.referrer_email, unlockEmail(w.ends_at)))) {
+    if (!w.unlock_emailed_at && (await sendEmail(w.referrer_email, (plan ? planEmail : unlockEmail)(w.ends_at)))) {
       await db.from("referral_rewards").update({ unlock_emailed_at: new Date().toISOString() }).eq("referrer_code", w.referrer_code); out.emails++;
-    } else if (w.unlock_emailed_at && !w.ending_emailed_at && ends - now < ENDING_NOTICE_DAYS * 864e5 && (await sendEmail(w.referrer_email, endingEmail(w.ends_at)))) {
+    } else if (!plan && w.unlock_emailed_at && !w.ending_emailed_at && ends - now < ENDING_NOTICE_DAYS * 864e5 && (await sendEmail(w.referrer_email, endingEmail(w.ends_at)))) {
       await db.from("referral_rewards").update({ ending_emailed_at: new Date().toISOString() }).eq("referrer_code", w.referrer_code); out.emails++;
     }
   }

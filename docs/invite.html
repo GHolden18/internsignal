@@ -59,9 +59,9 @@
       <p class="status" id="status"></p>
     </div>
     <ul class="fine">
-      <li>A friend counts when they sign up through your link with a school email (ending in .edu) and click the confirm link we email them.</li>
+      <li>A friend counts when they sign up through your link with a school email (ending in .edu) and either start their free week or confirm their email for the free roundup.</li>
       <li>Friends who were already on the list don't count. Each email counts once.</li>
-      <li>Your free month of instant alerts starts on its own when the third friend confirms. One free month per person. Nothing to cancel.</li>
+      <li>When the third friend confirms, your free month starts on its own. On the paid plan or in your free week, your next charge moves back a month. On the free roundup, instant alerts turn on for 30 days, no card. One free month per person.</li>
       <li>Want to keep them after that? <a href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03">Instant alerts are $9.99 a month.</a> Cancel anytime.</li>
     </ul>
   </div>
@@ -76,7 +76,7 @@ function show(d) {
   const url = "https://internsignal.com/?ref=" + code;
   $("link").value = url;
   $("copy").onclick = () => navigator.clipboard.writeText(url).then(() => { $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy", 1600); });
-  $("text").href = "sms:?&body=" + encodeURIComponent("New engineering internships and co-ops from 2,000+ company job boards, checked every few minutes. Free weekly roundup: " + url);
+  $("text").href = "sms:?&body=" + encodeURIComponent("New engineering internships and co-ops from 2,000+ company job boards, checked every few minutes. Try instant alerts free for a week, or get the free Monday roundup: " + url);
   const n = Math.min(d.counted, d.needed), p = d.pending;
   $("slots").innerHTML = Array.from({ length: d.needed }, (_, i) => {
     if (i < n) return `<div class="slot done"><b>0${i + 1}</b><span>Joined and confirmed</span></div>`;
@@ -85,8 +85,8 @@ function show(d) {
   }).join("");
   if (d.reward) {
     $("won").hidden = false;
-    $("won-h").textContent = d.reward.active ? "Your free month is on." : "You used your free month.";
-    $("won-p").textContent = d.reward.active ? `Instant alerts are on for you until ${day(d.reward.ends_at)}.` : "Thanks for spreading the word. Keep sharing your link: your friends still get the free roundup.";
+    $("won-h").textContent = d.reward.active ? (d.reward.plan ? "Your next month is on us." : "Your free month is on.") : "You used your free month.";
+    $("won-p").textContent = d.reward.active ? d.reward.plan ? `Your next charge is ${day(d.reward.ends_at)}, a month later than before. Your alerts keep coming.` : `Instant alerts are on for you until ${day(d.reward.ends_at)}.` : "Thanks for spreading the word. Keep sharing your link: your friends still get a free week.";
     $("status").textContent = "";
   } else {
     const left = d.needed - n;
@@ -95,7 +95,7 @@ function show(d) {
   $("app").hidden = false;
 }
 if (!/^[a-z0-9]{4,16}$/.test(code)) {
-  note("Your personal invite link is at the bottom of every weekly roundup email. Open it from there to see your progress. Not subscribed yet? <a href=\"/#signup\">Get the free weekly roundup</a>.");
+  note("Your personal invite link is in your welcome email and at the bottom of every weekly roundup. Open it from there to see your progress. Not subscribed yet? <a href=\"/#signup\">Get the free weekly roundup</a>.");
 } else {
   // Nudge the hourly count along so friends who just confirmed show up (the server limits this to once per 5 minutes).
   fetch(API, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "sweep" }) }).catch(() => {}).finally(() =>

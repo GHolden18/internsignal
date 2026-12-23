@@ -94,7 +94,7 @@
   .picks span { display:block; padding:8px 14px; border:1px solid rgba(238,242,248,.4); border-radius:999px; font-size:14px; background:rgba(7,9,13,.45); }
   .picks input:checked + span { background:#eef2f8; border-color:#eef2f8; color:#07090d; font-weight:500; }
   .picks input:focus-visible + span { outline:3px solid #5b9bff; outline-offset:2px; }
-  #join-go { width:100%; margin-top:18px; padding:15px; font-size:13px; } #signup .after { margin-top:12px; font-size:13px; color:#b6c4d9; }
+  #join-go { width:100%; margin-top:18px; padding:15px; font-size:13px; } #signup .after { margin-top:12px; font-size:13px; color:#b6c4d9; } .after button { font:inherit; color:#cfe0ff; background:none; border:0; padding:0; text-decoration:underline; cursor:pointer; }
   .deal { margin-top:20px; padding:14px 16px; border:1px solid rgba(238,242,248,.35); border-radius:10px; background:rgba(7,9,13,.55); font-size:14.5px; line-height:1.5; } .deal[hidden] { display:none; }
   #signup .deal p { color:#eef2f8; } .deal label { display:flex; gap:10px; align-items:flex-start; margin-top:12px; cursor:pointer; }
   .deal input { flex:none; width:20px; height:20px; margin:1px 0 0; accent-color:#5b9bff; } .deal input:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; } .deal a { color:#a9c8ff; }
@@ -147,7 +147,7 @@
   .pr-sub { color:var(--muted); margin:-12px 0 22px; }
   .more .btn { background:var(--ink); }
   .invited { display:none; margin:0 0 14px; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; color:#cfe0ff; background:rgba(31,111,235,.22); border:1px solid rgba(91,155,255,.45); border-radius:6px; padding:9px 12px; max-width:560px; }
-  .invited b { color:#fff; font-weight:500; }
+  .invited b { color:#fff; font-weight:500; } #signup .invited { margin:14px 0 12px; }
   #signup #signup-msg { margin-top:14px; font-size:14px; color:#fecaca; } #signup-msg:empty { display:none; }
   .refer { display:none; margin:-28px 0 56px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 24px; grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr); gap:28px; align-items:center; }
   .refer h3 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:0; line-height:1.15; }
@@ -181,7 +181,6 @@
     </nav>
     <h1>Know the second<br>it opens.</h1>
     <p class="sub">New engineering internships and co-ops from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Try instant alerts free for 7 days, then $9.99 a month. Or get the free roundup every Monday.</p>
-    <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Join with your school email (.edu)</b> so it counts for them.</p>
     <div class="hbot">
       <div class="start">
         <button class="pill alerts" type="button" onclick="openSignup('week')">START MY FREE WEEK</button>
@@ -252,9 +251,9 @@
   <section class="refer" id="refer" aria-label="Invite friends">
     <h3>Invite 3 friends.<br>Get a month of instant alerts free.</h3>
     <ol>
-      <li><b>Grab your link.</b> It's at the bottom of every weekly roundup email.</li>
-      <li><b>Send it to friends.</b> They join free with their school email.</li>
-      <li><b>Three confirm, you're in.</b> A month of instant alerts starts on its own. Nothing to cancel.</li>
+      <li><b>Grab your link.</b> It's in your welcome email and every Monday roundup.</li>
+      <li><b>Send it to friends.</b> It opens their own free week. They join with their school email.</li>
+      <li><b>Three confirm, you're in.</b> Your next month is on us. On the free roundup? Alerts turn on for a month, no card.</li>
     </ol>
   </section>
 
@@ -291,6 +290,7 @@
   <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
     <button class="x" type="button" aria-label="Close" onclick="document.getElementById('join').close()">×</button>
     <h2 id="join-h">Start your free week.</h2>
+    <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Use your school email (.edu)</b> so it counts for them.</p>
     <p id="join-p">7 days of instant alerts, then $9.99 a month until you cancel.</p>
     <label class="el" for="email">Your email</label>
     <input id="email" type="email" name="email" placeholder="you@school.edu" autocomplete="email" required>
@@ -308,6 +308,7 @@
     <p id="signup-msg" role="alert"></p>
     <button class="pill alerts" id="join-go" type="submit">START MY FREE WEEK</button>
     <p class="after" id="join-after">Next: your card details, on Stripe's secure page. You also get the free Monday roundup.</p>
+    <p class="after" id="join-swap" hidden>Not ready for a card? <button type="button" onclick="openSignup('roundup')">Get the free Monday roundup</button>. It still counts for your friend.</p>
     <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html" target="_blank">Privacy</a></p>
   </form>
 </dialog>
@@ -315,7 +316,7 @@
 <script>
 const $id = x => document.getElementById(x);
 const picks = [...document.querySelectorAll("#picks input")];
-let plan = "week";
+let plan = "week", invitedBy = false; // invitedBy: this visit came through a friend's link
 function openSignup(which) {
   plan = which;
   const week = plan === "week";
@@ -323,6 +324,7 @@ function openSignup(which) {
   $id("join-p").textContent = week ? "7 days of instant alerts, then $9.99 a month until you cancel." : "New engineering internships and co-ops, one email every Monday.";
   $id("join-go").textContent = week ? "START MY FREE WEEK" : "GET THE FREE ROUNDUP";
   $id("join-after").hidden = !week;
+  $id("join-swap").hidden = !(week && invitedBy);
   $id("picks").hidden = $id("picks").disabled = $id("deal").hidden = !week;
   document.querySelectorAll("#deal .day").forEach(x => { x.textContent = new Date(Date.now() + 7 * 864e5).toLocaleDateString("en-US", { month: "long", day: "numeric" }); });
   $id("signup-msg").textContent = "";
@@ -450,7 +452,11 @@ const REF_API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/referral"
     if (!st.enabled) return;
     document.getElementById("refer").style.display = "grid";
     if (!code) return;
-    if (fromLink) document.getElementById("invited").style.display = "block";
+    if (fromLink) { // a friend's link goes straight to the free week
+      invitedBy = true;
+      document.getElementById("invited").style.display = "block";
+      if (!document.getElementById("join").open) openSignup("week");
+    }
     const form = document.getElementById("signup"), msg = document.getElementById("signup-msg");
     const plain = () => { localStorage.removeItem("is-ref"); form.target = "_self"; form.submit(); }; // normal signup, no invite credit
     form.addEventListener("submit", e => {

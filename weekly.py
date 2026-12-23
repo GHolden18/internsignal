@@ -95,7 +95,7 @@ if cfg.get("referrals"):
         "---",
         "",
         "**Get a month of instant alerts free.** Invite 3 friends. When they join with their school email, "
-        "your free month starts on its own.",
+        "your next month is on us. On the free roundup? Alerts turn on for a month, no card.",
         "",
         "Your invite link: https://internsignal.com/?ref={{ subscriber.referral_code }}",
         "",

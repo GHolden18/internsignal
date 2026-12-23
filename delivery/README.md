@@ -64,6 +64,15 @@ confirm their email. One free month per person, ever.
   `POST {action:"sweep"}` (hourly, `.github/workflows/referrals.yml`) marks confirmed friends as counted,
   starts free months (Buttondown tag `referral-month`, 30 days), ends them, and sends the two reward emails
   through Resend (unlocked; ending in 3 days with the $9.99 a month alerts link).
+- Someone on the $9.99 plan or in its free week gets the free month on the plan: the sweep moves the Stripe
+  subscription's `trial_end` one month past the current period with no proration, so the next charge lands a month
+  later. `metadata.referral_month` on the subscription stops a retry from adding a second month. Stripe's
+  `trial_will_end` then fires 3 days before the new date and `playbook-webhook` sends the reminder. People with no
+  plan, or a cancelled one, get the `referral-month` tag for 30 days instead.
+- Needs the secret `STRIPE_API_KEY`: a restricted key with only Subscriptions = Write. Without it, plan rewards wait.
+- `alter table public.referral_rewards add column if not exists stripe_subscription text;`
+- A friend's link opens the free-week pop-up. Starting the free week or confirming the roundup email both count.
+- The invite link is in the free-week and monthly welcome emails (`_shared/emails.ts`), so `invite-welcome` skips buyers.
 - Tables: `referrals`, `referral_rewards`, `referral_settings` (RLS on, no public access).
 - Switches, in `referral_settings`: `enabled` (site sections, joins, sweep), `emails_on` (reward emails).
   Both start false. `notify.py` sends instant alerts to `paid-season` OR `referral-month`.

@@ -46,6 +46,17 @@ export function judgeFriend(friendType: string | null, createdAt: string, now = 
   return "wait";
 }
 
+/** The same day next month, or the month's last day when it's shorter (Jan 31 -> Feb 28). Takes and returns Unix seconds. */
+export function plusMonth(sec: number): number {
+  const d = new Date(sec * 1000), day = d.getUTCDate();
+  d.setUTCDate(1); d.setUTCMonth(d.getUTCMonth() + 1);
+  d.setUTCDate(Math.min(day, new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)).getUTCDate()));
+  return Math.floor(d.getTime() / 1000);
+}
+
+export const inviteLink = (code: string, src: string) => `https://internsignal.com/?ref=${code.toLowerCase()}&src=${src}`;
+export const progressLink = (code: string) => `https://internsignal.com/invite.html?ref=${code.toLowerCase()}`;
+
 export function addDays(iso: string | number, days: number): string {
   return new Date(new Date(iso).getTime() + days * 864e5).toISOString();
 }

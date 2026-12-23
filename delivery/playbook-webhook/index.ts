@@ -34,7 +34,7 @@ async function sendEmail(to: string, e: { subject: string; html: string; text: s
   return r.ok;
 }
 
-type Alerts = { status: "on" | "failed"; subId?: string };
+type Alerts = { status: "on" | "failed"; subId?: string; code?: string };
 /** Make sure the buyer is an active subscriber tagged paid-season, with the fields they picked (null = didn't say, keep what they have). */
 async function turnOnAlerts(email: string, picks: string[] | null = null): Promise<Alerts> {
   const key = env("BUTTONDOWN_API_KEY");
@@ -59,7 +59,8 @@ async function turnOnAlerts(email: string, picks: string[] | null = null): Promi
     }
   }
   if (!r.ok) { console.error("buttondown failed", r.status, await r.text()); return { status: "failed" }; }
-  return { status: "on", subId: (await r.json().catch(() => ({}))).id };
+  const sub = await r.json().catch(() => ({}));
+  return { status: "on", subId: sub.id, code: sub.referral_code || undefined };
 }
 
 /** Tell the owner when a paid buyer's alerts couldn't be turned on, so a person can add them. */
@@ -110,7 +111,10 @@ async function trialEnding(sub: { id: string; trial_end?: number | null; cancel_
   if (error) { console.error(error); return json({ error: "db" }, 500); } // Stripe retries
   if (!row) { console.error("trial ending, but no order for", sub.id); return json({ ignored: "unknown subscription" }); }
   if (row.trial_reminded_at) return json({ ok: true, duplicate: true });
-  if (!(await sendEmail(row.email, trialEndingEmail(new Date(sub.trial_end * 1000).toISOString())))) return json({ error: "email" }, 500);
+  // Inviting 3 friends moves the first charge back a month (the referral function). Ignore a notice about the old date.
+  const { data: reward } = await db.from("referral_rewards").select("ends_at").eq("stripe_subscription", sub.id).maybeSingle();
+  if (reward && Date.parse(reward.ends_at) - sub.trial_end * 1000 > 864e5) return json({ ignored: "charge was moved back" });
+  if (!(await sendEmail(row.email, trialEndingEmail(new Date(sub.trial_end * 1000).toISOString(), reward ? "month" : "week")))) return json({ error: "email" }, 500);
   await db.from("playbook_orders").update({ trial_reminded_at: new Date().toISOString() }).eq("id", row.id);
   return json({ ok: true, reminded: sub.id });
 }
@@ -167,7 +171,9 @@ Deno.serve(async (req) => {
   if (error) { console.error(error); return json({ error: "db" }, 500); }
 
   const link = hasPlaybook ? `${env("SUPABASE_URL")}/functions/v1/playbook-download?t=${token}` : null;
-  if (!(await sendEmail(email, trialEnds ? trialEmail(trialEnds, on?.subId) : buyerEmail(product, link, LINK_DAYS)))) return json({ error: "email" }, 500); // Stripe retries
+  const { data: inv } = await db.from("referral_settings").select("enabled").eq("id", 1).maybeSingle();
+  const code = inv?.enabled ? on?.code : undefined;
+  if (!(await sendEmail(email, trialEnds ? trialEmail(trialEnds, on?.subId, code) : buyerEmail(product, link, LINK_DAYS, code)))) return json({ error: "email" }, 500); // Stripe retries
   await db.from("playbook_orders").update({ emailed_at: new Date().toISOString() }).eq("id", saved.id);
   if (alerts === "failed") { await warnOwner(email, product, s.id); return json({ error: "alerts" }, 500); } // Stripe retries the alerts step
   return json({ ok: true, product, alerts });
