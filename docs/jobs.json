@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:26Z",
+ "updated": "2026-12-23T01:51Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -58943,20 +58943,6 @@
    "ck": "palantir",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-05-11T00:00Z"
-  },
-  {
-   "id": "ab:heron-power:7c3f30a6-f806-4bf5-a94c-cb4dece20cb2",
-   "title": "Intern, System Integration & Test Automation (Spring 2027)",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/7c3f30a6-f806-4bf5-a94c-cb4dece20cb2",
-   "posted": "2026-05-11",
-   "posted_at": "2026-05-11T20:18:55.064+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-05-11T00:00Z"
   },
