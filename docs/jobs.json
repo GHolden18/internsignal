@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T21:24Z",
+ "updated": "2026-12-23T21:42Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "ab:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
+   "title": "Data Engineer Intern",
+   "location": "Weave - Headquarters (Lehi, UT)",
+   "url": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T21:37:53.361+00:00",
+   "company": "Weave",
+   "ck": "weave",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T21:42Z"
+  },
   {
    "id": "ab:mistral.ai:c8beaf12-675c-4b63-a07c-8bad9260c08c",
    "title": "Applied Scientist (Internship), EMEA",

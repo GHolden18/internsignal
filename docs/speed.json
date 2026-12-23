@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 243,
+ "postings_measured": 244,
  "median_min": 3,
  "p90_min": 304,
  "within_60_min_pct": 70,
@@ -103,9 +103,10 @@
   "Warp Sciences": 1,
   "Wavestone": 39,
   "Waymo": 0,
+  "Weave": 4,
   "Western Digital": 116,
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T21:24Z"
+ "updated": "2026-12-23T21:42Z"
 }
