@@ -1,7 +1,49 @@
 {
- "updated": "2026-12-23T19:01Z",
+ "updated": "2026-12-23T19:04Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "sr:Wavestone1:744000168801429",
+   "title": "Internship Summer 2027 - Undergraduate Level (Data & AI)",
+   "location": "Pittsburgh, PA, US",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168801429",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T19:03:11.369Z",
+   "company": "Wavestone",
+   "ck": "wavestone1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T19:04Z"
+  },
+  {
+   "id": "sr:Wavestone1:744000168797987",
+   "title": "Internship Summer 2027 - Undergraduate Level  (Cybersecurity)",
+   "location": "Pittsburgh, PA, US",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168797987",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T18:25:22.345Z",
+   "company": "Wavestone",
+   "ck": "wavestone1",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-23T19:04Z"
+  },
+  {
+   "id": "sr:Wavestone1:744000168796729",
+   "title": "Internship Summer 2027 - Graduate Level (Business Consulting)",
+   "location": "Pittsburgh, PA, US",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168796729",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T18:08:20.850Z",
+   "company": "Wavestone",
+   "ck": "wavestone1",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-23T19:04Z"
+  },
   {
    "id": "ab:overviewenergy:a2bac66b-8d74-4f76-963c-2d193c1b4263",
    "title": "Space Systems Intern",
