@@ -35,7 +35,7 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
     text: `You're on the InternSignal list. The free roundup of new engineering internships and co-ops comes every Monday.\n\n` + (weekEnds
       ? `Instant alerts are on for you, free, until ${day}. You'll get an email when we spot a new role, usually within minutes of it opening. No card, and it ends on its own.\n\nYou'll hear about: ${about}.\n${change}: ${fields}\n\n`
       : hasAlerts ? "" : `Don't want to wait for Monday? Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime:\n${alerts}\n\n`)
-      + `Know other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free. It starts on its own and there's nothing to cancel.\n\nSee who's joined: ${progress}`,
+      + `Know other engineering students hunting for internships? Send them your invite link:\n${link}\n\nWhen 3 of them join with their school email and confirm it, you get a month of instant alerts free. On the paid plan? Your next month is on us. On the free roundup? Alerts turn on for a month, no card.\n\nSee who's joined: ${progress}`,
     html: `<div style="font:16px/1.6 Inter,Arial,sans-serif;color:#0f172a;max-width:560px">
 <p style="font-size:22px;font-weight:700;margin:0 0 12px">You're in.</p>
 ` + (weekEnds
@@ -46,7 +46,7 @@ export function inviteEmail(code: string, subId: string, picks: string[], weekEn
 `
       : `<p>The free roundup of new engineering internships and co-ops comes every Monday.</p>
 ` + (hasAlerts ? "" : `<p><b>Don't want to wait for Monday?</b> Instant alerts email you when we spot a new role, usually within minutes of it opening. $9.99 a month, cancel anytime. <a href="${alerts}" style="color:#1f6feb">Get instant alerts</a></p>
-`)) + `<p style="margin-top:28px"><b>Invite 3 friends, get a month of instant alerts free.</b> It starts when 3 engineering students join with their school email and confirm it. Nothing to cancel.</p>
+`)) + `<p style="margin-top:28px"><b>Invite 3 friends, get a month of instant alerts free.</b> It starts when 3 engineering students join with their school email and confirm it. On the paid plan, your next month is on us. On the free roundup, alerts turn on for a month, no card.</p>
 <p style="margin:18px 0 6px;color:#475569;font-size:14px">Your invite link</p>
 <p style="margin:0 0 18px"><a href="${link}" style="font-family:Menlo,Consolas,monospace;color:#1f6feb">internsignal.com/?ref=${code}</a></p>
 <p><a href="${progress}" style="color:#1f6feb">See who's joined</a></p>
@@ -103,6 +103,8 @@ async function handler(req: Request): Promise<Response> {
   const picks = parsePicks(s.metadata?.fields);
   const e = inviteEmail(String(s.referral_code).toLowerCase(), s.id ?? id, picks, await setUpAlerts({ ...s, id: s.id ?? id }, picks, s.metadata?.plan === "week"),
     OTHER_ALERT_TAGS.some((t) => (s.tags ?? []).includes(t)));
+  // Buyers already got their invite link in the welcome email from playbook-webhook.
+  if ((s.tags ?? []).includes("paid-season")) return json({ skipped: "buyer email has the link" });
   const sent = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env("RESEND_API_KEY")}`, "Content-Type": "application/json" },
