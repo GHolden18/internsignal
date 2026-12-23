@@ -20,7 +20,7 @@
   a { color:#1b66dc; }
   .picks { border:0; margin:28px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:10px; }
   .picks legend { padding:0; margin:0 0 12px; font-weight:600; }
-  .picks label { position:relative; }
+  .picks label { position:relative; } .picks h2 { flex-basis:100%; margin:14px 0 0; font-size:17px; letter-spacing:-.01em; }
   .picks input { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:pointer; }
   .picks span { display:block; padding:10px 16px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; color:#0f172a; font-size:15px; }
   .picks input:checked + span { background:#1f6feb; border-color:#1f6feb; color:#fff; }
@@ -38,16 +38,21 @@
   <h1>Pick your fields.</h1>
   <p id="state">Loading your settings…</p>
   <form id="f" hidden>
-    <fieldset class="picks"><legend>What do you want alerts for?</legend><label><input type="checkbox" value="all"><span>All fields</span></label><label><input type="checkbox" value="mechanical"><span>Mechanical</span></label><label><input type="checkbox" value="electrical"><span>Electrical</span></label><label><input type="checkbox" value="aerospace"><span>Aerospace</span></label><label><input type="checkbox" value="software"><span>Software</span></label><label><input type="checkbox" value="systems"><span>Systems &amp; test</span></label><label><input type="checkbox" value="industrial"><span>Industrial</span></label><label><input type="checkbox" value="civil"><span>Civil</span></label><label><input type="checkbox" value="chemical"><span>Chemical</span></label><label><input type="checkbox" value="biomedical"><span>Biomedical</span></label><label><input type="checkbox" value="nuclear"><span>Nuclear</span></label><label><input type="checkbox" value="engineering"><span>General (any major)</span></label></fieldset>
+    <fieldset class="picks"><legend>What do you want alerts for?</legend></fieldset>
     <p class="muted" id="hint"></p>
     <button type="submit" id="save">Save my fields</button>
     <p id="msg" role="status"></p>
   </form>
   <p class="muted">This changes instant alerts only. The free Monday roundup covers every field. This link is private to you, so don't forward it.</p>
 </main>
+<script src="/majors.js"></script>
 <script>
 const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/alerts";
-const $ = id => document.getElementById(id), boxes = [...document.querySelectorAll(".picks input")];
+const $ = id => document.getElementById(id);
+const box = (v, label) => `<label><input type="checkbox" value="${v}"><span>${label.replace("&", "&amp;")}</span></label>`;
+// Picking nothing means every engineering field: that is what everyone who joined before Dec 23, 2026 signed up for.
+document.querySelector(".picks").insertAdjacentHTML("beforeend", box("all", "Every engineering field") + FIELD_GROUPS.map(([g, ks]) => `<h2>${g}</h2>` + ks.map(k => box(k, FIELDS[k])).join("")).join(""));
+const boxes = [...document.querySelectorAll(".picks input")];
 const s = new URLSearchParams(location.search).get("s") || "";
 const hint = () => { const n = boxes.filter(b => b.checked && b.value !== "all").length; $("hint").textContent = n ? "You'll only hear about the " + (n === 1 ? "field" : n + " fields") + " you picked." : "You'll hear about every engineering field."; };
 function show(d) {

@@ -76,7 +76,7 @@ function show(d) {
   const url = "https://internsignal.com/?ref=" + code;
   $("link").value = url;
   $("copy").onclick = () => navigator.clipboard.writeText(url).then(() => { $("copy").textContent = "Copied"; setTimeout(() => $("copy").textContent = "Copy", 1600); });
-  $("text").href = "sms:?&body=" + encodeURIComponent("New engineering internships and co-ops from 2,000+ company job boards, checked every few minutes. Try instant alerts free for a week, or get the free Monday roundup: " + url);
+  $("text").href = "sms:?&body=" + encodeURIComponent("New internships and co-ops from 2,000+ company job boards, checked every few minutes. Try instant alerts free for a week, or get the free Monday roundup: " + url);
   const n = Math.min(d.counted, d.needed), p = d.pending;
   $("slots").innerHTML = Array.from({ length: d.needed }, (_, i) => {
     if (i < n) return `<div class="slot done"><b>0${i + 1}</b><span>Joined and confirmed</span></div>`;

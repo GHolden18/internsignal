@@ -28,10 +28,10 @@ export function buyerEmail(product: string, link: string | null, linkDays = 7, c
     const intro = product === "season" ? "Thanks for buying. " : "";
     parts.push(`<div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">${product === "bundle" ? "Your season of instant alerts is on too." : "Season of instant alerts"}</p>
-<p style="margin:0">${intro}When a new engineering internship or co-op opens at a company we track, we'll email this address. No confirmation step needed. Your pass covers this recruiting season, with no auto-renewal.</p></div>
+<p style="margin:0">${intro}When a new internship or co-op opens at a company we track, we'll email this address. No confirmation step needed. Your pass covers this recruiting season, with no auto-renewal.</p></div>
 <p style="margin:0 0 16px;color:#5b6475;font-size:14px">Watch for emails from InternSignal, and add the sender to your contacts so alerts don't land in spam.</p>`);
     text.push(product === "bundle" ? "Your season of instant alerts is on too." : "Your season of instant alerts is on.",
-      "When a new engineering internship or co-op opens at a company we track, we'll email this address. No confirmation step needed. No auto-renewal.", "");
+      "When a new internship or co-op opens at a company we track, we'll email this address. No confirmation step needed. No auto-renewal.", "");
   }
   text.push("Questions? Reply to this email.", "", "InternSignal by Calstead Studios · internsignal.com");
   const html = `<!doctype html><html><body style="margin:0;background:#f5f7fb;font-family:Inter,Arial,sans-serif;color:#0b1220">
@@ -60,12 +60,12 @@ ${inner}
 const invite = (code: string | undefined, src: string) => code ? {
   html: `<div style="margin:0 0 16px;padding:16px;border:1px solid #dbe3ef;background:#fff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">Invite 3 friends and your next month is on us</p>
-<p style="margin:0 0 10px">When 3 engineering students join with your link, using their school email, and confirm, we move your next charge back a month.</p>
+<p style="margin:0 0 10px">When 3 students join with your link, using their school email, and confirm, we move your next charge back a month.</p>
 <p style="margin:0 0 4px;color:#5b6475;font-size:14px">Your invite link</p>
 <p style="margin:0 0 10px"><a href="${esc(inviteLink(code, src))}" style="font-family:Menlo,Consolas,monospace;color:#1F6FEB">internsignal.com/?ref=${code.toLowerCase()}</a></p>
 <p style="margin:0"><a href="${progressLink(code)}" style="color:#1F6FEB">See who's joined</a></p></div>
 `,
-  text: ["Invite 3 friends and your next month is on us. When 3 engineering students join with your link, using their school email, and confirm, we move your next charge back a month.",
+  text: ["Invite 3 friends and your next month is on us. When 3 students join with your link, using their school email, and confirm, we move your next charge back a month.",
     "Your invite link: " + inviteLink(code, src), "See who's joined: " + progressLink(code), ""],
 } : { html: "", text: [] };
 
@@ -73,14 +73,14 @@ const invite = (code: string | undefined, src: string) => code ? {
 export function monthlyEmail(code?: string) {
   const inv = invite(code, "email-monthly");
   const heading = "Your instant alerts are on.";
-  const inner = `<p style="margin:0 0 16px">Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes. No confirmation step needed.</p>
+  const inner = `<p style="margin:0 0 16px">Thanks for subscribing. When a new internship or co-op opens at a company we track, we'll email this address within minutes. No confirmation step needed.</p>
 <div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">$9.99 a month, cancel anytime</p>
 <p style="margin:0">Your plan renews each month until you cancel. To cancel or update your card, go to <a href="${PORTAL}" style="color:#1F6FEB">your account page</a> and log in with this email. Alerts keep coming until the end of the month you've paid for.</p>
 <p style="margin:10px 0 0"><b>Unsubscribing from our emails doesn't cancel your plan.</b> It stops the alerts, but you'd still be charged until you cancel on your account page.</p></div>
 ${inv.html}<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sender to your contacts so alerts don't land in spam.</p>`;
   const text = [heading, "",
-    "Thanks for subscribing. When a new engineering internship or co-op opens at a company we track, we'll email this address within minutes.", "",
+    "Thanks for subscribing. When a new internship or co-op opens at a company we track, we'll email this address within minutes.", "",
     "$9.99 a month, renews monthly until you cancel. Cancel or update your card anytime: " + PORTAL + " (log in with this email).", "",
     "Unsubscribing from our emails doesn't cancel your plan. It stops the alerts, but you'd still be charged until you cancel on your account page.", "", ...inv.text,
     "Questions? Reply to this email.", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
@@ -93,7 +93,7 @@ export function trialEmail(endsAt: string, subId?: string, code?: string) {
   const inv = invite(code, "email-trial");
   const day = fmtDate(endsAt), heading = "Your free week is on.";
   const fields = subId ? `https://internsignal.com/fields.html?s=${subId}` : null;
-  const inner = `<p style="margin:0 0 16px">When a new engineering internship or co-op opens at a company we track, we'll email this address, usually within minutes. There's nothing to confirm.</p>
+  const inner = `<p style="margin:0 0 16px">When a new internship or co-op opens at a company we track, we'll email this address, usually within minutes. There's nothing to confirm.</p>
 <p style="margin:0 0 16px"><b>See your matches:</b> <a href="${ACCOUNT}" style="color:#1F6FEB">log in to your account</a> with this email. There's no password: we email you a link when you log in.</p>
 <div style="margin:0 0 16px;padding:16px;border-left:3px solid #1F6FEB;background:#eef4ff;border-radius:6px">
 <p style="margin:0 0 6px;font-weight:600">Free until ${day}, then $9.99 a month</p>
@@ -104,7 +104,7 @@ export function trialEmail(endsAt: string, subId?: string, code?: string) {
 ` + (fields ? `<p style="margin:0 0 16px">Too many, or the wrong kind? <a href="${esc(fields)}" style="color:#1F6FEB">Change your fields</a> anytime.</p>
 ` : "")
     + inv.html + `<p style="margin:0 0 16px;color:#5b6475;font-size:14px">Add the sender to your contacts so alerts don't land in spam.</p>`;
-  const text = [heading, "", "When a new engineering internship or co-op opens at a company we track, we'll email this address, usually within minutes.", "",
+  const text = [heading, "", "When a new internship or co-op opens at a company we track, we'll email this address, usually within minutes.", "",
     `See your matches: ${ACCOUNT} (log in with this email; there's no password, we email you a link).`, "",
     `Free until ${day}, then $9.99 a month. You haven't been charged. On ${day} your card will be charged $9.99 plus any sales tax, and again each month until you cancel. We'll email you 3 days before the first charge.`, "",
     `Don't want to keep it? Cancel online before ${day} and you won't pay anything: ${PORTAL} (log in with this email).`, "",

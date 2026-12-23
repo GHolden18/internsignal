@@ -125,7 +125,7 @@ alter table public.playbook_orders add column if not exists trial_ends_at timest
 Offered Dec 22-23, 2026 only. The site no longer starts these; the code stays so people who signed up for one still get it.
 Once `free_weeks` has no open rows, `free_week_settings.enabled` can go off.
 The form sends the choice as `metadata__plan` = `week` or `roundup`; only `week` starts one. Everyone can choose which
-engineering fields they hear about.
+fields they hear about.
 
 - Picks: the signup form sends `metadata__fields` ("mechanical,aerospace"). On confirm, `invite-welcome` turns them
   into Buttondown tags `f-mechanical`, `f-aerospace`, and so on. No `f-` tag means every field. People change

@@ -1,9 +1,9 @@
 """Build search-friendly pages from the live feed (docs/jobs.json).
 
 Writes, under docs/:
-  internships/index.html                 every company with open engineering roles
+  internships/index.html                 every company with open roles
   internships/<company key>/index.html   "Is <Company> hiring interns right now?" with the open roles
-  internships/field/<field>/index.html   open roles in one engineering field
+  internships/field/<field>/index.html   open roles in one field
   internships/field/<field>/<term>/       one field in one term ("Aerospace engineering internships, Summer 2027")
   internships/<term>/index.html          one term, all fields ("summer-2027")
   internships/state/<state>/index.html   open roles in one US state
@@ -19,21 +19,13 @@ import json
 import os
 import re
 
+from fields import LABEL as FIELDS, NOUN
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
 OUT = os.path.join(DOCS, "internships")
 SITE = "https://internsignal.com"
 
-FIELDS = {
-    "aerospace": "Aerospace", "mechanical": "Mechanical", "electrical": "Electrical",
-    "software": "Software", "systems": "Systems and test", "industrial": "Industrial",
-    "civil": "Civil", "chemical": "Chemical", "biomedical": "Biomedical", "nuclear": "Nuclear",
-    "engineering": "General engineering",
-}
-FIELD_NOUN = {  # "Mechanical engineering internships"
-    "systems": "Systems and test engineering", "software": "Software engineering", "engineering": "General engineering",
-}
-TAGGED = {"aerospace", "mechanical", "electrical", "software", "systems", "industrial", "civil", "engineering"}  # have tag colours
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
@@ -145,7 +137,7 @@ def state_slug(code):
     return re.sub(r"[^a-z0-9]+", "-", STATES[code].lower()).strip("-")
 
 
-def eng_fields(j):
+def fields_of(j):
     return [f for f in j.get("fields", []) if f in FIELDS]
 
 
@@ -197,8 +189,8 @@ def page(path, title, desc, h1, lab, body, index=True):
 {body}
 <section class="cta">
   <div>
-    <h2>Get new engineering internships every Monday</h2>
-    <p>A free weekly roundup of internships and co-ops that just opened on company job boards. Built for engineering students by a student who's landed these internships.</p>
+    <h2>Get new internships every Monday</h2>
+    <p>A free weekly roundup of internships and co-ops that just opened on company job boards. For every major, built by a student with two NASA internships and a defense-industry return offer.</p>
   </div>
   <form action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
     <input type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
@@ -226,9 +218,8 @@ def rows(jobs):
             tags.append('<span class="tag t-coop">Co-op</span>')
         if term(j):
             tags.append(f'<span class="tag t-term">{e(term(j))}</span>')
-        for f in eng_fields(j):
-            cls = f" t-{f}" if f in TAGGED else ""
-            tags.append(f'<span class="tag{cls}">{e(FIELDS[f])}</span>')
+        for f in fields_of(j):
+            tags.append(f'<span class="tag t-{f}">{e(FIELDS[f])}</span>')
         out.append(
             f'<div class="row"><div><a class="go" href="{e(j.get("url"))}" target="_blank" rel="noopener nofollow">'
             f'<b>{e(j.get("title"))}</b></a><div class="tags">{"".join(tags)}</div>'
@@ -259,7 +250,7 @@ def main():
     as_of = day(today)
     tracked = feed.get("tracked") or 2000
 
-    jobs = [j for j in feed.get("jobs", []) if eng_fields(j) and KEY_OK.match(str(j.get("ck", "")))]
+    jobs = [j for j in feed.get("jobs", []) if KEY_OK.match(str(j.get("ck", "")))]
     jobs.sort(key=seen, reverse=True)
 
     # URL slug from the company's name ("Rocket Lab" -> rocket-lab); the scanner's key breaks ties.
@@ -294,7 +285,7 @@ def main():
             old_names[k] = k
 
     # Companies that share a field, for "related" links.
-    co_fields = {k: {f for j in v for f in eng_fields(j)} for k, v in by_co.items()}
+    co_fields = {k: {f for j in v for f in fields_of(j)} for k, v in by_co.items()}
     ranked = sorted(by_co, key=lambda k: (-len(by_co[k]), names[k].lower()))
 
     sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/start/", today), (f"{SITE}/internships/", today)]
@@ -305,7 +296,7 @@ def main():
         n = len(lst)
         fcount = {}
         for j in lst:
-            for f in eng_fields(j):
+            for f in fields_of(j):
                 fcount[f] = fcount.get(f, 0) + 1
         top = sorted(fcount, key=lambda f: -fcount[f])
         field_links = " · ".join(f'<a href="/internships/field/{f}/">{e(FIELDS[f])} ({fcount[f]})</a>' for f in top)
@@ -315,23 +306,24 @@ def main():
         newest = seen(lst[0])
         coops = sum(1 for j in lst if is_coop(j))
         facts = [
-            f"<li><b>{n}</b> engineering internship{'s' if n != 1 else ''} and co-op{'s' if n != 1 else ''} open at {e(co)} as of {e(as_of)}.</li>",
+            f"<li><b>{n}</b> internship{'s' if n != 1 else ''} and co-op{'s' if n != 1 else ''} open at {e(co)} as of {e(as_of)}.</li>",
             f"<li>Newest opened {e(day(newest))}.</li>",
         ]
         if coops:
             facts.append(f"<li>{coops} of them {'are co-ops' if coops != 1 else 'is a co-op'}.</li>")
-        facts.append(f"<li>Fields: {field_links}.</li>")
+        if field_links:
+            facts.append(f"<li>Fields: {field_links}.</li>")
         body = (
-            f'<p class="lead" data-company="{e(co)}">Yes. {e(co)} has <b>{n}</b> engineering internship and co-op posting{"s" if n != 1 else ""} open right now. '
+            f'<p class="lead" data-company="{e(co)}">Yes. {e(co)} has <b>{n}</b> internship and co-op posting{"s" if n != 1 else ""} open right now. '
             f"InternSignal checks {e(co)}'s public job board every few minutes, one of {int(tracked):,} company boards it watches. Each listing links to the posting on {e(co)}'s own site.</p>"
             f'<ul class="facts">{"".join(facts)}</ul>'
             f'<h2>Open {e(co)} internships</h2>{rows(lst)}'
-            + (f'<h2>Similar companies hiring {e(FIELDS[main_f].lower())} interns</h2><div class="rel">{rel_html}</div>' if rel_html else "")
+            + (f'<h2>Similar companies hiring {e(NOUN[main_f])} interns</h2><div class="rel">{rel_html}</div>' if rel_html else "")
         )
         write(f"internships/{k}/index.html", page(
             f"/internships/{k}/",
             f"{co} internships open now ({n}) · InternSignal",
-            f"{n} {co} engineering internship and co-op postings open as of {as_of}, checked every few minutes. Free weekly roundup of new engineering internships.",
+            f"{n} {co} internship and co-op postings open as of {as_of}, checked every few minutes. Free weekly roundup of new internships.",
             f"Is {co} hiring interns right now?",
             f"{co.upper()} · UPDATED {as_of.upper()}",
             body,
@@ -341,12 +333,12 @@ def main():
     # ---- companies with nothing open (kept, not indexed) ----
     for k, co in old_names.items():
         body = (
-            f'<p class="lead" data-company="{e(co)}">Not right now. {e(co)} has no engineering internships or co-ops open on its job board as of {e(as_of)}. '
+            f'<p class="lead" data-company="{e(co)}">Not right now. {e(co)} has no internships or co-ops open on its job board as of {e(as_of)}. '
             f"InternSignal keeps checking it every few minutes. Join the free weekly roundup to hear when new roles open, or browse <a href=\"/internships/\">companies hiring now</a>.</p>"
         )
         write(f"internships/{k}/index.html", page(
             f"/internships/{k}/", f"{co} internships · InternSignal",
-            f"{co} has no engineering internships open right now. Get new ones in a free weekly roundup.",
+            f"{co} has no internships open right now. Get new ones in a free weekly roundup.",
             f"Is {co} hiring interns right now?", f"{co.upper()} · UPDATED {as_of.upper()}", body, index=False,
         ))
 
@@ -366,11 +358,11 @@ def main():
     # ---- field pages ----
     field_n = {}
     for f, label in FIELDS.items():
-        lst = [j for j in jobs if f in eng_fields(j)]
+        lst = [j for j in jobs if f in fields_of(j)]
         if not lst:
             continue
         field_n[f] = len(lst)
-        noun = FIELD_NOUN.get(f, f"{label} engineering")
+        noun = NOUN[f][:1].upper() + NOUN[f][1:]
         cos = {}
         for j in lst:
             cos[slug_of[j["ck"]]] = cos.get(slug_of[j["ck"]], 0) + 1
@@ -432,14 +424,14 @@ def main():
     term_n, field_terms = {}, {}
     for k in sorted(by_term, key=lambda k: (k[-4:], SEASON_START[k.split("-")[0]])):
         lst, tl = by_term[k], term_label(k)
-        if listing_page(f"/internships/{k}/", lst, f"{tl.lower()} engineering internships and co-ops",
-                        f"{tl} engineering internships", f"{tl.upper()} · UPDATED {as_of.upper()}"):
+        if listing_page(f"/internships/{k}/", lst, f"{tl.lower()} internships and co-ops",
+                        f"{tl} internships", f"{tl.upper()} · UPDATED {as_of.upper()}"):
             term_n[k] = len(lst)
         for f, label in FIELDS.items():
-            fl = [j for j in lst if f in eng_fields(j)]
+            fl = [j for j in lst if f in fields_of(j)]
             if len(fl) < 5:
                 continue
-            noun = FIELD_NOUN.get(f, f"{label} engineering")
+            noun = NOUN[f][:1].upper() + NOUN[f][1:]
             listing_page(f"/internships/field/{f}/{k}/", fl, f"{noun.lower()} internships for {tl.lower()}",
                          f"{noun} internships, {tl}", f"{label.upper()} · {tl.upper()} · UPDATED {as_of.upper()}",
                          extra_lead=f'See <a href="/internships/field/{f}/">every {e(noun.lower())} internship</a> or <a href="/internships/{k}/">every {e(tl)} role</a>. ')
@@ -456,8 +448,8 @@ def main():
         if len(lst) < 3:
             continue
         name = STATES[st]
-        if listing_page(f"/internships/state/{state_slug(st)}/", lst, f"engineering internships and co-ops in {name}",
-                        f"Engineering internships in {name}", f"{name.upper()} · UPDATED {as_of.upper()}"):
+        if listing_page(f"/internships/state/{state_slug(st)}/", lst, f"internships and co-ops in {name}",
+                        f"Internships in {name}", f"{name.upper()} · UPDATED {as_of.upper()}"):
             state_n[st] = len(lst)
 
     # ---- all companies ----
@@ -471,7 +463,7 @@ def main():
         for ch, ks in sorted(letters.items())
     )
     body = (
-        f'<p class="lead">{len(jobs):,} engineering internships and co-ops are open at {len(by_co):,} companies as of {e(as_of)}. '
+        f'<p class="lead">{len(jobs):,} internships and co-ops are open at {len(by_co):,} companies as of {e(as_of)}. '
         f"InternSignal checks {int(tracked):,} company job boards every few minutes. Pick a field or a company.</p>"
         f'<h2>By field</h2><div class="rel">{field_html}</div>'
         + (f'<h2>By term</h2><div class="rel">' + "".join(f'<a href="/internships/{k}/">{e(term_label(k))} <span>{n:,}</span></a>' for k, n in term_n.items()) + "</div>" if term_n else "")
@@ -479,9 +471,9 @@ def main():
         + f'<h2>By company</h2>{az}'
     )
     write("internships/index.html", page(
-        "/internships/", f"Engineering internships open now, by company ({len(by_co):,} companies) · InternSignal",
-        f"{len(jobs):,} engineering internships and co-ops open at {len(by_co):,} companies, by field and company. Updated {as_of}.",
-        "Engineering internships open right now", f"UPDATED {as_of.upper()}", body,
+        "/internships/", f"Internships open now, by company ({len(by_co):,} companies) · InternSignal",
+        f"{len(jobs):,} internships and co-ops open at {len(by_co):,} companies, by field and company. Updated {as_of}.",
+        "Internships open right now", f"UPDATED {as_of.upper()}", body,
     ))
 
     # ---- sitemap, robots, llms.txt ----
@@ -494,23 +486,23 @@ def main():
     llms = [
         "# InternSignal",
         "",
-        "> InternSignal lists engineering internships and co-ops the moment they open on company job boards. "
+        "> InternSignal lists internships and co-ops for every major the moment they open on company job boards. "
         f"It checks {int(tracked):,} company job boards every few minutes and sends a free weekly roundup by email. "
-        "It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. "
+        "It also publishes The Internship Playbook for free, a step-by-step guide to landing internships, written by a student with two NASA internships and a defense-industry return offer. "
         f"Paid option: an account ({SITE}/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. "
         "Free for 7 days, then $9.99 a month until cancelled.",
         "",
-        f"As of {as_of}: {len(jobs):,} engineering internships and co-ops open at {len(by_co):,} companies.",
+        f"As of {as_of}: {len(jobs):,} internships and co-ops open at {len(by_co):,} companies.",
         "",
         "## Open internships by field",
-        *[f"- [{FIELD_NOUN.get(f, FIELDS[f] + ' engineering')} internships]({SITE}/internships/field/{f}/): {field_n[f]:,} open" for f in sorted(field_n, key=lambda f: -field_n[f])],
+        *[f"- [{NOUN[f][:1].upper() + NOUN[f][1:]} internships]({SITE}/internships/field/{f}/): {field_n[f]:,} open" for f in sorted(field_n, key=lambda f: -field_n[f])],
         "",
-        "## Companies with the most open engineering internships",
+        "## Companies with the most open internships",
         *[f"- [{names[k]}]({SITE}/internships/{k}/): {len(by_co[k])} open" for k in top_cos],
         "",
         "## More",
-        f"- [The Internship Playbook (free): how to land an engineering internship]({SITE}/playbook/)",
-        f"- [Every company hiring engineering interns now]({SITE}/internships/)",
+        f"- [The Internship Playbook (free): how to land an internship]({SITE}/playbook/)",
+        f"- [Every company hiring interns now]({SITE}/internships/)",
         f"- [Live feed of open roles]({SITE}/)",
         f"- [Free weekly roundup signup]({SITE}/?start=roundup)",
         f"- [Raw feed of open postings (JSON)]({SITE}/jobs.json)",

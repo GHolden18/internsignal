@@ -33,7 +33,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-from fields import SAYS_INTERN, is_intern, tag_fields
+from fields import is_intern, tag_fields
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 UA = "Mozilla/5.0 (compatible; internship-alerts/0.1)"
@@ -49,6 +49,8 @@ _host_locks, _host_last = {}, {}
 _host_guard = threading.Lock()
 _local = threading.local()  # _local.full: skip the ETag for this thread's current company
 
+
+COUNTED_BEFORE = re.compile(r"\b(?:intern|interns|internship|co-?op|summer 20\d\d)\b", re.I)
 
 def host_wait(host, gap):
     """Space requests to one host by at least `gap` seconds, across threads."""
@@ -401,8 +403,8 @@ def main():
                 # A company's first scan is a seed for that company: its backlog isn't "new",
                 # so it isn't alerted and is dated by the company's own posting date.
                 first_scan = args.seed or c["key"] not in scanned or (
-                    # A title we only started counting (Summer Analyst, Law Clerk) that has been up for days isn't news.
-                    not SAYS_INTERN.search(p["title"]) and (p.get("posted") or "9") < two_days_ago)
+                    # A title we only started counting on Dec 23, 2026 (Internships, Law Clerk) that has been up for days isn't news.
+                    not COUNTED_BEFORE.search(p["title"]) and (p.get("posted") or "9") < two_days_ago)
                 stamp = now
                 if first_scan and re.match(r"\d{4}-\d{2}-\d{2}$", p.get("posted", "")):
                     stamp = p["posted"] + "T00:00Z"
