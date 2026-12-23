@@ -58,6 +58,10 @@
   .fix { margin:0 0 14px; padding:12px 14px; border-radius:10px; background:#eef4ff; font-size:15px; } .fix b { display:block; } .fix a { font-size:14px; }
   .pick { margin:0 0 20px; } .pick label { display:block; font:700 21px/1.25 "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; } .pick output { color:var(--accent); } .pick input { width:100%; height:44px; margin:4px 0 0; accent-color:var(--accent); cursor:pointer; } .pick .ends { display:flex; justify-content:space-between; color:#5f6f86; font-size:13.5px; } .pick p { margin:10px 0 0; color:var(--muted); font-size:15px; } .pick p:empty { display:none; }
   .gone { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0 0 12px; padding:16px 20px; } .gone p { flex:1 1 100%; margin:0; } .gone button { font-size:14.5px; font-weight:500; padding:9px 14px; } .gone button[aria-pressed=true] { background:#dbe7fd; border-color:#9cc0fb; color:#0b3d91; }
+  .reach { margin:0 0 14px; padding:14px 16px; border:1px solid var(--line); border-radius:10px; } .reach > b { display:block; } .reach p { margin:2px 0 10px; color:var(--muted); font-size:15px; } .reach label { display:flex; justify-content:space-between; gap:12px; font-weight:600; font-size:15px; margin:14px 0 6px; } .reach label span { color:#5f6f86; font-weight:400; font-size:13.5px; white-space:nowrap; } .reach label .over { color:#b42318; font-weight:600; } .reach textarea { width:100%; padding:11px 13px; border:1px solid #94a3b8; border-radius:8px; background:#fff; color:var(--ink); font:inherit; font-size:15px; resize:vertical; } .reach button, .reach .btn { font-size:14.5px; padding:10px 14px; } .reach .acts { margin-top:8px; }
+  .book { overflow-wrap:break-word; } .book details { background:#fff; border:1px solid var(--line); border-radius:14px; margin:0 0 10px; } .book summary { position:relative; list-style:none; cursor:pointer; padding:16px 52px 16px 20px; font:700 20px/1.25 "Inter Tight",Inter,sans-serif; letter-spacing:-.02em; } .book summary::-webkit-details-marker { display:none; } .book summary::after { content:"+"; position:absolute; right:20px; top:50%; transform:translateY(-50%); color:var(--accent); font-size:26px; font-weight:600; } .book details[open] summary::after { content:"\2212"; } .book summary .lab { display:block; color:var(--accent); font:400 11px "JetBrains Mono",monospace; letter-spacing:.1em; margin:0 0 4px; } .book .in { padding:0 20px 18px; max-width:760px; } .book h3 { font-size:18px; margin:24px 0 8px; } .book .h3n { font:400 14px Inter,sans-serif; color:var(--muted); letter-spacing:0; } .book li { margin:6px 0; } .book li p { margin:0; } .book ul.check { list-style:none; padding-left:0; } .book ul.check li { padding-left:26px; position:relative; } .book ul.check li::before { content:"✓"; position:absolute; left:2px; color:var(--accent); font-weight:700; }
+  .book blockquote { margin:14px 0; padding:14px 18px; border-radius:10px; background:#eef4ff; } .book blockquote.note { background:#f8fafc; border:1px solid var(--line); display:block; color:var(--muted); } .book blockquote p { margin:0 0 8px; } .book blockquote button { font-size:14px; padding:8px 12px; min-height:38px; } .book .tw { overflow-x:auto; border:1px solid var(--line); border-radius:10px; } .book table { border-collapse:collapse; width:100%; font-size:14.5px; } .book th, .book td { text-align:left; vertical-align:top; padding:9px 11px; border-bottom:1px solid var(--line); } .book td p, .book th p { margin:0; } .book .worked { border-left:3px solid var(--ink); padding-left:14px; } .book td .pill { background:none; color:var(--ink); border:0; padding:0; font:inherit; letter-spacing:0; }
+  .mine { list-style:none; margin:0; padding:0; } .mine li { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; justify-content:space-between; padding:12px 0; border-top:1px solid var(--line); } .mine li > div { flex:1 1 240px; min-width:0; } .mine span { display:block; color:var(--muted); font-size:14.5px; }
   .empty { text-align:center; padding:48px 24px; } .empty h2 { margin:0 0 8px; font-size:28px; } .empty p { color:var(--muted); margin:0 auto 18px; max-width:50ch; }
   .sec { margin:0 0 16px; } .sec > h2 { font-size:27px; margin:0 0 4px; } .sec > p { color:var(--muted); margin:0 0 20px; }
   .g { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; } .g .all { grid-column:1/-1; }
@@ -111,7 +115,7 @@
   <div id="del" hidden><b>Delete your account?</b><p>Your profile, résumé and matches are erased for good. If you have a plan, it stops today and you won't be charged again. Past charges aren't refunded.</p><button type="button" class="stop" id="del-yes">Delete my account</button><button type="button" class="line" id="del-no">Keep it</button><p class="msg bad" id="del-msg" role="alert"></p></div>
 </section>
 <main class="wrap" id="in" hidden>
-  <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button></div>
+  <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button><button role="tab" id="t-b" aria-controls="p-b" type="button">Playbook</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
     <div class="note" id="owes" hidden><div><b>Your last payment didn't go through.</b><span>Update your card and your matches come back. Your profile is safe.</span></div><button type="button" data-plan="card">Update my card</button></div>
     <div class="note" id="upsell" hidden><div><b>Your matches come with premium.</b><span id="up-price"></span><span>Already paying? You're logged in as <b id="as"></b>. Log out and use the email on your receipt.</span></div><a class="btn" id="up-go" href="/start/?go=offer">Upgrade to premium</a></div>
@@ -148,6 +152,10 @@
       <label class="toggle"><input type="checkbox" id="only"><span>Send only high alerts<small>Stops the regular alert for every new role in your fields.</small></span></label></section>
     <div class="bar"><button class="blue" id="save">Save and find my matches</button><p class="msg" id="save-msg" role="status"></p></div>
   </form>
+  <section id="p-b" role="tabpanel" aria-labelledby="t-b" hidden>
+    <section class="card sec" id="mine-box" hidden><h2>Messages for your matches</h2><p>Written from your résumé and what you told us. Send them yourself, to someone who works there.</p><ul class="mine" id="mine-list"></ul></section>
+    <section class="sec"><h2>The Internship Playbook</h2><p id="book-note">How to find the right people, what to say, and how to follow up.</p><div class="book" id="book"><p><span class="spin"></span> Opening the playbook</p></div></section>
+  </section>
   <footer><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/privacy.html">Privacy</a></footer>
 </main>
 <script>
@@ -268,9 +276,9 @@ document.addEventListener("click", async e => {
 });
 
 // ---- signed in ----
-function tab(t) { for (const k of ["m", "p"]) { $("t-" + k).setAttribute("aria-selected", k === t); $("t-" + k).tabIndex = k === t ? 0 : -1; $("p-" + k).hidden = k !== t; } }
-$("t-m").onclick = () => tab("m"); $("t-p").onclick = () => tab("p");
-document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const t = $("p-m").hidden ? "m" : "p"; tab(t); $("t-" + t).focus(); } };
+function tab(t) { if (t === "b") openBook(); for (const k of ["m", "p", "b"]) { $("t-" + k).setAttribute("aria-selected", k === t); $("t-" + k).tabIndex = k === t ? 0 : -1; $("p-" + k).hidden = k !== t; } }
+$("t-m").onclick = () => tab("m"); $("t-p").onclick = () => tab("p"); $("t-b").onclick = () => tab("b");
+document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const all = ["m", "p", "b"], t = all[(all.findIndex(k => !$("p-" + k).hidden) + (e.key === "ArrowRight" ? 1 : 2)) % 3]; tab(t); $("t-" + t).focus(); } };
 
 async function load() {
   me = await api({ action: "me" });
@@ -313,16 +321,85 @@ function drawMatches() {
   $("show").hidden = !me.matches.length; $("list").hidden = !me.plan;
   $("list").innerHTML = list.map(m => m.mark === "hidden" ? gone(m) : `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="mono">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
     <ul>${m.why.map(w => `<li>${esc(w)}</li>`).join("")}${m.watch.map(w => `<li class="w">${esc(w)}</li>`).join("")}</ul>
-    ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="/playbook/#chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
+    ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="/playbook/#chapter-7" data-chap="chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
+    ${m.score >= 65 && !m.closed ? reach(m) : ""}
     <div class="acts">${m.closed ? "" : `<a class="btn blue" href="${/^https:/.test(m.url) ? esc(m.url) : "#"}" target="_blank" rel="noopener">See the posting</a>`}${[["saved","Save"],["applied","I applied"],["hidden","Not for me"]].map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-mark="${k}"${k === "hidden" ? "" : ` aria-pressed="${m.mark === k}"`} aria-label="${t}: ${esc(m.title)}">${t}</button>`).join("")}</div></div></article>`).join("")
     || `<div class="card empty"><h2>${me.working ? "Finding your matches" : !me.ready ? "Tell us what you want first" : show !== "all" ? "Nothing here yet" : "No good fits open right now"}</h2><p>${me.working ? "We're looking through every open role and reading the closest ones. They'll show up here." : !me.ready ? "Your matches show up here once you save your profile." : show !== "all" ? "Pick another filter to see the rest." : "We won't pad this list. Loosen your fields or terms, or wait for the next opening."}</p>${me.working ? "" : '<button type="button" onclick="tab(\'p\')">Go to my profile</button>'}</div>`;
 }
+// ---- a message to send, written from their résumé ----
+const shown = new Set(), writing = new Set(), failed = new Map(); // by match id
+const count = v => `<span class="${v.length > 200 ? "over" : ""}">${v.length} of 200 characters</span>`;
+function reach(m) {
+  const d = m.message, id = esc(m.id), open = d && shown.has(m.id);
+  if (!open) return `<div class="reach"><b>Message someone who works there</b><p>${d ? "Your message is ready." : "We'll write a LinkedIn note and a longer message from your résumé."}</p>${failed.has(m.id) ? `<p class="msg bad" role="alert">${esc(failed.get(m.id))}</p>` : ""}<button type="button" class="line" data-id="${id}" data-write="${d ? "open" : "new"}"${writing.has(m.id) ? " disabled" : ""} aria-label="${d ? "Show" : "Write"} my message: ${esc(m.title)}">${writing.has(m.id) ? '<span class="spin"></span> Writing it' : d ? "Show my message" : "Write my message"}</button></div>`;
+  const find = "https://www.linkedin.com/search/results/people/?keywords=" + encodeURIComponent(m.company + " " + d.search);
+  return `<div class="reach"><b>Message someone who works there</b><p>${esc(d.people)}</p><a class="btn line" href="${esc(find)}" target="_blank" rel="noopener">Find people on LinkedIn</a>
+    <label for="n-${id}">1. To connect ${count(d.note)}</label><textarea id="n-${id}" rows="4" data-id="${id}" data-text="note">${esc(d.note)}</textarea><div class="acts"><button type="button" class="line" data-copy="n-${id}">Copy the note</button></div>
+    <label for="g-${id}">2. Right after you apply</label><textarea id="g-${id}" rows="11" data-id="${id}" data-text="message">${esc(d.message)}</textarea><div class="acts"><button type="button" class="line" data-copy="g-${id}">Copy the message</button><button type="button" class="text" data-id="${id}" data-write="again"${writing.has(m.id) ? " disabled" : ""}>${writing.has(m.id) ? "Writing a new one" : "Write new ones"}</button><button type="button" class="text" data-id="${id}" data-write="close">Hide</button></div>
+    ${failed.has(m.id) ? `<p class="msg bad" role="alert">${esc(failed.get(m.id))}</p>` : ""}<p style="margin:10px 0 0">Put their name where it says [Name], and check that every line is true for you.</p></div>`;
+}
+async function write(id, how) {
+  const m = me.matches.find(x => x.id === id), back = () => { drawMatches(); $("list").querySelector(shown.has(id) ? `textarea[data-id="${CSS.escape(id)}"]` : `[data-id="${CSS.escape(id)}"][data-write]`)?.focus({ preventScroll: how !== "go" }); };
+  failed.delete(id);
+  if (how === "close") { shown.delete(id); return back(); }
+  if (m.message && how !== "again") { shown.add(id); return back(); }
+  writing.add(id); drawMatches();
+  try { m.message = (await api({ action: "message", job_id: id, again: how === "again" })).message; shown.add(id); } catch (x) { if (!me) return; failed.set(id, x.message); }
+  writing.delete(id); back();
+}
+$("list").addEventListener("input", e => { // keep their edits while the list redraws
+  const t = e.target, m = t.dataset.text && me.matches.find(x => x.id === t.dataset.id); if (!m) return;
+  m.message[t.dataset.text] = t.value; if (t.dataset.text === "note") document.querySelector(`label[for="${CSS.escape(t.id)}"] span`).outerHTML = count(t.value);
+});
+document.addEventListener("click", async e => {
+  const w = e.target.closest("[data-write]"), c = e.target.closest("[data-copy]"), ch = e.target.closest("[data-chap]");
+  if (w) { if (w.dataset.write === "go") { document.querySelector('[name=show][value="all"]').checked = true; tab("m"); } write(w.dataset.id, w.dataset.write); }
+  if (c) {
+    const t = $(c.dataset.copy), was = c.textContent;
+    try { await navigator.clipboard.writeText(t.value ?? t.innerText); c.textContent = "Copied"; } catch (x) { if (t.select) t.select(); c.textContent = "Press Ctrl+C or Cmd+C"; }
+    setTimeout(() => { c.textContent = was; }, 2000);
+  }
+  if (ch) { e.preventDefault(); tab("b"); (await openBook())?.(ch.dataset.chap); }
+});
+
+// ---- the playbook, from the public page, with their details in the templates ----
+let book = null;
+const small = s => s.split(" ").map(w => /^[A-Z][a-z]+$/.test(w) && !/^(English|French|Spanish|German|Italian|Russian|Chinese|Japanese|Korean|Arabic|American|African|Asian|Latin|European|Islamic|Jewish)$/.test(w) ? w.toLowerCase() : w).join(" ");
+function mine(s) {
+  const p = me.profile, major = small(p.major.trim());
+  if (p.year) s = s.replaceAll("[year]", p.year); if (p.school) s = s.replaceAll("[School]", p.school);
+  return major ? s.replace(/\ba \[major\]/g, (/^[aeiou]/i.test(major) && !/^uni/i.test(major) ? "an " : "a ") + major).replaceAll("[major]", major) : s;
+}
+async function openBook() {
+  const best = me.plan ? me.matches.filter(m => m.score >= 65 && !m.closed && m.mark !== "hidden").slice(0, 6) : [];
+  $("mine-box").hidden = !best.length;
+  $("mine-list").innerHTML = best.map(m => `<li><div><b>${esc(m.title)}</b><span>${esc(m.company)}, scored ${m.score}</span></div><button type="button" class="line" data-id="${esc(m.id)}" data-write="go" aria-label="${m.message ? "Show" : "Write"} my message: ${esc(m.title)}">${m.message ? "Show my message" : "Write my message"}</button></li>`).join("");
+  try {
+    if (!book) { const r = await fetch("/playbook/"); if (!r.ok) throw 0; book = new DOMParser().parseFromString(await r.text(), "text/html").querySelector("article"); if (!book) throw 0; }
+  } catch (x) { $("book").innerHTML = '<p>We couldn\'t open it here. <a href="/playbook/">Read it on its own page</a>.</p>'; return; }
+  const was = new Set([...$("book").querySelectorAll("details[open]")].map(d => d.id)), copy = book.cloneNode(true), out = document.createElement("div"); let into = null, n = 0;
+  copy.querySelectorAll(".alert-box, script").forEach(x => x.remove());
+  for (const x of [...copy.children]) {
+    if (x.tagName === "H2") { const d = document.createElement("details"), s = document.createElement("summary"); d.id = "pb-" + x.id; d.open = was.has(d.id); s.append(...x.childNodes); into = document.createElement("div"); into.className = "in"; d.append(s, into); out.append(d); }
+    else if (into) into.append(x);
+  }
+  out.querySelectorAll("blockquote.tpl").forEach(q => {
+    if (!/\[Name\]/.test(q.textContent)) return;
+    q.querySelectorAll("p").forEach(p => { p.textContent = mine(p.textContent); });
+    const t = document.createElement("div"); t.id = "tpl-" + n++; t.append(...q.childNodes); q.append(t);
+    q.insertAdjacentHTML("beforeend", `<button type="button" class="line" data-copy="${t.id}">Copy</button>`);
+  });
+  $("book").replaceChildren(...out.children);
+  $("book-note").textContent = me.profile.major || me.profile.school ? "Your school, major and year are filled in on the message templates." : "How to find the right people, what to say, and how to follow up. Add your school and major, and we'll fill in the templates.";
+  return id => { const d = $("pb-" + id); if (d) { d.open = true; d.scrollIntoView(); d.querySelector("summary").focus({ preventScroll: true }); } };
+}
+$("book").onclick = e => { const a = e.target.closest('a[href^="#"]'), d = a && $("pb-" + a.getAttribute("href").slice(1)); if (d) { e.preventDefault(); d.open = true; d.scrollIntoView(); } };
 $("show").onchange = drawMatches;
 $("list").onclick = async e => {
   const b = e.target.closest("[data-mark], [data-why]"); if (!b) return;
   const m = me.matches.find(x => x.id === b.dataset.id), old = [m.mark, m.reason], why = b.dataset.why;
   if (why) m.reason = m.reason === why ? null : why; else { m.mark = m.mark === b.dataset.mark ? null : b.dataset.mark; m.reason = null; }
-  if (m.mark === "hidden") fresh.add(m.id); drawMatches(); head();
+  if (m.mark === "hidden") { fresh.add(m.id); shown.delete(m.id); } drawMatches(); head();
   const at = `[data-id="${CSS.escape(m.id)}"]`; ($("list").querySelector(why ? `${at}[data-why="${why}"]` : m.mark === "hidden" ? `${at}[data-why]` : `${at}[data-mark="${b.dataset.mark}"]`) || $("list").querySelector(at))?.focus();
   try { await api({ action: "mark", job_id: m.id, mark: m.mark, reason: m.reason }); } catch (x) { if (!me) return; [m.mark, m.reason] = old; drawMatches(); head(); }
 };
@@ -392,7 +469,7 @@ $("p-p").onsubmit = async e => {
   $("save").disabled = true; say("save-msg", "Saving…");
   try {
     const d = await api({ action: "save", profile, ping: $("ping").checked, matches_only: $("only").checked });
-    dirty = false; Object.assign(me, { profile, ready: true, ping: $("ping").checked, matches_only: $("only").checked, working: d.working });
+    dirty = false; if (d.working) shown.clear(); Object.assign(me, { profile, ready: true, ping: $("ping").checked, matches_only: $("only").checked, working: d.working });
     say("save-msg", "Saved.", "good"); head(); drawMatches(); wait(); if (d.working) { tab("m"); scrollTo({ top: 0 }); $("t-m").focus({ preventScroll: true }); }
   } catch (x) { say("save-msg", x.message, "bad"); }
   $("save").disabled = false;

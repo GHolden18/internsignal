@@ -134,6 +134,18 @@ export function finish(p: Profile, j: Job, score: number, why: string[], watch: 
   return { score: s, why: why.map((x) => text(x, 160)).filter(Boolean).slice(0, 3), watch: w.slice(0, 3), fix: s >= SHOW && p.blocks.length ? text(fix, 260) : "" };
 }
 
+export const NOTE_MAX = 200; // LinkedIn's limit on a free account
+export type Outreach = { people: string; search: string; note: string; message: string };
+/** The AI's outreach, cleaned. null when it can't be used. A note over the limit becomes the playbook's short one. */
+export function cleanOutreach(raw: any, p: Profile, company: string): Outreach | null {
+  const say = (v: unknown, max: number) => text(v, max).replace(/\s*[\u2013\u2014]\s*/g, ", ");
+  const search = say(raw?.search, 40).replace(/["\n]/g, ""), message = say(raw?.message, 1600).replaceAll("[Your name]", p.name || "[Your name]");
+  let note = say(raw?.note, 600);
+  if (!note.includes("[Name]") || !message.includes("[Name]")) return null;
+  if (note.length > NOTE_MAX) note = `Hi [Name], I'm a student interested in ${search || "your team"} at ${company}. I'd love to connect and learn from your path there.`;
+  return note.length > NOTE_MAX ? null : { people: say(raw?.people, 220), search, note, message };
+}
+
 /** What the AI sees about a student: never their name or email. */
 export const forAI = (p: Profile) => {
   const { name: _n, remote, abroad, states, ...others } = p;
