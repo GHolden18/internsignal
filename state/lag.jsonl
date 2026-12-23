@@ -261,3 +261,4 @@
 {"id": "ab:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8", "company": "Weave", "title": "Data Engineer Intern", "posted_at": "2026-12-23T21:37:53.361+00:00", "first_seen": "2026-12-23T21:42Z", "lag_min": 4, "suspect": false}
 {"id": "sr:AECOM2:744000168814919", "company": "AECOM", "title": "Civil/Transportation Engineering Intern/Co-op", "posted_at": "2026-12-23T21:49:46.435Z", "first_seen": "2026-12-23T21:53Z", "lag_min": 3, "suspect": false}
 {"id": "gh:sharkninjaoperatingllc:4723161006", "company": "SharkNinja", "title": "Summer 2027 Electrical Engineering Intern (May to August)", "posted_at": "2026-12-23T17:04:03-05:00", "first_seen": "2026-12-23T22:04Z", "lag_min": 0, "suspect": false}
+{"id": "ab:abridge:6c83323b-1d45-4da2-aa14-962dfaab5ce6", "company": "Abridge", "title": "Research Scientist Intern", "posted_at": "2026-12-08T04:12:41.610+00:00", "first_seen": "2026-12-23T23:28Z", "lag_min": 22755, "suspect": true}
