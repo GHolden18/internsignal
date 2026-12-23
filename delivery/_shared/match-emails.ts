@@ -25,6 +25,16 @@ export function signInEmail(token: string, code: string) {
   };
 }
 
+export function planCancelledEmail(until: string) {
+  const day = new Date(until).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "America/Chicago" });
+  return {
+    subject: "Your InternSignal plan is cancelled",
+    text: `Your plan is cancelled, and you won't be charged again.\n\nYou keep your matches and alerts until ${day}.\n\nChanged your mind? Turn it back on before then: ${ACCOUNT}#billing\n\n${BRAND}`,
+    html: page(`<h1 style="font-size:24px;margin:0 0 12px">Your plan is cancelled</h1>
+<p style="margin:0 0 12px">You won't be charged again. You keep your matches and alerts until <b>${day}</b>.</p><p style="margin:0">Changed your mind? <a href="${ACCOUNT}#billing" style="color:#1b66dc">Turn it back on</a> before then.</p>`),
+  };
+}
+
 export type Hit = { company: string; title: string; location: string; url: string; score: number; why: string[]; watch: string[] };
 export function highAlertEmail(hits: Hit[]) {
   const [first] = hits, strong = first.score >= STRONG, more = hits.length - 1;

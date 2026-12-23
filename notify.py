@@ -125,7 +125,7 @@ def write_email(roles, fields=()):
               "[keep instant alerts](https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?client_reference_id=em-alert)", "",
               # Buttondown puts its own "unsubscribe" link under every email, and that never touches Stripe billing.
               "**Paying, or on a free week with a card?** Unsubscribing only stops the emails. It doesn't stop the $9.99 a month. "
-              "So you aren't charged, [cancel on your billing page](https://internsignal.com/billing/)."]
+              "So you aren't charged, [cancel on your account page](https://internsignal.com/billing/)."]
     first = roles[0]
     subject = f"Just opened: {first['company']} {first['title']}" + (f" (+{n - 1} more)" if n > 1 else "")
     return subject[:140], "\n".join(lines)

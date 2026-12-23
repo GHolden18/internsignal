@@ -14,7 +14,7 @@ SRC = os.path.join(ROOT, "playbook", "playbook.xml")
 OUT = os.path.join(ROOT, "docs", "playbook", "index.html")
 SITE = "https://internsignal.com"
 WEEK = "/start/"  # setting up an account, then the free week
-PORTAL = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00"
+PORTAL = "/billing/"
 E = html.escape
 
 LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" '
@@ -164,7 +164,7 @@ def main():
     <h2>Get the alerts.</h2>
     <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new engineering internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
     <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
-    <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your billing page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
+    <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
   </div>
 </section>
 <footer>InternSignal by Calstead Studios · This playbook shares one engineering student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>

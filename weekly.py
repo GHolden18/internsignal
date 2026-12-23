@@ -86,7 +86,7 @@ lines += [
 lines += [
     "",
     "Already paying for alerts? Unsubscribing stops all our emails but not your $9.99 a month. "
-    "To stop being charged, [cancel on your billing page](https://internsignal.com/billing/).",
+    "To stop being charged, [cancel on your account page](https://internsignal.com/billing/).",
 ]
 if cfg.get("referrals"):
     # {{ subscriber.referral_code }} is filled in by Buttondown, so every reader gets their own link.

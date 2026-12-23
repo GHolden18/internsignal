@@ -8,20 +8,21 @@
 //           POST {action:"draft", profile, email}          -> { id, token }: answers wait for the payment, 7 days at most
 //           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
-//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark} | signout | delete
+//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark} | signout
+//           billing -> { state, until, again } | cancel | keep | portal {card} -> { url } | delete (stops the plan first)
 // Scanner (headers x-ts, x-sign; see match_push.py):
 //           sync {open:[job ids]} -> { need:[ids whose descriptions we want] }, and scores anything waiting
 //           jobs {jobs:[{id, company, title, location, url, fields, first_seen, text}]}
 //
 // These sign-ins are our own tables, not Supabase Auth, because Supabase Auth on this project belongs to the
-// Calstead client portal. Secrets: ANTHROPIC_API_KEY, RESEND_API_KEY, BUTTONDOWN_API_KEY; STRIPE_API_KEY (reads subscriptions); optional MATCH_KEY, MATCH_MODEL.
+// Calstead client portal. Secrets: ANTHROPIC_API_KEY, RESEND_API_KEY, BUTTONDOWN_API_KEY; STRIPE_API_KEY (restricted: Subscriptions write, Customer portal write); optional MATCH_KEY, MATCH_MODEL.
 import postgres from "npm:postgres@4";
 import { randomToken, sha256Hex, verifyStripe } from "../_shared/util.ts";
 import { withFooter } from "../_shared/mail-footer.ts";
 import { OTHER_ALERT_TAGS, WEEK_TAG } from "../_shared/alert-rules.ts";
 import { blocked, cleanBlocks, cleanFacts, cleanProfile, finish, forAI, GOOD, type Job, type Profile, rough, SHOW, STRONG } from "../_shared/match-rules.ts";
 import { isOutage, readPostings, readResume, scoreRoles, type Usage } from "../_shared/match-ai.ts";
-import { type Hit, highAlertEmail, signInEmail } from "../_shared/match-emails.ts";
+import { type Hit, highAlertEmail, planCancelledEmail, signInEmail } from "../_shared/match-emails.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const sql = postgres(env("SUPABASE_DB_URL"), { max: 4, idle_timeout: 20, prepare: false });
@@ -32,6 +33,8 @@ const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error(
 const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
 const BATCH = 10;         // roles per AI call
+// Works without us: Stripe emails its own code. Used if the key can't open the page directly.
+const PORTAL_LOGIN = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00";
 const RETRY = "Something went wrong. Try again in a minute.";
 
 type Account = { id: string; email: string; profile: any; ready: boolean; rescore: boolean; ping: boolean; min_score: number; matches_only: boolean; plan_on: boolean; plan_checked: Date | null };
@@ -63,13 +66,29 @@ async function send(to: string, mail: { subject: string; html: string; text: str
 const bd = (path: string, init: RequestInit = {}) => fetch((env("BUTTONDOWN_URL") || "https://api.buttondown.com") + `/v1${path}`, {
   ...init, headers: { Authorization: `Token ${env("BUTTONDOWN_API_KEY")}`, "Content-Type": "application/json" },
 });
-/** Stripe's word on a subscription: active, trialing, past_due, unpaid, canceled... null if we couldn't ask. */
-async function subStatus(id: string): Promise<string | null> {
-  const r = await fetch((env("STRIPE_URL") || "https://api.stripe.com") + `/v1/subscriptions/${encodeURIComponent(id)}`, {
-    headers: { Authorization: `Bearer ${env("STRIPE_API_KEY")}` }, signal: AbortSignal.timeout(6000),
+/** Ask Stripe. null if it didn't answer or said no. */
+async function stripe(path: string, method = "GET", form?: Record<string, string>): Promise<any | null> {
+  const r = await fetch((env("STRIPE_URL") || "https://api.stripe.com") + `/v1/${path}`, {
+    method, headers: { Authorization: `Bearer ${env("STRIPE_API_KEY")}`, ...(form ? { "Content-Type": "application/x-www-form-urlencoded" } : {}) },
+    body: form ? new URLSearchParams(form) : undefined, signal: AbortSignal.timeout(8000),
   }).catch((e) => { console.error("stripe", e); return null; });
-  if (!r?.ok) { if (r) console.error("stripe", r.status); return null; }
-  return (await r.json()).status;
+  if (!r?.ok) { if (r) console.error("stripe", method, path.split("/")[0], r.status, (await r.text()).slice(0, 300)); return null; }
+  return await r.json();
+}
+const subPath = (id: string) => `subscriptions/${encodeURIComponent(id)}`;
+type Sub = { id: string; customer: string; status: string; until: string | null; cancelling: boolean };
+/** A subscription as Stripe has it now. null if we couldn't ask. `until` is the next charge, or the last day if it's cancelled. */
+async function getSub(id: string): Promise<Sub | null> {
+  const s = await stripe(subPath(id));
+  if (!s) return null;
+  const end = s.cancel_at ?? (s.status === "trialing" ? s.trial_end : null) ?? s.items?.data?.[0]?.current_period_end ?? s.current_period_end;
+  return { id: s.id ?? id, customer: s.customer, status: s.status, until: end ? new Date(end * 1000).toISOString() : null, cancelling: !!(s.cancel_at_period_end || s.cancel_at) };
+}
+const PAID = ["active", "trialing"], UNPAID = ["past_due", "unpaid"]; // anything else is over
+/** This email's plans that can still charge someone, straight from Stripe. */
+async function chargeable(email: string): Promise<{ subs: Sub[]; sure: boolean }> {
+  const all = await Promise.all((await openPlans(email)).map((p) => getSub(p.id)));
+  return { subs: all.filter((s): s is Sub => !!s && [...PAID, ...UNPAID].includes(s.status)), sure: !all.includes(null) };
 }
 /** Subscriptions we haven't been told are over. Stripe may still say the card is failing. */
 const openPlans = (email: string) => sql<{ id: string }[]>`select stripe_subscription as id from playbook_orders
@@ -81,8 +100,8 @@ const openPlans = (email: string) => sql<{ id: string }[]>`select stripe_subscri
  */
 async function planOn(a: Account): Promise<boolean> {
   if (a.plan_checked && Date.now() - a.plan_checked.getTime() < (a.plan_on ? 30 : 1) * 60e3) return a.plan_on;
-  const plans = await openPlans(a.email), states = await Promise.all(plans.map((p) => subStatus(p.id)));
-  let on = states.some((s) => s === "active" || s === "trialing");
+  const plans = await openPlans(a.email), states = await Promise.all(plans.map(async (p) => (await getSub(p.id))?.status ?? null));
+  let on = states.some((s) => s !== null && PAID.includes(s));
   if (!on && states.includes(null)) return a.plan_checked ? a.plan_on : true;
   if (!on) {
     const tags = await alertTags(a.email);
@@ -284,7 +303,7 @@ async function draft(req: Request, body: any) {
   const [n] = await sql`select count(*)::int as n from match_drafts where ip_hash = ${ip} and created_at > now() - interval '1 hour'`;
   if (n.n >= 40) return json({ error: "Too many tries from one place. Wait an hour and try again." }, 429);
   // Paying twice for one account is worse than saying that an email has a plan.
-  if ((await openPlans(String(body.email ?? "").trim().toLowerCase())).length) return json({ error: "That email already has a plan. Log in instead, so you don't pay twice.", login: true }, 409);
+  if ((await chargeable(String(body.email ?? "").trim().toLowerCase())).subs.length) return json({ error: "That email already has a plan. Log in instead, so you don't pay twice.", login: true }, 409);
   const id = crypto.randomUUID().replaceAll("-", ""), token = randomToken();
   await sql`insert into match_drafts (id, token_hash, profile, ip_hash) values (${id}, ${await sha256Hex(token)}, ${sql.json(cleanProfile(body.profile) as any)}, ${ip})`;
   return json({ ok: true, id, token });
@@ -353,8 +372,31 @@ async function me(a: Account) {
     where r.account_id = ${a.id} and (r.mark in ('saved', 'applied') or (r.mark is null and r.score >= ${SHOW} and j.closed_at is null))
     order by r.score desc, j.first_seen desc limit 100`;
   const [s] = await sql`select rescore or rescored_at is null as working, (select count(*)::int from match_jobs where closed_at is null) as roles from match_accounts where id = ${a.id}`;
-  const owes = !plan && (await openPlans(a.email)).length > 0; // a plan on record that Stripe says isn't being paid
-  return { ok: true, email: a.email, owes, profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
+  const owes = !plan && (await chargeable(a.email)).subs.length > 0; // a plan that Stripe says isn't being paid
+  return { ok: true, email: a.email, owes, again: !plan && !owes && await hadPlan(a.email), profile: cleanProfile(a.profile), ready: a.ready, ping: a.ping, min_score: a.min_score, matches_only: a.matches_only, plan, working: plan && a.ready && s.working, roles: s.roles, matches };
+}
+
+const hadPlan = async (email: string) => (await sql`select 1 from playbook_orders where email = ${email} and stripe_subscription is not null limit 1`).length > 0;
+const NO_STRIPE = "We couldn't reach our payment company. Nothing changed. Try again in a minute.";
+/** What the Account menu shows: trial | active | ending | owes | free (a free month or a gift) | none | unknown. */
+async function billing(a: Account) {
+  const { subs, sure } = await chargeable(a.email);
+  const s = subs.find((x) => PAID.includes(x.status) && !x.cancelling) ?? subs.find((x) => PAID.includes(x.status)) ?? subs[0];
+  if (s) return { ok: true, state: UNPAID.includes(s.status) ? "owes" : s.cancelling ? "ending" : s.status === "trialing" ? "trial" : "active", until: s.until };
+  if (!sure) return { ok: true, state: "unknown" };
+  return await planOn(a) ? { ok: true, state: "free" } : { ok: true, state: "none", again: await hadPlan(a.email) };
+}
+/** Stop every plan this person has. Paid-up plans run to the end of what's paid for, unless `now`. False if Stripe didn't confirm all of them. */
+async function stopPlans(email: string, now: boolean): Promise<{ ok: boolean; until: string | null }> {
+  const { subs, sure } = await chargeable(email);
+  let ok = sure, until: string | null = null;
+  for (const s of subs) {
+    const atOnce = now || UNPAID.includes(s.status);
+    if (!atOnce && s.cancelling) { until = s.until; continue; }
+    const r = await (atOnce ? stripe(subPath(s.id), "DELETE") : stripe(subPath(s.id), "POST", { cancel_at_period_end: "true" }));
+    if (!r) ok = false; else if (!atOnce) until = s.until;
+  }
+  return { ok, until };
 }
 
 async function student(req: Request, a: Account, body: any): Promise<Response> {
@@ -386,7 +428,27 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
     case "signout":
       await sql`delete from match_sessions where token_hash = ${await sha256Hex(req.headers.get("x-session")!)}`;
       return json({ ok: true });
+    case "billing": return json(await billing(a));
+    case "cancel": {
+      const r = await stopPlans(a.email, false);
+      if (!r.ok) return json({ error: NO_STRIPE }, 502);
+      // Look the plan up again, except on accounts we gave away (dated 2099).
+      if (a.plan_checked && a.plan_checked.getUTCFullYear() < 2090) { a.plan_checked = null; await sql`update match_accounts set plan_checked = null where id = ${a.id}`; }
+      if (r.until) later(send(a.email, planCancelledEmail(r.until)));
+      return json(await billing(a));
+    }
+    case "keep": {
+      const s = (await chargeable(a.email)).subs.find((x) => PAID.includes(x.status) && x.cancelling);
+      if (s && !(await stripe(subPath(s.id), "POST", { cancel_at_period_end: "false" }))) return json({ error: NO_STRIPE }, 502);
+      return json(await billing(a));
+    }
+    case "portal": { // Stripe's own page, already signed in: the card, or receipts. We never see card numbers.
+      const s = (await chargeable(a.email)).subs[0], home = `${SITE}/account/#billing`;
+      const p = s && await stripe("billing_portal/sessions", "POST", { customer: s.customer, return_url: home, ...(body.card === true ? { "flow_data[type]": "payment_method_update" } : {}) });
+      return json({ ok: true, url: p?.url ?? PORTAL_LOGIN });
+    }
     case "delete":
+      if (!(await stopPlans(a.email, true)).ok) return json({ error: "We couldn't stop your plan, so we haven't deleted anything. Try again in a minute." }, 502);
       if (a.matches_only && !(await setMatchesOnly(a.email, false))) return json({ error: RETRY }, 502);
       await sql`delete from match_logins where email = ${a.email}`;
       await sql`delete from match_accounts where id = ${a.id}`; // sessions and matches go with it
