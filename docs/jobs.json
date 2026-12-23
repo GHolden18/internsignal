@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:20Z",
+ "updated": "2026-12-23T13:32Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -6452,20 +6452,6 @@
    "posted_at": "2026-12-15T15:47:41-05:00",
    "company": "Oscar Health",
    "ck": "oscar",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-12-15T00:00Z"
-  },
-  {
-   "id": "gh:rebuildmanufacturing:4764449005",
-   "title": "High School Intern – Welding & Fabrication",
-   "location": "Rochester, NY",
-   "url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764449005",
-   "posted": "2026-12-15",
-   "posted_at": "2026-12-15T14:51:11-05:00",
-   "company": "Re:Build Manufacturing",
-   "ck": "rebuildmanufacturing",
    "fields": [
     "other"
    ],
