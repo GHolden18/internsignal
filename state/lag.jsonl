@@ -227,3 +227,4 @@
 {"id": "lv:woven-by-toyota:0cd59209-bd8e-4632-a2a4-815d51592b1b", "company": "Woven", "title": "Software Engineer, Arene Tooling (FY27 Internship)", "posted_at": "2026-12-23T07:50:13.151000+00:00", "first_seen": "2026-12-23T09:57Z", "lag_min": 127, "suspect": false}
 {"id": "lv:woven-by-toyota:13635aa3-4b1a-4f1e-bed4-4669034dd82b", "company": "Woven", "title": "Software Engineer, Backend & Frontend & Facility (Internship)", "posted_at": "2026-12-22T07:50:04.953000+00:00", "first_seen": "2026-12-23T10:02Z", "lag_min": 1572, "suspect": false}
 {"id": "gh:queracomputinginc:5519208008", "company": "QuEra Computing", "title": "Applied AI Engineer-Intern", "posted_at": "2026-12-23T08:17:04-05:00", "first_seen": "2026-12-23T13:20Z", "lag_min": 3, "suspect": false}
+{"id": "gh:detroitlions:4765085005", "company": "Detroit Lions", "title": "Summer Video Intern", "posted_at": "2026-12-23T09:20:28-05:00", "first_seen": "2026-12-23T14:21Z", "lag_min": 1, "suspect": false}

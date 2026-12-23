@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T14:12Z",
+ "updated": "2026-12-23T14:21Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:detroitlions:4765085005",
+   "title": "Summer Video Intern",
+   "location": "Allen Park, MI 48101",
+   "url": "https://job-boards.greenhouse.io/detroitlions/jobs/4765085005",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T09:20:28-05:00",
+   "company": "Detroit Lions",
+   "ck": "detroitlions",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T14:21Z"
+  },
   {
    "id": "gh:queracomputinginc:5519208008",
    "title": "Applied AI Engineer-Intern",

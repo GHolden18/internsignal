@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 214,
+ "postings_measured": 215,
  "median_min": 4,
  "p90_min": 354,
- "within_60_min_pct": 66,
+ "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 342,
   "AbbVie": 50,
@@ -35,6 +35,7 @@
   "Crusoe": 7,
   "Crystal Dynamics": 1,
   "DLH": 2,
+  "Detroit Lions": 1,
   "Divergent": 1,
   "Eulerity": 5,
   "Eurofins": 116,
@@ -94,5 +95,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-23T14:12Z"
+ "updated": "2026-12-23T14:21Z"
 }
