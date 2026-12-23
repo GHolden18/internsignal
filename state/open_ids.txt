@@ -294,7 +294,6 @@ ab:heron-power:225d25cd-4b1a-4025-92bf-0624f2261862
 ab:heron-power:2289ac70-b237-4500-b429-76a725fdbb6a
 ab:heron-power:2a08ecdc-495f-46d4-be4b-e2dfe1d8fe48
 ab:heron-power:3960bba4-6f5b-438a-bb84-10e6e370d0b1
-ab:heron-power:5dbf22e3-41ba-40de-b428-6fab9934d6da
 ab:heron-power:93dd15fe-6c82-412b-a662-c14c75360f36
 ab:heron-power:bae1ec8f-af0b-4f8e-b009-4e459b92e769
 ab:heron-power:e13ac866-4623-47e9-8a84-d809fa9a4044
@@ -2012,7 +2011,6 @@ gh:readystate:4171077008
 gh:rebuildmanufacturing:4755765005
 gh:rebuildmanufacturing:4759158005
 gh:redwoodmaterials:6285969004
-gh:relaypro:8214334
 gh:relaypro:8245644
 gh:renaissancelearning-nam:5508493008
 gh:rendezvousrobotics:4329123009

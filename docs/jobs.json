@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:37Z",
+ "updated": "2026-12-23T19:39Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -37967,20 +37967,6 @@
    "first_seen": "2026-10-19T00:00Z"
   },
   {
-   "id": "ab:heron-power:5dbf22e3-41ba-40de-b428-6fab9934d6da",
-   "title": "Intern, Firmware Engineering",
-   "location": "Scotts Valley",
-   "url": "https://jobs.ashbyhq.com/heron-power/5dbf22e3-41ba-40de-b428-6fab9934d6da",
-   "posted": "2026-10-19",
-   "posted_at": "2026-10-19T16:53:57.014+00:00",
-   "company": "Heron Power",
-   "ck": "heronpower",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-19T00:00Z"
-  },
-  {
    "id": "gh:legendcareers:4745118005",
    "title": "Data Intern",
    "location": "Bridgewater, New Jersey, United States",
@@ -45701,20 +45687,6 @@
    "ck": "qumulo",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-09-21T00:00Z"
-  },
-  {
-   "id": "gh:relaypro:8214334",
-   "title": "Solutions Engineer Intern (Summer 2027 Opportunity)",
-   "location": "Raleigh, NC",
-   "url": "https://relaypro.com/careers/?gh_jid=8214334",
-   "posted": "2026-09-21",
-   "posted_at": "2026-09-21T14:12:39-04:00",
-   "company": "Relay",
-   "ck": "relaypro",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-09-21T00:00Z"
   },
@@ -55733,7 +55705,7 @@
   },
   {
    "id": "ab:heron-power:93dd15fe-6c82-412b-a662-c14c75360f36",
-   "title": "Intern, Automation Controls Engineer (Summer/Fall 2027)",
+   "title": "Intern, Automation Controls Engineer (Fall 2027)",
    "location": "Scotts Valley",
    "url": "https://jobs.ashbyhq.com/heron-power/93dd15fe-6c82-412b-a662-c14c75360f36",
    "posted": "2026-07-31",
