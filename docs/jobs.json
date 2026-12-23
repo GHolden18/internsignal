@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:07Z",
+ "updated": "2026-12-23T15:12Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -20228,20 +20228,6 @@
    "ck": "thebrattlegroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
-   "id": "gh:uberfreight:5493831008",
-   "title": "Accounting Intern",
-   "location": "Monterrey, NL 64640, Mexico",
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5493831008",
-   "posted": "2026-11-24",
-   "posted_at": "2026-11-24T14:35:52-05:00",
-   "company": "Uber Freight",
-   "ck": "uberfreight",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
