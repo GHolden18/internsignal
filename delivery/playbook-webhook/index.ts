@@ -7,7 +7,7 @@
 // monthly ($9.99 subscription): same as season, plus the subscription id is saved; when Stripe sends
 // customer.subscription.deleted (cancelled at period end, or unpaid), the paid-season tag comes off.
 // Free week with a card: a monthly checkout with a 7-day trial arrives with payment_status
-// "no_payment_required". Alerts go on at once, the welcome email gives the first charge date and how to
+// "no_payment_required" or "paid", with amount_subtotal 0. Alerts go on at once, the welcome email gives the first charge date and how to
 // cancel, and Stripe's customer.subscription.trial_will_end (3 days before) sends the reminder.
 // Secrets: STRIPE_WEBHOOK_SECRET, RESEND_API_KEY, BUTTONDOWN_API_KEY; optional FROM_EMAIL, REPLY_TO.
 import { createClient } from "npm:@supabase/supabase-js@2";
