@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-23T15:36Z",
+ "updated": "2026-12-23T15:39Z",
  "tracked": 2164,
  "jobs": [
+  {
+   "id": "gh:quberesearchandtechnologies:8461988002",
+   "title": "2026 - Internship, Quantitative Research",
+   "location": "Houston",
+   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8461988002",
+   "posted": "2026-03-18",
+   "posted_at": "2026-03-18T11:07:19-04:00",
+   "company": "Qube Research & Technologies",
+   "ck": "quberesearchandtechnologies",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-23T15:39Z"
+  },
   {
    "id": "gh:engelhart:8511545",
    "title": "NA Power & Gas Research Internship",
