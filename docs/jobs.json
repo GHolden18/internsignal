@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:46Z",
+ "updated": "2026-12-23T18:49Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -27653,6 +27653,20 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
+   "id": "gh:lightmatter:5475089008",
+   "title": "Supply Chain Internship - Summer 2027",
+   "location": "Mountain View, CA",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5475089008?gh_jid=5475089008",
+   "posted": "2026-11-11",
+   "posted_at": "2026-11-11T18:45:32-05:00",
+   "company": "Lightmatter",
+   "ck": "lightmatter",
+   "fields": [
+    "industrial"
+   ],
+   "first_seen": "2026-11-11T00:00Z"
+  },
+  {
    "id": "gh:lightmatter:5473822008",
    "title": "Systems Engineering, Intern Summer 2027",
    "location": "Mountain View, CA",
@@ -30660,12 +30674,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332681",
+   "id": "gh:stripe:8332683",
    "title": "Product Design Intern",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:20-05:00",
+   "posted_at": "2026-11-05T18:57:43-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -30674,12 +30688,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332683",
+   "id": "gh:stripe:8332681",
    "title": "Product Design Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:43-05:00",
+   "posted_at": "2026-11-05T18:57:20-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33044,12 +33058,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333122",
+   "id": "gh:stripe:8333074",
    "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "location": "San Francisco, New York City, Seattle",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:21-04:00",
+   "posted_at": "2026-10-30T12:19:26-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33058,12 +33072,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333074",
+   "id": "gh:stripe:8333122",
    "title": "Master's Machine Learning Engineer, Intern",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:26-04:00",
+   "posted_at": "2026-10-30T12:19:21-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -52682,12 +52696,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8130805",
+   "id": "gh:stripe:8128745",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T19:21:48-04:00",
+   "posted_at": "2026-08-31T18:20:45-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -52696,12 +52710,12 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:stripe:8128745",
+   "id": "gh:stripe:8130805",
    "title": "Software Engineer, Intern (Summer)",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
    "posted": "2026-08-31",
-   "posted_at": "2026-08-31T18:20:45-04:00",
+   "posted_at": "2026-08-31T19:21:48-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
