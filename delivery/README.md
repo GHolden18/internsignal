@@ -106,9 +106,10 @@ Who claimed: `select code, status, count(*) from club_redemptions group by 1, 2 
 
 Gabe, Dec 23, 2026: the free week takes a card and becomes $9.99 a month unless cancelled. It replaces the no-card week below.
 
-- The pop-up shows the price, the first charge date and an unticked consent box, then opens a Stripe payment link
+- The last slide of `/start/` shows the price, the first charge date and an unticked consent box, then opens a Stripe payment link
   ($9.99 monthly price, 7-day trial, redirect `https://internsignal.com/thanks.html?p=trial`) with the email and
-  `client_reference_id=<source>__f_<fields>`. Trial length lives in three places: the link, `TRIAL_DAYS`, the site copy.
+  `client_reference_id=<source>__d_<draft>__f_<fields>`. `playbook-webhook` turns that draft into the account
+  (`match_plan_started`, in `match/signup.sql`), and thanks.html signs the browser in (`match` action `claim`). Trial length lives in three places: the link, `TRIAL_DAYS`, the site copy.
 - `checkout.session.completed` with `payment_status: no_payment_required` turns alerts on (tag `paid-season` + field tags),
   saves `trial_ends_at`, and emails the terms, first charge date and cancel link.
 - `customer.subscription.trial_will_end` (Stripe sends it 3 days before) emails the reminder. **The Stripe webhook must be

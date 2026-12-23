@@ -206,7 +206,7 @@ def page(path, title, desc, h1, lab, body, index=True):
     <input type="hidden" name="metadata__plan" value="roundup">
     <button type="submit">FREE WEEKLY ROUNDUP</button>
   </form>
-  <div class="now"><p><b>Or try instant alerts free for 7 days.</b> An email when we spot a new role, usually within minutes, for the fields you pick. Then $9.99 a month until you cancel.</p><a href="/?start=week">START MY FREE WEEK</a></div>
+  <div class="now"><p><b>Or let us find the ones that fit you.</b> Your best matches from every open role, plus an email when a new one opens. Free for 7 days, then $9.99 a month until you cancel.</p><a href="/start/">FIND MY INTERNSHIP</a></div>
   <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
   <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
 </section>
@@ -297,7 +297,7 @@ def main():
     co_fields = {k: {f for j in v for f in eng_fields(j)} for k, v in by_co.items()}
     ranked = sorted(by_co, key=lambda k: (-len(by_co[k]), names[k].lower()))
 
-    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/account/", today), (f"{SITE}/internships/", today)]
+    sitemap = [(f"{SITE}/", today), (f"{SITE}/playbook/", today), (f"{SITE}/start/", today), (f"{SITE}/internships/", today)]
 
     # ---- company pages ----
     for k in ranked:
@@ -497,7 +497,8 @@ def main():
         "> InternSignal lists engineering internships and co-ops the moment they open on company job boards. "
         f"It checks {int(tracked):,} company job boards every few minutes and sends a free weekly roundup by email. "
         "It also publishes The Internship Playbook for free, a step-by-step guide to landing engineering internships, written by a student with two NASA internships and a defense-industry return offer. "
-        "Paid option: instant email alerts for $9.99 a month, cancel anytime.",
+        f"Paid option: an account ({SITE}/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. "
+        "Free for 7 days, then $9.99 a month until cancelled.",
         "",
         f"As of {as_of}: {len(jobs):,} engineering internships and co-ops open at {len(by_co):,} companies.",
         "",
@@ -510,7 +511,8 @@ def main():
         "## More",
         f"- [The Internship Playbook (free): how to land an engineering internship]({SITE}/playbook/)",
         f"- [Every company hiring engineering interns now]({SITE}/internships/)",
-        f"- [Live feed and free weekly roundup signup]({SITE}/)",
+        f"- [Live feed of open roles]({SITE}/)",
+        f"- [Free weekly roundup signup]({SITE}/?start=roundup)",
         f"- [Raw feed of open postings (JSON)]({SITE}/jobs.json)",
         "",
     ]
