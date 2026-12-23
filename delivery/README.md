@@ -175,8 +175,13 @@ alter table public.email_optouts enable row level security;
 Gabe, Dec 23, 2026: every student can make an account, add a résumé that gets broken into editable blocks, and say what
 they want. Each new role is compared with every profile, and a strong fit sends a high alert.
 
-- **Sign-in** is an emailed one-time link (20 minutes, one use), kept in our own tables. Supabase Auth on this project
+- **Sign-in** is one email with a 6-digit code and a link (each works once, for 1 hour), from `login@internsignal.com` so
+  it doesn't get lost among the alerts. 5 wrong codes an hour per address, then only the link works. Kept in our own tables. Supabase Auth on this project
   belongs to the Calstead client portal, so students never get mixed in with portal clients.
+- **Who has a plan** (`planOn`): a subscription in `playbook_orders` counts only while Stripe says `active` or `trialing`
+  (`STRIPE_API_KEY`), so a failed card or a cancelled plan hides the matches even if a webhook is missed. Checked again
+  every 30 minutes, or at once when Stripe says a plan ended. Free months and club months are Buttondown tags. To give
+  someone an account, set `plan_on = true, plan_checked = '2099-01-01'`.
 - **Résumé**: the file goes to the AI once and is not stored. The student checks the blocks before anything is saved.
 - **Jobs**: `match_push.py` runs at the end of every `notify.py`. It signs its requests with `MATCH_KEY`, or with
   `BUTTONDOWN_API_KEY` if that isn't set, which the scanner and the function both already have (they must be the same key).

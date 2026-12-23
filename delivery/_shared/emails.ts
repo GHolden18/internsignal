@@ -128,10 +128,10 @@ export function trialEndingEmail(endsAt: string, free: "week" | "month" = "week"
 
 /** Sent when a monthly plan ends (cancelled, or payment failed for good). */
 export function endedEmail() {
-  const heading = "Your instant alerts have ended.";
-  const inner = `<p style="margin:0 0 16px">Your InternSignal monthly plan has ended, so instant alerts are off and you won't be charged again.</p>
-<p style="margin:0 0 16px">Want them back? <a href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03" style="color:#1F6FEB">Restart instant alerts</a> anytime.</p>`;
-  const text = [heading, "", "Your InternSignal monthly plan has ended, so instant alerts are off and you won't be charged again.", "",
-    "Restart anytime: https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
-  return { subject: "Your InternSignal instant alerts have ended", html: shell(heading, inner, NAMES.monthly), text };
+  const heading = "Your InternSignal plan has ended.";
+  const inner = `<p style="margin:0 0 16px">Your matches and instant alerts are off, and you won't be charged again. Your profile is still saved.</p>
+<p style="margin:0 0 16px">Want them back? <a href="https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03" style="color:#1F6FEB">Restart your plan</a> anytime, with this email address.</p>`;
+  const text = [heading, "", "Your matches and instant alerts are off, and you won't be charged again. Your profile is still saved.", "",
+    "Restart anytime, with this email address: https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03", "", "InternSignal by Calstead Studios · internsignal.com"].join("\n");
+  return { subject: "Your InternSignal plan has ended", html: shell(heading, inner, NAMES.monthly), text };
 }

@@ -12,13 +12,15 @@ ${inner}
 </div></body></html>`;
 const button = (href: string, label: string) => `<a href="${esc(href)}" style="background:#1b66dc;color:#fff;text-decoration:none;padding:13px 20px;border-radius:8px;font-weight:600;display:inline-block">${label}</a>`;
 
-export function signInEmail(token: string) {
+export function signInEmail(token: string, code: string) {
   const link = `${ACCOUNT}#t=${token}`;
   return {
-    subject: "Your InternSignal sign-in link",
-    text: `Open this link to sign in to InternSignal. It works once, for 20 minutes.\n\n${link}\n\nDidn't ask for it? Ignore this email and nothing happens.\n\n${BRAND}`,
-    html: page(`<h1 style="font-size:24px;margin:0 0 12px">Sign in to InternSignal</h1>
-<p style="margin:0 0 20px">This link works once, for 20 minutes.</p><p style="margin:0 0 20px">${button(link, "Sign in")}</p>
+    subject: `${code} is your InternSignal login code`,
+    text: `Your InternSignal login code is ${code}\n\nType it on the page where you asked to log in, or open this link on the device you want to use:\n${link}\n\nBoth work once, for 1 hour. We'll never ask you for this code.\n\nDidn't ask for it? Ignore this email and nothing happens.\n\n${BRAND}`,
+    html: page(`<h1 style="font-size:24px;margin:0 0 12px">Log in to InternSignal</h1>
+<p style="margin:0 0 8px">Type this code on the page where you asked to log in:</p><p style="font-size:34px;font-weight:700;letter-spacing:6px;margin:0 0 20px">${code}</p>
+<p style="margin:0 0 12px">Or log in on this device:</p><p style="margin:0 0 20px">${button(link, "Log in")}</p>
+<p style="margin:0 0 8px;color:#5b6475;font-size:14px">Both work once, for 1 hour. We'll never ask you for this code.</p>
 <p style="margin:0;color:#5b6475;font-size:14px">Didn't ask for it? Ignore this email and nothing happens.</p>`),
   };
 }
