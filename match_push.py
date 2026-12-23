@@ -75,9 +75,13 @@ def main():
         last = json.load(open(STATE))
     except (FileNotFoundError, ValueError):
         last = {}
-    if last.get("mark") == mark and not last.get("more") and time.time() - last.get("at", 0) < QUIET:
+    # When the field rules change, roles that were already read need their new fields too.
+    tags = {i: jobs[i]["fields"] for i in sorted(ids)}
+    tagged = hashlib.sha256(json.dumps(tags).encode()).hexdigest()
+    retag = {"fields": tags} if last.get("tagged") != tagged else {}
+    if last.get("mark") == mark and not retag and not last.get("more") and time.time() - last.get("at", 0) < QUIET:
         return
-    started, need = time.time(), call({"action": "sync", "open": ids}, key)["need"]
+    started, need = time.time(), call({"action": "sync", "open": ids, **retag}, key)["need"]
 
     def load(i):
         if time.time() - started > BUDGET:
@@ -93,7 +97,7 @@ def main():
     send = [{**{k: jobs[i][k] for k in ("id", "company", "title", "location", "url", "fields", "first_seen")}, "text": texts[i]} for i in need if i in jobs and texts[i] is not None]
     read = call({"action": "jobs", "jobs": send}, key)["read"] if send else 0
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
-    json.dump({"mark": mark, "more": len(need) >= 25 or None in texts.values(), "at": time.time()}, open(STATE, "w"))
+    json.dump({"mark": mark, "tagged": tagged, "more": len(need) >= 25 or None in texts.values(), "at": time.time()}, open(STATE, "w"))
     if send:
         print(f"match: sent {len(send)}, read {read}")
 
