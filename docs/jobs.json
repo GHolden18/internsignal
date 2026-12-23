@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:45Z",
+ "updated": "2026-12-23T18:46Z",
  "tracked": 2164,
  "jobs": [
   {
@@ -27649,20 +27649,6 @@
    "fields": [
     "aerospace",
     "mechanical"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "gh:lightmatter:5479611008",
-   "title": "Photonics Layout Intern - Summer 2027",
-   "location": "Boston, MA",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5479611008?gh_jid=5479611008",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T16:08:03-05:00",
-   "company": "Lightmatter",
-   "ck": "lightmatter",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
