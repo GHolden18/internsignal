@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 272,
+ "postings_measured": 273,
  "median_min": 4,
  "p90_min": 657,
  "within_60_min_pct": 68,
@@ -76,7 +76,7 @@
   "Penta Group": 2,
   "Phoenix Contact": 3,
   "Planet": 1,
-  "Point72": 2,
+  "Point72": 4,
   "QuEra Computing": 3,
   "Qube Research & Technologies": 4,
   "REGENT": 2,
@@ -113,5 +113,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T17:42Z"
+ "updated": "2026-12-24T17:52Z"
 }

@@ -289,3 +289,4 @@
 {"id": "ab:clera:31c994f1-1661-4147-a742-8b78ee0aeaad", "company": "Clera", "title": "Founder Associate Intern", "posted_at": "2026-12-24T17:03:59.182+00:00", "first_seen": "2026-12-24T17:06Z", "lag_min": 2, "suspect": false}
 {"id": "gh:point72:8486835002", "company": "Point72", "title": "Quantitative Researcher Intern", "posted_at": "2026-03-31T09:15:20-04:00", "first_seen": "2026-12-24T17:42Z", "lag_min": 386187, "suspect": true}
 {"id": "gh:point72:8999284002", "company": "Point72", "title": "Quantitative Researcher Intern", "posted_at": "2026-12-24T12:40:20-05:00", "first_seen": "2026-12-24T17:42Z", "lag_min": 2, "suspect": false}
+{"id": "gh:point72:8999287002", "company": "Point72", "title": "Quantitative Researcher Intern", "posted_at": "2026-12-24T12:47:45-05:00", "first_seen": "2026-12-24T17:52Z", "lag_min": 4, "suspect": false}

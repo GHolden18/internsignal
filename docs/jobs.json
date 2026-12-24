@@ -1,14 +1,30 @@
 {
- "updated": "2026-12-24T17:42Z",
+ "updated": "2026-12-24T17:52Z",
  "tracked": 2356,
  "jobs": [
   {
-   "id": "gh:point72:8486835002",
+   "id": "gh:point72:8999287002",
    "title": "Quantitative Researcher Intern",
    "location": "Singapore",
-   "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
-   "posted": "2026-03-31",
-   "posted_at": "2026-03-31T09:15:20-04:00",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T12:47:45-05:00",
+   "company": "Point72",
+   "ck": "point72",
+   "fields": [
+    "data",
+    "finance",
+    "science"
+   ],
+   "first_seen": "2026-12-24T17:52Z"
+  },
+  {
+   "id": "gh:point72:8999284002",
+   "title": "Quantitative Researcher Intern",
+   "location": "London, Paris, Hong Kong",
+   "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T12:40:20-05:00",
    "company": "Point72",
    "ck": "point72",
    "fields": [
@@ -19,12 +35,12 @@
    "first_seen": "2026-12-24T17:42Z"
   },
   {
-   "id": "gh:point72:8999284002",
+   "id": "gh:point72:8486835002",
    "title": "Quantitative Researcher Intern",
-   "location": "London, Paris, Hong Kong",
-   "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
-   "posted": "2026-12-24",
-   "posted_at": "2026-12-24T12:40:20-05:00",
+   "location": "Singapore",
+   "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+   "posted": "2026-03-31",
+   "posted_at": "2026-03-31T09:15:20-04:00",
    "company": "Point72",
    "ck": "point72",
    "fields": [
