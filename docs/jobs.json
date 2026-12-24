@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-24T00:47Z",
+ "updated": "2026-12-24T00:52Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "lv:woven-by-toyota:53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3",
+   "title": "Data Engineer, Arene (FY27 Internship)",
+   "location": "Tokyo",
+   "url": "https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T10:38:07.889000+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "software",
+    "data"
+   ],
+   "first_seen": "2026-12-24T00:52Z"
+  },
   {
    "id": "lv:woven-by-toyota:41da139a-0177-4968-b879-e8d4338affbc",
    "title": "Embedded Software Engineer, Arene (FY27 Internship)",

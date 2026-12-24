@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 248,
+ "postings_measured": 249,
  "median_min": 3,
- "p90_min": 330,
- "within_60_min_pct": 71,
+ "p90_min": 342,
+ "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -106,8 +106,8 @@
   "Waymo": 0,
   "Weave": 4,
   "Western Digital": 116,
-  "Woven": 862,
+  "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T00:47Z"
+ "updated": "2026-12-24T00:52Z"
 }
