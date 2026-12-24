@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T01:39Z",
+ "updated": "2026-12-24T01:59Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "gh:oura:4561526009",
+   "title": "Summer Trainee, Science",
+   "location": "Hybrid - Helsinki, Uusimaa; Hybrid - Oulu, North Ostrobothnia",
+   "url": "https://job-boards.greenhouse.io/oura/jobs/4561526009",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T02:41:54-05:00",
+   "company": "Oura",
+   "ck": "oura",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-24T01:59Z"
+  },
   {
    "id": "lv:woven-by-toyota:53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3",
    "title": "Data Engineer, Arene (FY27 Internship)",

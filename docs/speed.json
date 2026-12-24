@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 249,
+ "postings_measured": 250,
  "median_min": 3,
- "p90_min": 342,
+ "p90_min": 354,
  "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
@@ -69,6 +69,7 @@
   "Nuro": 0,
   "OpusClip": 3,
   "Oscar Health": 3,
+  "Oura": 1097,
   "Overview Energy": 3,
   "Pacific Fusion": 0,
   "Penta Group": 2,
@@ -109,5 +110,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T01:39Z"
+ "updated": "2026-12-24T01:59Z"
 }
