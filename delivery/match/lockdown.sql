@@ -6,5 +6,6 @@ revoke all on table
   public.match_results, public.match_usage, public.match_drafts, public.match_guest_reads,
   public.referrals, public.referral_rewards, public.referral_settings,
   public.club_codes, public.club_outreach, public.club_redemptions, public.club_settings,
-  public.free_weeks, public.free_week_settings, public.invite_welcome
+  public.free_weeks, public.free_week_settings, public.invite_welcome,
+  public.practice_settings, public.practice_students, public.practice_sessions, public.practice_usage
 from public, anon, authenticated;

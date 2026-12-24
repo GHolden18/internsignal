@@ -106,7 +106,7 @@ async function subscriptionEnded(sub: { id: string }) {
 }
 
 /** Three days before a free week turns into a paid month: say what will be charged, when, and how to stop it. */
-async function trialEnding(sub: { id: string; trial_end?: number | null; cancel_at_period_end?: boolean; cancel_at?: number | null }) {
+async function trialEnding(sub: { id: string; trial_end?: number | null; cancel_at_period_end?: boolean; cancel_at?: number | null; items?: { data?: { price?: { unit_amount?: number | null } }[] } }) {
   if (!sub.trial_end) return json({ ignored: "no trial" });
   if (sub.cancel_at_period_end || sub.cancel_at) return json({ ignored: "already cancelled" });
   const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
@@ -117,7 +117,8 @@ async function trialEnding(sub: { id: string; trial_end?: number | null; cancel_
   // Inviting 3 friends moves the first charge back a month (the referral function). Ignore a notice about the old date.
   const { data: reward } = await db.from("referral_rewards").select("ends_at").eq("stripe_subscription", sub.id).maybeSingle();
   if (reward && Date.parse(reward.ends_at) - sub.trial_end * 1000 > 864e5) return json({ ignored: "charge was moved back" });
-  if (!(await sendEmail(row.email, trialEndingEmail(new Date(sub.trial_end * 1000).toISOString(), reward ? "month" : "week")))) return json({ error: "email" }, 500);
+  const cents = sub.items?.data?.[0]?.price?.unit_amount; // what this plan really costs: $9.99, or more with Skills
+  if (!(await sendEmail(row.email, trialEndingEmail(new Date(sub.trial_end * 1000).toISOString(), reward ? "month" : "week", cents ? `$${(cents / 100).toFixed(2)}` : undefined)))) return json({ error: "email" }, 500);
   await db.from("playbook_orders").update({ trial_reminded_at: new Date().toISOString() }).eq("id", row.id);
   return json({ ok: true, reminded: sub.id });
 }
