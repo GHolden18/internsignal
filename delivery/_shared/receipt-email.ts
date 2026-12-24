@@ -5,7 +5,7 @@ import { FIELDS } from "./alert-rules.ts";
 import { esc } from "./util.ts";
 
 const SITE = "https://internsignal.com";
-const ACCOUNT = `${SITE}/account/`, PORTAL = `${SITE}/billing/`, BOOK = `${SITE}/playbook/`;
+const ACCOUNT = `${SITE}/account/`, PORTAL = `${SITE}/billing/`, BOOK = `${SITE}/account/`; // the full playbook, in the account
 const HERO = `${SITE}/email/receipt-hero.png`, LOGO = `${SITE}/email/logo.png`;
 const NIGHT = "#07090d", INK = "#0f172a", BODY = "#334155", MUTED = "#5f6f86", BLUE = "#1b66dc", LINE = "#e2e8f0", GREEN = "#0a7a3e";
 const FONT = "Inter,'Helvetica Neue',Arial,sans-serif";
@@ -39,6 +39,7 @@ const GOT: [string, string][] = [
   ["High alerts and instant alerts", "An email when a strong match or a new role in your fields opens"],
   ["Résumé fixes", "One thing to fix before you apply, on each good match"],
   ["Messages to send", "A note to someone at the company, written from your résumé"],
+  ["The Internship Playbook", "Every chapter, with your details filled in on the message templates"],
 ];
 
 const STEPS: { when: string; what: string; how: string; url?: string; label?: string }[] = [

@@ -191,6 +191,11 @@ they want. Each new role is compared with every profile, and a strong fit sends 
   `BUTTONDOWN_API_KEY` if that isn't set, which the scanner and the function both already have (they must be the same key).
 - **Matching**: plain rules first (`_shared/match-rules.ts`: citizenship, degree, graduation, term, country, field, skipped
   companies), then the AI scores what's left. A new profile gets its 40 closest open roles read. 80+ is strong, 65+ is good.
+- **Playbook** (`book` action; paid since Dec 24, 2026): the full text is in `public.playbook_chapters` (`match/book.sql`), never in
+  this public repo. It opens for anyone `planOn` says yes to, and for people confirmed on the email list by Dec 24, 2026, who had it
+  while it was free (`match_accounts.book_free`). Everyone else gets Chapter 2 on `/playbook/`. To update it: export the Claude Doc to
+  XML outside the repo, run `python playbook.py playbook.xml chapters.json`, commit only `docs/playbook/`, and save the changed
+  chapters' `html` from chapters.json into the table. The current XML is in the project files: `internship-playbook/product/web/`.
 - **Emails** go only to people whose instant alerts are on (Buttondown tags). Everyone else sees matches on the page.
   "Send only high alerts" adds the tag `matches-only`, which `notify.py` leaves out of the regular alerts.
 - **Cost**: Claude Haiku 5.5 (`MATCH_MODEL` changes it). `match_settings.daily_ai_calls` is a hard daily stop.

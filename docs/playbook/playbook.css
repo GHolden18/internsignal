@@ -1,4 +1,4 @@
-/* The free web playbook (built by playbook.py). Matches the home page look. */
+/* The public playbook page: one free chapter (built by playbook.py). Matches the home page look. */
 :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1b66dc; }
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top:20px; }
@@ -48,11 +48,16 @@ table { border-collapse:collapse; width:100%; font-size:15px; }
 th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
 th { font-family:"JetBrains Mono",monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); background:#f8fafc; }
 td p, th p { margin:0; } tr:last-child td { border-bottom:0; }
-.alert-box { margin:64px 0 0; background:#07090d; color:#eef2f8; border-radius:14px; padding:26px 28px; background-image:radial-gradient(80% 90% at 100% 0%,rgba(59,130,246,.5),transparent 70%); }
-.alert-box .lab { color:#8fb8ff; margin:0 0 8px; }
-.alert-box .ab-h { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; font-weight:700; letter-spacing:-.02em; line-height:1.2; margin:0 0 8px; color:#fff; }
-.alert-box p { color:#b6c4d9; margin:0 0 16px; }
-.alert-box + h2 { border-top:0; }
+.rest { max-width:720px; margin:64px 0 0; background:#07090d; color:#eef2f8; border-radius:14px; padding:32px 30px; background-image:radial-gradient(70% 45% at 100% 0%,rgba(59,130,246,.5),transparent 70%); }
+.rest .lab { color:#8fb8ff; margin:0; }
+.rest h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(28px,3.4vw,38px); letter-spacing:-.03em; line-height:1.1; margin:10px 0 12px; }
+.rest > p { color:#b6c4d9; margin:0 0 18px; }
+.rest ul { list-style:none; margin:30px 0 24px; padding:0; }
+.rest li { padding:13px 0; border-top:1px solid rgba(238,242,248,.16); scroll-margin-top:20px; }
+.rest li .lab { display:block; font-size:11px; margin-bottom:3px; } .rest li b { display:block; font-size:18px; line-height:1.3; } .rest li em { display:block; font-style:normal; font-size:15px; color:#b6c4d9; }
+.rest li:target { background:rgba(91,155,255,.14); box-shadow:0 0 0 10px rgba(91,155,255,.14); border-radius:2px; }
+.rest .had { font-size:15px; margin:0; } .rest .had a { color:#fff; font-weight:600; }
+.rest :focus-visible { outline-color:#fff; }
 .btn { display:inline-block; background:#eef2f8; color:#07090d; text-decoration:none; font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; padding:12px 16px; border-radius:6px; }
 .btn:hover { background:#fff; }
 .end { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; margin-top:72px; background-image:radial-gradient(50% 80% at 85% 10%,rgba(59,130,246,.55),transparent 70%),radial-gradient(40% 60% at 5% 100%,rgba(30,64,175,.6),transparent 70%); }

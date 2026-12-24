@@ -1,20 +1,26 @@
-"""Build the free web playbook (docs/playbook/index.html) from playbook/playbook.xml.
+"""Build the public playbook page (docs/playbook/index.html): one free chapter, and what the others cover.
 
-playbook/playbook.xml is an export of the "The Internship Playbook" Claude Doc. To update the page,
-export the doc again over that file and run: python playbook.py
-Stdlib only.
+The full text is paid (Gabe, Dec 24, 2026), so it must never be committed: this repo is public. It lives in
+public.playbook_chapters in Supabase, and the `match` function sends it to people who may read it.
+
+    python playbook.py path/to/playbook.xml chapters.json
+
+playbook.xml is an export of the "The Internship Playbook" Claude Doc. chapters.json gets every chapter's HTML, for
+the table (see delivery/README.md). Keep both files outside the repo. Stdlib only.
 """
 import html
+import json
 import os
 import re
+import sys
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(ROOT, "playbook", "playbook.xml")
 OUT = os.path.join(ROOT, "docs", "playbook", "index.html")
 SITE = "https://internsignal.com"
 WEEK = "/start/"  # setting up an account, then the free week
 PORTAL = "/billing/"
+FREE = "chapter-2"
 E = html.escape
 
 LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" '
@@ -74,8 +80,7 @@ def block(el):
             return ""
         if h == "2":
             lab, title, cid = heading(html.unescape(s))
-            cta = ALERT_BOX if title.lower().startswith("apply early") else ""
-            return f'{cta}<h2 id="{cid}"><span class="lab">{E(lab)}</span>{E(title)}</h2>'
+            return f'<h2 id="{cid}"><span class="lab">{E(lab)}</span>{E(title)}</h2>'
         m1 = re.fullmatch(r"<strong>((?:(?!</strong>).)*)</strong>", s.strip())
         if m1:
             return f"<h3>{m1.group(1)}</h3>"
@@ -106,33 +111,55 @@ def block(el):
     return ""
 
 
-ALERT_BOX = f"""<aside class="alert-box">
-  <p class="lab">INSTANT ALERTS</p>
-  <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
-  <p>An email minutes after a new internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
-  <a class="btn" href="{WEEK}">Find my internship</a>
-</aside>"""
+# What each locked chapter covers, for the public page.
+ABOUT = {
+    "how-it-works": "The idea behind the whole playbook",
+    "who-its-for": "Every major, every year, internships and co-ops",
+    "get-uncomfortable-on-purpose": "The people skills to build before you need them",
+    "first-30-days": "A week-by-week plan, about 3 hours a week",
+    "chapter-1": "Find funding first, with a NASA internship as the example",
+    "chapter-3": "Message templates to copy, and when to follow up",
+    "chapter-4": "Questions that turn 15 minutes into a referral",
+    "chapter-5": "Timing, alerts and a deadline plan",
+    "chapter-6": "Network from the inside",
+    "chapter-7": "What the reader actually skims for",
+    "the-interview": "Five stories to have ready",
+    "tracker": "Keep every person, call and application in one place",
+}
 
 
-def main():
-    root = ET.parse(SRC).getroot()
+def main(src, out_json):
+    root = ET.parse(src).getroot()
     kids = list(root)
     lede = inline(kids[1])
-    body = "".join(block(c) for c in kids[2:])
-    toc = "".join(f'<li><a href="#{cid}"><span>{E(lab)}</span>{E(title)}</a></li>' for lab, title, cid in chapters)
-    desc = ("A free, step-by-step guide to landing internships and co-ops in any major: who to reach, what to send, "
-            "the 15-minute call, applying early and the résumé that gets read. From a student with two NASA internships.")
+    book = []  # one entry per chapter, in order
+    for el in kids[2:]:
+        n = len(chapters)
+        part = block(el)
+        if len(chapters) > n:
+            lab, title, cid = chapters[-1]
+            book.append({"id": cid, "label": lab, "title": title, "html": ""})
+        if part:
+            book[-1]["html"] += part + "\n"
+    with open(out_json, "w") as f:
+        json.dump(book, f, ensure_ascii=False)
+    free = next(c for c in book if c["id"] == FREE)
+    locked = [c for c in book if c["id"] != FREE]
+    toc = f'<li><a href="#{FREE}"><span>{E(free["label"])} · FREE</span>{E(free["title"])}</a></li><li><a href="#rest"><span>IN YOUR ACCOUNT</span>The other chapters</a></li>'
+    rows = "".join(f'<li id="{c["id"]}"><span class="lab">{E(c["label"])}</span><b>{E(c["title"])}</b><em>{E(ABOUT[c["id"]])}</em></li>' for c in locked)
+    desc = ("A step-by-step guide to landing internships and co-ops in any major. Read the chapter on finding alumni at almost any "
+            "company free, with no signup. From a student with two NASA internships.")
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Internship Playbook: how to land an internship in any major (free) · InternSignal</title>
+<title>The Internship Playbook: how to land an internship in any major · InternSignal</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}/playbook/">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an internship in any major","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","isAccessibleForFree":true,"author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an internship in any major","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="The Internship Playbook (free)">
+<meta property="og:title" content="The Internship Playbook: one chapter free">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}/og.png">
 <meta property="og:url" content="{SITE}/playbook/">
@@ -146,17 +173,24 @@ def main():
   <div class="bg" aria-hidden="true"></div>
   <div class="in">
     <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
-    <p class="lab">THE INTERNSHIP PLAYBOOK · FREE</p>
+    <p class="lab">THE INTERNSHIP PLAYBOOK · CHAPTER 2 IS FREE</p>
     <h1>Land it.</h1>
     <p class="lede">{lede}</p>
-    <p class="meta">7 CHAPTERS · MESSAGE TEMPLATES · TRACKER · NO SIGNUP</p>
+    <p class="meta">READ CHAPTER 2 BELOW · NO SIGNUP</p>
   </div>
 </header>
 <div class="wrap">
   <nav class="toc" aria-label="Contents"><p class="lab">CONTENTS</p><ol>{toc}</ol></nav>
   <main><article>
-{body}
-  </article></main>
+{free["html"]}  </article>
+  <section class="rest" id="rest">
+    <p class="lab">IN YOUR ACCOUNT</p>
+    <h2>You have a list. Now what do you send?</h2>
+    <p>The rest of the playbook comes with an InternSignal account, with your school, major and year filled in on the message templates. Free for 7 days, then $9.99 a month until you cancel.</p>
+    <a class="btn" href="{WEEK}">Find my internship</a>
+    <ul>{rows}</ul>
+    <p class="had">Have a plan, or joined our email list before December 25, 2026? The full playbook is yours to read. <a href="/account/#playbook">Log in with that email</a>.</p>
+  </section></main>
 </div>
 <section class="end">
   <div class="in">
@@ -175,8 +209,10 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         f.write(page)
-    print(f"playbook: {len(chapters)} sections -> {OUT}")
+    print(f"playbook: 1 free chapter -> {OUT}, all {len(book)} -> {out_json}")
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 3:
+        sys.exit("usage: python playbook.py playbook.xml chapters.json (both outside this repo)")
+    main(*sys.argv[1:])
