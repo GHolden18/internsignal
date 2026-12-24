@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T10:02Z",
+ "updated": "2026-12-24T10:25Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "ab:snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+   "title": "Software Engineer Intern - Warsaw Security",
+   "location": "PL-Warsaw-Lixa C",
+   "url": "https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T10:18:34.767+00:00",
+   "company": "Snowflake",
+   "ck": "snowflake",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-24T10:25Z"
+  },
   {
    "id": "sr:BoschGroup:744000168684739",
    "title": "Werkstudent im Bereich Marketing und Kommunikation (w/m/div.)",

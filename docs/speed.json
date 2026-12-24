@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 252,
+ "postings_measured": 253,
  "median_min": 4,
  "p90_min": 377,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -91,6 +91,7 @@
   "Samsung Research America": 2,
   "SharkNinja": 3,
   "Silna Health": 2,
+  "Snowflake": 6,
   "Société Générale de Surveillance (SGS)": 421,
   "Strava": 1,
   "Superhuman": 2,
@@ -110,5 +111,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T10:02Z"
+ "updated": "2026-12-24T10:25Z"
 }
