@@ -3423,6 +3423,7 @@ sr:AveryDennison:744000167217289
 sr:AxleInformaticsLLC:79453077
 sr:AxleInformaticsLLC:87331012
 sr:BEUMERGroup1:744000168308493
+sr:Bertelsmann-Jobs:744000144240019
 sr:Bertelsmann-Jobs:744000155423231
 sr:Bertelsmann-Jobs:744000157041270
 sr:Bertelsmann-Jobs:744000157041948
@@ -3436,13 +3437,16 @@ sr:Bertelsmann-Jobs:744000161738594
 sr:Bertelsmann-Jobs:744000161762560
 sr:Bertelsmann-Jobs:744000163691299
 sr:Bertelsmann-Jobs:744000164063128
-sr:Bertelsmann-Jobs:744000166207389
+sr:Bertelsmann-Jobs:744000164789282
+sr:Bertelsmann-Jobs:744000165005369
 sr:Bertelsmann-Jobs:744000166963644
+sr:Bertelsmann-Jobs:744000167647827
 sr:Bertelsmann-Jobs:744000167655057
 sr:Bertelsmann-Jobs:744000167704221
 sr:Bertelsmann-Jobs:744000167743534
 sr:Bertelsmann-Jobs:744000167817879
 sr:Bertelsmann-Jobs:744000167881379
+sr:Bertelsmann-Jobs:744000168261634
 sr:Bertelsmann-Jobs:744000168527630
 sr:BoschGroup:743999836682599
 sr:BoschGroup:743999894362348

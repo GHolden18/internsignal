@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:07Z",
+ "updated": "2026-12-24T10:02Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -2110,6 +2110,20 @@
    "ck": "boschgroup",
    "fields": [
     "systems"
+   ],
+   "first_seen": "2026-12-21T00:00Z"
+  },
+  {
+   "id": "sr:Bertelsmann-Jobs:744000168261634",
+   "title": "Werkstudent Procurement Consumables (m/w/x)",
+   "location": "Gütersloh, Nordrhein-Westfalen, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000168261634",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T15:36:26.282Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-12-21T00:00Z"
   },
@@ -4408,6 +4422,20 @@
    "ck": "bertelsmannjobs",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-12-17T00:00Z"
+  },
+  {
+   "id": "sr:Bertelsmann-Jobs:744000167647827",
+   "title": "Werkstudent Produktvermarktung & Kampagnenmanagement (m/w/d)",
+   "location": "Unterföhring, Bavaria, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167647827",
+   "posted": "2026-12-17",
+   "posted_at": "2026-12-17T11:12:55.865Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -10539,20 +10567,6 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "sr:Bertelsmann-Jobs:744000166207389",
-   "title": "Internship Treasury Transformation (m/f)",
-   "location": "Luxembourg, LU",
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166207389",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T11:34:40.007Z",
-   "company": "Bertelsmann",
-   "ck": "bertelsmannjobs",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
    "id": "sr:Carlisle:3743990017352306",
    "title": "Building Energy Modeling and Building Science Intern",
    "location": "Carlisle, Pennsylvania, US",
@@ -14484,6 +14498,20 @@
    "first_seen": "2026-12-03T00:00Z"
   },
   {
+   "id": "sr:Bertelsmann-Jobs:744000165005369",
+   "title": "Werkstudent Strategy (m/w/d)",
+   "location": "Dortmund, Nordrhein-Westfalen, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000165005369",
+   "posted": "2026-12-03",
+   "posted_at": "2026-12-03T10:40:52.848Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
    "id": "sr:Klick1:744000165129669",
    "title": "Production Assistant, Summer 2027",
    "location": "Toronto, Ontario, CA",
@@ -15539,6 +15567,20 @@
    "fields": [
     "finance",
     "business"
+   ],
+   "first_seen": "2026-12-02T00:00Z"
+  },
+  {
+   "id": "sr:Bertelsmann-Jobs:744000164789282",
+   "title": "Werkstudent Trainingsmanagement (m/w/d)",
+   "location": "Gütersloh, Nordrhein-Westfalen, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000164789282",
+   "posted": "2026-12-02",
+   "posted_at": "2026-12-02T13:02:28.893Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -53940,6 +53982,20 @@
    "posted_at": "2026-08-19T16:32:58.601+00:00",
    "company": "Veeda AI",
    "ck": "veedaai",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-08-19T00:00Z"
+  },
+  {
+   "id": "sr:Bertelsmann-Jobs:744000144240019",
+   "title": "Internships and entry opportunities for graduates (m/f/d)",
+   "location": "Gütersloh, Nordrhein-Westfalen, DE",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000144240019",
+   "posted": "2026-08-19",
+   "posted_at": "2026-08-19T07:01:20.296Z",
+   "company": "Bertelsmann",
+   "ck": "bertelsmannjobs",
    "fields": [
     "other"
    ],
