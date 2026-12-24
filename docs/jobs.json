@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:29Z",
+ "updated": "2026-12-24T12:17Z",
  "tracked": 2356,
  "jobs": [
   {
@@ -3336,6 +3336,20 @@
     "mechanical"
    ],
    "first_seen": "2026-12-18T10:30Z"
+  },
+  {
+   "id": "lv:octoenergy:1e94ec94-9229-4c7a-9ba7-9f32ed33e390",
+   "title": "Werkstudent/in - Partner Operations (Billing & Prozesse) (m/w/d)",
+   "location": "Berlin (DE)",
+   "url": "https://jobs.lever.co/octoenergy/1e94ec94-9229-4c7a-9ba7-9f32ed33e390",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T14:17:40.638000+00:00",
+   "company": "Octopus Energy",
+   "ck": "octoenergy",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
   },
   {
    "id": "ab:pika:07a2b29b-2b3e-49ab-8faf-83a63b796153",
@@ -11442,6 +11456,21 @@
    "ck": "minitab",
    "fields": [
     "marketing"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "lv:octoenergy:573cc126-856f-4fb4-b5d0-4fae99718c5d",
+   "title": "Werkstudent*in Video Content (Paid Social)",
+   "location": "München (DE)",
+   "url": "https://jobs.lever.co/octoenergy/573cc126-856f-4fb4-b5d0-4fae99718c5d",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T15:24:28.074000+00:00",
+   "company": "Octopus Energy",
+   "ck": "octoenergy",
+   "fields": [
+    "marketing",
+    "design"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -61979,6 +62008,20 @@
    "first_seen": "2023-08-04T00:00Z"
   },
   {
+   "id": "lv:octoenergy:fcc86820-d23f-46bd-b173-749522e2ed3d",
+   "title": "Werkstudent*in Promotion (m/w/d)",
+   "location": "Berlin (DE)",
+   "url": "https://jobs.lever.co/octoenergy/fcc86820-d23f-46bd-b173-749522e2ed3d",
+   "posted": "2023-07-25",
+   "posted_at": "2023-07-25T10:28:29.013000+00:00",
+   "company": "Octopus Energy",
+   "ck": "octoenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2023-07-25T00:00Z"
+  },
+  {
    "id": "gh:davinciderivatives:4196845101",
    "title": "Quant Trading Intern",
    "location": "Amsterdam, North Holland, Netherlands",
@@ -62331,6 +62374,20 @@
     "science"
    ],
    "first_seen": "2021-05-12T00:00Z"
+  },
+  {
+   "id": "lv:octoenergy:6dff0613-6ceb-4183-8e2a-7ca620cbbfda",
+   "title": "Octopus Internships",
+   "location": "Worldwide",
+   "url": "https://jobs.lever.co/octoenergy/6dff0613-6ceb-4183-8e2a-7ca620cbbfda",
+   "posted": "2021-04-29",
+   "posted_at": "2021-04-29T14:48:53.093000+00:00",
+   "company": "Octopus Energy",
+   "ck": "octoenergy",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2021-04-29T00:00Z"
   },
   {
    "id": "gh:virtu:5208637002",
