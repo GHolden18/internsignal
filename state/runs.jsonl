@@ -552,3 +552,4 @@
 {"at": "2026-12-24T17:06Z", "companies_ok": 4, "companies_failed": 0, "new": 1}
 {"at": "2026-12-24T17:11Z", "companies_ok": 14, "companies_failed": 0, "new": 0}
 {"at": "2026-12-24T17:37Z", "companies_ok": 14, "companies_failed": 0, "new": 1}
+{"at": "2026-12-24T17:42Z", "companies_ok": 15, "companies_failed": 1, "new": 2, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["agiledefense"]}}}
