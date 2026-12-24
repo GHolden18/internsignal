@@ -525,3 +525,4 @@
 {"at": "2026-12-24T01:39Z", "companies_ok": 10, "companies_failed": 40, "new": 0, "fails": {"workable: HTTP 429": {"n": 40, "keys": ["capulainvestmentmanagementltd", "turabifyco", "skygig", "somerce", "sortingrobotics"]}}}
 {"at": "2026-12-24T01:59Z", "companies_ok": 7, "companies_failed": 0, "new": 1}
 {"at": "2026-12-24T02:30Z", "companies_ok": 10, "companies_failed": 0, "new": 0}
+{"at": "2026-12-24T02:36Z", "companies_ok": 14, "companies_failed": 8, "new": 1, "fails": {"workable: HTTP 429": {"n": 8, "keys": ["queueco", "volgapartners", "multimediallc", "thebeautytechgroup", "hirehawk"]}}}

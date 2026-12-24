@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T02:30Z",
+ "updated": "2026-12-24T02:36Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "wk:optisigns-inc:D5F80E0318",
+   "title": "Accounting & Admin Intern",
+   "location": "Ho Chi Minh City, Ho Chi Minh, Vietnam",
+   "url": "https://apply.workable.com/j/D5F80E0318",
+   "posted": "2026-12-24",
+   "posted_at": "",
+   "company": "OptiSigns",
+   "ck": "optisignsinc",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-12-24T02:36Z"
+  },
   {
    "id": "gh:oura:4561526009",
    "title": "Summer Trainee, Science",
@@ -20818,6 +20832,21 @@
     "mechanical",
     "software",
     "systems"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "gh:wppmedia:5491872008",
+   "title": "Werkstudent Social Media & Content Creation (Mensch)",
+   "location": "Dusseldorf, Germany",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5491872008",
+   "posted": "2026-11-23",
+   "posted_at": "2026-11-23T08:29:38-05:00",
+   "company": "WPP Media",
+   "ck": "wppmedia",
+   "fields": [
+    "marketing",
+    "media"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -55937,6 +55966,22 @@
    "ck": "virtu",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-07-20T00:00Z"
+  },
+  {
+   "id": "gh:wppmedia:5363950008",
+   "title": "Werkstudent (Mensch) Business Insights & Business Development",
+   "location": "Hamburg, Germany",
+   "url": "https://job-boards.greenhouse.io/wppmedia/jobs/5363950008",
+   "posted": "2026-07-20",
+   "posted_at": "2026-07-20T04:57:55-04:00",
+   "company": "WPP Media",
+   "ck": "wppmedia",
+   "fields": [
+    "data",
+    "business",
+    "sales"
    ],
    "first_seen": "2026-07-20T00:00Z"
   },
