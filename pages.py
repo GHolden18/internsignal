@@ -148,7 +148,17 @@ LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1
         'stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>')
 
 
-def page(path, title, desc, h1, body, index=True):
+# The illustration at the top of each page (docs/art/wide-*.svg, drawn by art.py).
+FIELD_ART = {"data": "business", "finance": "business", "business": "business", "marketing": "creative", "sales": "business", "people": "people",
+             "law": "people", "design": "creative", "media": "creative", "science": "science", "health": "science", "education": "people",
+             "environment": "science", "hospitality": "people", "chemical": "science", "biomedical": "science"}
+
+
+def field_art(f):
+    return FIELD_ART.get(f, "engineering")
+
+
+def page(path, title, desc, h1, body, index=True, art="all"):
     canon = f"{SITE}{path}"
     robots = "" if index else '<meta name="robots" content="noindex,follow">\n'
     # Breadcrumbs for search results: Home > Internships > this page.
@@ -158,6 +168,9 @@ def page(path, title, desc, h1, body, index=True):
     ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
         separators=(",", ":")).replace("</", "<\\/")
+    current = "page" if path == "/internships/" else "true"
+    tone = " warm" if art == "creative" else " quiet" if art == "quiet" else ""
+    long = ' class="long"' if len(h1) > 44 else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -174,35 +187,30 @@ def page(path, title, desc, h1, body, index=True):
 <meta property="og:url" content="{e(canon)}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/internships/pages.css">
 </head>
 <body>
-<header class="top">
-  <div class="in">
-    <nav><a class="brand" href="/">{LOGO}InternSignal</a><a class="all" href="/internships/">ALL COMPANIES</a></nav>
-    <h1>{e(h1)}</h1>
-  </div>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/">{LOGO}InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/" aria-current="{current}">Companies</a><a class="go" href="/playbook/">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene low{tone}"><div class="say"><h1{long}>{e(h1)}</h1></div><img class="art" src="/art/wide-{art}.svg" alt="" fetchpriority="high"></div>
 </header>
-<main>
+<main class="wide">
 {body}
-<section class="cta">
-  <div>
-    <h2>Get new internships every Monday</h2>
-    <p>A free weekly roundup of internships and co-ops that just opened on company job boards. For every major, built by a student with two NASA internships and a defense-industry return offer.</p>
-  </div>
+<section class="sec offer" aria-labelledby="fit-h">
+  <div class="card fitme"><img class="pic" src="/art/t-check.svg" alt="" width="220" height="170" loading="lazy"><div><h2 id="fit-h">We'll find the ones that fit you.</h2><p>Your best matches from every open role, plus an email when a new one opens. Free for 7 days, then $9.99 a month until you cancel.</p><a class="b" href="/start/">Find my internship</a></div></div>
+  <div class="card fitme"><img class="pic" src="/art/t-mail.svg" alt="" width="220" height="170" loading="lazy"><div><h2>Get new ones every Monday.</h2><p>A free weekly roundup, for every major.</p>
   <form action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
-    <input type="email" name="email" placeholder="you@school.edu" required aria-label="Email address">
+    <input type="email" name="email" placeholder="you@school.edu" autocomplete="email" required aria-label="Email address">
     <input type="hidden" name="tag" value="weekly">
     <input type="hidden" name="metadata__plan" value="roundup">
-    <button type="submit">FREE WEEKLY ROUNDUP</button>
+    <button class="b ink" type="submit">Get the roundup</button>
   </form>
-  <div class="now"><p><b>Or let us find the ones that fit you.</b> Your best matches from every open role, plus an email when a new one opens. Free for 7 days, then $9.99 a month until you cancel.</p><a href="/start/">FIND MY INTERNSHIP</a></div>
-  <p class="more">Need help landing one? <a href="/playbook/">Read the free playbook</a>.</p>
-  <p class="more">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
+  <p class="muted">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p></div></div>
 </section>
-<footer><a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
 </main>
+<footer class="wide"><div class="ft"><p><a href="/#openings">Every open role</a> · <a href="/playbook/">Playbook</a> · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></p><p>Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</p></div></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>
@@ -324,7 +332,7 @@ def main():
             f"{co} internships open now ({n}) · InternSignal",
             f"{n} {co} internship and co-op postings open as of {as_of}, checked every few minutes. Free weekly roundup of new internships.",
             f"Is {co} hiring interns right now?",
-            body,
+            body, art="company",
         ))
         sitemap.append((f"{SITE}/internships/{k}/", newest.date()))
 
@@ -337,7 +345,7 @@ def main():
         write(f"internships/{k}/index.html", page(
             f"/internships/{k}/", f"{co} internships · InternSignal",
             f"{co} has no internships open right now. Get new ones in a free weekly roundup.",
-            f"Is {co} hiring interns right now?", body, index=False,
+            f"Is {co} hiring interns right now?", body, index=False, art="quiet",
         ))
 
     def term_links(f, lst):
@@ -380,13 +388,13 @@ def main():
             f"{noun} internships open now ({len(lst):,}) · InternSignal",
             f"{len(lst):,} {noun.lower()} internships and co-ops open at {len(cos):,} companies, updated {as_of}. Free weekly roundup of new ones.",
             f"{noun} internships open right now",
-            body,
+            body, art=field_art(f),
         ))
         sitemap.append((f"{SITE}/internships/field/{f}/", today))
 
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
 
-    def listing_page(path, lst, noun, h1, extra_lead="", min_n=5):
+    def listing_page(path, lst, noun, h1, extra_lead="", min_n=5, art="all"):
         """A page of open roles for one slice (term, state, field + term). Returns True if written and indexed."""
         cos = {}
         for j in lst:
@@ -406,7 +414,7 @@ def main():
         write(path.strip("/") + "/index.html", page(
             path, f"{cap} open now ({len(lst):,}) · InternSignal",
             f"{len(lst):,} {noun} open at {len(cos):,} companies, updated {as_of}. Checked every few minutes. Free weekly roundup of new ones.",
-            h1, body, index=index,
+            h1, body, index=index, art=art,
         ))
         if index:
             sitemap.append((f"{SITE}{path}", today))
@@ -422,16 +430,16 @@ def main():
     for k in sorted(by_term, key=lambda k: (k[-4:], SEASON_START[k.split("-")[0]])):
         lst, tl = by_term[k], term_label(k)
         if listing_page(f"/internships/{k}/", lst, f"{tl.lower()} internships and co-ops",
-                        f"{tl} internships"):
+                        f"{tl} internships", art=k.split("-")[0]):
             term_n[k] = len(lst)
         for f, label in FIELDS.items():
             fl = [j for j in lst if f in fields_of(j)]
-            if len(fl) < 5:
-                continue
+            if len(fl) < 5 and not os.path.exists(os.path.join(OUT, "field", f, k, "index.html")):
+                continue  # a page that already exists is kept up to date, so links to it don't break
             noun = NOUN[f][:1].upper() + NOUN[f][1:]
             listing_page(f"/internships/field/{f}/{k}/", fl, f"{noun.lower()} internships for {tl.lower()}",
                          f"{noun} internships, {tl}",
-                         extra_lead=f'See <a href="/internships/field/{f}/">every {e(noun.lower())} internship</a> or <a href="/internships/{k}/">every {e(tl)} role</a>. ')
+                         extra_lead=f'See <a href="/internships/field/{f}/">every {e(noun.lower())} internship</a> or <a href="/internships/{k}/">every {e(tl)} role</a>. ', art=field_art(f))
             field_terms.setdefault(f, []).append((k, len(fl)))
 
     # ---- state pages ----
@@ -446,7 +454,7 @@ def main():
             continue
         name = STATES[st]
         if listing_page(f"/internships/state/{state_slug(st)}/", lst, f"internships and co-ops in {name}",
-                        f"Internships in {name}"):
+                        f"Internships in {name}", art="state"):
             state_n[st] = len(lst)
 
     # ---- all companies ----

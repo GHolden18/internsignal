@@ -1,54 +1,11 @@
-/* Shared look for the generated /internships/ pages (pages.py). Matches the home page. */
-:root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1b66dc; }
-* { box-sizing:border-box; }
-body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:var(--ink); background:var(--bg); }
-a { color:var(--accent); }
-.top { background:#07090d; color:#eef2f8; }
-.top .in { max-width:1040px; margin:0 auto; padding:22px 24px 44px; }
-.top nav { display:flex; justify-content:space-between; align-items:center; }
-.brand { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
-.brand svg { width:24px; height:24px; }
-.all { color:#c8d3e3; text-decoration:none; font-size:12px; letter-spacing:.12em; }
-.all:hover { color:#fff; }
-h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(34px,5.4vw,60px); line-height:1.02; letter-spacing:-.035em; margin:34px 0 0; max-width:900px; }
-main { max-width:1040px; margin:0 auto; padding:36px 24px 64px; }
-.lead { font-size:19px; color:#1e293b; max-width:780px; }
-.facts { padding-left:20px; color:#334155; }
-h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:40px 0 14px; }
-h3 { font-family:"JetBrains Mono",monospace; font-size:13px; color:var(--muted); margin:22px 0 8px; }
-.list { background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
-.row { display:grid; grid-template-columns:minmax(0,1fr) 200px 140px; gap:16px; align-items:center; padding:14px 18px; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
-.row:last-child { border-bottom:0; } .row:hover { background:#f5f8ff; }
-.row { position:relative; } .row a.go { color:inherit; text-decoration:none; } .row a.go::after { content:""; position:absolute; inset:0; }
-.row b { font-weight:600; font-size:15px; display:block; }
-.loc { font-size:14px; color:var(--muted); } .age { font-size:13px; color:var(--muted); text-align:right; }
-.tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
-.tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
-.tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
-.t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
-.t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-engineering { background:#e8edf5; color:#0f172a; }
-.rel { display:flex; flex-wrap:wrap; gap:8px; }
-.rel a { background:#fff; border:1px solid var(--line); border-radius:8px; padding:7px 12px; text-decoration:none; color:var(--ink); font-size:14px; }
-.rel a:hover { border-color:var(--accent); }
-.rel a span { color:var(--muted); font-family:"JetBrains Mono",monospace; font-size:12px; margin-left:4px; }
-.note { color:var(--muted); font-size:14px; }
-.cta { margin-top:56px; background:#07090d; color:#eef2f8; border-radius:12px; padding:26px 32px 32px; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
-.cta h2 { margin:0 0 6px; line-height:1.2; color:#fff; } .cta p { margin:0; color:#b6c4d9; }
-.cta form { display:flex; gap:8px; flex-wrap:wrap; }
-.cta input { padding:11px 12px; border-radius:6px; border:1px solid #334155; background:#0f172a; color:#fff; font:inherit; width:240px; }
-.cta button { padding:11px 16px; border-radius:6px; border:0; background:#eef2f8; color:#07090d; font:600 12px Inter,sans-serif; letter-spacing:.1em; cursor:pointer; }
-.cta .more { grid-column:1 / -1; font-size:14px; }
-.cta .now { grid-column:1 / -1; display:flex; justify-content:space-between; align-items:center; gap:12px 20px; flex-wrap:wrap; border-top:1px solid rgba(238,242,248,.18); padding-top:20px; }
-.cta .now b { color:#fff; }
-.cta .now a { padding:11px 16px; border-radius:6px; background:#1f6feb; color:#fff; font:600 12px Inter,sans-serif; letter-spacing:.1em; text-decoration:none; white-space:nowrap; }
- .cta .more a { color:#8fb8ff; }
-footer { margin-top:40px; font-size:13px; color:var(--muted); }
-@media (max-width:720px) {
-  .row { grid-template-columns:minmax(0,1fr) auto; } .loc { grid-column:1; grid-row:2; } .age { grid-row:1 / span 2; grid-column:2; }
-  .cta { grid-template-columns:1fr; } .cta input { flex:1 1 100%; width:auto; }
-}
-
-:focus-visible { outline:3px solid var(--accent); outline-offset:2px; } .top :focus-visible, .cta :focus-visible { outline-color:#fff; }
-
-@media (max-width:360px) { .cta { padding:24px 18px; } .cta > *, .cta form > * { min-width:0; max-width:100%; } .cta input, .cta button { width:100%; } .row { overflow-wrap:anywhere; } }
-.t-data { background:#e3f0fb; color:#0b4f82; } .t-finance { background:#e4f5e9; color:#14612f; } .t-business { background:#eceaf8; color:#40338f; } .t-marketing { background:#fde8f4; color:#8c1a5c; } .t-sales { background:#fff0df; color:#84420a; } .t-people { background:#f3e9fb; color:#6a2a96; } .t-law { background:#eceff3; color:#33415c; } .t-design { background:#ffe9ec; color:#97203a; } .t-media { background:#e7ecff; color:#2c3fa0; } .t-science { background:#def4f1; color:#0c5c52; } .t-health { background:#fde9e7; color:#912018; } .t-education { background:#fdf3d3; color:#6f5200; } .t-environment { background:#e9f5d8; color:#3f6212; } .t-hospitality { background:#f8ebe0; color:#7a3d12; }
+/* The generated /internships/ pages (pages.py). Everything shared with the rest of the site is in /site.css. */
+main.wide { padding-top:30px; }
+.lead { max-width:62ch; margin:0; font-size:21px; line-height:1.45; } .facts { margin:16px 0 0; padding-left:22px; } .facts li { margin:4px 0; }
+main > h2 { font-size:clamp(28px,3.2vw,38px); letter-spacing:-.035em; margin:44px 0 18px; } main > h3 { font-size:22px; margin:24px 0 10px; }
+.loc { color:var(--muted); font-size:15.5px; } .age { white-space:nowrap; color:var(--muted); font-size:14.5px; text-align:right; }
+.rel { display:flex; flex-wrap:wrap; gap:8px; } .rel a { padding:9px 15px; border-radius:999px; background:var(--pale); color:var(--ink); font-size:16px; font-weight:600; text-decoration:none; } .rel a:hover { background:#d5e5ff; } .rel a span { margin-left:4px; color:var(--muted); font-weight:500; font-size:15px; }
+.note { color:var(--muted); font-size:15px; }
+.offer { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; } .fitme { display:grid; grid-template-columns:170px minmax(0,1fr); gap:24px; align-items:center; border:0; border-radius:26px; background:var(--pale); } .fitme h2 { font-size:32px; letter-spacing:-.035em; } .fitme p { margin:10px 0 18px; } .fitme .muted { margin:12px 0 0; font-size:14px; }
+.fitme form { display:flex; flex-wrap:wrap; gap:10px; } .fitme input { flex:1 1 190px; min-width:0; min-height:56px; padding:12px 15px; border:2px solid #8492a8; border-radius:12px; background:#fff; color:var(--ink); font:inherit; } .fitme input::placeholder { color:#5f6f86; } .fitme form .b { flex:1 0 auto; }
+@media (max-width:1100px) { .fitme { grid-template-columns:minmax(0,1fr); align-content:start; } .fitme .pic { width:170px; } }
+@media (max-width:760px) { main.wide { padding-top:24px; } .lead { font-size:18px; } .offer { grid-template-columns:minmax(0,1fr); } .fitme { padding:22px 20px; text-align:center; } .fitme .pic { margin:0 auto; } .fitme .b { width:100%; } .loc { grid-column:1; } .age { grid-column:1; text-align:left; } main > h2 { margin-top:36px; } }
