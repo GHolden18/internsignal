@@ -524,3 +524,4 @@
 {"at": "2026-12-24T01:06Z", "companies_ok": 12, "companies_failed": 15, "new": 0, "fails": {"workable: HTTP 429": {"n": 15, "keys": ["archaerialllc", "eagleseven", "esgusa", "viewlineventures", "digitalmediaservices"]}}}
 {"at": "2026-12-24T01:39Z", "companies_ok": 10, "companies_failed": 40, "new": 0, "fails": {"workable: HTTP 429": {"n": 40, "keys": ["capulainvestmentmanagementltd", "turabifyco", "skygig", "somerce", "sortingrobotics"]}}}
 {"at": "2026-12-24T01:59Z", "companies_ok": 7, "companies_failed": 0, "new": 1}
+{"at": "2026-12-24T02:30Z", "companies_ok": 10, "companies_failed": 0, "new": 0}

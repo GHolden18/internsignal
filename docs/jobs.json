@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:59Z",
+ "updated": "2026-12-24T02:30Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -28317,20 +28317,6 @@
    "ck": "astranis",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "gh:samsara:8226608",
-   "title": "Electrical Engineering Co-Op",
-   "location": "San Francisco - SF9",
-   "url": "https://www.samsara.com/company/careers/roles/8226608?gh_jid=8226608",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T15:15:35-05:00",
-   "company": "Samsara",
-   "ck": "samsara",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
