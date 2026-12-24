@@ -130,11 +130,11 @@ def tag_fields(title, usual=()):
 
 
 def check_copies():
-    """The website and the server functions keep their own copy of the field list: they must match this one."""
+    """The website, the server functions and the iPhone app keep their own copy of the field list: they must match this one."""
     import json, os
     root = os.path.dirname(os.path.abspath(__file__))
     want = LABEL
-    for path in ("docs/majors.js", "delivery/_shared/alert-rules.ts"):
+    for path in ("docs/majors.js", "delivery/_shared/alert-rules.ts", "app/src/lib/fields.ts"):
         src = open(os.path.join(root, path), encoding="utf-8").read()
         got = dict(re.findall(r'(\w+): "([^"]+)"', src.split("// fields:start")[1].split("// fields:end")[0]))
         assert got == want, f"{path} differs: {json.dumps({k: (want.get(k), got.get(k)) for k in {**want, **got} if want.get(k) != got.get(k)})}"

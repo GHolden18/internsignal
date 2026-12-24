@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "InternSignal",
+    "slug": "internsignal",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "internsignal",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f7f8fa",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.calsteadstudios.internsignal",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-secure-store",
+        {
+          "faceIDPermission": false
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#07090d",
+          "image": "./assets/splash.png",
+          "imageWidth": 120
+        }
+      ]
+    ]
+  }
+}
