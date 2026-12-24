@@ -6,8 +6,8 @@ import { esc } from "./util.ts";
 
 const SITE = "https://internsignal.com";
 const ACCOUNT = `${SITE}/account/`, PORTAL = `${SITE}/billing/`, BOOK = `${SITE}/account/`; // the full playbook, in the account
-const HERO = `${SITE}/email/receipt-hero.png`, LOGO = `${SITE}/email/logo.png`;
-const NIGHT = "#07090d", INK = "#0f172a", BODY = "#334155", MUTED = "#5f6f86", BLUE = "#1b66dc", LINE = "#e2e8f0", GREEN = "#0a7a3e";
+const HERO = `${SITE}/email/receipt-hero-v2.png`, LOGO = `${SITE}/email/logo.png`;
+const NIGHT = "#1c4b96", INK = "#0f172a", BODY = "#334155", MUTED = "#5f6f86", BLUE = "#1b66dc", LINE = "#e2e8f0", GREEN = "#0a7a3e";
 const FONT = "Inter,'Helvetica Neue',Arial,sans-serif";
 
 export type Receipt = {
@@ -23,7 +23,7 @@ export type Receipt = {
 const day = (iso: string) => new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: "America/Chicago" });
 const money = (cents: number) => `$${(cents / 100).toFixed(2)}`;
 const link = (href: string, label: string) => `<a href="${esc(href)}" style="color:${BLUE};font-weight:600">${label}</a>`;
-const button = (href: string, label: string) => `<a href="${esc(href)}" style="background:${BLUE};color:#ffffff;text-decoration:none;padding:15px 26px;border-radius:8px;font-weight:700;font-size:16px;line-height:1.2;display:inline-block">${label}</a>`;
+const button = (href: string, label: string, bg = BLUE, ink = "#ffffff") => `<a href="${esc(href)}" style="background:${bg};color:${ink};text-decoration:none;padding:15px 26px;border-radius:8px;font-weight:700;font-size:16px;line-height:1.2;display:inline-block">${label}</a>`;
 const h2 = (s: string) => `<h2 style="margin:0 0 16px;font-size:26px;line-height:1.15;letter-spacing:-.02em;color:${INK}">${s}</h2>`;
 const section = (inner: string, bg = "#ffffff") => `<tr><td class="pad" bgcolor="${bg}" style="background:${bg};padding:36px 40px">${inner}</td></tr>`;
 
@@ -83,8 +83,8 @@ export function receiptEmail(r: Receipt) {
 <p style="margin:0 0 34px;font-size:18px;font-weight:700;color:#eef2f8"><img src="${LOGO}" width="28" height="28" alt="" style="vertical-align:middle;border:0;border-radius:6px;margin-right:9px">InternSignal</p>
 <h1 class="h1" style="margin:0 0 16px;font-size:46px;line-height:1;letter-spacing:-.04em;color:#ffffff">${heading.replace(". ", ".<br>")}</h1>
 <p style="margin:0 0 26px;font-size:17px;line-height:1.5;color:#dbe4f1">${esc(intro)}</p>
-<p style="margin:0 0 30px">${button(ACCOUNT, "See my matches")}</p></td></tr>
-<tr><td bgcolor="${NIGHT}" style="background:${NIGHT};font-size:0;line-height:0"><img src="${HERO}" width="600" alt="An InternSignal high alert: a new role that fits you, why it fits, and one thing to fix before you apply." style="display:block;width:100%;height:auto;border:0;color:#dbe4f1;font-size:14px;line-height:1.5"></td></tr>
+<p style="margin:0 0 30px">${button(ACCOUNT, "See my matches", "#ffd15c", "#07132b")}</p></td></tr>
+<tr><td bgcolor="${NIGHT}" style="background:${NIGHT};font-size:0;line-height:0"><img src="${HERO}" width="600" alt="A drawing of a student at an open door, with someone inside waving them in." style="display:block;width:100%;height:auto;border:0;color:#dbe4f1;font-size:14px;line-height:1.5"></td></tr>
 ${section(`${h2("Your receipt")}
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
 ${GOT.map(([a, b]) => row(`<b style="color:${INK}">${a}</b><br>${b}`, trial ? "FREE" : "Included")).join("\n")}
