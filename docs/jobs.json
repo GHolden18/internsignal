@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T14:20Z",
+ "updated": "2026-12-24T14:23Z",
  "tracked": 2356,
  "jobs": [
+  {
+   "id": "gh:kensingtontours:5323877007",
+   "title": "Intern - QA & Support",
+   "location": "Toronto, ON, Canada",
+   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T09:18:38-05:00",
+   "company": "Kensington",
+   "ck": "kensingtontours",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-12-24T14:23Z"
+  },
   {
    "id": "ab:snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
    "title": "Software Engineer Intern - Warsaw Security",

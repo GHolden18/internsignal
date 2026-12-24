@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 253,
+ "postings_measured": 254,
  "median_min": 4,
  "p90_min": 377,
  "within_60_min_pct": 70,
@@ -56,6 +56,7 @@
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
   "Intuitive Surgical": 1592,
+  "Kensington": 4,
   "Kepler Communications": 2,
   "Kira": 2,
   "Kroll Bond Rating Agency": 1,
@@ -111,5 +112,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T14:20Z"
+ "updated": "2026-12-24T14:23Z"
 }

@@ -269,3 +269,4 @@
 {"id": "sr:BoschGroup:744000168684739", "company": "Bosch", "title": "Werkstudent im Bereich Marketing und Kommunikation (w/m/div.)", "posted_at": "2026-12-23T07:01:21.512Z", "first_seen": "2026-12-24T03:30Z", "lag_min": 1229, "suspect": false}
 {"id": "sr:BoschGroup:744000168482075", "company": "Bosch", "title": "Werkstudent Projektabwicklung (w/m/div.)", "posted_at": "2026-12-22T09:46:54.504Z", "first_seen": "2026-12-24T03:30Z", "lag_min": 2503, "suspect": false}
 {"id": "ab:snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52", "company": "Snowflake", "title": "Software Engineer Intern - Warsaw Security", "posted_at": "2026-12-24T10:18:34.767+00:00", "first_seen": "2026-12-24T10:25Z", "lag_min": 6, "suspect": false}
+{"id": "gh:kensingtontours:5323877007", "company": "Kensington", "title": "Intern - QA & Support", "posted_at": "2026-12-24T09:18:38-05:00", "first_seen": "2026-12-24T14:23Z", "lag_min": 4, "suspect": false}
