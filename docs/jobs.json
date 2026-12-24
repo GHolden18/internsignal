@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:06Z",
+ "updated": "2026-12-24T01:39Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -23082,6 +23082,20 @@
    "fields": [
     "marketing",
     "health"
+   ],
+   "first_seen": "2026-11-19T00:00Z"
+  },
+  {
+   "id": "wk:thorlabs:7244C35BA3",
+   "title": "Werkstudent/in (m/w/d) Marketing",
+   "location": "Bergkirchen, Bavaria, Germany",
+   "url": "https://apply.workable.com/j/7244C35BA3",
+   "posted": "2026-11-19",
+   "posted_at": "",
+   "company": "Thorlabs",
+   "ck": "thorlabs",
+   "fields": [
+    "marketing"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },

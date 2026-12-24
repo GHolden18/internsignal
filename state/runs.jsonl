@@ -522,3 +522,4 @@
 {"at": "2026-12-24T00:52Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["eqbank"]}}}
 {"at": "2026-12-24T01:02Z", "companies_ok": 17, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["executivetitleagency"]}}}
 {"at": "2026-12-24T01:06Z", "companies_ok": 12, "companies_failed": 15, "new": 0, "fails": {"workable: HTTP 429": {"n": 15, "keys": ["archaerialllc", "eagleseven", "esgusa", "viewlineventures", "digitalmediaservices"]}}}
+{"at": "2026-12-24T01:39Z", "companies_ok": 10, "companies_failed": 40, "new": 0, "fails": {"workable: HTTP 429": {"n": 40, "keys": ["capulainvestmentmanagementltd", "turabifyco", "skygig", "somerce", "sortingrobotics"]}}}
