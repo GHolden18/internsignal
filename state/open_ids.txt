@@ -2474,9 +2474,6 @@ gh:spacex:8636144002
 gh:spacex:8694573002
 gh:stackav:5287594007
 gh:starmountaincapital:4555469009
-gh:stokespacetechnologies:6175828004
-gh:stokespacetechnologies:6176785004
-gh:stokespacetechnologies:6176786004
 gh:stratolaunch:5462923008
 gh:stratolaunch:5466978008
 gh:stratolaunch:5467824008
