@@ -1,4 +1,4 @@
-import type { Me, Profile } from './types';
+import type { Billing, Me, Profile, Store } from './types';
 
 export const STRONG = 80, GOOD = 65;
 export const grade = (n: number) => (n >= STRONG ? 'Strong' : n >= GOOD ? 'Good' : 'Possible');
@@ -41,3 +41,6 @@ export function status(me: Me): string {
   const n = me.matches.filter((m) => m.score >= STRONG && !m.closed && m.mark !== 'applied' && m.mark !== 'hidden').length;
   return n ? `${n} strong ${n === 1 ? 'match' : 'matches'} right now.` : 'Nothing strong right now. We check every new role.';
 }
+
+/** Who bills this person right now. null = nobody, so there is nothing to manage. */
+export const biller = (b: Billing): Store | null => (['trial', 'active', 'ending', 'owes'].includes(b.state) ? b.store ?? 'website' : null);

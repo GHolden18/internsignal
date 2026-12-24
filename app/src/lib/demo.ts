@@ -35,7 +35,7 @@ let me: Me = {
     match('d4', 58, ['Your shop time fits the floor work.'], ['This is a fall co-op. You asked for summer.'], ''),
   ],
 };
-let plan: Billing = { state: 'active', until: ago(-24 * 20) };
+const plan: Billing = { state: 'active', store: process.env.EXPO_PUBLIC_DEMO_STORE === 'apple' ? 'apple' : 'website', until: ago(-24 * 20) };
 
 export async function demoApi(b: Record<string, any>): Promise<unknown> {
   await new Promise((r) => setTimeout(r, 150));
@@ -45,9 +45,8 @@ export async function demoApi(b: Record<string, any>): Promise<unknown> {
     case 'mark': me = { ...me, matches: me.matches.map((m) => (m.id === b.job_id ? { ...m, mark: b.mark, reason: b.reason } : m)) }; break;
     case 'alerts': me = { ...me, min_score: b.min_score }; break;
     case 'save': me = { ...me, ready: true, profile: b.profile, ping: b.ping, matches_only: b.matches_only }; return { ok: true, working: false };
-    case 'cancel': return (plan = { ...plan, state: 'ending' });
-    case 'keep': return (plan = { ...plan, state: 'active' });
     case 'billing': return plan;
+    case 'resume': return { ok: true, found: { gpa: '3.6', name: 'Someone Else' }, blocks: [{ kind: 'education', title: 'BS, Mechanical engineering', org: 'Example State', dates: '2024 to 2028', text: '' }, ...profile.blocks] };
   }
   return { ok: true };
 }

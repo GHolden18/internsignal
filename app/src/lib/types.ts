@@ -16,5 +16,7 @@ export type Me = {
   email: string; profile: Profile; ready: boolean; ping: boolean; min_score: number; matches_only: boolean;
   plan: boolean; owes: boolean; again: boolean; working: boolean; roles: number; matches: Match[];
 };
-export type Billing = { state: 'trial' | 'active' | 'ending' | 'owes' | 'free' | 'none' | 'unknown'; until?: string | null };
+/** Where a plan was bought. It can only be changed there. The server doesn't send this yet: every plan today is from the website. */
+export type Store = 'website' | 'apple';
+export type Billing = { store?: Store; state: 'trial' | 'active' | 'ending' | 'owes' | 'free' | 'none' | 'unknown'; until?: string | null };
 export type Job = { id: string; title: string; company: string; location: string; url: string; fields: string[]; first_seen: string };

@@ -1,6 +1,7 @@
 import * as WebBrowser from 'expo-web-browser';
 import { useEffect, useState } from 'react';
-import { KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { KeyboardAvoidingView, Modal, Platform, ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import Resume from '../components/Resume';
 import { Button, Card, Chip, Field, Hero, Say } from '../components/ui';
 import { SITE } from '../lib/api';
 import { FIELD_GROUPS, FIELDS } from '../lib/fields';
@@ -22,12 +23,12 @@ export default function ProfileScreen({ done }: { done: () => void }) {
 
 function Form({ me, done }: { me: Me; done: () => void }) {
   const { save } = useStore();
-  // Starts from the whole profile, so anything this screen doesn't show (résumé, GPA, work status) is sent back unchanged.
+  // Starts from the whole profile, so anything this screen doesn't show (GPA, work status, dream companies) is sent back unchanged.
   const [p, setP] = useState<Profile>(me.profile);
   const [ping, setPing] = useState(me.ping);
   const [only, setOnly] = useState(me.matches_only);
   const [dirty, setDirty] = useState(false);
-  const [ask, setAsk] = useState(false);
+  const [ask, setAsk] = useState<null | { run: () => void }>(null); // waiting for a yes before anything goes to the AI
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; bad?: boolean }>({ text: '' });
   // Changed on the website meanwhile: take the newer one, unless there are edits here.
@@ -37,15 +38,18 @@ function Form({ me, done }: { me: Me; done: () => void }) {
   const flip = (k: 'fields' | 'terms' | 'kinds', v: string) => set(k, p[k].includes(v) ? p[k].filter((x) => x !== v) : [...p[k], v]);
   const terms = [...new Set([...p.terms, ...nextTerms()])];
 
-  const go = async (agreed = false) => {
+  /** Apple 5.1.2(i): ask before sharing personal data with an outside AI. Once is enough. */
+  const agreed = async (run: () => void) => { if (await keep.get(AGREED)) run(); else setAsk({ run }); };
+  const yes = async () => { await keep.set(AGREED, new Date().toISOString()).catch(() => {}); const run = ask?.run; setAsk(null);
+    setTimeout(() => run?.(), 450); // iOS can't open the file picker until this sheet has gone
+  };
+  const go = () => {
     if (!canSave(p)) return setMsg({ text: "Pick a field, or say what you're looking for.", bad: true });
-    if (!agreed && !(await keep.get(AGREED))) return setAsk(true); // Apple 5.1.2(i): ask before sharing personal data with an outside AI
-    setAsk(false); setBusy(true);
-    try {
-      if (agreed) await keep.set(AGREED, new Date().toISOString());
-      await save(p, { ping, matches_only: only }); setDirty(false); setMsg({ text: 'Saved.' }); done();
-    } catch (e) { setMsg({ text: (e as Error).message, bad: true }); }
-    setBusy(false);
+    agreed(async () => {
+      setBusy(true);
+      try { await save(p, { ping, matches_only: only }); setDirty(false); setMsg({ text: 'Saved.' }); done(); } catch (e) { setMsg({ text: (e as Error).message, bad: true }); }
+      setBusy(false);
+    });
   };
 
   return (
@@ -77,32 +81,32 @@ function Form({ me, done }: { me: Me; done: () => void }) {
             <View style={{ gap: 8 }}><Text style={type.label}>Year</Text>
               <View style={s.chips}>{YEARS.map(([k, t]) => <Chip key={k} role="radio" title={t} on={p.year === k} onPress={() => set('year', p.year === k ? '' : k)} />)}</View></View>
           </Card>
-          <Card style={s.sec}>
-            <Text style={type.h2}>Résumé</Text>
-            {p.blocks.length ? p.blocks.map((b, i) => (
-              <View key={i} style={s.block}><Text style={type.label}>{b.title || b.org || 'Untitled'}</Text>
-                {[b.title ? b.org : '', b.dates].some(Boolean) ? <Text style={type.small}>{[b.title ? b.org : '', b.dates].filter(Boolean).join(' · ')}</Text> : null}
-                {b.text ? <Text style={[type.small, { color: '#334155', marginTop: 4 }]}>{b.text}</Text> : null}</View>
-            )) : <Text style={type.body}>No résumé yet.</Text>}
-            <Text style={type.small}>For now, add or edit your résumé on the website. It shows up here.</Text>
-          </Card>
+          <Resume blocks={p.blocks} change={(b) => set('blocks', b)} agreed={agreed}
+            onRead={({ blocks, found }) => {
+              // Fill what's blank, never what they typed.
+              setP((x) => ({ ...x, ...Object.fromEntries(Object.entries(found).filter(([k, v]) => v && !x[k as keyof Profile])), blocks }));
+              setDirty(true); setMsg({ text: '' });
+            }} />
           <Card style={s.sec}>
             <Text style={type.h2}>High alerts</Text>
             <Toggle label="Email me when a role fits" on={ping} set={(v) => { setPing(v); setDirty(true); setMsg({ text: '' }); }} />
             <Toggle label="Send only high alerts" on={only} set={(v) => { setOnly(v); setDirty(true); setMsg({ text: '' }); }} />
           </Card>
-          {ask ? (
-            <Card style={[s.sec, { borderColor: c.tintEdge, backgroundColor: c.tint }]}>
-              <Text style={type.h3}>Share your profile with our AI?</Text>
-              <Text style={type.body}>To score roles, we send your résumé and what you told us to Anthropic, the company that runs the AI. Your name and email are left out.</Text>
-              <Button title="Agree and save" busy={busy} onPress={() => go(true)} />
-              <Button look="line" title="Not now" onPress={() => setAsk(false)} />
-              <Button look="text" title="Privacy policy" onPress={() => { WebBrowser.openBrowserAsync(`${SITE}/privacy.html`).catch(() => {}); }} />
-            </Card>
-          ) : <Button title={dirty || !me.ready ? 'Save and find my matches' : 'Saved'} busy={busy} disabled={!dirty && me.ready} onPress={() => go()} />}
+          <Button title={dirty || !me.ready ? 'Save and find my matches' : 'Saved'} busy={busy} disabled={!dirty && me.ready} onPress={go} />
           <Say bad={msg.bad} text={msg.text} />
         </View>
       </ScrollView>
+      <Modal visible={!!ask} transparent animationType="fade" onRequestClose={() => setAsk(null)}>
+        <View style={s.dim}>
+          <Card style={{ gap: 12 }}>
+            <Text style={type.h2}>Share your profile with our AI?</Text>
+            <Text style={type.body}>To read your résumé and score roles, we send them and what you told us to Anthropic, the company that runs the AI. When we score roles, your name and email are left out.</Text>
+            <Button title="Agree" onPress={yes} />
+            <Button look="line" title="Not now" onPress={() => setAsk(null)} />
+            <Button look="text" title="Privacy policy" onPress={() => { WebBrowser.openBrowserAsync(`${SITE}/privacy.html`).catch(() => {}); }} />
+          </Card>
+        </View>
+      </Modal>
     </KeyboardAvoidingView>
   );
 }
@@ -114,5 +118,5 @@ const s = StyleSheet.create({
   page: { padding: 16, gap: 14 }, sec: { gap: 18 },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   toggle: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 44 },
-  block: { borderTopWidth: 1, borderTopColor: c.line, paddingTop: 12 },
+  dim: { flex: 1, justifyContent: 'center', padding: 20, backgroundColor: 'rgba(7,9,13,.6)' },
 });

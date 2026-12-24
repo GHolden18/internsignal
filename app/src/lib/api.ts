@@ -18,7 +18,7 @@ async function get(url: string, init: RequestInit, ms: number): Promise<Response
 
 export async function call<T>(body: Record<string, unknown> & { action: string }, session = ''): Promise<T> {
   if (demo) return (await demo.demoApi(body)) as T;
-  const r = await get(MATCH, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(session ? { 'x-session': session } : {}) }, body: JSON.stringify(body) }, 30000);
+  const r = await get(MATCH, { method: 'POST', headers: { 'Content-Type': 'application/json', ...(session ? { 'x-session': session } : {}) }, body: JSON.stringify(body) }, body.action === 'resume' ? 90000 : 30000); // reading a résumé takes 10 to 20 seconds
   const d = await r.json().catch(() => null);
   if (!r.ok || !d) throw new ApiError(d?.error || 'Something went wrong. Try again in a minute.', r.status === 401 && d?.signin === true);
   return d as T;
