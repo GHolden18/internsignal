@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 263,
+ "postings_measured": 270,
  "median_min": 4,
  "p90_min": 678,
- "within_60_min_pct": 67,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -86,7 +86,7 @@
   "Renesas Electronics": 30,
   "Robert Bosch Venture Capital": 173,
   "Rocket Lab": 0,
-  "SOCOTEC Global": 104,
+  "SOCOTEC Global": 8,
   "SPAICE Technology": 0,
   "SPLC": 4,
   "Samsung Research America": 2,
@@ -112,5 +112,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T16:28Z"
+ "updated": "2026-12-24T16:36Z"
 }

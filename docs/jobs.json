@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-24T16:28Z",
+ "updated": "2026-12-24T16:36Z",
  "tracked": 2356,
  "jobs": [
+  {
+   "id": "sr:Socotec:744000168909285",
+   "title": "Life Safety – Fire & Life Safety Engineering Intern",
+   "location": "Coral Gables, FL, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168909285",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:35:23.011Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168909639",
+   "title": "Life Safety – Fire & Life Safety Engineering Intern",
+   "location": "Worcester, MA, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168909639",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:35:09.631Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168908136",
+   "title": "Building Envelope Internship",
+   "location": "Boston, MA, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168908136",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:34:43.080Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168908340",
+   "title": "Construction Materials Engineering Technician Co-Op/Internship",
+   "location": "Schuylerville, NY, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168908340",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:28:54.725Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "mechanical",
+    "civil"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168908445",
+   "title": "Construction Materials Engineering Technician Co-Op/Internship",
+   "location": "Harpursville, NY, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168908445",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:28:13.747Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "mechanical",
+    "civil"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168908379",
+   "title": "Construction Materials Engineering Technician Co-Op/Internship",
+   "location": "Newtown, CT, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168908379",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:27:47.376Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "mechanical",
+    "civil"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
+  {
+   "id": "sr:Socotec:744000168908260",
+   "title": "Construction Materials Engineering Technician Co-Op/Internship",
+   "location": "Hamptonburgh, NY, US",
+   "url": "https://jobs.smartrecruiters.com/Socotec/744000168908260",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T16:27:20.710Z",
+   "company": "SOCOTEC Global",
+   "ck": "socotec",
+   "fields": [
+    "mechanical",
+    "civil"
+   ],
+   "first_seen": "2026-12-24T16:36Z"
+  },
   {
    "id": "sr:Ramboll3:744000168748377",
    "title": "Intern, Environment & Health",
@@ -2772,21 +2874,6 @@
    "first_seen": "2026-12-18T20:07Z"
   },
   {
-   "id": "sr:Socotec:744000167946589",
-   "title": "Construction Materials Engineering Technician Co-Op/Internship",
-   "location": "Hamptonburgh, NY, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000167946589",
-   "posted": "2026-12-18",
-   "posted_at": "2026-12-18T18:23:15.169Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "mechanical",
-    "civil"
-   ],
-   "first_seen": "2026-12-18T20:07Z"
-  },
-  {
    "id": "sr:StowGroup:744000167820140",
    "title": "Cross Media Design Internship (m/f/x)",
    "location": "Lokeren, Vlaanderen, BE",
@@ -4779,21 +4866,6 @@
    "ck": "bertelsmannjobs",
    "fields": [
     "finance"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "sr:Socotec:744000167740820",
-   "title": "Construction Materials Engineering Technician Co-Op/Internship",
-   "location": "Schuylerville, NY, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000167740820",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T18:46:40.433Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "mechanical",
-    "civil"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -8119,36 +8191,6 @@
    "ck": "klick1",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Socotec:744000167035619",
-   "title": "Construction Materials Engineering Technician Co-Op/Internship",
-   "location": "Harpursville, NY, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000167035619",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T21:01:39.359Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "mechanical",
-    "civil"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:Socotec:744000167017049",
-   "title": "Construction Materials Engineering Technician Co-Op/Internship",
-   "location": "Newtown, CT, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000167017049",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T18:34:16.867Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "mechanical",
-    "civil"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -35789,34 +35831,6 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "sr:Socotec:744000157922529",
-   "title": "Life Safety – Fire & Life Safety Engineering Intern",
-   "location": "Worcester, MA, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000157922529",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T23:01:36.542Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "sr:Socotec:744000157921000",
-   "title": "Life Safety – Fire & Life Safety Engineering Intern",
-   "location": "Coral Gables, FL, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000157921000",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T23:01:08.030Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
    "id": "sr:Socotec:744000157922330",
    "title": "Life Safety – Fire & Life Safety Engineering Intern",
    "location": "Boston, MA, US",
@@ -46631,20 +46645,6 @@
    "ck": "averydennison",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
-   "id": "sr:Socotec:744000150123686",
-   "title": "Building Envelope Internship",
-   "location": "Boston, MA, US",
-   "url": "https://jobs.smartrecruiters.com/Socotec/744000150123686",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T14:10:53.883Z",
-   "company": "SOCOTEC Global",
-   "ck": "socotec",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
