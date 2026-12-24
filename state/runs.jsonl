@@ -515,3 +515,4 @@
 {"at": "2026-12-23T23:35Z", "companies_ok": 201, "companies_failed": 32, "new": 0, "fails": {"workable: HTTP 429": {"n": 32, "keys": ["enfosinc", "mindex", "tecsys", "bmlltech", "costellomedical"]}}}
 {"at": "2026-12-23T23:44Z", "companies_ok": 4, "companies_failed": 0, "new": 1}
 {"at": "2026-12-23T23:50Z", "companies_ok": 7, "companies_failed": 0, "new": 0}
+{"at": "2026-12-23T23:59Z", "companies_ok": 4, "companies_failed": 0, "new": 0}
