@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:01Z",
+ "updated": "2026-12-24T06:05Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -33247,20 +33247,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "sr:RedBull:744000158705732",
-   "title": "Customer Service Intern",
-   "location": "Milan, Lombardy, IT",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000158705732",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T10:15:47.354Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "sales"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "sr:PAConsulting:744000158753574",
    "title": "Consulting Internship - AI in Consumer & Manufacturing",
    "location": "Utrecht, NL",
@@ -34711,20 +34697,6 @@
    "ck": "nielseniq",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-10-27T00:00Z"
-  },
-  {
-   "id": "sr:RedBull:744000158026564",
-   "title": "Trade Marketing Intern",
-   "location": "Milan, Lombardy, IT",
-   "url": "https://jobs.smartrecruiters.com/RedBull/744000158026564",
-   "posted": "2026-10-27",
-   "posted_at": "2026-10-27T11:58:53.233Z",
-   "company": "Red Bull",
-   "ck": "redbull",
-   "fields": [
-    "marketing"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
