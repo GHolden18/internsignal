@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-24T02:36Z",
+ "updated": "2026-12-24T03:30Z",
  "tracked": 2353,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000168684739",
+   "title": "Werkstudent im Bereich Marketing und Kommunikation (w/m/div.)",
+   "location": "Karlsruhe, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168684739",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T07:01:21.512Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-24T03:30Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000168482075",
+   "title": "Werkstudent Projektabwicklung (w/m/div.)",
+   "location": "Düsseldorf, NRW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168482075",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T09:46:54.504Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-24T03:30Z"
+  },
   {
    "id": "wk:optisigns-inc:D5F80E0318",
    "title": "Accounting & Admin Intern",
@@ -2086,6 +2114,20 @@
    "first_seen": "2026-12-21T07:30Z"
   },
   {
+   "id": "sr:BoschGroup:744000168226829",
+   "title": "Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- & Lenksysteme Vehicle Motion (w/m/div)",
+   "location": "Abstatt, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168226829",
+   "posted": "2026-12-21",
+   "posted_at": "2026-12-21T13:07:17.366Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-12-21T00:00Z"
+  },
+  {
    "id": "ab:iceye:e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
    "title": "Intern - Subsystem Assembly Engineering",
    "location": "Athens",
@@ -3294,6 +3336,20 @@
     "software",
     "data",
     "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000167864259",
+   "title": "Werkstudent im Bereich Digital Learning - Qualifizierung/ Trainingskonzeption (w/m/div.)",
+   "location": "Stuttgart, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167864259",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:33:23.258Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-18T00:00Z"
   },
@@ -6387,6 +6443,20 @@
    "first_seen": "2026-12-15T00:00Z"
   },
   {
+   "id": "sr:BoschGroup:744000167211999",
+   "title": "Werkstudent*in im Bereich Marketingkommunikation (w/m/div.)",
+   "location": "Kusterdingen, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167211999",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15T13:07:31.020Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
    "id": "sr:BoschGroup:744000167211544",
    "title": "Working Student in Marketing Communications (f/m/div.)",
    "location": "Kusterdingen, BW, DE",
@@ -8669,6 +8739,20 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
+   "id": "sr:BoschGroup:744000166666959",
+   "title": "Werkstudent für die Optimierung von Serviceprozessen (w/m/div.)",
+   "location": "Wetzlar, HE, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166666959",
+   "posted": "2026-12-11",
+   "posted_at": "2026-12-11T14:15:22.185Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-11T00:00Z"
+  },
+  {
    "id": "sr:BoschGroup:744000166621297",
    "title": "Extracurricular Internship: Sustainability Management in Purchasing (f/m/div.)",
    "location": "Aveiro, PT",
@@ -10304,6 +10388,20 @@
    "ck": "boschgroup",
    "fields": [
     "engineering"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000166245081",
+   "title": "Werkstudent im Fertigungsbereich Backend - Management Assistant (w/m/div.)",
+   "location": "Reutlingen, BW, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166245081",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T14:50:24.517Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -20863,6 +20961,20 @@
     "electrical",
     "software",
     "industrial"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000163210699",
+   "title": "Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.)",
+   "location": "Waltenhofen, BY, DE",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163210699",
+   "posted": "2026-11-23",
+   "posted_at": "2026-11-23T12:26:49.401Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "software"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },

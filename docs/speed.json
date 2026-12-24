@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 250,
- "median_min": 3,
- "p90_min": 354,
- "within_60_min_pct": 70,
+ "postings_measured": 252,
+ "median_min": 4,
+ "p90_min": 377,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -21,7 +21,7 @@
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
-  "Bosch": 188,
+  "Bosch": 215,
   "Boskalis": 3,
   "Braze": 4,
   "Celonis": 2,
@@ -110,5 +110,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T02:36Z"
+ "updated": "2026-12-24T03:30Z"
 }
