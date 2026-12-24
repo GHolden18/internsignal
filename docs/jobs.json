@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:25Z",
- "tracked": 2353,
+ "updated": "2026-12-24T11:29Z",
+ "tracked": 2356,
  "jobs": [
   {
    "id": "ab:snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
@@ -1115,7 +1115,7 @@
    "company": "Celonis",
    "ck": "celonis",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-22T16:53Z"
   },
@@ -1425,7 +1425,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-12-21T22:37Z"
   },
@@ -1711,7 +1711,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-21T18:40Z"
   },
@@ -2579,7 +2579,7 @@
    "company": "The Wonderful Company",
    "ck": "thewonderfulcompany",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -2878,7 +2878,7 @@
    "company": "SPLC",
    "ck": "southernpovertylawcenter",
    "fields": [
-    "other"
+    "education"
    ],
    "first_seen": "2026-12-18T19:35Z"
   },
@@ -3412,6 +3412,175 @@
    "first_seen": "2026-12-18T00:00Z"
   },
   {
+   "id": "gh:mbooth:8987690002",
+   "title": "Summer 2027 Intern, Consumer",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987690002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:17-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987696002",
+   "title": "Summer 2027 Intern, Corporate",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987696002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:23-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987757002",
+   "title": "Summer 2027 Intern, Creative",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987757002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:58-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987702002",
+   "title": "Summer 2027 Intern, Digital",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987702002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:29-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987768002",
+   "title": "Summer 2027 Intern, FAM (Food, Fitness and More)",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987768002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:27:04-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "hospitality"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987708002",
+   "title": "Summer 2027 Intern, Influencer",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987708002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:35-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987713002",
+   "title": "Summer 2027 Intern, Lifestyle Digital",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987713002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:41-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987675002",
+   "title": "Summer 2027 Intern, Lifestyle (PR)",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987675002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:07-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987732002",
+   "title": "Summer 2027 Intern, Media",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987732002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:52-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "media"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987720002",
+   "title": "Summer 2027 Intern, Research and Insights",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987720002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:26:47-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "data",
+    "science"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:mbooth:8987775002",
+   "title": "Summer 2027 Intern, Strategic Partnerships",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8987775002",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T11:27:09-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:c9d9526c-0443-43b7-b0b2-2b15e96e3cc9",
+   "title": "Maryland Internship",
+   "location": "Maryland",
+   "url": "https://jobs.lever.co/commoncause/c9d9526c-0443-43b7-b0b2-2b15e96e3cc9",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T21:15:26.115000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
    "id": "gh:planetlabs:8458821",
    "title": "Intern, Edge AI",
    "location": "San Francisco, CA",
@@ -3536,7 +3705,7 @@
    "company": "Planet",
    "ck": "planetlabs",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -4237,7 +4406,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -4307,7 +4476,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "other"
+    "systems"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -4321,7 +4490,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "other"
+    "systems"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -4421,7 +4590,7 @@
    "company": "Bertelsmann",
    "ck": "bertelsmannjobs",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -5452,7 +5621,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "systems"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -5988,6 +6157,20 @@
    "first_seen": "2026-12-16T00:00Z"
   },
   {
+   "id": "gh:mbooth:8989103002",
+   "title": "Winter/Spring Intern, Corporate Affairs",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/mbooth/jobs/8989103002",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T15:27:35-05:00",
+   "company": "M Booth",
+   "ck": "mboothcommunications",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5286702007",
    "title": "2027 Program Manager Intern",
    "location": "Honolulu, Hawaii, United States",
@@ -6141,7 +6324,7 @@
    "company": "Braze",
    "ck": "braze",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -6865,7 +7048,7 @@
    "company": "Ramboll",
    "ck": "ramboll3",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -6937,7 +7120,7 @@
    "company": "Fuku",
    "ck": "fuku",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
@@ -7463,7 +7646,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -9001,7 +9184,7 @@
    "company": "Northwestern Medicine",
    "ck": "northwesternmedicine",
    "fields": [
-    "other"
+    "health"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -9258,7 +9441,7 @@
    "company": "Dropbox",
    "ck": "dropbox",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -9315,7 +9498,7 @@
    "company": "Diamond Foundry",
    "ck": "diamondfoundry",
    "fields": [
-    "other"
+    "systems"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -9902,7 +10085,7 @@
    "company": "Klick",
    "ck": "klick1",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -10999,7 +11182,7 @@
    "company": "Elk Valley Resources",
    "ck": "evr",
    "fields": [
-    "other"
+    "education"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -12186,7 +12369,7 @@
    "company": "iCapital Network",
    "ck": "icapitalnetwork",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -14226,7 +14409,7 @@
    "company": "Tactile Medical",
    "ck": "tactilemedical",
    "fields": [
-    "other"
+    "health"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -14240,7 +14423,7 @@
    "company": "Tactile Medical",
    "ck": "tactilemedical",
    "fields": [
-    "other"
+    "health"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -14978,7 +15161,7 @@
    "company": "Empire State Realty Trust",
    "ck": "esrtreit",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -16139,7 +16322,7 @@
    "company": "Robinhood",
    "ck": "robinhood",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -16771,7 +16954,7 @@
    "company": "Solidigm",
    "ck": "solidigm",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -16799,7 +16982,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -16813,7 +16996,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17331,7 +17514,7 @@
    "company": "GoFundMe",
    "ck": "gofundme",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
@@ -18350,7 +18533,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18364,7 +18547,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18378,7 +18561,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18434,7 +18617,7 @@
    "company": "Elk Valley Resources",
    "ck": "evr",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18706,7 +18889,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -18776,7 +18959,7 @@
    "company": "Intuitive Surgical",
    "ck": "intuitive",
    "fields": [
-    "other"
+    "health"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -20087,7 +20270,7 @@
    "company": "Oscar Health",
    "ck": "oscar",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -21275,6 +21458,7 @@
    "company": "Cell Signaling Technology",
    "ck": "cellsignalingtechnology79",
    "fields": [
+    "education",
     "environment"
    ],
    "first_seen": "2026-11-22T00:00Z"
@@ -21303,7 +21487,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-21T00:00Z"
   },
@@ -21473,7 +21657,7 @@
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
-    "other"
+    "design"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -22251,7 +22435,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -22265,7 +22449,7 @@
    "company": "Lawrence Livermore National Laboratory (LLNL)",
    "ck": "llnl",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -22434,7 +22618,7 @@
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -23873,7 +24057,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23888,7 +24072,8 @@
    "ck": "nbcuniversal3",
    "fields": [
     "marketing",
-    "sales"
+    "sales",
+    "media"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23902,7 +24087,8 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "design"
+    "design",
+    "media"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23916,7 +24102,8 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "sales"
+    "sales",
+    "media"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -23930,6 +24117,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
+    "media",
     "science"
    ],
    "first_seen": "2026-11-18T00:00Z"
@@ -25029,6 +25217,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
+    "software",
     "science",
     "health"
    ],
@@ -25045,6 +25234,7 @@
    "ck": "boschgroup",
    "fields": [
     "electrical",
+    "software",
     "science"
    ],
    "first_seen": "2026-11-16T00:00Z"
@@ -25502,7 +25692,7 @@
    "company": "Syntax",
    "ck": "syntax",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-14T00:00Z"
   },
@@ -26265,7 +26455,7 @@
    "company": "Bask Health",
    "ck": "baskhealth1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-13T00:00Z"
   },
@@ -26493,7 +26683,7 @@
    "company": "Duetti",
    "ck": "duetti",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27226,7 +27416,7 @@
    "company": "Fuku",
    "ck": "fuku",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-12T00:00Z"
   },
@@ -27495,7 +27685,7 @@
    "company": "EP Wealth Advisors",
    "ck": "epwealth",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -30766,7 +30956,8 @@
    "company": "Metalenz",
    "ck": "metalenz",
    "fields": [
-    "electrical"
+    "electrical",
+    "systems"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -30894,6 +31085,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
+    "media",
     "hospitality"
    ],
    "first_seen": "2026-11-05T00:00Z"
@@ -30908,6 +31100,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
+    "media",
     "hospitality"
    ],
    "first_seen": "2026-11-05T00:00Z"
@@ -34378,7 +34571,7 @@
    "company": "Fuku",
    "ck": "fuku",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },
@@ -34435,7 +34628,7 @@
    "company": "42dot",
    "ck": "42dot",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -35330,7 +35523,8 @@
    "company": "Toyota Research Institute",
    "ck": "tri",
    "fields": [
-    "mechanical"
+    "mechanical",
+    "software"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -35358,7 +35552,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -35857,6 +36051,7 @@
    "company": "Waymo",
    "ck": "waymo",
    "fields": [
+    "software",
     "science"
    ],
    "first_seen": "2026-10-22T00:00Z"
@@ -35886,7 +36081,7 @@
    "company": "Ursa Major",
    "ck": "ursamajor",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -37768,7 +37963,8 @@
    "company": "Syngenta Group",
    "ck": "syngentagroup",
    "fields": [
-    "business"
+    "business",
+    "environment"
    ],
    "first_seen": "2026-10-19T00:00Z"
   },
@@ -38756,7 +38952,7 @@
    "company": "Egis Group",
    "ck": "egisgroup",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-10-14T00:00Z"
   },
@@ -39897,7 +40093,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-10-08T00:00Z"
   },
@@ -40904,7 +41100,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -40992,7 +41188,7 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -43096,7 +43292,7 @@
    "company": "Virginia Green",
    "ck": "virginiagreen",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
@@ -44166,6 +44362,7 @@
    "company": "Waymo",
    "ck": "waymo",
    "fields": [
+    "software",
     "science"
    ],
    "first_seen": "2026-09-24T00:00Z"
@@ -44874,7 +45071,7 @@
    "company": "Geneva Trading",
    "ck": "genevatrading",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-09-22T00:00Z"
   },
@@ -44917,7 +45114,8 @@
    "company": "Precision AQ",
    "ck": "precisionaq",
    "fields": [
-    "business"
+    "business",
+    "health"
    ],
    "first_seen": "2026-09-22T00:00Z"
   },
@@ -46285,7 +46483,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -46299,7 +46497,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -46313,7 +46511,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47456,7 +47654,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },
@@ -47683,7 +47881,7 @@
    "company": "Base Power",
    "ck": "basepower",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -48182,7 +48380,7 @@
    "company": "Syngenta Group",
    "ck": "syngentagroup",
    "fields": [
-    "other"
+    "environment"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -50103,7 +50301,7 @@
    "company": "Verkada",
    "ck": "verkada",
    "fields": [
-    "engineering"
+    "software"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -58093,7 +58291,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-04-13T00:00Z"
   },
@@ -58122,6 +58320,48 @@
    "ck": "ramp",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-04-09T00:00Z"
+  },
+  {
+   "id": "gh:bondvet:5890251004",
+   "title": "Veterinary Technician Externship - DC Area",
+   "location": "Washington, DC",
+   "url": "https://job-boards.greenhouse.io/bondvet/jobs/5890251004",
+   "posted": "2026-04-09",
+   "posted_at": "2026-04-09T11:37:50-04:00",
+   "company": "Bond Vet",
+   "ck": "bondvet",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-04-09T00:00Z"
+  },
+  {
+   "id": "gh:bondvet:5890343004",
+   "title": "Veterinary Technician Externship - New Jersey",
+   "location": "New Jersey",
+   "url": "https://job-boards.greenhouse.io/bondvet/jobs/5890343004",
+   "posted": "2026-04-09",
+   "posted_at": "2026-04-09T11:44:48-04:00",
+   "company": "Bond Vet",
+   "ck": "bondvet",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-04-09T00:00Z"
+  },
+  {
+   "id": "gh:bondvet:5890089004",
+   "title": "Veterinary Technician Externship - NYC",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/bondvet/jobs/5890089004",
+   "posted": "2026-04-09",
+   "posted_at": "2026-04-09T11:30:02-04:00",
+   "company": "Bond Vet",
+   "ck": "bondvet",
+   "fields": [
+    "health"
    ],
    "first_seen": "2026-04-09T00:00Z"
   },
@@ -58501,6 +58741,35 @@
    "first_seen": "2026-03-17T00:00Z"
   },
   {
+   "id": "lv:commoncause:1908a4fd-a575-41fa-bffc-fd1486406b82",
+   "title": "Michigan Internship",
+   "location": "Michigan",
+   "url": "https://jobs.lever.co/commoncause/1908a4fd-a575-41fa-bffc-fd1486406b82",
+   "posted": "2026-03-14",
+   "posted_at": "2026-03-14T04:25:44.565000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-14T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:22bb1330-3bbb-47df-bd4d-b6b4bb7edcf2",
+   "title": "Social Media Intern",
+   "location": "Lower 48 United States",
+   "url": "https://jobs.lever.co/commoncause/22bb1330-3bbb-47df-bd4d-b6b4bb7edcf2",
+   "posted": "2026-03-14",
+   "posted_at": "2026-03-14T05:33:44.278000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "marketing",
+    "media"
+   ],
+   "first_seen": "2026-03-14T00:00Z"
+  },
+  {
    "id": "wk:healthcorpsorg:48224C0313",
    "title": "Teen Health Education Internship",
    "location": "Portsmouth, Ohio, United States",
@@ -58574,6 +58843,76 @@
     "education"
    ],
    "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:17322c7b-35c8-4680-afa2-914547b5727e",
+   "title": "Indiana Internship",
+   "location": "Indianapolis, IN",
+   "url": "https://jobs.lever.co/commoncause/17322c7b-35c8-4680-afa2-914547b5727e",
+   "posted": "2026-03-13",
+   "posted_at": "2026-03-13T15:20:03.452000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:5f5c9d39-af93-4203-a764-ef9492873bbc",
+   "title": "Massachusetts Internship",
+   "location": "Massachusetts",
+   "url": "https://jobs.lever.co/commoncause/5f5c9d39-af93-4203-a764-ef9492873bbc",
+   "posted": "2026-03-13",
+   "posted_at": "2026-03-13T15:27:56.303000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-13T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:3cceb950-97f8-461e-a84b-cc74496a94ea",
+   "title": "California Internship",
+   "location": "California",
+   "url": "https://jobs.lever.co/commoncause/3cceb950-97f8-461e-a84b-cc74496a94ea",
+   "posted": "2026-03-12",
+   "posted_at": "2026-03-12T21:53:41.219000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-12T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:877d32f6-3b7e-4d9e-bcdf-89ce7177a717",
+   "title": "Colorado Internship",
+   "location": "Colorado",
+   "url": "https://jobs.lever.co/commoncause/877d32f6-3b7e-4d9e-bcdf-89ce7177a717",
+   "posted": "2026-03-12",
+   "posted_at": "2026-03-12T21:58:54.522000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-12T00:00Z"
+  },
+  {
+   "id": "lv:commoncause:a8d04273-5691-405e-b3e5-ff0ee149e32d",
+   "title": "Hawaii Internship",
+   "location": "Hawaii",
+   "url": "https://jobs.lever.co/commoncause/a8d04273-5691-405e-b3e5-ff0ee149e32d",
+   "posted": "2026-03-12",
+   "posted_at": "2026-03-12T22:22:23.344000+00:00",
+   "company": "Common Cause",
+   "ck": "commoncause",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-03-12T00:00Z"
   },
   {
    "id": "lv:palantir:ac0dc094-2480-43c2-8495-26ade227ff4f",
@@ -58915,7 +59254,7 @@
    "company": "RESPEC",
    "ck": "respecinc",
    "fields": [
-    "engineering"
+    "civil"
    ],
    "first_seen": "2026-02-03T00:00Z"
   },
@@ -59090,6 +59429,20 @@
    "ck": "verne",
    "fields": [
     "engineering"
+   ],
+   "first_seen": "2026-01-21T00:00Z"
+  },
+  {
+   "id": "gh:bondvet:5777463004",
+   "title": "Veterinary Technician Externship - Boston",
+   "location": "Boston, MA",
+   "url": "https://job-boards.greenhouse.io/bondvet/jobs/5777463004",
+   "posted": "2026-01-21",
+   "posted_at": "2026-01-21T12:09:11-05:00",
+   "company": "Bond Vet",
+   "ck": "bondvet",
+   "fields": [
+    "health"
    ],
    "first_seen": "2026-01-21T00:00Z"
   },

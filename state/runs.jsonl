@@ -538,3 +538,4 @@
 {"at": "2026-12-24T10:02Z", "companies_ok": 11, "companies_failed": 0, "new": 0}
 {"at": "2026-12-24T10:25Z", "companies_ok": 29, "companies_failed": 0, "new": 1}
 {"at": "2026-12-24T11:25Z", "companies_ok": 7, "companies_failed": 0, "new": 0}
+{"at": "2026-12-24T11:29Z", "companies_ok": 16, "companies_failed": 3, "new": 0, "fails": {"workable: HTTP 429": {"n": 3, "keys": ["getcareersite", "raydar", "neutreeno1"]}}}
