@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:52Z",
+ "updated": "2026-12-24T15:02Z",
  "tracked": 2356,
  "jobs": [
   {
@@ -9788,6 +9788,20 @@
    "ck": "lexingtonmedical",
    "fields": [
     "mechanical"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
+   "id": "ab:pelico:0625fb02-000a-408e-a7b8-e8099cefd027",
+   "title": "Spontaneous Application – Internships & Apprenticeships",
+   "location": "Paris",
+   "url": "https://jobs.ashbyhq.com/Pelico/0625fb02-000a-408e-a7b8-e8099cefd027",
+   "posted": "2026-12-10",
+   "posted_at": "2026-12-10T13:48:51.554+00:00",
+   "company": "Pelico",
+   "ck": "pelico",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
