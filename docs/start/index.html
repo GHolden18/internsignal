@@ -23,7 +23,6 @@
   header span { color:var(--soft); font-size:14px; }
   .prog { height:4px; background:rgba(238,242,248,.16); } .prog i { display:block; height:100%; width:0; background:#5b9bff; transition:width .3s; }
   main { flex:1; width:100%; max-width:760px; margin:0 auto; padding:48px 24px 32px; }
-  .step { font:500 12px "JetBrains Mono",monospace; letter-spacing:.1em; color:var(--soft); margin:0 0 14px; }
   .s h1 { font-size:clamp(36px,6.4vw,60px); text-wrap:balance; } .s > .why { color:var(--soft); font-size:17px; max-width:56ch; margin:14px 0 30px; }
   .s { animation:in .28s ease-out; } @keyframes in { from { opacity:0; transform:translateX(18px); } }
   button, .btn { font:600 16px/1.2 Inter,sans-serif; min-height:50px; padding:13px 26px; border-radius:8px; border:1px solid transparent; cursor:pointer; color:#fff; background:var(--blue); }
@@ -60,7 +59,6 @@
 <header><a class="brand" href="/"><svg width="26" height="26" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><span>Have an account? <a href="/account/">Log in</a></span></header>
 <div class="prog" id="prog" role="progressbar" aria-label="Setup progress" aria-valuemin="0" aria-valuemax="100"><i></i></div>
 <main id="main">
-  <p class="step" id="step"></p>
   <section class="s" data-s="major"><h1 tabindex="-1">What's your major?</h1><p class="why">Any major works. We'll suggest where it can take you.</p><div class="f" style="margin-bottom:20px"><label for="major">Search or type your major</label><input id="major" maxlength="120" autocomplete="off" placeholder="Marketing, nursing, mechanical engineering"></div><fieldset class="chips" id="majors"><legend id="majors-h">Common majors</legend></fieldset><p class="none" id="majors-none" role="status" hidden></p></section>
   <section class="s" data-s="fields" hidden><h1 tabindex="-1">What would you like to work in?</h1><p class="why" id="fields-why"></p><div id="fields"></div><p class="tally" id="tally" role="status"></p></section>
   <section class="s" data-s="positions" hidden><h1 tabindex="-1">Which jobs sound good?</h1><p class="why">Tap any that interest you, or add your own. We look for these first.</p><div id="pos"></div><div class="f"><label for="positions">Your list</label><input id="positions" maxlength="400" placeholder="Type any job, separated by commas"></div></section>
@@ -151,8 +149,7 @@ const slides = () => STEPS.filter(s => s !== "check" || blocks.length); // nothi
 function go(s) {
   const all = slides(); at = all.includes(s) ? s : "major"; const n = all.indexOf(at);
   document.querySelectorAll(".s").forEach(x => { x.hidden = x.dataset.s !== at; });
-  $("step").textContent = at === "offer" ? "LAST STEP" : `STEP ${STEPS.indexOf(at) + 1} OF ${STEPS.length}`;
-  const pc = Math.round((STEPS.indexOf(at) + 1) / STEPS.length * 100); $("prog").firstChild.style.width = pc + "%"; $("prog").setAttribute("aria-valuenow", pc);
+  const pc = Math.round((STEPS.indexOf(at) + 1) / STEPS.length * 100); $("prog").firstChild.style.width = pc + "%"; $("prog").setAttribute("aria-valuenow", pc); $("prog").setAttribute("aria-valuetext", `Step ${STEPS.indexOf(at) + 1} of ${STEPS.length}`);
   document.querySelector(".acts").classList.toggle("last", at === "offer");
   $("back").hidden = !n; $("next").hidden = at === "offer" || (at === "resume" && !blocks.length); $("skip").hidden = !["major", "positions", "when", "where", "resume", "you", "want"].includes(at) || (at === "resume" && blocks.length > 0);
   $("skip").textContent = at === "resume" ? "I'll add it later" : at === "major" ? "I'm undecided" : "Skip this"; $("msg").textContent = "";

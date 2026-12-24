@@ -45,24 +45,18 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-chapters = []  # (label, title, id)
+chapters = []  # (title, id)
 
 
 def heading(text):
     mb = re.match(r"Before you start:\s*(.*)", text)
     m = re.match(r"(Chapter (\d+)|Bonus):\s*(.*)", text)
-    if mb:
-        lab, title = "BEFORE YOU START", mb.group(1)
-    elif m:
-        lab = f"CHAPTER {int(m.group(2)):02d}" if m.group(2) else "BONUS"
-        title = m.group(3)[:1].upper() + m.group(3)[1:]
-    else:
-        title = text
-        lab = {"How this works": "START HERE", "Who this is for": "START HERE",
-               "Your first 30 days": "THE PLAN", "Tracker": "TOOLS"}.get(title, "")
-    cid = SLUGS.get(title) or (f"chapter-{int(m.group(2))}" if m and m.group(2) else slug(title))
-    chapters.append((lab, title, cid))
-    return lab, title, cid
+    name = mb.group(1) if mb else m.group(3)[:1].upper() + m.group(3)[1:] if m else text
+    cid = SLUGS.get(name) or (f"chapter-{int(m.group(2))}" if m and m.group(2) else slug(name))
+    # The number is part of the heading, never a small label above it (Gabe, Dec 24, 2026: no eyebrows).
+    title = f"{int(m.group(2))}. {name}" if m and m.group(2) else name
+    chapters.append((title, cid))
+    return title, cid
 
 
 def block(el):
@@ -73,9 +67,9 @@ def block(el):
         if h == "1":
             return ""
         if h == "2":
-            lab, title, cid = heading(html.unescape(s))
-            cta = ALERT_BOX if title.lower().startswith("apply early") else ""
-            return f'{cta}<h2 id="{cid}"><span class="lab">{E(lab)}</span>{E(title)}</h2>'
+            title, cid = heading(html.unescape(s))
+            cta = ALERT_BOX if title.lower().endswith("apply early") else ""
+            return f'{cta}<h2 id="{cid}">{E(title)}</h2>'
         m1 = re.fullmatch(r"<strong>((?:(?!</strong>).)*)</strong>", s.strip())
         if m1:
             return f"<h3>{m1.group(1)}</h3>"
@@ -107,7 +101,6 @@ def block(el):
 
 
 ALERT_BOX = f"""<aside class="alert-box">
-  <p class="lab">INSTANT ALERTS</p>
   <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
   <p>An email minutes after a new internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
   <a class="btn" href="{WEEK}">Find my internship</a>
@@ -119,7 +112,7 @@ def main():
     kids = list(root)
     lede = inline(kids[1])
     body = "".join(block(c) for c in kids[2:])
-    toc = "".join(f'<li><a href="#{cid}"><span>{E(lab)}</span>{E(title)}</a></li>' for lab, title, cid in chapters)
+    toc = "".join(f'<li><a href="#{cid}">{E(title)}</a></li>' for title, cid in chapters)
     desc = ("A free, step-by-step guide to landing internships and co-ops in any major: who to reach, what to send, "
             "the 15-minute call, applying early and the résumé that gets read. From a student with two NASA internships.")
     page = f"""<!DOCTYPE html>
@@ -146,21 +139,19 @@ def main():
   <div class="bg" aria-hidden="true"></div>
   <div class="in">
     <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
-    <p class="lab">THE INTERNSHIP PLAYBOOK · FREE</p>
     <h1>Land it.</h1>
     <p class="lede">{lede}</p>
-    <p class="meta">7 CHAPTERS · MESSAGE TEMPLATES · TRACKER · NO SIGNUP</p>
+    <p class="meta">FREE · 7 CHAPTERS · MESSAGE TEMPLATES · TRACKER · NO SIGNUP</p>
   </div>
 </header>
 <div class="wrap">
-  <nav class="toc" aria-label="Contents"><p class="lab">CONTENTS</p><ol>{toc}</ol></nav>
+  <nav class="toc" aria-label="Contents"><p class="toc-h">Contents</p><ol>{toc}</ol></nav>
   <main><article>
 {body}
   </article></main>
 </div>
 <section class="end">
   <div class="in">
-    <p class="lab">KNOW THE SECOND IT OPENS</p>
     <h2>Get the alerts.</h2>
     <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
     <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
