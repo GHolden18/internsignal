@@ -2,10 +2,12 @@
 // Stores no IP, user agent, email or visitor id: only the page, the ?src= tag, the referring site's host.
 // Deployed with verify_jwt off; the site calls it with navigator.sendBeacon (text/plain, no preflight).
 import { createClient } from "jsr:@supabase/supabase-js@2";
+import { limiter } from "../_shared/limit.ts";
 
 const db = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
 const KINDS = new Set(["view", "signup", "checkout_click", "purchase", "confirm"]);
 const PRODUCTS = new Set(["trial", "playbook", "bundle", "season", "monthly"]);
+const allowed = limiter(60); // a minute. A real visitor sends a few
 const ORIGINS = new Set(["https://internsignal.com", "https://www.internsignal.com"]);
 const tag = (v: unknown) => {
   const s = String(v ?? "").trim().toLowerCase().slice(0, 80);
@@ -19,6 +21,7 @@ Deno.serve(async (req) => {
   if (req.method !== "POST") return new Response("POST only", { status: 405, headers: cors });
   // Only count events sent from the site itself.
   if (origin && !ORIGINS.has(origin)) return new Response(null, { status: 204, headers: cors });
+  if (!allowed(req)) return new Response(null, { status: 429, headers: cors });
   let b: Record<string, unknown>;
   try { b = JSON.parse((await req.text()).slice(0, 2000)); } catch { return new Response("bad json", { status: 400, headers: cors }); }
   const kind = String(b.k ?? "");
