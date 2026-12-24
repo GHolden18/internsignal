@@ -4327,8 +4327,6 @@ wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scitec:3650732037
 wk:scout-clean-energy:30CCB1602D
-wk:sophinea:1CDAAA0252
-wk:sophinea:B392177653
 wk:sorting-robotics:05B01A3981
 wk:thorlabs:FD5D518250
 wk:trexquant:C08D3575FF
