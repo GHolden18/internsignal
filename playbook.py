@@ -51,24 +51,18 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
-chapters = []  # (label, title, id)
+chapters = []  # (title, id)
 
 
 def heading(text):
     mb = re.match(r"Before you start:\s*(.*)", text)
     m = re.match(r"(Chapter (\d+)|Bonus):\s*(.*)", text)
-    if mb:
-        lab, title = "BEFORE YOU START", mb.group(1)
-    elif m:
-        lab = f"CHAPTER {int(m.group(2)):02d}" if m.group(2) else "BONUS"
-        title = m.group(3)[:1].upper() + m.group(3)[1:]
-    else:
-        title = text
-        lab = {"How this works": "START HERE", "Who this is for": "START HERE",
-               "Your first 30 days": "THE PLAN", "Tracker": "TOOLS"}.get(title, "")
-    cid = SLUGS.get(title) or (f"chapter-{int(m.group(2))}" if m and m.group(2) else slug(title))
-    chapters.append((lab, title, cid))
-    return lab, title, cid
+    name = mb.group(1) if mb else m.group(3)[:1].upper() + m.group(3)[1:] if m else text
+    cid = SLUGS.get(name) or (f"chapter-{int(m.group(2))}" if m and m.group(2) else slug(name))
+    # The number is part of the heading, never a small label above it (Gabe, Dec 24, 2026: no eyebrows).
+    title = f"{int(m.group(2))}. {name}" if m and m.group(2) else name
+    chapters.append((title, cid))
+    return title, cid
 
 
 def block(el):
@@ -79,8 +73,8 @@ def block(el):
         if h == "1":
             return ""
         if h == "2":
-            lab, title, cid = heading(html.unescape(s))
-            return f'<h2 id="{cid}"><span class="lab">{E(lab)}</span>{E(title)}</h2>'
+            title, cid = heading(html.unescape(s))
+            return f'<h2 id="{cid}">{E(title)}</h2>'
         m1 = re.fullmatch(r"<strong>((?:(?!</strong>).)*)</strong>", s.strip())
         if m1:
             return f"<h3>{m1.group(1)}</h3>"
@@ -137,16 +131,16 @@ def main(src, out_json):
         n = len(chapters)
         part = block(el)
         if len(chapters) > n:
-            lab, title, cid = chapters[-1]
-            book.append({"id": cid, "label": lab, "title": title, "html": ""})
+            title, cid = chapters[-1]
+            book.append({"id": cid, "title": title, "html": ""})
         if part:
             book[-1]["html"] += part + "\n"
     with open(out_json, "w") as f:
         json.dump(book, f, ensure_ascii=False)
     free = next(c for c in book if c["id"] == FREE)
     locked = [c for c in book if c["id"] != FREE]
-    toc = f'<li><a href="#{FREE}"><span>{E(free["label"])} · FREE</span>{E(free["title"])}</a></li><li><a href="#rest"><span>IN YOUR ACCOUNT</span>The other chapters</a></li>'
-    rows = "".join(f'<li id="{c["id"]}"><span class="lab">{E(c["label"])}</span><b>{E(c["title"])}</b><em>{E(ABOUT[c["id"]])}</em></li>' for c in locked)
+    toc = f'<li><a href="#{FREE}">{E(free["title"])} (free)</a></li><li><a href="#rest">The other chapters</a></li>'
+    rows = "".join(f'<li id="{c["id"]}"><b>{E(c["title"])}</b><em>{E(ABOUT[c["id"]])}</em></li>' for c in locked)
     desc = ("A step-by-step guide to landing internships and co-ops in any major. Read the chapter on finding alumni at almost any "
             "company free, with no signup. From a student with two NASA internships.")
     page = f"""<!DOCTYPE html>
@@ -173,18 +167,16 @@ def main(src, out_json):
   <div class="bg" aria-hidden="true"></div>
   <div class="in">
     <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
-    <p class="lab">THE INTERNSHIP PLAYBOOK · CHAPTER 2 IS FREE</p>
     <h1>Land it.</h1>
     <p class="lede">{lede}</p>
-    <p class="meta">READ CHAPTER 2 BELOW · NO SIGNUP</p>
+    <p class="meta">CHAPTER 2 IS FREE · READ IT BELOW · NO SIGNUP</p>
   </div>
 </header>
 <div class="wrap">
-  <nav class="toc" aria-label="Contents"><p class="lab">CONTENTS</p><ol>{toc}</ol></nav>
+  <nav class="toc" aria-label="Contents"><p class="toc-h">Contents</p><ol>{toc}</ol></nav>
   <main><article>
 {free["html"]}  </article>
   <section class="rest" id="rest">
-    <p class="lab">IN YOUR ACCOUNT</p>
     <h2>You have a list. Now what do you send?</h2>
     <p>The rest of the playbook comes with an InternSignal account, with your school, major and year filled in on the message templates. Free for 7 days, then $9.99 a month until you cancel.</p>
     <a class="btn" href="{WEEK}">Find my internship</a>
@@ -194,7 +186,6 @@ def main(src, out_json):
 </div>
 <section class="end">
   <div class="in">
-    <p class="lab">KNOW THE SECOND IT OPENS</p>
     <h2>Get the alerts.</h2>
     <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
     <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>

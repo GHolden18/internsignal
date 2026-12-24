@@ -148,7 +148,7 @@ LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1
         'stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>')
 
 
-def page(path, title, desc, h1, lab, body, index=True):
+def page(path, title, desc, h1, body, index=True):
     canon = f"{SITE}{path}"
     robots = "" if index else '<meta name="robots" content="noindex,follow">\n'
     # Breadcrumbs for search results: Home > Internships > this page.
@@ -181,7 +181,6 @@ def page(path, title, desc, h1, lab, body, index=True):
 <header class="top">
   <div class="in">
     <nav><a class="brand" href="/">{LOGO}InternSignal</a><a class="all" href="/internships/">ALL COMPANIES</a></nav>
-    <p class="lab">{e(lab)}</p>
     <h1>{e(h1)}</h1>
   </div>
 </header>
@@ -325,7 +324,6 @@ def main():
             f"{co} internships open now ({n}) · InternSignal",
             f"{n} {co} internship and co-op postings open as of {as_of}, checked every few minutes. Free weekly roundup of new internships.",
             f"Is {co} hiring interns right now?",
-            f"{co.upper()} · UPDATED {as_of.upper()}",
             body,
         ))
         sitemap.append((f"{SITE}/internships/{k}/", newest.date()))
@@ -339,7 +337,7 @@ def main():
         write(f"internships/{k}/index.html", page(
             f"/internships/{k}/", f"{co} internships · InternSignal",
             f"{co} has no internships open right now. Get new ones in a free weekly roundup.",
-            f"Is {co} hiring interns right now?", f"{co.upper()} · UPDATED {as_of.upper()}", body, index=False,
+            f"Is {co} hiring interns right now?", body, index=False,
         ))
 
     def term_links(f, lst):
@@ -382,14 +380,13 @@ def main():
             f"{noun} internships open now ({len(lst):,}) · InternSignal",
             f"{len(lst):,} {noun.lower()} internships and co-ops open at {len(cos):,} companies, updated {as_of}. Free weekly roundup of new ones.",
             f"{noun} internships open right now",
-            f"{label.upper()} · UPDATED {as_of.upper()}",
             body,
         ))
         sitemap.append((f"{SITE}/internships/field/{f}/", today))
 
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
 
-    def listing_page(path, lst, noun, h1, lab, extra_lead="", min_n=5):
+    def listing_page(path, lst, noun, h1, extra_lead="", min_n=5):
         """A page of open roles for one slice (term, state, field + term). Returns True if written and indexed."""
         cos = {}
         for j in lst:
@@ -409,7 +406,7 @@ def main():
         write(path.strip("/") + "/index.html", page(
             path, f"{cap} open now ({len(lst):,}) · InternSignal",
             f"{len(lst):,} {noun} open at {len(cos):,} companies, updated {as_of}. Checked every few minutes. Free weekly roundup of new ones.",
-            h1, lab, body, index=index,
+            h1, body, index=index,
         ))
         if index:
             sitemap.append((f"{SITE}{path}", today))
@@ -425,7 +422,7 @@ def main():
     for k in sorted(by_term, key=lambda k: (k[-4:], SEASON_START[k.split("-")[0]])):
         lst, tl = by_term[k], term_label(k)
         if listing_page(f"/internships/{k}/", lst, f"{tl.lower()} internships and co-ops",
-                        f"{tl} internships", f"{tl.upper()} · UPDATED {as_of.upper()}"):
+                        f"{tl} internships"):
             term_n[k] = len(lst)
         for f, label in FIELDS.items():
             fl = [j for j in lst if f in fields_of(j)]
@@ -433,7 +430,7 @@ def main():
                 continue
             noun = NOUN[f][:1].upper() + NOUN[f][1:]
             listing_page(f"/internships/field/{f}/{k}/", fl, f"{noun.lower()} internships for {tl.lower()}",
-                         f"{noun} internships, {tl}", f"{label.upper()} · {tl.upper()} · UPDATED {as_of.upper()}",
+                         f"{noun} internships, {tl}",
                          extra_lead=f'See <a href="/internships/field/{f}/">every {e(noun.lower())} internship</a> or <a href="/internships/{k}/">every {e(tl)} role</a>. ')
             field_terms.setdefault(f, []).append((k, len(fl)))
 
@@ -449,7 +446,7 @@ def main():
             continue
         name = STATES[st]
         if listing_page(f"/internships/state/{state_slug(st)}/", lst, f"internships and co-ops in {name}",
-                        f"Internships in {name}", f"{name.upper()} · UPDATED {as_of.upper()}"):
+                        f"Internships in {name}"):
             state_n[st] = len(lst)
 
     # ---- all companies ----
@@ -473,7 +470,7 @@ def main():
     write("internships/index.html", page(
         "/internships/", f"Internships open now, by company ({len(by_co):,} companies) · InternSignal",
         f"{len(jobs):,} internships and co-ops open at {len(by_co):,} companies, by field and company. Updated {as_of}.",
-        "Internships open right now", f"UPDATED {as_of.upper()}", body,
+        "Internships open right now", body,
     ))
 
     # ---- sitemap, robots, llms.txt ----
