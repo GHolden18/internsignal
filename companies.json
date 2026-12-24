@@ -24429,5 +24429,45 @@
    "software"
   ],
   "every": 5
+ },
+ {
+  "key": "mboothcommunications",
+  "name": "M Booth",
+  "ats": "greenhouse",
+  "slug": "mbooth",
+  "fields": [
+   "marketing"
+  ],
+  "usual": [
+   "marketing"
+  ],
+  "every": 5
+ },
+ {
+  "key": "commoncause",
+  "name": "Common Cause",
+  "ats": "lever",
+  "slug": "commoncause",
+  "fields": [
+   "law",
+   "education"
+  ],
+  "usual": [
+   "law"
+  ],
+  "every": 5
+ },
+ {
+  "key": "bondvet",
+  "name": "Bond Vet",
+  "ats": "greenhouse",
+  "slug": "bondvet",
+  "fields": [
+   "health"
+  ],
+  "usual": [
+   "health"
+  ],
+  "every": 5
  }
 ]

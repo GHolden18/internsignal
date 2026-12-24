@@ -7,37 +7,18 @@
 <title>Check your email · InternSignal</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <style>
-  body { margin:0; font:16px/1.65 Inter,system-ui,sans-serif; color:#0f172a; background:#f7f8fa; }
-  header { background:#07090d; color:#eef2f8; padding:22px 24px; }
-  header a { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
-  main { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
-  h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:44px; letter-spacing:-.035em; line-height:1; margin:0 0 12px; }
-  h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:22px; letter-spacing:-.02em; margin:36px 0 8px; }
-  p, li { color:#334155; } .muted { color:#5f6f86; font-size:14px; }
-  a { color:#1b66dc; }
-  .offer { margin:36px 0 0; padding:30px 28px 26px; border-radius:16px; color:#eef2f8; background:#07090d radial-gradient(80% 60% at 90% 0%,rgba(59,130,246,.55),transparent 70%); }
-  .offer h2 { font-size:34px; letter-spacing:-.035em; line-height:1.05; margin:0 0 10px; }
-  .offer p { color:#cbd5e1; margin:0; }
-  .offer .price { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 10px; font-family:"Inter Tight",Inter,sans-serif; font-size:44px; font-weight:700; letter-spacing:-.04em; line-height:1; color:#eef2f8; margin:22px 0 0; }
-  .offer .price small { font:400 15px Inter,sans-serif; letter-spacing:0; color:#b6c4d9; white-space:nowrap; }
-  .offer ul { list-style:none; margin:18px 0 22px; padding:0; }
-  .offer li { position:relative; padding:9px 0 9px 26px; border-top:1px solid rgba(238,242,248,.15); color:#eef2f8; }
-  .offer li::before { content:"✓"; position:absolute; left:0; color:#5b9bff; font-weight:700; }
-  .cta { display:flex; flex-wrap:wrap; gap:10px; }
-  .cta a { flex:1 1 240px; text-align:center; padding:14px 16px; border-radius:8px; border:1px solid rgba(238,242,248,.5); color:#eef2f8; text-decoration:none; font-weight:600; font-size:15px; }
-  .cta a.yes { background:#eef2f8; border-color:#eef2f8; color:#07090d; }
-  .cta a:focus-visible { outline:3px solid #5b9bff; outline-offset:2px; }
-  .offer .fine { font-size:13px; color:#b6c4d9; margin-top:16px; } .offer .fine a { color:#cfe0ff; }
-  .offer[hidden] { display:none; }
+  .offer { margin:36px 0 0; padding:28px; border-radius:22px; background:var(--pale); } .offer h2 { margin:0 0 10px; font-size:34px; } .offer ul { margin:14px 0 20px; padding-left:22px; } .cta { display:flex; flex-wrap:wrap; gap:10px; } .cta .b { flex:1 1 220px; }
 </style>
 </head>
 <body>
-<header><a href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a></header>
-<main>
-  <h1>Check your email.</h1>
-  <p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it, and you're in.</p>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene low"><div class="say"><h1>Check your email.</h1><p>We just sent a confirmation email from InternSignal. Click <b>Confirm your subscription</b> in it, and you're in.</p></div><img class="art" src="/art/wide-mail.svg" alt="" fetchpriority="high"></div>
+</header>
+<main class="read">
   <p class="muted">Don't see it in a minute or two? Check spam or promotions, and mark it "not spam" so our emails land in your inbox.</p>
   <section class="offer" id="offer" aria-labelledby="offer-h">
     <h2 id="offer-h">7 days of instant alerts, free.</h2>
@@ -51,8 +32,9 @@
   </section>
   <h2>Want us to find the ones that fit you?</h2>
   <p>Tell us what you're after and add your résumé. We'll compare you with every open role and flag the good ones. It's free for 7 days, then $9.99 a month until you cancel.</p>
-  <p><a href="/start/">Find my internship</a></p>
+  <p><a class="b" href="/start/">Find my internship</a></p>
 </main>
+<footer class="read"><div class="ft"><p><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
 <script>
 // Chose the free roundup only? Then no free week starts, so don't mention one.
 try { if (localStorage.getItem("is-plan") !== "week") document.getElementById("offer").hidden = true; } catch (e) {}

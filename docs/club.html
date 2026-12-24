@@ -11,49 +11,24 @@
 <meta property="og:image" content="https://internsignal.com/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <style>
-  * { box-sizing:border-box; }
-  body { margin:0; font:16px/1.6 Inter,system-ui,sans-serif; color:#0f172a; background:#f7f8fa; }
-  header { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; }
-  .bg { position:absolute; inset:-60px; background:radial-gradient(55% 70% at 80% 20%,rgba(59,130,246,.6) 0%,transparent 62%),radial-gradient(40% 60% at 10% 100%,rgba(30,64,175,.7) 0%,transparent 70%); filter:blur(6px); }
-  .hin { position:relative; max-width:760px; margin:0 auto; padding:22px 24px 44px; }
-  .brand { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
-  h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(38px,7vw,64px); letter-spacing:-.045em; line-height:.98; margin:56px 0 0; }
-  .sub { color:#cbd5e1; font-size:18px; margin:16px 0 0; max-width:560px; }
-  main { max-width:760px; margin:0 auto; padding:28px 24px 80px; }
-  .card { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:24px; margin-bottom:16px; }
-  .k { font:600 19px/1.3 "Inter Tight",Inter,sans-serif; letter-spacing:-.015em; margin:0 0 10px; }
-  form { display:flex; gap:8px; flex-wrap:wrap; }
-  input { flex:1 1 220px; font:15px Inter,sans-serif; padding:12px 14px; border:1px solid #cbd5e1; border-radius:8px; background:#f8fafc; color:#0f172a; min-width:0; }
-  input.code { font-family:"JetBrains Mono",monospace; flex:0 1 200px; }
-  .btn { font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; padding:12px 16px; border-radius:8px; border:1px solid #1f6feb; background:#1f6feb; color:#fff; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; }
-  .btn:disabled { opacity:.6; cursor:default; }
-  .btn.ghost { background:transparent; color:#0f172a; border-color:#0f172a; }
-  #msg { flex-basis:100%; margin:4px 0 0; font-size:14px; color:#b91c1c; min-height:1em; }
-  .seats { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:6px; margin:6px 0 10px; }
-  .seat { height:12px; border-radius:3px; background:#1f6feb; } .seat.gone { background:#e2e8f0; }
-  .left { font-size:17px; margin:0; } .left b { font-weight:600; }
-  .steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:#475569; }
-  .steps li { counter-increment:s; border-top:2px solid #1f6feb; padding-top:10px; }
-  .steps li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:#1b66dc; margin-bottom:4px; }
-  .steps b { color:#0f172a; font-weight:600; }
-  .done { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 90% at 100% 0%,rgba(59,130,246,.55),transparent 70%); }
-  .done .big { font-family:"Inter Tight",Inter,sans-serif; font-size:26px; font-weight:700; letter-spacing:-.02em; margin:0 0 6px; }
-  .done p { margin:0 0 12px; color:#cbd5e1; } .done a.btn { border-color:#eef2f8; background:#eef2f8; color:#07090d; }
-  .fine { font-size:14px; color:#5f6f86; } .fine li { margin:4px 0; }
-  a { color:#1b66dc; }
-  [hidden] { display:none !important; }
-  @media (max-width:560px) { .steps { grid-template-columns:1fr; } input.code { flex:1 1 100%; } }
+  .card { margin-top:18px; } .k { margin:0 0 12px; font:800 24px/1.1 "Inter Tight",Inter,sans-serif; letter-spacing:-.03em; } .big { margin:0 0 8px; font:800 30px/1.05 "Inter Tight",Inter,sans-serif; letter-spacing:-.03em; } .fine { margin-top:24px; font-size:15px; } .read .fine li { color:#526077; margin:6px 0; }
+  .card input { flex:1 1 220px; min-width:0; min-height:56px; padding:12px 15px; border:2px solid #8492a8; border-radius:12px; font:inherit; color:var(--ink); } .card input::placeholder { color:#5f6f86; } .won, .done { border-color:var(--sun); background:var(--sun); } .read .won p, .read .done p { color:var(--night); } .won p { margin:0; }
+  .scene.low h1.long { font-size:clamp(32px,3.6vw,46px); }
+
+  form { display:flex; gap:10px; flex-wrap:wrap; } #msg { flex-basis:100%; margin:4px 0 0; color:#b42318; font-weight:600; min-height:1em; } .card input.code { flex:0 1 190px; }
+  .seats { display:grid; grid-template-columns:repeat(10,minmax(0,1fr)); gap:6px; margin:6px 0 10px; } .seat { height:16px; border-radius:5px; background:var(--blue); } .seat.gone { background:var(--line); } .left { font-size:18px; margin:0; }
+  .steps { margin:0; padding-left:22px; } .steps li { margin:8px 0; } @media (max-width:560px) { .card input.code, #go { flex:1 1 100%; } }
 </style>
 </head>
 <body>
-<header><div class="bg"></div><div class="hin">
-  <a class="brand" href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
-  <h1 id="title">A free month of instant alerts for your club.</h1>
-  <p class="sub" id="sub">The first 10 members to join with their school email get instant internship alerts free for a month.</p>
-</div></header>
-<main>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene low"><div class="say"><h1 class="long" id="title">A free month of instant alerts for your club.</h1><p id="sub">The first 10 members to join with their school email get instant internship alerts free for a month.</p></div><img class="art" src="/art/wide-friends.svg" alt="" fetchpriority="high"></div>
+</header>
+<main class="read">
   <div class="card" id="closed" hidden><p class="k">Not open yet</p><p style="margin:0">Club codes aren't open yet. You can still <a href="./#signup">get the free weekly roundup</a>.</p></div>
 
   <div class="card" id="joinCard" hidden>
@@ -66,7 +41,7 @@
     <form id="f">
       <input id="email" type="email" required placeholder="you@school.edu" aria-label="School email">
       <input id="code" class="code" required placeholder="club code" aria-label="Club code" autocapitalize="off" spellcheck="false">
-      <button class="btn" id="go" type="submit">Claim my month</button>
+      <button class="b" id="go" type="submit">Claim my month</button>
       <p id="msg" role="status"></p>
     </form>
     <p class="fine" style="margin:12px 0 0">By joining you agree to get our emails: the alerts and the free weekly roundup. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
@@ -76,13 +51,13 @@
     <p class="big">Check your inbox.</p>
     <p>We sent a confirmation email. Click it and your free month starts within the hour, if your club still has a spot. Seats go to the first 10 who confirm.</p>
     <p>One small ask: if InternSignal is useful, a follow on LinkedIn helps a student-built project a lot.</p>
-    <a class="btn" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+    <a class="b ink" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
   </div>
   <div class="card done" id="active" hidden>
     <p class="big">Your free month is on.</p>
     <p>You were already on the list, so instant alerts start now. Nothing to cancel: it just ends after 30 days.</p>
     <p>One small ask: if InternSignal is useful, a follow on LinkedIn helps a student-built project a lot.</p>
-    <a class="btn" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
+    <a class="b ink" href="https://www.linkedin.com/company/internsignal" target="_blank" rel="noopener">Follow on LinkedIn ↗</a>
   </div>
 
   <div class="card">
@@ -99,6 +74,7 @@
     <li>InternSignal by Calstead Studios · <a href="terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></li>
   </ul>
 </main>
+<footer class="read"><div class="ft"><p><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
 <script>
 const API = "https://zlndifxflsisksppjnso.supabase.co/functions/v1/club";
 const $ = id => document.getElementById(id);

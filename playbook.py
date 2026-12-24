@@ -52,6 +52,8 @@ def slug(s):
 
 
 chapters = []  # (title, id)
+PICS = {"first-30-days": "calendar", "chapter-1": "grant", "chapter-2": "people", "chapter-3": "note", "chapter-4": "call",
+        "chapter-5": "early", "chapter-6": "stairs", "chapter-7": "resume", "tracker": "check"}  # docs/art/t-*.svg
 
 
 def heading(text):
@@ -74,7 +76,8 @@ def block(el):
             return ""
         if h == "2":
             title, cid = heading(html.unescape(s))
-            return f'<h2 id="{cid}">{E(title)}</h2>'
+            pic = f'<p class="chap"><img class="pic" src="/art/t-{PICS[cid]}.svg" alt="" width="220" height="170" loading="lazy"></p>' if cid in PICS else ""
+            return f'<h2 id="{cid}">{E(title)}</h2>{pic}'
         m1 = re.fullmatch(r"<strong>((?:(?!</strong>).)*)</strong>", s.strip())
         if m1:
             return f"<h3>{m1.group(1)}</h3>"
@@ -159,40 +162,32 @@ def main(src, out_json):
 <meta property="og:url" content="{SITE}/playbook/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/playbook/playbook.css">
 </head>
 <body>
-<header class="top">
-  <div class="bg" aria-hidden="true"></div>
-  <div class="in">
-    <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
-    <h1>Land it.</h1>
-    <p class="lede">{lede}</p>
-    <p class="meta">CHAPTER 2 IS FREE · READ IT BELOW · NO SIGNUP</p>
-  </div>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/">{LOGO}InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/" aria-current="page">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene warm"><div class="say"><h1>Land it.</h1><p>{lede}</p><a class="b ink" href="#{FREE}">Read Chapter 2 free</a></div><img class="art" src="/art/hero-playbook.svg" alt="" fetchpriority="high"></div>
 </header>
-<div class="wrap">
+<div class="wide pages">
   <nav class="toc" aria-label="Contents"><p class="toc-h">Contents</p><ol>{toc}</ol></nav>
   <main><article>
 {free["html"]}  </article>
   <section class="rest" id="rest">
     <h2>You have a list. Now what do you send?</h2>
     <p>The rest of the playbook comes with an InternSignal account, with your school, major and year filled in on the message templates. Free for 7 days, then $9.99 a month until you cancel.</p>
-    <a class="btn" href="{WEEK}">Find my internship</a>
+    <a class="b" href="{WEEK}">Find my internship</a>
     <ul>{rows}</ul>
-    <p class="had">Have a plan, or joined our email list before December 25, 2026? The full playbook is yours to read. <a href="/account/#playbook">Log in with that email</a>.</p>
+    <p>Have a plan, or joined our email list before December 25, 2026? The full playbook is yours to read. <a href="/account/#playbook">Log in with that email</a>.</p>
   </section></main>
 </div>
-<section class="end">
-  <div class="in">
-    <h2>Get the alerts.</h2>
-    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
-    <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
-    <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
-  </div>
+<section class="wide sec">
+  <div class="scene"><div class="say"><h2>Be there when it opens.</h2><p>We check 2,000+ company job boards every few minutes and email you the new ones that fit.</p><a class="b" href="{WEEK}">Find my internship</a></div><img class="art" src="/art/hero-door.svg" alt="" loading="lazy"></div>
+  <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a><br>Not ready? <a href="/?start=roundup">Get the free weekly roundup</a>.</p>
 </section>
-<footer>InternSignal by Calstead Studios · This playbook shares one student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>
+<footer class="wide"><div class="ft"><p>InternSignal by Calstead Studios · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></p><p>This playbook shares one student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it.</p></div></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>

@@ -94,13 +94,13 @@ const AT_ONCE = 3, queue: (() => void)[] = [];
 let running = 0;
 let client: Anthropic | null = null;
 /** One structured call. Throws when the answer can't be used, so the caller leaves the work for the next run. */
-async function ask(system: string, content: any, schema: unknown, max_tokens: number, effort: "low" | "medium"): Promise<{ data: any; usage: Usage }> {
+export async function ask(system: string, content: any, schema: unknown, max_tokens: number, effort: "low" | "medium", model = MODEL): Promise<{ data: any; usage: Usage }> {
   client ??= new Anthropic({ timeout: 60_000, maxRetries: 5 }); // reads ANTHROPIC_API_KEY (and ANTHROPIC_BASE_URL in tests)
   while (running >= AT_ONCE) await new Promise<void>((go) => queue.push(go));
   running++;
   let r;
   try { r = await client.messages.create({
-    model: MODEL, max_tokens, system, messages: [{ role: "user", content }],
+    model, max_tokens, system, messages: [{ role: "user", content }],
     output_config: { effort, format: { type: "json_schema", schema: schema as Record<string, unknown> } },
   }); } finally { running--; queue.shift()?.(); }
   if (r.stop_reason !== "end_turn") throw new Error(`AI stopped early: ${r.stop_reason}`);
