@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 247,
+ "postings_measured": 248,
  "median_min": 3,
- "p90_min": 304,
+ "p90_min": 330,
  "within_60_min_pct": 71,
  "by_company_median_min": {
   "AECOM": 86,
@@ -106,8 +106,8 @@
   "Waymo": 0,
   "Weave": 4,
   "Western Digital": 116,
-  "Woven": 135,
+  "Woven": 862,
   "stow Group": 720
  },
- "updated": "2026-12-24T00:35Z"
+ "updated": "2026-12-24T00:47Z"
 }

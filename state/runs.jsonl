@@ -518,3 +518,4 @@
 {"at": "2026-12-23T23:59Z", "companies_ok": 4, "companies_failed": 0, "new": 0}
 {"at": "2026-12-24T00:12Z", "companies_ok": 16, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["senseye"]}}}
 {"at": "2026-12-24T00:35Z", "companies_ok": 11, "companies_failed": 20, "new": 0, "fails": {"workable: HTTP 429": {"n": 20, "keys": ["valsoftcorp", "saalex", "tplinkusacorp", "wearesocial1", "archaerialllc"]}}}
+{"at": "2026-12-24T00:47Z", "companies_ok": 10, "companies_failed": 0, "new": 1}
