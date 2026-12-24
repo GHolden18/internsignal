@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:02Z",
+ "updated": "2026-12-24T01:06Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -34097,6 +34097,21 @@
    "ck": "javelinglobalcommodities",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "wk:we-are-social-1:C27C098AA1",
+   "title": "Werkstudent:in Community Management (m/w/d)",
+   "location": "Berlin, Berlin, Germany",
+   "url": "https://apply.workable.com/j/C27C098AA1",
+   "posted": "2026-10-28",
+   "posted_at": "",
+   "company": "We Are Social",
+   "ck": "wearesocial1",
+   "fields": [
+    "marketing",
+    "education"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },
