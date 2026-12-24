@@ -558,3 +558,4 @@
 {"at": "2026-12-24T19:54Z", "companies_ok": 6, "companies_failed": 16, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 15, "keys": ["skygig", "somerce", "sortingrobotics", "kihomac", "coretekservices"]}}}
 {"at": "2026-12-24T20:54Z", "companies_ok": 6, "companies_failed": 28, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "lever: TimeoutError": {"n": 1, "keys": ["kpler"]}, "workable: HTTP 429": {"n": 26, "keys": ["capulainvestmentmanagementltd", "turabifyco", "skygig", "somerce", "sortingrobotics"]}}}
 {"at": "2026-12-24T21:55Z", "companies_ok": 7, "companies_failed": 25, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 24, "keys": ["skygig", "trycaddi", "responsiveadsinc", "somerce", "sortingrobotics"]}}}
+{"at": "2026-12-24T23:55Z", "companies_ok": 7, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
