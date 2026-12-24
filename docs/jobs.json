@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-24T15:02Z",
+ "updated": "2026-12-24T15:27Z",
  "tracked": 2356,
  "jobs": [
+  {
+   "id": "sr:Ramboll3:744000168748377",
+   "title": "Intern, Environment & Health",
+   "location": "New York, New York, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168748377",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:57:15.366Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168750439",
+   "title": "Copy of Intern, Environment & Health",
+   "location": "Hartford, Connecticut, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168750439",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:56:55.833Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168748372",
+   "title": "Intern, Environment & Health",
+   "location": "Westford, Massachusetts, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168748372",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:56:34.698Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168749910",
+   "title": "Intern, Environment & Health",
+   "location": "Princeton, New Jersey, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168749910",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:56:02.012Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168749999",
+   "title": "Intern, Environment & Health",
+   "location": "Boston, Massachusetts, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168749999",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:55:41.514Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168749789",
+   "title": "Intern, Environment & Health",
+   "location": "Portland, Maine, US",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168749789",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T13:55:14.290Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168582109",
+   "title": "Copy of Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+   "location": "München, DE",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168582109",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T17:09:10.002Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168582000",
+   "title": "Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+   "location": "Karlsruhe, DE",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168582000",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T17:08:48.651Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
+  {
+   "id": "sr:Ramboll3:744000168581517",
+   "title": "Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+   "location": "Berlin, DE",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168581517",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T17:08:13.164Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-24T15:27Z"
+  },
   {
    "id": "gh:kensingtontours:5323877007",
    "title": "Intern - QA & Support",
@@ -8051,6 +8183,20 @@
    "first_seen": "2026-12-14T00:00Z"
   },
   {
+   "id": "sr:Ramboll3:744000166946620",
+   "title": "Werkstudent:in (m/w/d) Public Sector Beratung",
+   "location": "Berlin, DE",
+   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000166946620",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14T13:24:31.645Z",
+   "company": "Ramboll",
+   "ck": "ramboll3",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
    "id": "sr:AccorCorpo:744000166985209",
    "title": "Global HR Brand Projects Intern F/M/X",
    "location": "Issy-les-Moulineaux, IDF, FR",
@@ -9129,20 +9275,6 @@
    "ck": "netcompany1",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:Ramboll3:744000166709359",
-   "title": "Intern, Site Solutions",
-   "location": "Oakland, California, US",
-   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000166709359",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T17:23:57.169Z",
-   "company": "Ramboll",
-   "ck": "ramboll3",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },

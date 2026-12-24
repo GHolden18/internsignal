@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 254,
+ "postings_measured": 263,
  "median_min": 4,
- "p90_min": 377,
- "within_60_min_pct": 70,
+ "p90_min": 678,
+ "within_60_min_pct": 67,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -79,7 +79,7 @@
   "QuEra Computing": 3,
   "Qube Research & Technologies": 4,
   "REGENT": 2,
-  "Ramboll": 1,
+  "Ramboll": 1531,
   "Red Bull": 134,
   "Relling": 4,
   "Renaissance": 0,
@@ -112,5 +112,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T15:02Z"
+ "updated": "2026-12-24T15:27Z"
 }
