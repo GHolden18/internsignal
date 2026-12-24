@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-24T16:36Z",
+ "updated": "2026-12-24T17:06Z",
  "tracked": 2356,
  "jobs": [
+  {
+   "id": "ab:clera:31c994f1-1661-4147-a742-8b78ee0aeaad",
+   "title": "Founder Associate Intern",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Clera/31c994f1-1661-4147-a742-8b78ee0aeaad",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T17:03:59.182+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-24T17:06Z"
+  },
   {
    "id": "sr:Socotec:744000168909285",
    "title": "Life Safety – Fire & Life Safety Engineering Intern",
@@ -2546,6 +2560,20 @@
     "education"
    ],
    "first_seen": "2026-12-19T00:35Z"
+  },
+  {
+   "id": "ab:clera:b1ac7ad3-286d-4982-862e-3fcab012b31e",
+   "title": "Werkstudent Content & Brand (m/w/d)",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/b1ac7ad3-286d-4982-862e-3fcab012b31e",
+   "posted": "2026-12-19",
+   "posted_at": "2026-12-19T17:22:49.607+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-19T00:00Z"
   },
   {
    "id": "sr:BoschGroup:744000167960469",
@@ -57804,6 +57832,36 @@
    "ck": "clera",
    "fields": [
     "business",
+    "people"
+   ],
+   "first_seen": "2026-05-31T00:00Z"
+  },
+  {
+   "id": "ab:clera:019c6c4b-d24c-4fc3-9d8c-63da3ed04044",
+   "title": "WerkstudentIn Business Development & Talent Operations",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/019c6c4b-d24c-4fc3-9d8c-63da3ed04044",
+   "posted": "2026-05-31",
+   "posted_at": "2026-05-31T21:27:59.165+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "business",
+    "sales",
+    "people"
+   ],
+   "first_seen": "2026-05-31T00:00Z"
+  },
+  {
+   "id": "ab:clera:94b8b3d0-2199-4f04-9fe5-7b1139b956ba",
+   "title": "Werkstudent/in Recruiting",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/94b8b3d0-2199-4f04-9fe5-7b1139b956ba",
+   "posted": "2026-05-31",
+   "posted_at": "2026-05-31T21:29:40.165+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
     "people"
    ],
    "first_seen": "2026-05-31T00:00Z"

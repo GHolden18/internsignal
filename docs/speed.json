@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 270,
+ "postings_measured": 271,
  "median_min": 4,
- "p90_min": 678,
+ "p90_min": 657,
  "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
@@ -26,7 +26,7 @@
   "Braze": 4,
   "Celonis": 2,
   "Centerfield": 0,
-  "Clera": 3,
+  "Clera": 2,
   "Cloudflare": 0,
   "Collaborative Robotics": 5,
   "Commonwealth Fusion Systems": 0,
@@ -112,5 +112,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-24T16:36Z"
+ "updated": "2026-12-24T17:06Z"
 }
