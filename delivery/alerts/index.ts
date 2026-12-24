@@ -11,11 +11,14 @@ import { createClient } from "npm:@supabase/supabase-js@2";
 import { OTHER_ALERT_TAGS, parsePicks, picksFromTags, validSubId, WEEK_NOTICE_DAYS, WEEK_TAG, withPicks } from "../_shared/alert-rules.ts";
 import { CONFIRMED } from "../_shared/referral-rules.ts";
 import { readyToSend } from "../_shared/mail-footer.ts";
+import { limiter } from "../_shared/limit.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const db = createClient(env("SUPABASE_URL"), env("SUPABASE_SERVICE_ROLE_KEY"), { auth: { persistSession: false } });
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, apikey, authorization" };
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": "no-store" } });
+
+const allowed = limiter(30); // a minute. Each call asks Buttondown, which limits us in turn
 
 type Sub = { id: string; email_address: string; type: string; tags: string[] };
 const bd = (path: string, init: RequestInit = {}) => fetch(`https://api.buttondown.com/v1${path}`, {
@@ -94,6 +97,7 @@ async function sweep() {
 
 async function handler(req: Request): Promise<Response> {
   if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
+  if (!allowed(req)) return json({ error: "Too many tries. Wait a minute and try again." }, 429);
   const isGet = req.method === "GET";
   if (!isGet && req.method !== "POST") return json({ error: "method" }, 405);
   const body = isGet ? {} : await req.json().catch(() => ({}));

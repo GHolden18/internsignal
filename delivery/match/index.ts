@@ -30,7 +30,8 @@ const SITE = env("MATCH_SITE") || "https://internsignal.com";
 const CORS = { "Access-Control-Allow-Origin": SITE, "Vary": "Origin", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, x-session" };
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, "Content-Type": "application/json", "Cache-Control": "no-store" } });
 const later = (p: Promise<unknown>) => { const q = p.catch((e) => console.error("background", e)); (globalThis as any).EdgeRuntime?.waitUntil(q); };
-const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000;
+const LINK_MIN = 60, CODE_TRIES = 5, SESSION_DAYS = 60, RESUMES_A_DAY = 5, GUEST_READS_AN_HOUR = 20, DRAFT_DAYS = 7, MAX_PDF = 4_000_000, MAX_BODY = 6_000_000;
+const GUEST_READS_A_DAY = 500; // everyone without an account together, so strangers can't use up the AI calls that paying students need
 const OPEN_READ = 40;     // roles the AI scores when a profile is new or changed
 const LEARN_AFTER = 3;    // new Save / I applied / Not for me marks before old matches are scored again
 const MESSAGES_A_DAY = 25;
@@ -305,10 +306,19 @@ async function guestRead(req: Request, body: any) {
   if (!(await isOpen())) return json({ error: SOON }, 403);
   const ip = await ipHash(req);
   return await readFile(body, async () => {
-    const [n] = await sql`select count(*)::int as n from match_guest_reads where ip_hash = ${ip} and created_at > now() - interval '1 hour'`;
-    if (n.n >= GUEST_READS_AN_HOUR) return "That's a lot of résumés from one place. Skip this step and add yours later, or try again in an hour.";
-    await sql`insert into match_guest_reads (ip_hash) values (${ip})`;
-    return null;
+    // One at a time, so many requests at the same moment can't all slip under the limit.
+    return await sql.begin(async (tx) => {
+      await tx`select pg_advisory_xact_lock(hashtext('match_guest_reads'))`;
+      const [n] = await tx`select count(*) filter (where ip_hash = ${ip} and created_at > now() - interval '1 hour')::int as mine, count(*)::int as everyone
+        from match_guest_reads where created_at > now() - interval '1 day'`;
+      if (n.mine >= GUEST_READS_AN_HOUR) return "That's a lot of résumés from one place. Skip this step and add yours later, or try again in an hour.";
+      if (n.everyone >= GUEST_READS_A_DAY) {
+        console.error("daily limit on résumés read before signup reached");
+        return "We've read a lot of résumés today. Skip this step for now and add yours after you sign up.";
+      }
+      await tx`insert into match_guest_reads (ip_hash) values (${ip})`;
+      return null;
+    }) as string | null;
   });
 }
 async function draft(req: Request, body: any) {
@@ -503,7 +513,11 @@ async function handler(req: Request): Promise<Response> {
   if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
   if (req.method === "GET") { const [s] = await sql`select enabled from match_settings where id = 1`; return json({ enabled: s.enabled }); }
   if (req.method !== "POST") return json({ error: "method" }, 405);
+  // Turn away anything bigger than our largest real request (a 4 MB PDF) before reading it.
+  const tooBig = () => json({ error: "That's too big. Upload a PDF under 4 MB." }, 413);
+  if (Number(req.headers.get("content-length") ?? 0) > MAX_BODY) return tooBig();
   const raw = await req.text();
+  if (raw.length > MAX_BODY) return tooBig();
   let body: any; try { body = JSON.parse(raw); } catch { body = null; }
   if (!body || typeof body !== "object") return json({ error: "bad request" }, 400);
   if (body.action === "sync" || body.action === "jobs") {
