@@ -186,7 +186,8 @@ Deno.serve(async (req) => {
   const link = hasPlaybook ? `${env("SUPABASE_URL")}/functions/v1/playbook-download?t=${token}` : null;
   const { data: inv } = await db.from("referral_settings").select("enabled").eq("id", 1).maybeSingle();
   const code = inv?.enabled ? on?.code : undefined;
-  if (!(await sendEmail(email, trialEnds ? trialEmail(trialEnds, on?.subId, code) : buyerEmail(product, link, LINK_DAYS, code)))) return json({ error: "email" }, 500); // Stripe retries
+  const paid = s.amount_total == null ? undefined : { subtotal: s.amount_subtotal ?? s.amount_total, total: s.amount_total };
+  if (!(await sendEmail(email, trialEnds ? trialEmail(trialEnds, on?.subId, code, picks) : buyerEmail(product, link, LINK_DAYS, code, paid, picks)))) return json({ error: "email" }, 500); // Stripe retries
   await db.from("playbook_orders").update({ emailed_at: new Date().toISOString() }).eq("id", saved.id);
   if (alerts === "failed") { await warnOwner(email, product, s.id); return json({ error: "alerts" }, 500); } // Stripe retries the alerts step
   return json({ ok: true, product, alerts });
