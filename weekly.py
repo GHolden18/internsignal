@@ -92,9 +92,12 @@ lines += [
     "**Want these as soon as we spot them?** Instant alerts email you when we spot a new role, usually within minutes of it opening, "
     "and we point out the ones that fit your résumé. Free for 7 days, then $9.99 a month until you cancel. [Find my internship](https://internsignal.com/start/?src=em-weekly-end)",
     "",
-    "**Free: The Internship Playbook.** How I landed two NASA internships and a defense-industry internship "
-    "by networking first. [Read it free](https://internsignal.com/playbook/)",
+    "**Free chapter: how to find people at almost any company.** It's the first step I used to land two NASA internships and a "
+    "defense-industry internship. [Read it](https://internsignal.com/playbook/)",
 ]
+if dt.date.today() < dt.date(2027, 1, 12):  # the playbook was free until Dec 24, 2026; tell the people who had it (Gabe)
+    lines += ["", "Joined this list before December 25, 2026? The full Internship Playbook stays free for you. "
+              "[Log in with this email](https://internsignal.com/account/#playbook) to read it."]
 lines += [
     "",
     "Already paying for alerts? Unsubscribing stops all our emails but not your $9.99 a month. "

@@ -7,5 +7,5 @@ revoke all on table
   public.referrals, public.referral_rewards, public.referral_settings,
   public.club_codes, public.club_outreach, public.club_redemptions, public.club_settings,
   public.free_weeks, public.free_week_settings, public.invite_welcome,
-  public.practice_settings, public.practice_students, public.practice_sessions, public.practice_usage
+  public.practice_settings, public.practice_students, public.practice_sessions, public.practice_usage, public.playbook_chapters
 from public, anon, authenticated;

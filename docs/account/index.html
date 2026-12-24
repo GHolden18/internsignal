@@ -220,6 +220,8 @@ $("signout").onclick = async () => { dirty = false; try { await api({ action: "s
 // ---- the Account menu: plan, card, log out, delete ----
 let wantBilling = location.hash === "#billing", plan = null;
 if (wantBilling) history.replaceState(null, "", location.pathname);
+// Emails link straight to a chapter: #playbook, #chapter-5, #first-30-days
+let wantBook = (location.hash.match(/^#(playbook|chapter-\d|first-30-days)$/) || [])[1];
 // The free week is for a first plan. Someone coming back goes straight to the monthly plan.
 const offer = again => again
   ? { price: "$9.99 a month until you cancel.", label: "Turn premium back on", href: "https://buy.stripe.com/aFadRac6a7cy5fg0xl1ck03?prefilled_email=" + encodeURIComponent(me.email) }
@@ -275,6 +277,7 @@ async function load() {
   me = await api({ action: "me" });
   $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("tabs").hidden = $("menu-btn").hidden = false; $("who").textContent = me.email; if (wantBilling) { wantBilling = false; menu(true); }
   fresh.clear(); fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait(); openSkills();
+  if (wantBook) { const c = wantBook; wantBook = ""; tab("b"); (await openBook())?.(c); }
 }
 async function openSkills() {
   try { const d = await api({ action: "home" }, PRACTICE); if (!d.show || !me) return; if (skills) return skills.set(d); window.SKILLS = d; }
@@ -329,7 +332,7 @@ function drawMatches() {
   $("show").hidden = !me.matches.length; $("list").hidden = !me.plan;
   $("list").innerHTML = list.map(m => m.mark === "hidden" ? gone(m) : `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="fitw">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
     <ul>${m.why.map(w => `<li>${esc(w)}</li>`).join("")}${m.watch.map(w => `<li class="w">${esc(w)}</li>`).join("")}</ul>
-    ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="/playbook/#chapter-7" data-chap="chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
+    ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="#chapter-7" data-chap="chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
     ${m.score >= 65 && !m.closed ? reach(m) + (skills ? skills.box(m) : "") : ""}
     <div class="acts">${m.closed ? "" : `<a class="btn blue" href="${/^https:/.test(m.url) ? esc(m.url) : "#"}" target="_blank" rel="noopener">See the posting</a>`}${[["saved","Save"],["applied","I applied"],["hidden","Not for me"]].map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-mark="${k}"${k === "hidden" ? "" : ` aria-pressed="${m.mark === k}"`} aria-label="${t}: ${esc(m.title)}">${t}</button>`).join("")}</div>${taught ? "" : (taught = true, `<p class="learn" id="learn">${learned()}</p>`)}</div></article>`).join("")
     || `<div class="card empty"><img class="pic" src="/art/t-${me.working ? "check" : !me.ready ? "resume" : show !== "all" ? "jobs" : "signpost"}.svg" alt=""><h2>${me.working ? "Finding your matches" : !me.ready ? "Tell us what you want first" : show !== "all" ? "Nothing here yet" : "No good fits open right now"}</h2><p>${me.working ? "We're looking through every open role and reading the closest ones. They'll show up here." : !me.ready ? "Your matches show up here once you save your profile." : show !== "all" ? "Pick another filter to see the rest." : "We won't pad this list. Loosen your fields or terms, or wait for the next opening."}</p>${me.working ? "" : '<button type="button" onclick="tab(\'p\')">Go to my profile</button>'}</div>`;
@@ -370,7 +373,7 @@ document.addEventListener("click", async e => {
   if (ch) { e.preventDefault(); tab("b"); (await openBook())?.(ch.dataset.chap); }
 });
 
-// ---- the playbook, from the public page, with their details in the templates ----
+// ---- the playbook, with their details in the templates ----
 let book = null;
 const small = s => s.split(" ").map(w => /^[A-Z][a-z]+$/.test(w) && !/^(English|French|Spanish|German|Italian|Russian|Chinese|Japanese|Korean|Arabic|American|African|Asian|Latin|European|Islamic|Jewish)$/.test(w) ? w.toLowerCase() : w).join(" ");
 function mine(s) {
@@ -383,10 +386,18 @@ async function openBook() {
   $("mine-box").hidden = !best.length;
   $("mine-list").innerHTML = best.map(m => `<li><div><b>${esc(m.title)}</b><span>${esc(m.company)}, scored ${m.score}</span></div><button type="button" class="line" data-id="${esc(m.id)}" data-write="go" aria-label="${m.message ? "Show" : "Write"} my message: ${esc(m.title)}">${m.message ? "Show my message" : "Write my message"}</button></li>`).join("");
   try {
-    if (!book) { const r = await fetch("/playbook/"); if (!r.ok) throw 0; book = new DOMParser().parseFromString(await r.text(), "text/html").querySelector("article"); if (!book) throw 0; }
-  } catch (x) { $("book").innerHTML = '<p>We couldn\'t open it here. <a href="/playbook/">Read it on its own page</a>.</p>'; return; }
+    if (!book) {
+      const d = await api({ action: "book" });
+      if (d.locked) {
+        const o = offer(me.again); $("book-note").textContent = "How to find the right people, what to say, and how to follow up.";
+        $("book").innerHTML = me.owes ? '<p>The playbook is paused until your card is updated.</p><p><button type="button" class="blue" data-plan="card">Update my card</button></p>'
+          : `<p>The full playbook comes with premium, with your details filled in on the message templates. ${esc(o.price)}</p><p><a class="btn" href="${esc(o.href)}">${o.label}</a></p><p>Chapter 2, Find your people, is free. <a href="/playbook/">Read it now</a>.</p>`;
+        return;
+      }
+      book = new DOMParser().parseFromString("<article>" + d.html + "</article>", "text/html").querySelector("article");
+    }
+  } catch (x) { if (me) $("book").innerHTML = `<p>${esc(x.message)}</p>`; return; }
   const was = new Set([...$("book").querySelectorAll("details[open]")].map(d => d.id)), copy = book.cloneNode(true), out = document.createElement("div"); let into = null, n = 0;
-  copy.querySelectorAll(".alert-box, script").forEach(x => x.remove());
   for (const x of [...copy.children]) {
     if (x.tagName === "H2") { const d = document.createElement("details"), s = document.createElement("summary"); d.id = "pb-" + x.id; d.open = was.has(d.id); s.append(...x.childNodes); into = document.createElement("div"); into.className = "in"; d.append(s, into); out.append(d); }
     else if (into) into.append(x);

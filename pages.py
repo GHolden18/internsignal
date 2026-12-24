@@ -493,8 +493,8 @@ def main():
         "",
         "> InternSignal lists internships and co-ops for every major the moment they open on company job boards. "
         f"It checks {int(tracked):,} company job boards every few minutes and sends a free weekly roundup by email. "
-        "It also publishes The Internship Playbook for free, a step-by-step guide to landing internships, written by a student with two NASA internships and a defense-industry return offer. "
-        f"Paid option: an account ({SITE}/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. "
+        "It also publishes The Internship Playbook, a step-by-step guide to landing internships with one chapter free, written by a student with two NASA internships and a defense-industry return offer. "
+        f"Paid option: an account ({SITE}/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, emails instant alerts, and includes the full playbook. "
         "Free for 7 days, then $9.99 a month until cancelled.",
         "",
         f"As of {as_of}: {len(jobs):,} internships and co-ops open at {len(by_co):,} companies.",
@@ -506,7 +506,7 @@ def main():
         *[f"- [{names[k]}]({SITE}/internships/{k}/): {len(by_co[k])} open" for k in top_cos],
         "",
         "## More",
-        f"- [The Internship Playbook (free): how to land an internship]({SITE}/playbook/)",
+        f"- [The Internship Playbook: how to find people at almost any company (free chapter)]({SITE}/playbook/)",
         f"- [Every company hiring interns now]({SITE}/internships/)",
         f"- [Live feed of open roles]({SITE}/)",
         f"- [Free weekly roundup signup]({SITE}/?start=roundup)",
