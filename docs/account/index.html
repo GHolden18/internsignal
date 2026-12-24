@@ -113,7 +113,7 @@
     </div>
   </div>
   <div id="in-top" hidden><div class="hello"><h1 id="hi">Welcome.</h1><p id="state" role="status"></p></div>
-    <div class="stats"><div><span class="num" id="n-strong">0</span><span class="mono">Strong matches</span></div><div><span class="num" id="n-roles">0</span><span class="mono">Open roles</span></div><div><span class="num" id="n-alert">Off</span><span class="mono">High alerts</span></div></div></div>
+    <div class="stats" id="stats"><div><span class="num" id="n-strong">0</span><span class="mono">Strong matches</span></div><div><span class="num" id="n-roles">0</span><span class="mono">Open roles</span></div><div><span class="num" id="n-alert">Off</span><span class="mono">High alerts</span></div></div></div>
 </div></div>
 <section class="card" id="menu" aria-label="Account" tabindex="-1" hidden>
   <p class="as">Logged in as <b id="who"></b></p>
@@ -122,7 +122,7 @@
   <div id="del" hidden><b>Delete your account?</b><p>Your profile, résumé and matches are erased for good. If you have a plan, it stops today and you won't be charged again. Past charges aren't refunded.</p><button type="button" class="stop" id="del-yes">Delete my account</button><button type="button" class="line" id="del-no">Keep it</button><p class="msg bad" id="del-msg" role="alert"></p></div>
 </section>
 <main class="wrap" id="in" hidden>
-  <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button><button role="tab" id="t-b" aria-controls="p-b" type="button">Playbook</button></div>
+  <div class="tabs" role="tablist"><button role="tab" id="t-m" aria-controls="p-m" type="button">Matches</button><button role="tab" id="t-s" aria-controls="p-s" type="button" hidden>Skills</button><button role="tab" id="t-p" aria-controls="p-p" type="button">Profile</button><button role="tab" id="t-b" aria-controls="p-b" type="button">Playbook</button></div>
   <section id="p-m" role="tabpanel" aria-labelledby="t-m">
     <div class="note" id="owes" hidden><div><b>Your last payment didn't go through.</b><span>Update your card and your matches come back. Your profile is safe.</span></div><button type="button" data-plan="card">Update my card</button></div>
     <div class="note" id="upsell" hidden><div><b>Your matches come with premium.</b><span id="up-price"></span><span>Already paying? You're logged in as <b id="as"></b>. Log out and use the email on your receipt.</span></div><a class="btn" id="up-go" href="/start/?go=offer">Upgrade to premium</a></div>
@@ -132,6 +132,7 @@
     <fieldset class="chips" id="show" style="margin-bottom:16px"><legend class="mono" style="font-weight:500">SHOW</legend><label><input type="radio" name="show" value="all" checked><span>All matches</span></label><label><input type="radio" name="show" value="mine"><span id="mine">80 and up</span></label><label><input type="radio" name="show" value="saved"><span>Saved</span></label><label><input type="radio" name="show" value="applied"><span>Applied</span></label><label><input type="radio" name="show" value="hidden"><span>Not for me</span></label></fieldset>
     <div id="list"></div><p class="hint">Scores come from AI comparing your profile with each posting. It can miss things, so read the posting before you apply.</p>
   </section>
+  <section id="p-s" role="tabpanel" aria-labelledby="t-s" hidden></section>
   <form id="p-p" role="tabpanel" aria-labelledby="t-p" novalidate hidden>
     <section class="card sec"><h2>Your résumé</h2><p>We break it into blocks you can fix, add to or delete. We read the file once and don't keep it.</p>
       <div class="drop" id="drop"><div id="drop-idle"><b>Drop your résumé here</b><p>PDF, up to 4 MB</p><button class="blue" type="button" id="pick">Choose a PDF</button><input type="file" id="file" accept="application/pdf,.pdf" hidden><button class="text" type="button" id="paste">Or paste the text</button></div>
@@ -189,9 +190,10 @@ const TEXTS = ["name","school","major","level","year","grad","gpa","auth","posit
 const store = { get: () => { try { return localStorage.getItem("is-session") || ""; } catch (e) { return ""; } }, set: v => { try { v ? localStorage.setItem("is-session", v) : localStorage.removeItem("is-session"); } catch (e) {} } };
 let session = store.get(), me = null, blocks = [], editing = -1, dirty = false, poll = 0;
 
-async function api(body) {
+const PRACTICE = API.replace(/match$/, "practice"); // the Skills tab has its own function
+async function api(body, url = API) {
   let r, d;
-  try { r = await fetch(API, { method: "POST", headers: { "Content-Type": "application/json", ...(session ? { "x-session": session } : {}) }, body: JSON.stringify(body) }); d = await r.json(); }
+  try { r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json", ...(session ? { "x-session": session } : {}) }, body: JSON.stringify(body) }); d = await r.json(); }
   catch (e) { throw new Error("We couldn't reach InternSignal. Check your connection and try again."); }
   if (d.signin) { session = ""; store.set(""); showOut(); }
   if (!r.ok) throw new Error(d.error || "Something went wrong. Try again in a minute.");
@@ -248,17 +250,17 @@ function menu(open) {
 }
 const day = iso => iso ? new Date(iso).toLocaleDateString("en-US", { month: "long", day: "numeric" }) : "";
 function drawPlan(sure) {
-  const d = plan, till = day(d.until), o = offer(d.again), b = (k, t, c) => `<button type="button" class="${c || "line"}" data-plan="${k}">${t}</button>`;
+  const each = skills?.price() || "$9.99", d = plan, till = day(d.until), o = offer(d.again), b = (k, t, c) => `<button type="button" class="${c || "line"}" data-plan="${k}">${t}</button>`;
   const manage = b("card", "Update my card") + b("receipts", "See my receipts");
   const [title, text, acts] = sure ? ["Cancel your plan?", d.state === "owes" ? "It stops today, and we won't try your card again." : `You keep your matches and alerts until ${till}. After that they stop, and you won't be charged again.`, b("cancel", "Yes, cancel my plan", "stop") + b("back", "Keep my plan")]
-    : d.state === "trial" ? ["Premium: free week", `Your first $9.99 charge, plus any sales tax, is on ${till}. Cancel before then and pay nothing.`, manage + b("ask", "Cancel my plan")]
-    : d.state === "active" ? ["Premium", `$9.99 a month plus any sales tax. Next charge: ${till}.`, manage + b("ask", "Cancel my plan")]
+    : d.state === "trial" ? ["Premium: free week", `Your first ${each} charge, plus any sales tax, is on ${till}. Cancel before then and pay nothing.`, manage + b("ask", "Cancel my plan")]
+    : d.state === "active" ? ["Premium", `${each} a month plus any sales tax. Next charge: ${till}.`, manage + b("ask", "Cancel my plan")]
     : d.state === "ending" ? ["Premium, cancelled", `You keep it until ${till}. You won't be charged again.`, b("keep", "Keep my plan after all", "blue") + b("receipts", "See my receipts")]
     : d.state === "owes" ? ["Your payment didn't go through", "Your matches and high alerts are paused until your card is updated.", b("card", "Update my card", "blue") + b("receipts", "See my receipts") + b("ask", "Cancel my plan")]
     : d.state === "free" ? ["Premium, free for now", "You're not being charged.", ""]
     : d.state === "none" ? ["You're not on premium", "Get your matches, high alerts and instant alerts. " + o.price, `<a class="btn blue" href="${esc(o.href)}">${o.label}</a>`]
     : ["We couldn't load your plan", "Try again in a minute, or manage it on our payment company's page.", b("retry", "Try again") + b("receipts", "Open the payment page")];
-  $("plan").innerHTML = `<b class="t">${title}</b><p>${esc(text)}</p>${acts}`;
+  $("plan").innerHTML = `<b class="t">${title}</b><p>${esc(text)}</p>${acts}${sure ? "" : skills?.plan(d.state) || ""}`;
 }
 async function getPlan(body, done) {
   say("plan-msg"); if (!plan || body.action === "billing") $("plan").innerHTML = '<p style="margin:0"><span class="spin"></span> Loading your plan</p>'; else $("plan").querySelectorAll("button").forEach(b => { b.disabled = true; });
@@ -283,14 +285,22 @@ document.addEventListener("click", async e => {
 });
 
 // ---- signed in ----
-function tab(t) { if (t === "b") openBook(); for (const k of ["m", "p", "b"]) { $("t-" + k).setAttribute("aria-selected", k === t); $("t-" + k).tabIndex = k === t ? 0 : -1; $("p-" + k).hidden = k !== t; } }
-$("t-m").onclick = () => tab("m"); $("t-p").onclick = () => tab("p"); $("t-b").onclick = () => tab("b");
-document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const all = ["m", "p", "b"], t = all[(all.findIndex(k => !$("p-" + k).hidden) + (e.key === "ArrowRight" ? 1 : 2)) % 3]; tab(t); $("t-" + t).focus(); } };
+const TABS = ["m", "s", "p", "b"];
+let skills = null; // filled in by skills.js, which only loads for students who have the Skills tab
+function tab(t) { if (t === "b") openBook(); for (const k of TABS) { $("t-" + k).setAttribute("aria-selected", k === t); $("t-" + k).tabIndex = k === t ? 0 : -1; $("p-" + k).hidden = k !== t; } head(); }
+$("t-m").onclick = () => tab("m"); $("t-p").onclick = () => tab("p"); $("t-b").onclick = () => tab("b"); $("t-s").onclick = () => tab("s");
+document.querySelector(".tabs").onkeydown = e => { if (/^Arrow(Left|Right)$/.test(e.key)) { const all = TABS.filter(k => !$("t-" + k).hidden), t = all[(all.findIndex(k => !$("p-" + k).hidden) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length]; tab(t); $("t-" + t).focus(); } };
 
 async function load() {
   me = await api({ action: "me" });
   $("out").hidden = true; $("in").hidden = $("in-top").hidden = $("menu-btn").hidden = false; $("who").textContent = me.email; if (wantBilling) { wantBilling = false; menu(true); }
-  fresh.clear(); fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait();
+  fresh.clear(); fill(me.profile); blocks = me.profile.blocks.slice(); drawBlocks(); head(); drawMatches(); tab(me.ready || !me.plan ? "m" : "p"); wait(); openSkills();
+}
+async function openSkills() {
+  try { const d = await api({ action: "home" }, PRACTICE); if (!d.show || !me) return; if (skills) return skills.set(d); window.SKILLS = d; }
+  catch (e) { return; } // the rest of the account works without it
+  document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/account/skills.css">');
+  document.body.append(Object.assign(document.createElement("script"), { src: "/account/skills.js" }));
 }
 function head() {
   const name = me.profile.name.split(" ")[0], strong = me.matches.filter(m => m.score >= 80 && m.mark !== "applied" && m.mark !== "hidden").length;
@@ -300,6 +310,7 @@ function head() {
   $("n-strong").textContent = strong; $("n-roles").textContent = me.roles.toLocaleString("en-US"); $("n-alert").textContent = me.ready && me.ping && me.plan ? "On" : "Off";
   $("upsell").hidden = me.plan || me.owes; $("owes").hidden = !me.owes; $("as").textContent = me.email; const o = offer(me.again); $("up-price").textContent = o.price; $("up-go").textContent = o.label; $("up-go").href = o.href;
   $("plan-line").innerHTML = me.plan ? "Your plan includes high alerts." : me.owes ? 'High alerts are paused until <button type="button" class="text" data-plan="card" style="padding:0;min-height:0">your card is updated</button>.' : `High alerts come with premium. ${esc(offer(me.again).price)} <a href="${esc(offer(me.again).href)}">${offer(me.again).label}</a>`;
+  skills?.top();
 }
 function wait() { clearTimeout(poll); if (me && me.working) poll = setTimeout(async () => { try { const d = await api({ action: "me" }); Object.assign(me, { matches: d.matches, working: d.working, roles: d.roles, plan: d.plan, owes: d.owes, again: d.again }); head(); drawMatches(); } catch (e) {} wait(); }, 3000); }
 
@@ -336,7 +347,7 @@ function drawMatches() {
   $("list").innerHTML = list.map(m => m.mark === "hidden" ? gone(m) : `<article class="card match${m.score >= 80 ? " strong" : ""}"><div class="sc"><span class="num">${m.score}</span><div class="mono">${m.score >= 80 ? "Strong" : m.score >= 65 ? "Good" : "Possible"}</div></div><div><h3>${esc(m.title)}</h3><p class="co">${esc(m.company)} · ${esc(m.location || "location not listed")}${m.pay ? " · " + esc(m.pay) : ""}${m.closed ? " · <b>closed</b>" : ""}</p>
     <ul>${m.why.map(w => `<li>${esc(w)}</li>`).join("")}${m.watch.map(w => `<li class="w">${esc(w)}</li>`).join("")}</ul>
     ${m.closed || m.mark === "applied" ? "" : m.fix ? `<div class="fix"><b>Fix this before you apply</b>${esc(m.fix)} <a href="/playbook/#chapter-7" data-chap="chapter-7">How to do it</a></div>` : !me.profile.blocks.length ? `<div class="fix"><b>Fix this before you apply</b>Add your résumé, and we'll tell you the one change that helps most for each role. <button type="button" class="text" onclick="tab('p')" style="padding:0;min-height:0">Add it now</button></div>` : ""}
-    ${m.score >= 65 && !m.closed ? reach(m) : ""}
+    ${m.score >= 65 && !m.closed ? reach(m) + (skills ? skills.box(m) : "") : ""}
     <div class="acts">${m.closed ? "" : `<a class="btn blue" href="${/^https:/.test(m.url) ? esc(m.url) : "#"}" target="_blank" rel="noopener">See the posting</a>`}${[["saved","Save"],["applied","I applied"],["hidden","Not for me"]].map(([k, t]) => `<button type="button" class="line" data-id="${esc(m.id)}" data-mark="${k}"${k === "hidden" ? "" : ` aria-pressed="${m.mark === k}"`} aria-label="${t}: ${esc(m.title)}">${t}</button>`).join("")}</div>${taught ? "" : (taught = true, `<p class="learn" id="learn">${learned()}</p>`)}</div></article>`).join("")
     || `<div class="card empty"><h2>${me.working ? "Finding your matches" : !me.ready ? "Tell us what you want first" : show !== "all" ? "Nothing here yet" : "No good fits open right now"}</h2><p>${me.working ? "We're looking through every open role and reading the closest ones. They'll show up here." : !me.ready ? "Your matches show up here once you save your profile." : show !== "all" ? "Pick another filter to see the rest." : "We won't pad this list. Loosen your fields or terms, or wait for the next opening."}</p>${me.working ? "" : '<button type="button" onclick="tab(\'p\')">Go to my profile</button>'}</div>`;
 }
