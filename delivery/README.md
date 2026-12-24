@@ -205,3 +205,17 @@ Launch: 1) run `delivery/match/schema.sql`; 2) add the secret `ANTHROPIC_API_KEY
 4) try it with your own address: `update match_settings set testers = '{you@school.edu}', emails_on = true;`
 5) merge, and set `"matching": true` in `alerts.json` (loading every open role takes about 90 minutes at 25 a minute, and cost about $1 in Dec 2026);
 6) `update match_settings set enabled = true;`. Pause everything: `enabled = false, emails_on = false`.
+
+## Limits and lockdown
+
+What stops one person, or a bot, from running up costs or reading what isn't theirs:
+
+- `match`: login emails (6 an hour per address, 100 per network), wrong codes (5 an hour), résumé reads (20 an hour per network
+  before signup, 500 a day for everyone without an account, 5 a day per student), messages (25 a day), and `match_settings.daily_ai_calls`
+  over all of it. Requests over 6 MB are refused.
+- `hit` and `alerts`: 60 and 30 calls a minute per network, counted in memory (`_shared/limit.ts`). No address is stored.
+- `x-forwarded-for` is safe to count by: Supabase overwrites it, so callers can't fake it (checked Dec 24, 2026).
+- Database: row-level security on every table with no public policies, and `match/lockdown.sql` takes away the public API's table
+  rights too. Add new InternSignal tables to that list.
+- `/account/`, `/start/` and `thanks.html` carry a Content-Security-Policy that only lets them talk to this site and our Supabase
+  project. A new outside service on those pages has to be added to it.

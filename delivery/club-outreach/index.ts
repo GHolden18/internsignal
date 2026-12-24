@@ -17,6 +17,7 @@ export function toHtml(text: string): string {
   return `<div style="font:15px/1.55 Arial,sans-serif;color:#111">${linked.split("\n\n").map((p) => `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
 }
 
+// Anyone can call this, so the answer never says who was emailed.
 Deno.serve(async (req) => {
   if (req.method !== "POST") return json({ error: "method" }, 405);
   const body = await req.json().catch(() => ({}));
@@ -30,7 +31,7 @@ Deno.serve(async (req) => {
     const stop = await optedOut(db, r.to_email);
     if (stop) {
       if (stop === true) await db.from("club_outreach").update({ approved: false, error: "opted out" }).eq("id", r.id);
-      out.push({ id: r.id, to: r.to_email, ok: false, error: stop === true ? "opted out" : "opt-out check failed" });
+      out.push({ id: r.id, ok: false, error: stop === true ? "opted out" : "opt-out check failed" });
       continue;
     }
     const text = `${r.body}\n\n${address}\n${STOP_OUTREACH}`;
@@ -43,10 +44,10 @@ Deno.serve(async (req) => {
     if (res.ok) {
       const id = JSON.parse(t).id ?? null;
       await db.from("club_outreach").update({ sent_at: new Date().toISOString(), resend_id: id, error: null }).eq("id", r.id);
-      out.push({ id: r.id, to: r.to_email, ok: true });
+      out.push({ id: r.id, ok: true });
     } else {
       await db.from("club_outreach").update({ error: `${res.status} ${t.slice(0, 300)}` }).eq("id", r.id);
-      out.push({ id: r.id, to: r.to_email, ok: false, error: res.status });
+      out.push({ id: r.id, ok: false, error: res.status });
     }
   }
   return json({ sent: out });
