@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:06Z",
+ "updated": "2026-12-24T17:11Z",
  "tracked": 2356,
  "jobs": [
   {
@@ -4137,20 +4137,6 @@
    "ck": "brunswickgroup",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "ab:clera:8ac1ca93-b14d-4005-b7ae-a530a328a0b7",
-   "title": "AI Engineering Intern",
-   "location": "Munich",
-   "url": "https://jobs.ashbyhq.com/Clera/8ac1ca93-b14d-4005-b7ae-a530a328a0b7",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T22:03:37.329+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
