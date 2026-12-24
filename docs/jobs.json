@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:05Z",
+ "updated": "2026-12-24T08:10Z",
  "tracked": 2353,
  "jobs": [
   {
@@ -31083,6 +31083,48 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
+   "id": "gh:hasbro:4479105009",
+   "title": "2027 Summer Internships - Commercial - [LONDON, UK]",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4479105009",
+   "posted": "2026-11-04",
+   "posted_at": "2026-11-04T13:23:29-05:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "gh:hasbro:4476505009",
+   "title": "2027 Summer Internships - Finance - [LONDON, UK]",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4476505009",
+   "posted": "2026-11-04",
+   "posted_at": "2026-11-04T13:23:26-05:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
+   "id": "gh:hasbro:4476558009",
+   "title": "2027 Summer Internships - Marketing - [LONDON, UK]",
+   "location": "London, England, United Kingdom",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4476558009",
+   "posted": "2026-11-04",
+   "posted_at": "2026-11-04T13:23:22-05:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
    "id": "gh:imc:4823946101",
    "title": "Research Analyst Intern - Summer 2027",
    "location": "Chicago, United States",
@@ -33880,6 +33922,20 @@
    "ck": "gardacp",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-10-28T00:00Z"
+  },
+  {
+   "id": "gh:hasbro:4470038009",
+   "title": "2027 Summer Finance Internships",
+   "location": "Boston, Massachusetts, United States; Renton, Washington, United States",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4470038009",
+   "posted": "2026-10-28",
+   "posted_at": "2026-10-28T00:23:41-04:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "finance"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },
@@ -39163,6 +39219,20 @@
    "first_seen": "2026-10-12T00:00Z"
   },
   {
+   "id": "gh:hasbro:4439483009",
+   "title": "2027 Summer IT & Software Internships",
+   "location": "Renton, Washington, United States",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4439483009",
+   "posted": "2026-10-12",
+   "posted_at": "2026-10-12T13:26:59-04:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-10-12T00:00Z"
+  },
+  {
    "id": "ab:hex:f2562cd7-abf2-434b-85ff-0a5016fbf0d6",
    "title": "AI Engineer Intern",
    "location": "San Francisco",
@@ -42814,6 +42884,20 @@
    "ck": "generalintuitionmedal",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-09-29T00:00Z"
+  },
+  {
+   "id": "gh:hasbro:4424981009",
+   "title": "2027 Summer Marketing Internships",
+   "location": "Boston, Massachusetts, United States; Renton, Washington, United States",
+   "url": "https://job-boards.greenhouse.io/hasbro/jobs/4424981009",
+   "posted": "2026-09-29",
+   "posted_at": "2026-09-29T16:19:14-04:00",
+   "company": "Hasbro",
+   "ck": "hasbro",
+   "fields": [
+    "marketing"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
