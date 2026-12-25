@@ -1,20 +1,26 @@
-"""Build the free web playbook (docs/playbook/index.html) from playbook/playbook.xml.
+"""Build the public playbook page (docs/playbook/index.html): one free chapter, and what the others cover.
 
-playbook/playbook.xml is an export of the "The Internship Playbook" Claude Doc. To update the page,
-export the doc again over that file and run: python playbook.py
-Stdlib only.
+The full text is paid (Gabe, Dec 24, 2026), so it must never be committed: this repo is public. It lives in
+public.playbook_chapters in Supabase, and the `match` function sends it to people who may read it.
+
+    python playbook.py path/to/playbook.xml chapters.json
+
+playbook.xml is an export of the "The Internship Playbook" Claude Doc. chapters.json gets every chapter's HTML, for
+the table (see delivery/README.md). Keep both files outside the repo. Stdlib only.
 """
 import html
+import json
 import os
 import re
+import sys
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(ROOT, "playbook", "playbook.xml")
 OUT = os.path.join(ROOT, "docs", "playbook", "index.html")
 SITE = "https://internsignal.com"
 WEEK = "/start/"  # setting up an account, then the free week
 PORTAL = "/billing/"
+FREE = "chapter-2"
 E = html.escape
 
 LOGO = ('<svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" '
@@ -46,6 +52,8 @@ def slug(s):
 
 
 chapters = []  # (title, id)
+PICS = {"first-30-days": "calendar", "chapter-1": "grant", "chapter-2": "people", "chapter-3": "note", "chapter-4": "call",
+        "chapter-5": "early", "chapter-6": "stairs", "chapter-7": "resume", "tracker": "check"}  # docs/art/t-*.svg
 
 
 def heading(text):
@@ -68,8 +76,8 @@ def block(el):
             return ""
         if h == "2":
             title, cid = heading(html.unescape(s))
-            cta = ALERT_BOX if title.lower().endswith("apply early") else ""
-            return f'{cta}<h2 id="{cid}">{E(title)}</h2>'
+            pic = f'<p class="chap"><img class="pic" src="/art/t-{PICS[cid]}.svg" alt="" width="220" height="170" loading="lazy"></p>' if cid in PICS else ""
+            return f'<h2 id="{cid}">{E(title)}</h2>{pic}'
         m1 = re.fullmatch(r"<strong>((?:(?!</strong>).)*)</strong>", s.strip())
         if m1:
             return f"<h3>{m1.group(1)}</h3>"
@@ -100,65 +108,86 @@ def block(el):
     return ""
 
 
-ALERT_BOX = f"""<aside class="alert-box">
-  <p class="ab-h">The next chapter says apply early. Alerts make that easy.</p>
-  <p>An email minutes after a new internship opens, from 2,000+ company job boards. Free for 7 days, then $9.99 a month until you cancel.</p>
-  <a class="btn" href="{WEEK}">Find my internship</a>
-</aside>"""
+# What each locked chapter covers, for the public page.
+ABOUT = {
+    "how-it-works": "The idea behind the whole playbook",
+    "who-its-for": "Every major, every year, internships and co-ops",
+    "get-uncomfortable-on-purpose": "The people skills to build before you need them",
+    "first-30-days": "A week-by-week plan, about 3 hours a week",
+    "chapter-1": "Find funding first, with a NASA internship as the example",
+    "chapter-3": "Message templates to copy, and when to follow up",
+    "chapter-4": "Questions that turn 15 minutes into a referral",
+    "chapter-5": "Timing, alerts and a deadline plan",
+    "chapter-6": "Network from the inside",
+    "chapter-7": "What the reader actually skims for",
+    "the-interview": "Five stories to have ready",
+    "tracker": "Keep every person, call and application in one place",
+}
 
 
-def main():
-    root = ET.parse(SRC).getroot()
+def main(src, out_json):
+    root = ET.parse(src).getroot()
     kids = list(root)
     lede = inline(kids[1])
-    body = "".join(block(c) for c in kids[2:])
-    toc = "".join(f'<li><a href="#{cid}">{E(title)}</a></li>' for title, cid in chapters)
-    desc = ("A free, step-by-step guide to landing internships and co-ops in any major: who to reach, what to send, "
-            "the 15-minute call, applying early and the résumé that gets read. From a student with two NASA internships.")
+    book = []  # one entry per chapter, in order
+    for el in kids[2:]:
+        n = len(chapters)
+        part = block(el)
+        if len(chapters) > n:
+            title, cid = chapters[-1]
+            book.append({"id": cid, "title": title, "html": ""})
+        if part:
+            book[-1]["html"] += part + "\n"
+    with open(out_json, "w") as f:
+        json.dump(book, f, ensure_ascii=False)
+    free = next(c for c in book if c["id"] == FREE)
+    locked = [c for c in book if c["id"] != FREE]
+    toc = f'<li><a href="#{FREE}">{E(free["title"])} (free)</a></li><li><a href="#rest">The other chapters</a></li>'
+    rows = "".join(f'<li id="{c["id"]}"><b>{E(c["title"])}</b><em>{E(ABOUT[c["id"]])}</em></li>' for c in locked)
+    desc = ("A step-by-step guide to landing internships and co-ops in any major. Read the chapter on finding alumni at almost any "
+            "company free, with no signup. From a student with two NASA internships.")
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Internship Playbook: how to land an internship in any major (free) · InternSignal</title>
+<title>The Internship Playbook: how to land an internship in any major · InternSignal</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{SITE}/playbook/">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an internship in any major","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","isAccessibleForFree":true,"author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"The Internship Playbook: how to land an internship in any major","description":"{E(desc)}","url":"{SITE}/playbook/","image":"{SITE}/og.png","author":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}},"publisher":{{"@type":"Organization","name":"InternSignal","url":"{SITE}/"}}}}</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="The Internship Playbook (free)">
+<meta property="og:title" content="The Internship Playbook: one chapter free">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:image" content="{SITE}/og.png">
 <meta property="og:url" content="{SITE}/playbook/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <link rel="stylesheet" href="/playbook/playbook.css">
 </head>
 <body>
-<header class="top">
-  <div class="bg" aria-hidden="true"></div>
-  <div class="in">
-    <nav><a class="brand" href="/">{LOGO}InternSignal</a><div class="links"><a href="/#openings">OPENINGS</a><a href="/playbook/" aria-current="page">PLAYBOOK</a><a href="/#pricing">PRICING</a></div><a class="pill" href="{WEEK}">FIND MY INTERNSHIP</a></nav>
-    <h1>Land it.</h1>
-    <p class="lede">{lede}</p>
-    <p class="meta">FREE · 7 CHAPTERS · MESSAGE TEMPLATES · TRACKER · NO SIGNUP</p>
-  </div>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/">{LOGO}InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/" aria-current="page">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene warm"><div class="say"><h1>Land it.</h1><p>{lede}</p><a class="b ink" href="#{FREE}">Read Chapter 2 free</a></div><img class="art" src="/art/hero-playbook.svg" alt="" fetchpriority="high"></div>
 </header>
-<div class="wrap">
+<div class="wide pages">
   <nav class="toc" aria-label="Contents"><p class="toc-h">Contents</p><ol>{toc}</ol></nav>
   <main><article>
-{body}
-  </article></main>
+{free["html"]}  </article>
+  <section class="rest" id="rest">
+    <h2>You have a list. Now what do you send?</h2>
+    <p>The rest of the playbook comes with an InternSignal account, with your school, major and year filled in on the message templates. Free for 7 days, then $9.99 a month until you cancel.</p>
+    <a class="b" href="{WEEK}">Find my internship</a>
+    <ul>{rows}</ul>
+    <p>Have a plan, or joined our email list before December 25, 2026? The full playbook is yours to read. <a href="/account/#playbook">Log in with that email</a>.</p>
+  </section></main>
 </div>
-<section class="end">
-  <div class="in">
-    <h2>Get the alerts.</h2>
-    <p>Every tip here works better when you see the posting the day it opens. InternSignal checks 2,000+ company job boards every few minutes and emails you new internships and co-ops right away. Add your résumé and we'll point out the ones that fit you.</p>
-    <div class="cta"><a class="pill solid" href="{WEEK}">FIND MY INTERNSHIP</a><a class="pill" href="/#signup">OR THE FREE WEEKLY ROUNDUP</a></div>
-    <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a></p>
-  </div>
+<section class="wide sec">
+  <div class="scene"><div class="say"><h2>Be there when it opens.</h2><p>We check 2,000+ company job boards every few minutes and email you the new ones that fit.</p><a class="b" href="{WEEK}">Find my internship</a></div><img class="art" src="/art/hero-door.svg" alt="" loading="lazy"></div>
+  <p class="fine">Free for 7 days, then $9.99 a month until you cancel. Cancel anytime from <a href="{PORTAL}">your account page</a>. Unsubscribing from emails doesn't cancel billing. Secure checkout by Stripe. All sales final. <a href="/terms.html">Terms</a><br>Not ready? <a href="/?start=roundup">Get the free weekly roundup</a>.</p>
 </section>
-<footer>InternSignal by Calstead Studios · This playbook shares one student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it. · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></footer>
+<footer class="wide"><div class="ft"><p>InternSignal by Calstead Studios · <a href="/terms.html">Terms and contact</a> · <a href="/privacy.html">Privacy</a></p><p>This playbook shares one student's experience. It doesn't guarantee an internship, and no employer or agency mentioned endorses it.</p></div></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>
@@ -166,8 +195,10 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w") as f:
         f.write(page)
-    print(f"playbook: {len(chapters)} sections -> {OUT}")
+    print(f"playbook: 1 free chapter -> {OUT}, all {len(book)} -> {out_json}")
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) != 3:
+        sys.exit("usage: python playbook.py playbook.xml chapters.json (both outside this repo)")
+    main(*sys.argv[1:])

@@ -191,6 +191,11 @@ they want. Each new role is compared with every profile, and a strong fit sends 
   `BUTTONDOWN_API_KEY` if that isn't set, which the scanner and the function both already have (they must be the same key).
 - **Matching**: plain rules first (`_shared/match-rules.ts`: citizenship, degree, graduation, term, country, field, skipped
   companies), then the AI scores what's left. A new profile gets its 40 closest open roles read. 80+ is strong, 65+ is good.
+- **Playbook** (`book` action; paid since Dec 24, 2026): the full text is in `public.playbook_chapters` (`match/book.sql`), never in
+  this public repo. It opens for anyone `planOn` says yes to, and for people confirmed on the email list by Dec 24, 2026, who had it
+  while it was free (`match_accounts.book_free`). Everyone else gets Chapter 2 on `/playbook/`. To update it: export the Claude Doc to
+  XML outside the repo, run `python playbook.py playbook.xml chapters.json`, commit only `docs/playbook/`, and save the changed
+  chapters' `html` from chapters.json into the table. The current XML is in the project files: `internship-playbook/product/web/`.
 - **Emails** go only to people whose instant alerts are on (Buttondown tags). Everyone else sees matches on the page.
   "Send only high alerts" adds the tag `matches-only`, which `notify.py` leaves out of the regular alerts.
 - **Cost**: Claude Haiku 5.5 (`MATCH_MODEL` changes it). `match_settings.daily_ai_calls` is a hard daily stop.
@@ -200,6 +205,24 @@ Launch: 1) run `delivery/match/schema.sql`; 2) add the secret `ANTHROPIC_API_KEY
 4) try it with your own address: `update match_settings set testers = '{you@school.edu}', emails_on = true;`
 5) merge, and set `"matching": true` in `alerts.json` (loading every open role takes about 90 minutes at 25 a minute, and cost about $1 in Dec 2026);
 6) `update match_settings set enabled = true;`. Pause everything: `enabled = false, emails_on = false`.
+
+## Skills tab (`practice` function, `docs/account/skills.js`)
+
+Practice interviews and calls, typed or out loud, with a score. Claude plans and scores, a smaller Claude plays the other person when it's typed, and OpenAI's GPT-Live plays them out loud (the browser talks to it directly; our server opens the call and hangs up). Off by default: nobody sees the tab until `practice_settings.stage` changes.
+
+**Switches** (`update practice_settings set ...`): `stage` = `off`, `testers` (only the emails in `testers`, with full access) or `on`. `voice_on` needs the `OPENAI_API_KEY` secret too; without it everything is typed. Caps: `month_minutes` 120, `session_minutes` 15, `trial_minutes` 10 (a free week gets one session), `typed_a_day` 5. `month_budget` is the most we spend on all students together in a month, in dollars; practice stops there until the 1st. `select * from practice_usage` shows what was spent.
+
+**Setup, once:** run `practice/schema.sql`, `practice/sweep.sql` and `match/lockdown.sql`, then deploy `practice` with verify_jwt off. The sweep runs every minute and hangs up calls that ran past their limit.
+
+**Launch:**
+1. Stripe: make a $19.99 monthly price. Put its id in `price_ids`, and check `price_text` matches. The Stripe key needs Subscriptions: write.
+2. OpenAI: make an API key on an account with a card and a monthly limit, and save it as the `OPENAI_API_KEY` secret.
+3. `update practice_settings set stage = 'testers', voice_on = true, testers = '{you@example.com}'` and make one real call. The first real call worked on Dec 24, 2026. Each partner's voice is set in `VOICES` (`_shared/practice-rules.ts`) and must match their drawing in `docs/account/skills.js`.
+4. `update practice_settings set stage = 'on'`.
+
+**Plan:** "Add Skills" moves the student's $9.99 subscription to the first price in `price_ids`. A new month starts that day, less what's left of the old one, and nothing changes if the card fails. In a free week nothing is due until it ends. "Go back" keeps Skills until the next charge.
+
+Never sent to the AI: email, name, GPA, work status. Audio is never stored. Erasing a session removes its words, plan and score, and keeps the minutes.
 
 ## Limits and lockdown
 

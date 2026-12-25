@@ -6,23 +6,15 @@
 <title>Privacy · InternSignal</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-  body { margin:0; font:16px/1.65 Inter,system-ui,sans-serif; color:#0f172a; background:#f7f8fa; }
-  header { background:#07090d; color:#eef2f8; padding:22px 24px; }
-  header a { color:#eef2f8; text-decoration:none; font-family:"Inter Tight",Inter,sans-serif; font-weight:700; font-size:20px; display:inline-flex; align-items:center; gap:10px; }
-  main { max-width:720px; margin:0 auto; padding:34px 24px 80px; }
-  h1 { font-family:"Inter Tight",Inter,sans-serif; font-size:44px; letter-spacing:-.035em; line-height:1; margin:0 0 12px; }
-  h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:22px; letter-spacing:-.02em; margin:36px 0 8px; }
-  p, li { color:#334155; } .muted { color:#5f6f86; font-size:14px; }
-  a { color:#1b66dc; }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
-<header><a href="./"><svg width="24" height="24" viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a></header>
-<main>
-  <h1>Privacy</h1>
-  <p class="muted">Last updated December 23, 2026</p>
+<header class="wide">
+  <nav class="site" aria-label="Main"><a class="brand" href="/"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene low"><div class="say"><h1>Privacy</h1><p class="muted">Last updated December 24, 2026</p></div><img class="art" src="/art/wide-desk.svg" alt="" fetchpriority="high"></div>
+</header>
+<main class="read">
   <p>InternSignal is run by Calstead Studios LLC, Iowa, USA. This page says what we collect on internsignal.com and in our emails, and what we do with it. We don't sell your information, and we don't run ads or ad trackers on this site.</p>
 
   <h2>What we collect</h2>
@@ -31,6 +23,7 @@
     <li><strong>When you use an invite link or club code:</strong> your email address, your IP address, the invite or club code, and whether you confirmed. We use them to give the free month to the right person and to stop abuse. If a friend invites you, they see how many people joined, not who.</li>
     <li><strong>When you start a free week or pay:</strong> Stripe takes your card details and any payment, and keeps your card to charge the monthly price after a free week until you cancel. We get your email address, the plan, the fields you picked and the dates, never your full card number.</li>
     <li><strong>When you make an account:</strong> your email address, what you type in your profile (such as school, major, graduation date, GPA, work status and notes), your résumé broken into the blocks you see on the page, your matches, and what you saved, applied to or hid. We use them to compare you with job postings and to email you when one fits. Only the email address is required. We read your résumé file once and don't store it. What you type while setting up stays in your browser until you go to the card page. Then we save it for up to 7 days, and it becomes your account if you start the free week. To limit abuse, we also keep a scrambled form of your IP address, for about a day or as long as that saved copy.</li>
+    <li><strong>When you practice in the Skills tab:</strong> the words you type or say, turned into text, with your score and report, and how many minutes you used. We never keep a recording. You can erase any session from its report. A practice score is only for you: it doesn't change your matches, and we don't show it to anyone.</li>
     <li><strong>When you visit:</strong> we count page views, signups and checkout clicks, with the page, the site that sent you and the tag on the link you followed. These counts have no name, email address or IP address in them.</li>
     <li><strong>When you email us:</strong> your message and address, so we can answer.</li>
   </ul>
@@ -45,6 +38,8 @@
     <li><strong>Stripe</strong> handles payments and billing.</li>
     <li><strong>Supabase</strong> stores our order, invite, club, free-week, account and page-count records.</li>
     <li><strong>Anthropic</strong> runs the AI that reads your résumé and compares your profile with postings. Your résumé file goes to it as you uploaded it. When it compares you with jobs, we leave out your email address and the name you gave us. Anthropic may keep what we send for a limited time under its own terms.</li>
+    <li><strong>Anthropic</strong> also writes your practice questions, plays the other person when you type, and scores the session. We send it the words of the session, your résumé and the posting, without your email address or the name in your profile.</li>
+    <li><strong>OpenAI</strong> plays the other person when you practice out loud. Your voice goes straight from your browser to it during the call, along with a few facts from your résumé and the posting. It may keep them for a limited time under its own terms.</li>
     <li><strong>GitHub</strong> hosts this site, and <strong>Google Fonts</strong> supplies its lettering. Like any web host, they see your IP address when a page loads.</li>
   </ul>
   <p>They're based in the United States or may process information there. We don't show your profile to employers. We share information with anyone else only if the law requires it.</p>
@@ -57,12 +52,13 @@
   </ul>
 
   <h2>Age</h2>
-  <p>InternSignal is for college students and isn't meant for children under 13. We don't knowingly collect their information.</p>
+  <p>InternSignal is for college students and isn't meant for children under 13. Practice in the Skills tab is for people 18 and older. We don't knowingly collect their information.</p>
 
   <h2>Changes and contact</h2>
   <p>If we change this page, we'll update the date at the top. Questions: <a href="mailto:founder@calsteadstudios.com">founder@calsteadstudios.com</a>.</p>
   <p><a href="/terms.html">Terms, refunds and contact</a></p>
 </main>
+<footer class="read"><div class="ft"><p><a href="/">Openings</a> · <a href="/playbook/">Playbook</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a></p></div></footer>
 <script src="/t.js" defer></script>
 </body>
 </html>

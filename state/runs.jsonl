@@ -556,3 +556,12 @@
 {"at": "2026-12-24T17:52Z", "companies_ok": 15, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
 {"at": "2026-12-24T18:53Z", "companies_ok": 5, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "lever: TimeoutError": {"n": 1, "keys": ["upscaleai"]}}}
 {"at": "2026-12-24T19:54Z", "companies_ok": 6, "companies_failed": 16, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 15, "keys": ["skygig", "somerce", "sortingrobotics", "kihomac", "coretekservices"]}}}
+{"at": "2026-12-24T20:54Z", "companies_ok": 6, "companies_failed": 28, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "lever: TimeoutError": {"n": 1, "keys": ["kpler"]}, "workable: HTTP 429": {"n": 26, "keys": ["capulainvestmentmanagementltd", "turabifyco", "skygig", "somerce", "sortingrobotics"]}}}
+{"at": "2026-12-24T21:55Z", "companies_ok": 7, "companies_failed": 25, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 24, "keys": ["skygig", "trycaddi", "responsiveadsinc", "somerce", "sortingrobotics"]}}}
+{"at": "2026-12-24T23:55Z", "companies_ok": 7, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
+{"at": "2026-12-25T00:56Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
+{"at": "2026-12-25T01:13Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
+{"at": "2026-12-25T02:13Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
+{"at": "2026-12-25T03:14Z", "companies_ok": 8, "companies_failed": 7, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 6, "keys": ["longshotsystemsltd", "intetics2", "huckberry", "serkoltd", "nexvelsolutions"]}}}
+{"at": "2026-12-25T04:14Z", "companies_ok": 7, "companies_failed": 7, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "workable: HTTP 429": {"n": 6, "keys": ["archaerialllc", "raydar", "neutreeno1", "huckberry", "nexvelsolutions"]}}}
+{"at": "2026-12-25T05:15Z", "companies_ok": 5, "companies_failed": 10, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "greenhouse: HTTP 404": {"n": 1, "keys": ["goldenpetbrands"]}, "workable: HTTP 429": {"n": 8, "keys": ["freshcutpaper", "datavisorjobs", "validusriskmanagement", "archaerialllc", "neutreeno1"]}}}

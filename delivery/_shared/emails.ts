@@ -78,18 +78,18 @@ export const monthlyEmail = (code?: string, paid?: Receipt["paid"], picks?: stri
 export const trialEmail = (endsAt: string, subId?: string, code?: string, picks?: string[] | null) =>
   receiptEmail({ trialEnds: endsAt, picks, fieldsUrl: subId ? `https://internsignal.com/fields.html?s=${subId}` : null, invite: invite(code, "email-trial") });
 
-/** Sent 3 days before the free week (or a free month earned by inviting friends) turns into a paid month. */
-export function trialEndingEmail(endsAt: string, free: "week" | "month" = "week") {
-  const day = fmtDate(endsAt), heading = `Your free ${free} ends ${day}.`;
-  const inner = `<p style="margin:0 0 16px">On <b>${day}</b> your card will be charged <b>$9.99</b> plus any sales tax for a month of instant alerts, and again each month until you cancel.</p>
+/** Sent 3 days before the free week (or a free month earned by inviting friends) turns into a paid month. `price` differs on the plan with Skills. */
+export function trialEndingEmail(endsAt: string, free: "week" | "month" = "week", price = "$9.99") {
+  const what = price === "$9.99" ? "instant alerts" : "InternSignal with Skills", day = fmtDate(endsAt), heading = `Your free ${free} ends ${day}.`;
+  const inner = `<p style="margin:0 0 16px">On <b>${day}</b> your card will be charged <b>${price}</b> plus any sales tax for a month of ${what}, and again each month until you cancel.</p>
 <p style="margin:0 0 16px"><b>Want to keep them?</b> You don't need to do anything.</p>
 <p style="margin:0 0 16px"><b>Don't want to?</b> Cancel before ${day} and you won't be charged. You'll still get the free roundup every Monday.</p>
 <p style="margin:24px 0"><a href="${PORTAL}" style="background:#1F6FEB;color:#fff;text-decoration:none;padding:14px 22px;border-radius:8px;font-weight:600;display:inline-block">Cancel or manage my plan</a></p>
 <p style="margin:0 0 16px;color:#5b6475;font-size:14px">Log in with this email address. Unsubscribing from our emails doesn't cancel your plan.</p>`;
-  const text = [heading, "", `On ${day} your card will be charged $9.99 plus any sales tax for a month of instant alerts, and again each month until you cancel.`, "",
+  const text = [heading, "", `On ${day} your card will be charged ${price} plus any sales tax for a month of ${what}, and again each month until you cancel.`, "",
     "Want to keep them? You don't need to do anything.", "", `Don't want to? Cancel before ${day} and you won't be charged: ${PORTAL} (log in with this email).`, "",
     "Unsubscribing from our emails doesn't cancel your plan.", "", "Questions? Reply to this email.", "", FOOT].join("\n");
-  return { subject: `Reminder: your free ${free} ends ${day}, then $9.99 a month`, html: shell(heading, inner, null), text };
+  return { subject: `Reminder: your free ${free} ends ${day}, then ${price} a month`, html: shell(heading, inner, null), text };
 }
 
 /** Sent when a monthly plan ends (cancelled, or payment failed for good). */

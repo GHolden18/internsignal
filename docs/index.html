@@ -4,291 +4,139 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Internships and co-ops for every major, the second they open · InternSignal</title>
-<meta name="description" content="Summer 2027 internships and co-ops for every major from 2,000+ company job boards, checked every few minutes. Business, engineering, marketing, science, design and more, plus a free playbook for landing them.">
+<meta name="description" content="Summer 2027 internships and co-ops for every major from 2,000+ company job boards, checked every few minutes. Business, engineering, marketing, science, design and more, plus a step-by-step playbook for landing them.">
 <link rel="canonical" href="https://internsignal.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="InternSignal: Know the second it opens.">
-<meta property="og:description" content="New internships for every major the moment they open, a free weekly roundup, and a free playbook for landing them.">
+<meta property="og:description" content="New internships for every major the moment they open, a free weekly roundup, and a playbook for landing them.">
 <meta property="og:image" content="https://internsignal.com/og.png">
 <meta property="og:url" content="https://internsignal.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@700;800&display=swap">
+<link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","name":"InternSignal","url":"https://internsignal.com/","logo":"https://internsignal.com/favicon.svg","sameAs":["https://www.linkedin.com/company/internsignal"],"parentOrganization":{"@type":"Organization","name":"Calstead Studios"}},{"@context":"https://schema.org","@type":"WebSite","name":"InternSignal","url":"https://internsignal.com/","description":"Internships and co-ops for every major the second they open on company job boards."}]</script>
 <style>
-  :root { --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f7f8fa; --accent:#1b66dc; --accent2:#5b9bff; --navy-text:#b6c4d9; }
-  * { box-sizing:border-box; }
-  body { margin:0; font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
-  h1, h2, h3, .brand, .stat b { font-family:"Inter Tight",Inter,sans-serif; }
-  .mono, .meta, .links, .pill, .yr { font-family:"JetBrains Mono",ui-monospace,monospace; }
-  .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
-  .top { position:relative; overflow:hidden; background:#07090d; color:#eef2f8; min-height:min(80vh,720px); display:flex; }
-  .bg { position:absolute; inset:-80px; background:radial-gradient(60% 55% at 72% 38%,#3b82f6 0%,rgba(59,130,246,.35) 30%,transparent 62%),radial-gradient(40% 40% at 28% 72%,#1e40af 0%,transparent 70%),radial-gradient(30% 60% at 92% 82%,rgba(96,165,250,.33) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg);  }
-  .hw { position:relative; width:100%; max-width:1180px; margin:0 auto; padding:28px 24px 36px; display:flex; flex-direction:column; }
-  .hw > h1 { margin-top:auto; padding-top:56px; max-width:8.6em; }
-  .sub { color:#dbe4f1; font-size:19px; line-height:1.5; max-width:52ch; margin:30px 0 28px; }
-  .pill.big { padding:17px 26px; font-size:14px; } @media (max-width:640px) { .pill.big { width:100%; } } .hstats a { display:block; color:inherit; text-decoration:none; } .hstats a:hover span { color:#fff; text-decoration:underline; }
-  .hstats { margin-top:48px; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border-top:1px solid rgba(238,242,248,.25); }
-  .hstats div { padding:22px 0 0 22px; border-left:1px solid rgba(238,242,248,.2); }
-  .hstats b { display:block; font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(34px,4.4vw,56px); font-weight:700; letter-spacing:-.04em; line-height:1; }
-  .hstats span { display:block; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.12em; color:#c8d3e3; margin-top:8px; text-transform:uppercase; }
-  .skip { position:absolute; left:12px; top:-60px; z-index:9; background:#fff; color:#07090d; padding:12px 16px; border-radius:6px; } .skip:focus { top:12px; }
-  .sr { position:absolute; width:1px; height:1px; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
-  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; } .top :focus-visible, .playbook :focus-visible, .plan.hot :focus-visible { outline-color:#fff; } .row a.go:focus-visible { outline:0; } .row a.go:focus-visible::after { outline:3px solid var(--accent); outline-offset:-3px; }
-  .consent { margin:14px 0 0; font-size:13px; color:#b6c4d9; } .consent a { color:inherit; }
-  .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:#eef2f8; text-decoration:none; }
-  .brand svg { width:26px; height:26px; } .yr { font-weight:400; font-size:15px; color:#93a4bd; }
-  .links { display:flex; gap:30px; margin-left:auto; margin-right:14px; font-size:12px; letter-spacing:.12em; } .links a { color:#c8d3e3; text-decoration:none; } .links a:hover { color:#fff; }
-  .pill { display:inline-flex; align-items:center; justify-content:center; border:1px solid #eef2f8; border-radius:6px; padding:11px 16px; font-size:12px; letter-spacing:.1em; color:#eef2f8; background:transparent; text-decoration:none; cursor:pointer; white-space:nowrap; }
-  .pill.alerts { background:var(--accent); border-color:var(--accent); color:#fff; }
-  .pill.solid { background:#eef2f8; color:#07090d; } .pill:hover { background:#fff; color:#07090d; }
-  h1 { font-size:clamp(48px,9vw,124px); line-height:.92; letter-spacing:-.055em; margin:18px 0 0; font-weight:700; }
-  .hbot { display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap; }
-  .meta { margin:0; font-size:12px; letter-spacing:.08em; line-height:1.7; color:#c8d3e3; }
-  .stats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; padding:28px 0 4px; text-align:center; }
-  .stat + .stat { border-left:1px solid var(--line); }
-  .pick { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
-  .pick .filters { flex-basis:100%; }
-  #q { flex:1 1 100%; min-width:0; font:inherit; font-size:16px; padding:11px 14px; border-radius:10px; border:1px solid #7b8aa0; background:#fff; color:var(--ink); } #q::placeholder { color:#5f6f86; opacity:1; }
-  .pick select { font:inherit; font-size:14px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:#fff; color:var(--ink); min-height:38px; max-width:260px; }
-  .stat b { font-size:32px; letter-spacing:-.02em; display:block; line-height:1.1; }
-  .stat span { color:var(--muted); font-size:14px; }
-  .companies { padding:22px 0 8px; color:var(--muted); font-size:15px; }
-  .companies strong { color:var(--ink); font-weight:600; }
-  .why { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:40px 0 0; }
-  .why div { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 22px 16px; display:flex; flex-direction:column; justify-content:center; }
-  .why h2 { margin:0 0 6px; font-size:20px; line-height:1.2; letter-spacing:-.01em; }
-  .why p { margin:0; color:var(--muted); font-size:15px; }
-  h2 { font-size:30px; letter-spacing:-.02em; margin:0 0 4px; }
-  .bar { display:flex; justify-content:space-between; align-items:end; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
-  .filters { display:flex; gap:6px; flex-wrap:wrap; }
-  .filters button { background:#e8edf4; color:var(--ink); padding:8px 13px; border:0; border-radius:999px; font:inherit; font-weight:500; font-size:14px; cursor:pointer; min-height:36px; }
-  .filters button[aria-pressed=true] { background:var(--ink); color:#fff; }
-  #updated { font-size:14px; color:var(--muted); }
-  .list { background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; }
-  .row { display:grid; grid-template-columns:minmax(0,1fr) 180px 110px; gap:16px; align-items:center; padding:14px 18px; border-bottom:1px solid var(--line); text-decoration:none; color:inherit; }
-  .row:last-child { border-bottom:0; }
-  .row:hover { background:#f5f8ff; }
-  .row { position:relative; } .row a.go { color:inherit; text-decoration:none; } .row a.go::after { content:""; position:absolute; inset:0; }
-  .row b { font-weight:600; font-size:15px; display:block; }
-  .tags { display:flex; gap:6px; flex-wrap:wrap; margin-top:5px; }
-  .tag { font-size:12px; font-weight:600; padding:2px 8px; border-radius:999px; background:#eef2f7; color:#334155; }
-  .tag.t-coop { background:#1f6feb; color:#fff; } .tag.t-term { background:#dbe7fd; color:#0b3d91; }
-  .t-aerospace { background:#e0ecff; color:#1747a6; } .t-mechanical { background:#fdeedc; color:#8a4b0f; } .t-electrical { background:#fef6c8; color:#7a5d00; }
-  .t-software { background:#e6f6ee; color:#146c43; } .t-systems { background:#efe8fd; color:#5b34b0; } .t-industrial { background:#e2f3f5; color:#0e6470; } .t-civil { background:#f1eee9; color:#5c4a33; } .t-chemical { background:#fde8ef; color:#8f1d48; } .t-biomedical { background:#fde9e7; color:#912018; } .t-nuclear { background:#e9f5d8; color:#3f6212; } .t-engineering { background:#e8edf5; color:#0f172a; }
-  .t-data { background:#e3f0fb; color:#0b4f82; } .t-finance { background:#e4f5e9; color:#14612f; } .t-business { background:#eceaf8; color:#40338f; } .t-marketing { background:#fde8f4; color:#8c1a5c; } .t-sales { background:#fff0df; color:#84420a; } .t-people { background:#f3e9fb; color:#6a2a96; } .t-law { background:#eceff3; color:#33415c; } .t-design { background:#ffe9ec; color:#97203a; } .t-media { background:#e7ecff; color:#2c3fa0; } .t-science { background:#def4f1; color:#0c5c52; } .t-health { background:#fde9e7; color:#912018; } .t-education { background:#fdf3d3; color:#6f5200; } .t-environment { background:#e9f5d8; color:#3f6212; } .t-hospitality { background:#f8ebe0; color:#7a3d12; }
-  .co { font-size:15px; } .co small { display:block; color:var(--muted); font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .age { font-size:13px; color:var(--muted); text-align:right; white-space:nowrap; }
-  .age.fresh { color:#0a7a3e; font-weight:600; }
-  .start { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
-  #join { width:min(560px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:0; border:1px solid rgba(238,242,248,.2); border-radius:18px; color:#eef2f8; background:#07090d radial-gradient(80% 50% at 90% 0%,rgba(59,130,246,.45),transparent 70%); }
-  #join::backdrop { background:rgba(7,9,13,.72); }
-  #signup { position:relative; padding:30px 28px 26px; }
-  #signup h2 { margin:0 36px 6px 0; font-size:32px; letter-spacing:-.035em; line-height:1.05; } #signup p { margin:0; color:#cbd5e1; }
-  #signup .x { position:absolute; top:14px; right:14px; width:40px; height:40px; border:0; border-radius:50%; background:none; color:#c8d3e3; font-size:26px; line-height:1; cursor:pointer; }
-  #signup .el { display:block; padding:0; font-size:15px; font-weight:600; }
-  #email { width:100%; padding:13px 14px; border-radius:8px; border:1px solid rgba(238,242,248,.5); background:rgba(7,9,13,.55); color:#fff; font:inherit; } #email::placeholder { color:#93a4bd; }
-  #join-go { width:100%; margin-top:18px; padding:15px; font-size:13px; }
-  .more { margin:20px 0 48px; text-align:center; }
-  .matchme { display:grid; grid-template-columns:1.2fr 1fr; gap:36px; align-items:start; margin:20px 0; padding:38px 44px 40px; border-radius:18px; color:#eef2f8; background:var(--accent) radial-gradient(70% 120% at 100% 0%,#07090d 0%,rgba(7,9,13,.55) 45%,transparent 75%); }
-  .matchme h2 { font-size:clamp(32px,4.4vw,48px); line-height:1; letter-spacing:-.04em; margin:0 0 14px; } .matchme p { margin:0 0 20px; } .matchme .pill:focus-visible { outline-color:#fff; }
-  .sample { background:#fff; color:var(--ink); border-radius:14px; padding:20px; } .sample > div { display:flex; gap:18px; } .sample .eg { margin-top:12px; color:var(--muted); } .sample .n { font:700 44px/1 "Inter Tight",Inter,sans-serif; letter-spacing:-.04em; color:var(--accent); } .sample p { margin:6px 0 0; font-size:14.5px; color:#334155; }
-  .does { grid-column:1/-1; list-style:none; margin:4px 0 0; padding:24px 0 0; border-top:1px solid rgba(255,255,255,.28); display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:22px; font-size:14.5px; line-height:1.5; } .does b { display:block; margin-bottom:4px; font-size:16px; line-height:1.3; }
-  @media (max-width:1080px) { .does { grid-template-columns:repeat(2,minmax(0,1fr)); } } @media (max-width:560px) { .does { grid-template-columns:1fr; gap:16px; } }
-  @media (max-width:820px) { .matchme { grid-template-columns:1fr; padding:20px 22px 26px; gap:24px; } }
-  .playbook { position:relative; overflow:hidden; margin:20px 0 56px; background:#07090d; color:#eef2f8; border-radius:18px; }
-  .pb-bg { position:absolute; inset:-60px; background:repeating-linear-gradient(180deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.04) 14px 16px),radial-gradient(50% 70% at 50% 12%,rgba(59,130,246,.55) 0%,transparent 60%),radial-gradient(40% 60% at 95% 95%,rgba(30,64,175,.6) 0%,transparent 70%); filter:blur(6px); transform:skewY(-6deg); }
-  .pb-in { position:relative; display:grid; gap:44px; padding:46px 56px 56px; }
-  .pb-head { text-align:center; } .pb-head p { text-wrap:balance; }
-  .playbook h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(48px,7vw,88px); line-height:.95; letter-spacing:-.04em; margin:0 0 18px; font-weight:700; }
-  .pb-head p { color:#b6c4d9; font-size:17px; max-width:52ch; margin:0 auto 28px; }
-  .pb-cta { display:flex; flex-wrap:wrap; gap:14px; align-items:center; justify-content:center; }
-  .pb-note { flex-basis:100%; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.08em; color:#8ea3c2; text-transform:uppercase; }
-  .pb-ch { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:48px; }
-  .pb-ch li { display:grid; grid-template-columns:44px 1fr; column-gap:8px; padding:14px 0; border-top:1px solid rgba(238,242,248,.14); font-weight:600; font-size:17px; }
-  .pb-ch li span { grid-row:span 2; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; color:#5b9bff; padding-top:4px; }
-  .pb-ch li a { color:inherit; text-decoration:none; } .pb-ch li a:hover { color:#8fb8ff; }
-  .pb-ch li em { font-style:normal; font-weight:400; font-size:14px; color:#8ea3c2; }
-  .btn { display:inline-block; padding:12px 18px; border-radius:8px; border:0; color:#fff; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
-  @media (max-width:820px) { .pb-in { padding:24px 22px 30px; gap:32px; } .pb-ch { grid-template-columns:minmax(0,1fr); } }
-  .pricing { margin:8px 0 56px; }
-  .pricing h2 { font-family:"Inter Tight",Inter,sans-serif; font-size:clamp(32px,4.4vw,52px); letter-spacing:-.035em; line-height:1; margin:0 0 24px; }
-  .pr-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
-  .plan { position:relative; background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 22px 22px; display:flex; flex-direction:column; }
-  .pn { font-family:"Inter Tight",Inter,sans-serif; font-size:21px; font-weight:700; letter-spacing:-.02em; line-height:1.2; }
-  .pp { font-family:"Inter Tight",Inter,sans-serif; font-size:48px; font-weight:700; letter-spacing:-.04em; margin-top:10px; line-height:1; }
-  .pp small { font-size:18px; font-weight:500; color:var(--muted); letter-spacing:0; }
-  .ps { font-size:13px; color:var(--muted); margin-top:6px; min-height:20px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .plan ul { list-style:none; padding:0; margin:18px 0 22px; font-size:15px; flex:1; }
-  .plan li { padding:7px 0 7px 22px; position:relative; border-top:1px solid var(--line); }
-  .plan li::before { content:"✓"; position:absolute; left:0; color:var(--accent); font-weight:700; }
-  .pbtn { display:block; text-align:center; padding:12px 14px; border:1px solid transparent; border-radius:8px; background:var(--ink); color:#fff; text-decoration:none; font-family:"JetBrains Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
-  button.pbtn { width:100%; cursor:pointer; }
-  .pbtn.ghost { background:transparent; color:var(--ink); border:1px solid var(--ink); }
-  .plan.hot { background:#07090d; color:#eef2f8; border-color:#07090d; background-image:radial-gradient(80% 60% at 90% 0%,rgba(59,130,246,.55),transparent 70%); }
-  .plan.hot .pn, .plan.hot .ps, .plan.hot .pp small { color:#b6c4d9; }
-  .plan.hot li { border-color:rgba(238,242,248,.15); } .plan.hot li::before { color:#5b9bff; }
-  .pbtn.solid { background:#eef2f8; color:#07090d; }
-  .pricing .pr-head { text-align:center; } .pricing .pr-head .pr-sub { margin-left:auto; margin-right:auto; max-width:62ch; }
-  .pr-fine { text-align:center; font-size:13px; color:var(--muted); margin:18px 0 0; }
-  .pr-grid.two { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:820px; margin-left:auto; margin-right:auto; }
-  @media (max-width:900px) { .pr-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
-  @media (max-width:560px) { .pr-grid, .pr-grid.two { grid-template-columns:1fr; } }
-  .pr-sub { color:var(--muted); margin:-12px 0 22px; }
-  .more .btn { background:var(--ink); } .more .btn[hidden] { display:none; }
-  .invited { display:none; margin:0 0 14px; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.08em; color:#cfe0ff; background:rgba(31,111,235,.22); border:1px solid rgba(91,155,255,.45); border-radius:6px; padding:9px 12px; max-width:560px; }
-  .invited b { color:#fff; font-weight:500; } #signup .invited { margin:14px 0 12px; }
-  #signup #signup-msg { margin-top:14px; font-size:14px; color:#fecaca; } #signup-msg:empty { display:none; }
-  .refer { display:none; margin:-28px 0 56px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 24px; grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr); gap:28px; align-items:center; }
-  .refer h3 { font-family:"Inter Tight",Inter,sans-serif; font-size:24px; letter-spacing:-.02em; margin:0; line-height:1.15; }
-  .refer ol { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; counter-reset:s; font-size:14px; color:var(--muted); }
-  .refer li { counter-increment:s; border-top:2px solid var(--accent); padding-top:10px; }
-  .refer li::before { content:"0" counter(s); display:block; font-family:"JetBrains Mono",monospace; font-size:12px; color:var(--accent); margin-bottom:4px; }
-  .refer li b { color:var(--ink); font-weight:600; }
-  @media (max-width:820px) { .refer { grid-template-columns:1fr; } .refer ol { grid-template-columns:1fr; } }
-  .browse { margin:8px 0 0; padding:28px 0 8px; border-top:1px solid var(--line); }
-  .browse h2 { font-size:22px; margin:0 0 4px; }
-  .bgrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px 32px; }
-  .browse h3 { font-size:16px; margin:18px 0 8px; font-weight:600; }
-  .chips { display:flex; flex-wrap:wrap; gap:8px; }
-  .chips a { background:#fff; border:1px solid var(--line); border-radius:999px; padding:6px 12px; font-size:14px; color:var(--ink); text-decoration:none; white-space:nowrap; }
-  .chips a:hover { border-color:var(--accent); color:var(--accent); }
-  @media (max-width:640px) { .bgrid { grid-template-columns:1fr; } .chips a { font-size:13.5px; padding:6px 11px; } }
-  footer { margin-top:24px; padding:28px 0 48px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
-  @media (max-width:820px) { .bg { opacity:.5; } .links { display:none; } .why { grid-template-columns:1fr; } }
-  @media (max-width:640px) { .nav { gap:8px; }  .roundup { padding:10px 11px; font-size:11px; letter-spacing:.05em; } .roundup .wk { display:none; } .row { grid-template-columns:minmax(0,1fr) 72px; } .co { grid-column:1; grid-row:2; font-size:14px; } .co small { display:none; } .age { grid-row:1 / span 2; grid-column:2; } .stat b { font-size:26px; } .stats { grid-template-columns:repeat(2,minmax(0,1fr)); } .stat:nth-child(3) { border-left:0; } .pick select { flex:1 1 100%; width:100%; min-width:0; max-width:none; } .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); } .hstats div { padding:20px 0 16px 16px; } .hstats div:nth-child(odd) { border-left:0; padding-left:0; } .sub { font-size:16px; } }
+  .top .scene { margin-bottom:0; } .hstats { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin:26px 0 0; text-align:center; } .hstats .num { display:block; font-size:clamp(36px,4.6vw,58px); letter-spacing:-.045em; color:var(--blue); } .hstats a { color:inherit; text-decoration:none; } .hstats a:hover span { text-decoration:underline; text-underline-offset:4px; } .hstats span { display:block; margin-top:6px; font-weight:600; font-size:16px; }
+  .fit { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; padding:44px 48px; border-radius:26px; background:var(--pale); } .fit p { margin:18px 0 26px; font-size:18px; max-width:44ch; }
+  .sample { display:flex; gap:22px; padding:26px; border-radius:20px; background:#fff; } .sample .num { font-size:72px; line-height:.86; letter-spacing:-.05em; color:var(--blue); } .sample p { margin:8px 0 0; font-size:16px; } .sample b.t { font:800 23px/1.15 "Inter Tight",Inter,sans-serif; letter-spacing:-.03em; } .sample .fixit { margin-top:14px; padding:12px 14px; border-radius:12px; background:var(--warm); } .sample .eg { color:var(--muted); font-size:14.5px; }
+  .why3 h2 { font-size:30px; margin:16px 0 12px; }
+  .fit + .tiles, .scene + .tiles { margin-top:36px; }
+  .two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; max-width:960px; margin:34px auto 0; } .plan { display:flex; flex-direction:column; overflow:hidden; border-radius:24px; background:var(--pale); } .plan img { width:100%; height:200px; object-fit:contain; background:#e0662a; } .plan.hot img { background:var(--blue); } .plan > div { display:flex; flex-direction:column; flex:1; padding:26px 30px 30px; } .plan .p { margin:8px 0 0; font-weight:600; } .plan .num { font-size:62px; letter-spacing:-.05em; margin-right:8px; } .plan ul { flex:1; list-style:none; margin:20px 0 24px; padding:0; } .plan li { position:relative; padding:6px 0 6px 28px; } .plan li::before { content:"✓"; position:absolute; left:0; color:var(--blue); font-weight:800; } .plan .b { width:100%; }
+  .plan.hot { background:var(--room); color:#fff; } .plan.hot li::before { color:var(--sun); } .fine { max-width:76ch; margin:20px auto 0; text-align:center; color:#526077; font-size:14px; }
+  .refer { display:none; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:20px 40px; align-items:center; margin-top:var(--gap); padding:28px; border-radius:26px; background:var(--pale); } .refer h2 { font-size:34px; letter-spacing:-.035em; } .refer ol { margin:14px 0 0; padding-left:22px; } .refer li { margin:6px 0; }
+  .bar { display:grid; grid-template-columns:auto 1fr; gap:18px 40px; align-items:end; margin-bottom:18px; } #updated { margin-top:8px; color:var(--muted); font-size:15px; } .pick { display:flex; flex-wrap:wrap; gap:10px; grid-column:1/-1; } .pick #q { flex:1 1 320px; } .pick .filters { order:-1; flex-basis:100%; }
+  #q, .pick select { min-width:0; min-height:50px; padding:11px 14px; border:2px solid #8492a8; border-radius:12px; background:#fff; color:var(--ink); font:inherit; font-size:16px; } .pick select { flex:0 1 220px; } #q::placeholder { color:#5f6f86; opacity:1; }
+  .filters { display:flex; flex-wrap:wrap; gap:8px; } .filters button { min-height:44px; padding:9px 17px; border:0; border-radius:999px; background:var(--pale); color:var(--ink); font:600 16px Inter,sans-serif; cursor:pointer; } .filters button[aria-pressed=true] { background:var(--night); color:#fff; }
+  .co { font-weight:600; font-size:16px; } .co small { display:block; color:var(--muted); font-weight:400; font-size:14.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .age { color:var(--muted); font-size:14.5px; text-align:right; white-space:nowrap; } .age.fresh { color:#0a7a3e; font-weight:700; } .more { margin:20px 0 0; text-align:center; }
+  .bgrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 40px; margin-top:24px; } .bgrid h3 { font-size:20px; margin:0 0 12px; }
+  #join { width:min(560px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:0; border:0; border-radius:26px; background:#fff; color:var(--ink); } #join::backdrop { background:rgba(7,19,43,.72); } #join > img { width:100%; height:150px; object-fit:contain; background:#e0662a; }
+  #signup { position:relative; padding:26px 28px; } #signup h2 { font-size:36px; } #signup p { margin:10px 0 0; } #signup .x { position:absolute; top:-138px; right:12px; width:44px; height:44px; border:0; border-radius:50%; background:#fff; color:var(--ink); font-size:26px; line-height:1; cursor:pointer; }
+  #signup .el { display:block; margin:18px 0 8px; font-weight:700; } #email { width:100%; min-height:54px; padding:12px 15px; border:2px solid #8492a8; border-radius:12px; font:inherit; color:var(--ink); } #email::placeholder { color:#5f6f86; } #join-go { width:100%; margin-top:14px; } #signup .consent { font-size:14px; color:#526077; } #signup #signup-msg { color:#b42318; font-weight:600; } #signup-msg:empty { display:none; } #signup .invited { display:none; padding:11px 14px; border-radius:12px; background:var(--warm); }
+  @media (max-width:900px) { .fit { grid-template-columns:minmax(0,1fr); gap:26px; padding:32px 24px 24px; text-align:center; } .fit p { margin-left:auto; margin-right:auto; } .sample { text-align:left; } }
+  @media (max-width:760px) { .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 10px; } .hstats span { font-size:15px; } .two, .bgrid, .refer { grid-template-columns:minmax(0,1fr); } .refer { padding:20px; } .refer .pic { max-width:240px; margin:0 auto; } .plan img { height:150px; } .plan > div { padding:22px 20px; } .why3 > * { flex-basis:100%; } .why3 .pic { max-width:300px; margin:0 auto; } .bar { grid-template-columns:minmax(0,1fr); } .pick select { flex:1 1 100%; } .co { grid-column:1; } .age { grid-column:2; grid-row:1; } .sample { gap:14px; padding:20px 18px; } .sample .num { font-size:54px; } .fit .b { width:100%; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the openings</a>
-<header class="top" id="top">
-  <div class="bg" aria-hidden="true"></div>
-  <div class="hw">
-    <nav class="nav" aria-label="Main">
-      <a class="brand" href="#top"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a>
-      <div class="links"><a href="#openings">OPENINGS</a><a href="/internships/">COMPANIES</a><a href="/playbook/">PLAYBOOK</a><a href="#pricing">PRICING</a></div>
-      <a class="pill" href="/account/">LOG IN</a>
-    </nav>
-    <h1>Know the second<br>it opens.</h1>
-    <p class="sub">New internships and co-ops for every major, from <span id="h-cos">2,000+</span> company job boards, checked every few minutes. Tell us your major and what you want, and we'll flag the ones that fit you.</p>
-    <div class="hbot">
-      <div class="start">
-        <a class="pill alerts big" href="/start/">FIND MY INTERNSHIP</a>
-      </div>
-    </div>
-    <div class="hstats" role="group" aria-label="Live numbers">
-      <div><a href="#openings"><b id="s-roles">–</b><span>Open internships and co-ops ↓</span></a></div>
-      <div><b id="s-cos">–</b><span>Companies tracked</span></div>
-      <div><b id="s-speed">24/7</b><span id="s-speed-l">Checked every few min</span></div>
-      <div><b id="s-week">–</b><span>Opened this week</span></div>
-    </div>
+<header class="wide top" id="top">
+  <nav class="site" aria-label="Main"><a class="brand" href="/"><svg viewBox="8 1 55 55" aria-hidden="true"><path d="M20 24a20 20 0 0 1 20 20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/><path d="M20 8a36 36 0 0 1 36 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" opacity=".5"/><circle cx="20" cy="44" r="8" fill="currentColor"/></svg>InternSignal</a><a class="go" href="/#openings">Openings</a><a class="go" href="/internships/">Companies</a><a class="go" href="/playbook/">Playbook</a><a class="go x" href="/#pricing">Pricing</a><a class="b line small" href="/account/">Log in</a></nav>
+  <div class="scene"><div class="say"><h1>Know the second it opens.</h1><p>New internships for every major, from <span id="h-cos">2,000+</span> company job boards. We flag the ones that fit you.</p><a class="b" href="/start/">Find my internship</a></div><img class="art" src="/art/hero-door.svg" alt="" fetchpriority="high"></div>
+  <div class="hstats" role="group" aria-label="Live numbers">
+    <div><a href="#openings"><b class="num" id="s-roles">–</b><span>Open roles right now</span></a></div>
+    <div><b class="num" id="s-cos">–</b><span>Companies tracked</span></div>
+    <div><b class="num" id="s-speed">24/7</b><span id="s-speed-l">Checked every few minutes</span></div>
+    <div><b class="num" id="s-week">–</b><span>Opened this week</span></div>
   </div>
 </header>
 
-<main class="wrap" id="main-wrap">
-
-  <section class="why" aria-label="What you get">
-    <div><h2>Find it first</h2><p>New postings show up here minutes after companies post them, straight from their own job boards, with a direct link to apply.</p></div>
-    <div><h2>Land it</h2><p>The free playbook covers what the application can't: who to reach, what to send, and how to turn a short call into a referral.</p></div>
-    <div><h2>Every major</h2><p>Finance, marketing, biology, design, engineering, policy and more. Pick your major and see what's open for it.</p></div>
-  </section>
-
-
-  <section class="matchme" aria-labelledby="matchme-h">
-    <div><h2 id="matchme-h">We tell you which ones fit.</h2><p>Add your résumé and say what you want in your own words. We compare you with every new role and send a high alert that says why it fits.</p></div>
-    <div class="sample" role="img" aria-label="Example match: Brand Marketing Intern, score 88, because of your campus event campaign, with one résumé fix to make before applying"><div><b class="n">88</b><div><b>Brand Marketing Intern</b><p>✓ Your campus event campaign is close to what this team does</p><p>✓ You asked for creative work on a real brand</p><p><b>Fix this before you apply:</b> say how many people your campaign reached.</p><p class="eg">An example match</p></div></div></div>
-    <ul class="does">
-      <li><b>You set the bar</b>Slide your fit score anywhere from 50 to 95. You only get a high alert when a role clears it.</li>
-      <li><b>A résumé fix for each match</b>One thing to change before you apply, based on what that job asks for.</li>
-      <li><b>It learns what you like</b>Tap Save, I applied or Not for me, and your next scores adjust.</li>
-      <li><b>A message ready to send</b>On your stronger matches, get a short note to someone at the company. You read it, edit it and send it.</li>
-      <li><b>The playbook, filled in</b>Your major, school and year go right into the templates.</li>
+<main class="wide" id="main-wrap">
+  <section class="sec" aria-label="What you get">
+    <ul class="tiles why3" style="--n:3">
+      <li><img class="pic" src="/art/t-alert.svg" alt="" width="220" height="170" loading="lazy"><h2>Find it first</h2><p>Straight from company job boards, minutes after a role goes up.</p></li>
+      <li><img class="pic" src="/art/t-coffee.svg" alt="" width="220" height="170" loading="lazy"><h2>Land it</h2><p>Who to reach, what to send, and how a short call becomes a referral.</p></li>
+      <li><img class="pic" src="/art/t-majors.svg" alt="" width="220" height="170" loading="lazy"><h2>Every major</h2><p>Finance, biology, design, engineering, policy and more.</p></li>
     </ul>
   </section>
 
-  <section class="playbook" id="playbook">
-    <div class="pb-bg" aria-hidden="true"></div>
-    <div class="pb-in">
-      <div class="pb-head">
-        <h2>Land it.</h2>
-        <p>The exact steps behind two NASA internships and a defense-industry return offer: who to reach, what to send, and how one 15-minute call turns into a referral.</p>
-        <div class="pb-cta">
-          <a class="pill solid" href="/playbook/">READ IT FREE →</a>
-          <span class="pb-note">Free. No signup. Read it right here.</span>
-        </div>
-      </div>
-      <ol class="pb-ch">
-        <li><span>01</span><a href="/playbook/#chapter-1">The grant internship plan</a><em>Find funding first, with a NASA internship as the example</em></li>
-        <li><span>02</span><a href="/playbook/#chapter-2">Find your people</a><em>Alumni at any company, no Premium</em></li>
-        <li><span>03</span><a href="/playbook/#chapter-3">The first message</a><em>Short, curious, gets replies</em></li>
-        <li><span>04</span><a href="/playbook/#chapter-4">The call</a><em>Questions that turn 15 minutes into a referral</em></li>
-        <li><span>05</span><a href="/playbook/#chapter-5">Apply early</a><em>Timing, alerts and a deadline plan</em></li>
-        <li><span>06</span><a href="/playbook/#chapter-6">Turn one internship into the next</a><em>Network from the inside</em></li>
-        <li><span>07</span><a href="/playbook/#chapter-7">The résumé that gets read</a><em>What the reader actually skims for</em></li>
-      </ol>
+  <section class="sec" aria-labelledby="matchme-h">
+    <div class="fit">
+      <div><h2 id="matchme-h">We tell you which ones fit.</h2><p>Add your résumé and say what you want. We compare you with every new role and email you the strong ones.</p><a class="b blue" href="/start/">Find my internship</a></div>
+      <div class="sample" role="img" aria-label="Example match: Brand Marketing Intern, score 88, because of your campus event campaign, with one résumé fix to make before applying"><b class="num">88</b><div><b class="t">Brand Marketing Intern</b><p>✓ Your campus event campaign is close to what this team does</p><p>✓ You asked for creative work on a real brand</p><p class="fixit"><b>Fix this first:</b> say how many people your campaign reached.</p><p class="eg">An example match</p></div></div>
     </div>
+    <ul class="tiles">
+      <li><img class="pic" src="/art/t-slider.svg" alt="" width="220" height="170" loading="lazy"><b class="t">You set the bar</b><p>Pick a score. We only email you above it.</p></li>
+      <li><img class="pic" src="/art/t-fix.svg" alt="" width="220" height="170" loading="lazy"><b class="t">A résumé fix</b><p>One change to make for each match.</p></li>
+      <li><img class="pic" src="/art/t-learn.svg" alt="" width="220" height="170" loading="lazy"><b class="t">It learns</b><p>Save or skip roles, and your scores adjust.</p></li>
+      <li><img class="pic" src="/art/t-note.svg" alt="" width="220" height="170" loading="lazy"><b class="t">A message, ready</b><p>A note to someone there, for your stronger matches.</p></li>
+      <li><img class="pic" src="/art/t-book.svg" alt="" width="220" height="170" loading="lazy"><b class="t">The full playbook</b><p>Every chapter, with your details in the templates.</p></li>
+    </ul>
   </section>
 
-  <section class="pricing" id="pricing">
-    <div class="pr-head"><h2>The advice is free. Speed is $9.99.</h2><p class="pr-sub">The playbook and a weekly roundup are free for everyone. An account finds the roles that fit you: free for 7 days, then $9.99 a month until you cancel, and we'll remind you before the first charge.</p></div>
-    <div class="pr-grid two">
-      <div class="plan">
-        <div class="pn">Free</div><div class="pp">$0</div><div class="ps">free forever</div>
-        <ul><li>The full Internship Playbook, templates and tracker</li><li>Every open internship on this site</li><li>Weekly roundup email</li><li>Filter by field and company</li></ul>
-        <button class="pbtn ghost" type="button" onclick="openSignup()">Get the free roundup</button>
-      </div>
-      <div class="plan hot">
-        <div class="pn">Your account</div><div class="pp">$9.99</div><div class="ps">a month, after a free week</div>
-        <ul><li>Your best matches, scored against your résumé, with the reasons why</li><li>A high alert when a role clears the fit score you set</li><li>A résumé fix on your matches, and a message ready to send on the stronger ones</li><li>Scores that learn from what you save, apply to and pass on</li><li>An email when we spot a new role, usually within minutes of it opening</li><li>Every company we track, every few minutes</li><li>Only the fields you pick</li><li>First 7 days free. Cancel online before they end and pay nothing</li></ul>
-        <a class="pbtn solid" href="/start/">Find my internship</a>
-      </div>
-    </div>
-    <p class="pr-fine">InternSignal by Calstead Studios · Secure checkout by Stripe · Renews monthly · Cancel anytime from <a href="/billing/">your account page</a> (unsubscribing from emails doesn't cancel billing) · All sales final · <a href="terms.html">Terms</a></p>
-  </section>
-
-  <!-- Invite program: hidden until it's switched on (Supabase referral_settings.enabled). -->
-  <section class="refer" id="refer" aria-label="Invite friends">
-    <h3>Invite 3 friends.<br>Get a month of instant alerts free.</h3>
-    <ol>
-      <li><b>Grab your link.</b> It's in your welcome email and every Monday roundup.</li>
-      <li><b>Send it to friends.</b> It opens their own free week. They join with their school email.</li>
-      <li><b>Three confirm, you're in.</b> Your next month is on us. On the free roundup? Alerts turn on for a month, no card.</li>
+  <section class="sec" id="playbook" aria-labelledby="playbook-h">
+    <div class="scene warm"><div class="say"><h2 id="playbook-h" style="font-size:clamp(56px,7vw,92px)">Land it.</h2><p>The steps behind two NASA internships and a defense-industry return offer. Chapter 2 is free, and the rest comes with an account.</p><a class="b ink" href="/playbook/">Read the free chapter</a></div><img class="art" src="/art/hero-playbook.svg" alt="" loading="lazy"></div>
+    <ol class="tiles" style="--n:7">
+      <li><a href="/playbook/#chapter-1"><img class="pic" src="/art/t-grant.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">1. The grant internship plan</b></a><p style="font-size:15px">Find the funding first</p></li>
+      <li><a href="/playbook/#chapter-2"><img class="pic" src="/art/t-people.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">2. Find your people</b></a><p style="font-size:15px">Free to read: alumni at any company</p></li>
+      <li><a href="/playbook/#chapter-3"><img class="pic" src="/art/t-note.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">3. The first message</b></a><p style="font-size:15px">Short, curious, gets replies</p></li>
+      <li><a href="/playbook/#chapter-4"><img class="pic" src="/art/t-call.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">4. The call</b></a><p style="font-size:15px">15 minutes to a referral</p></li>
+      <li><a href="/playbook/#chapter-5"><img class="pic" src="/art/t-early.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">5. Apply early</b></a><p style="font-size:15px">Beat the crowd</p></li>
+      <li><a href="/playbook/#chapter-6"><img class="pic" src="/art/t-stairs.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">6. Turn one internship into the next</b></a><p style="font-size:15px">Network from the inside</p></li>
+      <li><a href="/playbook/#chapter-7"><img class="pic" src="/art/t-resume.svg" alt="" width="220" height="170" loading="lazy"><b class="t" style="font-size:18px">7. The résumé that gets read</b></a><p style="font-size:15px">What readers skim for</p></li>
     </ol>
   </section>
 
-  <section id="openings" aria-labelledby="openings-h">
+  <section class="sec" id="pricing" aria-labelledby="pricing-h">
+    <div class="mid"><h2 id="pricing-h">Browse free. Get matched for $9.99.</h2><p>An account is free for 7 days, then $9.99 a month until you cancel. We remind you before the first charge.</p></div>
+    <div class="two">
+      <div class="plan"><img src="/art/t-mail.svg" alt="" loading="lazy"><div>
+        <h3>Free</h3><p class="p"><b class="num">$0</b></p>
+        <ul><li>Every open internship on this site</li><li>A weekly roundup email</li><li>One playbook chapter: Find your people</li><li>Filters by field and company</li></ul>
+        <button class="b line" type="button" onclick="openSignup()">Get the free roundup</button></div></div>
+      <div class="plan hot dark"><img src="/art/t-alert.svg" alt="" loading="lazy"><div>
+        <h3>Your account</h3><p class="p"><b class="num">$9.99</b>a month, after a free week</p>
+        <ul><li>Your best matches, scored, with the reasons why</li><li>A high alert when a role clears your score</li><li>A résumé fix on your matches, and a message for the stronger ones</li><li>The full Internship Playbook, with your details filled in</li><li>Scores that learn from what you save and skip</li><li>An email when a new role opens in your fields, usually within minutes</li><li>Cancel online in the first 7 days and pay nothing</li></ul>
+        <a class="b" href="/start/">Find my internship</a></div></div>
+    </div>
+    <p class="fine">InternSignal by Calstead Studios · Secure checkout by Stripe · Renews monthly · Cancel anytime from <a href="/billing/">your account page</a> (unsubscribing from emails doesn't cancel billing) · All sales final · <a href="/terms.html">Terms</a></p>
+  </section>
+
+  <!-- Invite program: hidden until it's switched on (Supabase referral_settings.enabled). -->
+  <section class="refer" id="refer" aria-labelledby="refer-h">
+    <img class="pic" src="/art/t-friends.svg" alt="" width="220" height="170" loading="lazy">
+    <div><h2 id="refer-h">Invite 3 friends. Get a month of instant alerts free.</h2>
+    <ol><li><b>Grab your link</b> from your welcome email or any Monday roundup.</li><li><b>Send it.</b> Friends get their own free week. They join with a school email.</li><li><b>Three confirm, you're in.</b> Your next month is on us. On the free roundup, alerts turn on for a month, no card.</li></ol></div>
+  </section>
+
+  <section class="sec" id="openings" aria-labelledby="openings-h">
     <div class="bar">
       <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
       <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
     <p class="sr" id="count" role="status"></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
-    <p class="more"><button class="btn" id="moreBtn" type="button" hidden>Show more</button></p>
+    <p class="more"><button class="b ink" id="moreBtn" type="button" hidden>Show more</button></p>
   </section>
 
-
-  <section class="browse" aria-label="Browse internships">
-    <h2>Browse internships</h2>
+  <section class="sec" aria-labelledby="browse-h">
+    <h2 id="browse-h">Browse internships</h2>
     <div class="bgrid">
-      <div><h3>By field</h3><div class="chips"><a href="/internships/field/business/">Business</a><a href="/internships/field/finance/">Finance</a><a href="/internships/field/marketing/">Marketing</a><a href="/internships/field/data/">Data</a><a href="/internships/field/science/">Science</a><a href="/internships/field/design/">Design</a><a href="/internships/field/sales/">Sales</a><a href="/internships/field/law/">Law &amp; policy</a><a href="/internships/field/people/">HR</a><a href="/internships/field/education/">Education</a><a href="/internships/field/health/">Health</a><a href="/internships/field/environment/">Environment</a><a href="/internships/field/media/">Media</a><a href="/internships/field/hospitality/">Hospitality &amp; sports</a><a href="/internships/field/aerospace/">Aerospace</a><a href="/internships/field/mechanical/">Mechanical</a><a href="/internships/field/electrical/">Electrical</a><a href="/internships/field/software/">Software</a><a href="/internships/field/systems/">Systems & test</a><a href="/internships/field/industrial/">Industrial</a><a href="/internships/field/civil/">Civil</a><a href="/internships/field/chemical/">Chemical</a><a href="/internships/field/biomedical/">Biomedical</a><a href="/internships/field/nuclear/">Nuclear</a><a href="/internships/field/engineering/">General engineering</a></div></div>
-      <div><h3>By term</h3><div class="chips"><a href="/internships/summer-2027/">Summer 2027</a><a href="/internships/spring-2027/">Spring 2027</a><a href="/internships/field/finance/summer-2027/">Finance · Summer</a><a href="/internships/field/marketing/summer-2027/">Marketing · Summer</a><a href="/internships/field/aerospace/summer-2027/">Aerospace · Summer</a><a href="/internships/field/mechanical/summer-2027/">Mechanical · Summer</a><a href="/internships/field/electrical/summer-2027/">Electrical · Summer</a><a href="/internships/field/software/summer-2027/">Software · Summer</a></div></div>
-      <div><h3>By state</h3><div class="chips"><a href="/internships/state/california/">California</a><a href="/internships/state/texas/">Texas</a><a href="/internships/state/new-york/">New York</a><a href="/internships/state/massachusetts/">Massachusetts</a><a href="/internships/state/washington/">Washington</a><a href="/internships/state/colorado/">Colorado</a><a href="/internships/state/florida/">Florida</a><a href="/internships/state/pennsylvania/">Pennsylvania</a><a href="/internships/state/illinois/">Illinois</a><a href="/internships/state/georgia/">Georgia</a><a href="/internships/state/ohio/">Ohio</a><a href="/internships/state/michigan/">Michigan</a></div></div>
-      <div><h3>By company</h3><div class="chips"><a href="/internships/">All companies hiring now →</a></div></div>
+      <div><h3>By field</h3><div class="chips-l"><a href="/internships/field/business/">Business</a><a href="/internships/field/finance/">Finance</a><a href="/internships/field/marketing/">Marketing</a><a href="/internships/field/data/">Data</a><a href="/internships/field/science/">Science</a><a href="/internships/field/design/">Design</a><a href="/internships/field/sales/">Sales</a><a href="/internships/field/law/">Law &amp; policy</a><a href="/internships/field/people/">HR</a><a href="/internships/field/education/">Education</a><a href="/internships/field/health/">Health</a><a href="/internships/field/environment/">Environment</a><a href="/internships/field/media/">Media</a><a href="/internships/field/hospitality/">Hospitality &amp; sports</a><a href="/internships/field/aerospace/">Aerospace</a><a href="/internships/field/mechanical/">Mechanical</a><a href="/internships/field/electrical/">Electrical</a><a href="/internships/field/software/">Software</a><a href="/internships/field/systems/">Systems & test</a><a href="/internships/field/industrial/">Industrial</a><a href="/internships/field/civil/">Civil</a><a href="/internships/field/chemical/">Chemical</a><a href="/internships/field/biomedical/">Biomedical</a><a href="/internships/field/nuclear/">Nuclear</a><a href="/internships/field/engineering/">General engineering</a></div></div>
+      <div><h3>By term</h3><div class="chips-l"><a href="/internships/summer-2027/">Summer 2027</a><a href="/internships/spring-2027/">Spring 2027</a><a href="/internships/field/finance/summer-2027/">Finance · Summer</a><a href="/internships/field/marketing/summer-2027/">Marketing · Summer</a><a href="/internships/field/aerospace/summer-2027/">Aerospace · Summer</a><a href="/internships/field/mechanical/summer-2027/">Mechanical · Summer</a><a href="/internships/field/electrical/summer-2027/">Electrical · Summer</a><a href="/internships/field/software/summer-2027/">Software · Summer</a></div></div>
+      <div><h3>By state</h3><div class="chips-l"><a href="/internships/state/california/">California</a><a href="/internships/state/texas/">Texas</a><a href="/internships/state/new-york/">New York</a><a href="/internships/state/massachusetts/">Massachusetts</a><a href="/internships/state/washington/">Washington</a><a href="/internships/state/colorado/">Colorado</a><a href="/internships/state/florida/">Florida</a><a href="/internships/state/pennsylvania/">Pennsylvania</a><a href="/internships/state/illinois/">Illinois</a><a href="/internships/state/georgia/">Georgia</a><a href="/internships/state/ohio/">Ohio</a><a href="/internships/state/michigan/">Michigan</a></div></div>
+      <div><h3>By company</h3><div class="chips-l"><a href="/internships/">All companies hiring now →</a></div></div>
     </div>
   </section>
-
 </main>
-<div class="wrap">
-  <footer><a href="/internships/" style="color:inherit">Internships by company and field</a> · <a href="terms.html" style="color:inherit">Terms, refunds and contact</a> · <a href="/privacy.html" style="color:inherit">Privacy</a> · Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</footer>
-</div>
+<footer class="wide"><div class="ft"><p><a href="/internships/">Companies and fields</a> · <a href="/playbook/">Playbook</a> · <a href="/terms.html">Terms, refunds and contact</a> · <a href="/privacy.html">Privacy</a></p><p>Not affiliated with any company listed. Listings come from each company's public job board and link back to it. Always check the posting itself before applying.</p></div></footer>
 
 <!-- The free roundup: posts to the Buttondown newsletter "internsignal". The paid plan starts at /start/. -->
 <dialog id="join" aria-labelledby="join-h">
+  <img src="/art/t-mail.svg" alt="">
   <form id="signup" action="https://buttondown.com/api/emails/embed-subscribe/internsignal" method="post" target="_blank">
     <button class="x" type="button" aria-label="Close" onclick="document.getElementById('join').close()">×</button>
     <h2 id="join-h">Get the free roundup.</h2>
-    <p class="invited" id="invited">A FRIEND INVITED YOU. <b>Use your school email (.edu)</b> so it counts for them.</p>
+    <p class="invited" id="invited">A friend invited you. <b>Use your school email (.edu)</b> so it counts for them.</p>
     <p>New internships and co-ops across every field, one email every Monday.</p>
     <label class="el" for="email">Your email</label>
     <input id="email" type="email" name="email" placeholder="you@school.edu" autocomplete="email" required>
@@ -296,7 +144,7 @@
     <input type="hidden" name="tag" id="extra-tag" value="" disabled>
     <input type="hidden" name="metadata__plan" value="roundup">
     <p id="signup-msg" role="alert"></p>
-    <button class="pill alerts" id="join-go" type="submit">GET THE FREE ROUNDUP</button>
+    <button class="b" id="join-go" type="submit">Get the free roundup</button>
     <p class="consent">By signing up you agree to get our emails. Unsubscribe anytime. <a href="/privacy.html" target="_blank">Privacy</a></p>
   </form>
 </dialog>
@@ -384,7 +232,7 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
 fetch("speed.json", { cache: "no-store" }).then(r => r.json()).then(s => {
   if (!(s.postings_measured >= 20) || s.median_min == null) return;
   document.getElementById("s-speed").textContent = s.median_min < 1 ? "<1 min" : s.median_min + " min";
-  document.getElementById("s-speed-l").textContent = "Median catch time";
+  document.getElementById("s-speed-l").textContent = "To spot a new role, typically";
 }).catch(() => {});
 </script>
 <script>

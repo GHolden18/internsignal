@@ -1,6 +1,6 @@
 # InternSignal
 
-> InternSignal lists internships and co-ops for every major the moment they open on company job boards. It checks 2,356 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook for free, a step-by-step guide to landing internships, written by a student with two NASA internships and a defense-industry return offer. Paid option: an account (https://internsignal.com/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, and emails instant alerts. Free for 7 days, then $9.99 a month until cancelled.
+> InternSignal lists internships and co-ops for every major the moment they open on company job boards. It checks 2,356 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook, a step-by-step guide to landing internships with one chapter free, written by a student with two NASA internships and a defense-industry return offer. Paid option: an account (https://internsignal.com/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, emails instant alerts, and includes the full playbook. Free for 7 days, then $9.99 a month until cancelled.
 
 As of Dec 24, 2026: 4,409 internships and co-ops open at 837 companies.
 
@@ -74,7 +74,7 @@ As of Dec 24, 2026: 4,409 internships and co-ops open at 837 companies.
 - [Fanatics](https://internsignal.com/internships/fanatics/): 20 open
 
 ## More
-- [The Internship Playbook (free): how to land an internship](https://internsignal.com/playbook/)
+- [The Internship Playbook: how to find people at almost any company (free chapter)](https://internsignal.com/playbook/)
 - [Every company hiring interns now](https://internsignal.com/internships/)
 - [Live feed of open roles](https://internsignal.com/)
 - [Free weekly roundup signup](https://internsignal.com/?start=roundup)

@@ -8,7 +8,7 @@
 //           POST {action:"draft", profile, email}          -> { id, token }: answers wait for the payment, 7 days at most
 //           POST {action:"claim", token}              -> { session } once paid, or { waiting } or { login }
 // Signed in (header x-session):
-//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark, reason} | alerts {min_score} | message {job_id, again} | signout
+//           me | save {profile, ping, min_score, matches_only} | resume {pdf|text} | mark {job_id, mark, reason} | alerts {min_score} | message {job_id, again} | signout | book -> { html } or { locked }
 //           billing -> { state, until, again } | cancel | keep | portal {card} -> { url } | delete (stops the plan first)
 // Scanner (headers x-ts, x-sign; see match_push.py):
 //           sync {open:[job ids]} -> { need:[ids whose descriptions we want] }, and scores anything waiting
@@ -40,7 +40,7 @@ const BATCH = 10;         // roles per AI call
 const PORTAL_LOGIN = "https://billing.stripe.com/p/login/5kQ7sM8TYdAWazAdk71ck00";
 const RETRY = "Something went wrong. Try again in a minute.";
 
-type Account = { id: string; email: string; profile: any; ready: boolean; rescore: boolean; ping: boolean; min_score: number; matches_only: boolean; plan_on: boolean; plan_checked: Date | null };
+type Account = { id: string; email: string; profile: any; ready: boolean; rescore: boolean; ping: boolean; min_score: number; matches_only: boolean; plan_on: boolean; plan_checked: Date | null; book_free: boolean };
 
 // ---------- AI spending guard ----------
 async function underCap(): Promise<boolean> {
@@ -134,6 +134,30 @@ async function setMatchesOnly(email: string, on: boolean): Promise<boolean> {
   const p = await bd(`/subscribers/${encodeURIComponent(s.id)}`, { method: "PATCH", body: JSON.stringify({ tags: on ? [...tags, "matches-only"] : tags.filter((t) => t !== "matches-only") }) });
   if (!p.ok) console.error("bd tags", p.status);
   return p.ok;
+}
+
+// ---------- the playbook ----------
+const BOOK_WAS_FREE_UNTIL = Date.parse("2026-12-25T06:00:00Z"); // the end of Dec 24 in Iowa
+/** The playbook was free until Dec 24, 2026. Anyone confirmed on the email list by then keeps it (Gabe). null if Buttondown didn't answer. */
+async function keepsBook(a: Account): Promise<boolean | null> {
+  if (a.book_free) return true;
+  const r = await bd(`/subscribers/${encodeURIComponent(a.email)}`);
+  if (r.status === 404) return false;
+  if (!r.ok) { console.error("bd book", r.status); return null; }
+  const s = await r.json();
+  if (s.type === "unactivated" || !(Date.parse(s.creation_date) < BOOK_WAS_FREE_UNTIL)) return false;
+  await sql`update match_accounts set book_free = true where id = ${a.id}`;
+  return true;
+}
+async function book(a: Account): Promise<Response> {
+  if (!(await planOn(a))) {
+    const keeps = await keepsBook(a);
+    if (keeps === null) return json({ error: RETRY }, 502);
+    if (!keeps) return json({ ok: true, locked: true });
+  }
+  const parts = await sql`select html from playbook_chapters order by pos`;
+  if (!parts.length) { console.error("playbook_chapters is empty"); return json({ error: RETRY }, 503); }
+  return json({ ok: true, html: parts.map((p) => p.html).join("") });
 }
 
 // ---------- matching ----------
@@ -477,6 +501,7 @@ async function student(req: Request, a: Account, body: any): Promise<Response> {
       await sql`update match_accounts set min_score = ${min} where id = ${a.id}`;
       return json({ ok: true, min_score: min });
     }
+    case "book": return await book(a);
     case "signout":
       await sql`delete from match_sessions where token_hash = ${await sha256Hex(req.headers.get("x-session")!)}`;
       return json({ ok: true });

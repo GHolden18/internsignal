@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:54Z",
+ "updated": "2026-12-25T05:15Z",
  "tracked": 2356,
  "jobs": [
   {
@@ -30366,20 +30366,6 @@
    "first_seen": "2026-11-06T00:00Z"
   },
   {
-   "id": "gh:galaxydigitalservices:6250062004",
-   "title": "2027 Risk Intern - NYC",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T09:16:29-05:00",
-   "company": "Galaxy",
-   "ck": "galaxydigitalservices",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
    "id": "ab:hoyoverse:432bf860-11c1-4a8f-92a1-b3773ac42280",
    "title": "Research Scientist Intern - Video Generation",
    "location": "Mountain View",
@@ -32155,6 +32141,21 @@
    "ck": "fccincinnati",
    "fields": [
     "other"
+   ],
+   "first_seen": "2026-11-03T00:00Z"
+  },
+  {
+   "id": "gh:galaxydigitalservices:6242350004",
+   "title": "2027 Sales and Trading Internships - NYC",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004",
+   "posted": "2026-11-03",
+   "posted_at": "2026-11-03T12:49:19-05:00",
+   "company": "Galaxy",
+   "ck": "galaxydigitalservices",
+   "fields": [
+    "finance",
+    "sales"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
