@@ -124,7 +124,7 @@ async function openCall(s: Setup, minutes: number, sdp: string, account: string)
     method: "POST", headers: { Authorization: `Bearer ${env("OPENAI_API_KEY")}`, "Content-Type": "application/json" }, signal: AbortSignal.timeout(20000),
     body: JSON.stringify({
       session: {
-        model: VOICE_MODEL, instructions: b.instructions, speech_eagerness: "low", store: false, safety_identifier: (await sha256Hex("practice:" + account)).slice(0, 64),
+        model: VOICE_MODEL, instructions: b.instructions, speech_eagerness: "low", audio: { output: { voice: b.voice } }, store: false, safety_identifier: (await sha256Hex("practice:" + account)).slice(0, 64),
         input: [{ role: "developer", content: [{ type: "input_text", text: b.greeting }] }],
         // The browser can hang up and mute. It can't rewrite the brief.
         client: { data_channel: { allowed_client_events: ["session.close", "session.input_audio.mute", "session.input_audio.unmute"] } },
