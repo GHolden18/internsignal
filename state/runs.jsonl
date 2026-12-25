@@ -561,3 +561,4 @@
 {"at": "2026-12-24T23:55Z", "companies_ok": 7, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
 {"at": "2026-12-25T00:56Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
 {"at": "2026-12-25T01:13Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
+{"at": "2026-12-25T02:13Z", "companies_ok": 6, "companies_failed": 1, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}}}
