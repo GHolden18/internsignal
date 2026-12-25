@@ -585,3 +585,4 @@
 {"at": "2026-12-25T19:21Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
 {"at": "2026-12-25T19:27Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["rmfengineeringinc"]}}}
 {"at": "2026-12-25T20:14Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
+{"at": "2026-12-25T21:14Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
