@@ -219,7 +219,7 @@ def hero_door():
     b = rect(0, 0, 1280, 520, C["room"]) + rect(0, 436, 1280, 84, "#143a78")
     # a second door, still shut
     b += rect(1150, 92, 150, 344, C["navy"]) + rect(1160, 102, 140, 334, "#17407f") + rect(1182, 126, 118, 120, "#1c4b96", 4) + circ(1178, 280, 7, C["mist"])
-    b += lamp(604, 70, .9, 0)
+    b += lamp(664, 70, .9, 0)
     b += f'<g class="light">{path("M872 436H1076L1236 520H742z", C["sun"], OPEN_LIGHT)}</g>'
     b += rect(862, 78, 224, 358, C["navy"])
     b += f'<svg x="874" y="90" width="200" height="346" viewBox="874 90 200 346">{rect(874, 90, 200, 346, C["warm"])}{circ(1020, 170, 34, C["glow"])}{skyline(874, 90, 200, 260, 9, low=.25, high=.6)}{rect(874, 350, 200, 86, "#e9a94e")}</svg>'
@@ -235,7 +235,7 @@ def hero_door():
 
 def hero_interview():
     """Skills. The scene Gabe picked on Dec 24, 2026."""
-    b = rect(0, 0, 1280, 520, C["room"]) + window(820, 50, 410, 220) + lamp(592)
+    b = rect(0, 0, 1280, 520, C["room"]) + window(820, 50, 410, 220) + lamp(654)
     b += person(972, 206, 1.28, SKIN[1], HAIR[1], C["paper"], "bob", collar())
     b += rect(720, 404, 560, 116, C["wood"]) + rect(720, 404, 560, 13, C["plank"]) + papers(1050, 404) + mug(1184, 404)
     b += from_behind(654, 288, 1.0, SKIN[3], HAIR[3], C["night"])
@@ -380,7 +380,7 @@ def wide_book():
 
 def wide_interview():
     """Skills, once a session or a report is open."""
-    b = rect(0, 0, 1280, 360, C["room"]) + window(870, 30, 360, 160) + lamp(650, 30, .8, 300)
+    b = rect(0, 0, 1280, 360, C["room"]) + window(870, 30, 360, 160) + lamp(710, 30, .8, 300)
     b += person(1010, 142, .98, SKIN[1], HAIR[1], C["paper"], "bob", collar()) + rect(740, 290, 540, 70, C["wood"]) + rect(740, 290, 540, 10, C["plank"]) + papers(1080, 290, .8) + mug(1196, 290, .9)
     return svg(1280, 360, b + from_behind(710, 204, .78, SKIN[3], HAIR[3], C["night"]), STEAM)
 
