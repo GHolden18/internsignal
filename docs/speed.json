@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 273,
+ "postings_measured": 274,
  "median_min": 4,
  "p90_min": 657,
- "within_60_min_pct": 68,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -113,5 +113,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-25T17:07Z"
+ "updated": "2026-12-25T17:21Z"
 }

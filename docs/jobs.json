@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T17:07Z",
+ "updated": "2026-12-25T17:21Z",
  "tracked": 2358,
  "jobs": [
+  {
+   "id": "ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48",
+   "title": "AI Engineering Intern",
+   "location": "Munich",
+   "url": "https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48",
+   "posted": "2026-12-25",
+   "posted_at": "2026-12-25T17:19:29.042+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-25T17:21Z"
+  },
   {
    "id": "wk:connectprep:620BFD5091",
    "title": "Data Analyst Internship",
