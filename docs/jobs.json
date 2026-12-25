@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-25T16:36Z",
+ "updated": "2026-12-25T17:07Z",
  "tracked": 2358,
  "jobs": [
+  {
+   "id": "wk:connectprep:620BFD5091",
+   "title": "Data Analyst Internship",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://apply.workable.com/j/620BFD5091",
+   "posted": "2026-12-25",
+   "posted_at": "",
+   "company": "ConnectPrep",
+   "ck": "connectprep",
+   "fields": [
+    "data"
+   ],
+   "first_seen": "2026-12-25T17:07Z"
+  },
   {
    "id": "wk:helical:8D97280173",
    "title": "Operations Analyst - Internship",
@@ -19995,20 +20009,6 @@
    "ck": "accorcorpo",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "wk:connectprep:9F465A2E1A",
-   "title": "Data Analyst Internship",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://apply.workable.com/j/9F465A2E1A",
-   "posted": "2026-11-25",
-   "posted_at": "",
-   "company": "ConnectPrep",
-   "ck": "connectprep",
-   "fields": [
-    "data"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },

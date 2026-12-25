@@ -579,3 +579,4 @@
 {"at": "2026-12-25T14:36Z", "companies_ok": 8, "companies_failed": 4, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["employ"]}, "lever: TimeoutError": {"n": 2, "keys": ["zoox", "hive"]}, "workable: HTTP 429": {"n": 1, "keys": ["ubds"]}}}
 {"at": "2026-12-25T15:36Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ubds"]}}}
 {"at": "2026-12-25T16:36Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
+{"at": "2026-12-25T17:07Z", "companies_ok": 7, "companies_failed": 2, "new": 1, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["swordgroup"]}}}
