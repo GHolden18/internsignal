@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:21Z",
+ "updated": "2026-12-25T19:27Z",
  "tracked": 2358,
  "jobs": [
   {
@@ -30390,21 +30390,6 @@
    "ck": "waymo",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "gh:waymo:8358262",
-   "title": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
-   "location": "Mountain View, California, United States",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T15:50:56-05:00",
-   "company": "Waymo",
-   "ck": "waymo",
-   "fields": [
-    "software",
-    "data"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
