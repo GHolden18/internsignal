@@ -31,7 +31,7 @@ a { color:var(--blue); } img { display:block; }
 
 /* small pictures with a name under them */
 .tiles { display:flex; flex-wrap:wrap; justify-content:center; gap:32px 18px; list-style:none; margin:0; padding:0; } .tiles > * { flex:0 1 calc((100% - 18px * (var(--n,5) - 1)) / var(--n,5)); min-width:0; text-align:center; }
-.tiles .pic, .pic { width:100%; height:auto; aspect-ratio:220/170; border-radius:20px; } .tiles h3, .tiles b.t { display:block; font:800 22px/1.1 "Inter Tight",Inter,sans-serif; letter-spacing:-.03em; margin:16px 0 6px; text-wrap:balance; } .tiles p { margin:0; color:var(--muted); font-size:16px; line-height:1.4; text-wrap:balance; } .tiles a { color:inherit; text-decoration:none; } .tiles a:hover h3, .tiles a:hover b.t { text-decoration:underline; text-underline-offset:4px; }
+.tiles .pic, .pic { width:100%; height:auto; aspect-ratio:220/170; border-radius:20px; } .tiles h3, .tiles b.t { display:block; font:800 22px/1.1 "Inter Tight",Inter,sans-serif; letter-spacing:-.03em; margin:15px 0 10px; text-wrap:balance; } .tiles p { margin:0; color:var(--muted); font-size:16px; line-height:1.4; text-wrap:balance; } .tiles a { color:inherit; text-decoration:none; } .tiles a:hover h3, .tiles a:hover b.t { text-decoration:underline; text-underline-offset:4px; }
 
 .sec { margin-top:var(--gap); } .mid { text-align:center; } .mid > p { max-width:56ch; margin:14px auto 0; color:var(--muted); font-size:18px; text-wrap:balance; }
 .card { background:#fff; border:2px solid var(--line); border-radius:20px; padding:24px; }
@@ -60,7 +60,7 @@ a { color:var(--blue); } img { display:block; }
 @media (max-width:760px) {
   :root { --gap:44px; } .wide { padding:0 16px; } .read { padding:0 18px; } .site { flex-wrap:wrap; min-height:0; padding:12px 0 10px; } .site .go { order:3; flex:1 1 auto; padding:8px 4px; text-align:center; font-size:15.5px; } .site .brand { flex:1 1 60%; } .site > .b { order:2; } .site .go.x { display:none; }
   .scene { border-radius:22px; } .scene .say, .scene.low .say { padding:28px 20px 22px; } .scene .say > .b { width:100%; }
-  .tiles { gap:26px 14px; } .tiles > * { flex-basis:calc((100% - 14px) / 2); } .tiles h3, .tiles b.t { font-size:19px; margin-top:12px; } .tiles p { font-size:15px; } .tiles .pic { border-radius:16px; }
+  .tiles { gap:26px 14px; } .tiles > * { flex-basis:calc((100% - 14px) / 2); } .tiles h3, .tiles b.t { font-size:19px; margin:12px 0 8px; } .tiles p { font-size:15px; } .tiles .pic { border-radius:16px; }
   .row { grid-template-columns:minmax(0,1fr) auto; gap:4px 14px; padding:14px 16px; }
 }
 @media (max-width:360px) { .row { overflow-wrap:anywhere; } }

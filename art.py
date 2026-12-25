@@ -4,6 +4,8 @@
   wide-*.svg    1280 x 360, the same for the shorter page tops (/internships/, small pages)
   t-*.svg       220 x 170 tiles
 
+Every room is a corporate office (Gabe, Dec 24, 2026): floor-to-ceiling glass, ceiling lights, laminate
+desks, blazers and badges. No wooden doors, no living rooms. A lamp always hangs right over the person.
 Flat shapes, no outlines, no words inside the pictures. Colors come from C. Any motion runs once on
 load, lasts under 5 seconds and is off for people who ask for less motion.
 Stdlib only. Run: python art.py
@@ -77,18 +79,29 @@ def collar(c=None):
     return line("M-19 74L0 102L19 74", c or C["mist"], 6)
 
 
-def from_behind(x, y, s, skin, hair, top, pack=None):
+def blazer(tie=None):
+    """Shirt and lapels, drawn over a dark top."""
+    b = path("M-27 70L0 164L27 70C14 92 -14 92 -27 70z", C["white"]) + (path("M-7 92H7L11 136L0 158L-11 136z", tie) if tie else "")
+    return b + path("M-26 68L-47 77L-38 108L-50 116L0 190V164z", "#2a5fb4") + path("M26 68L47 77L38 108L50 116L0 190V164z", "#2a5fb4")
+
+
+def badge():
+    """A visitor badge on a lanyard."""
+    return line("M-23 72L0 116L23 72", C["blue"], 6) + rect(-15, 112, 30, 36, C["white"], 4) + circ(0, 125, 6, C["sun"]) + rect(-9, 136, 18, 5, C["mist"], 2)
+
+
+def from_behind(x, y, s, skin, hair, top, chair=None):
     """Head and shoulders from behind: the student whose seat we're looking from. (x, y) is the middle of the head."""
     b = path("M-164 232C-164 108 -104 78 -42 66H42C104 78 162 112 162 232z", top)
     b += path("M-22 12H22V78C12 92 -12 92 -22 78z", skin)
-    if pack:
-        b += path("M-70 232V136C-70 96 -46 86 0 86C46 86 70 96 70 136V232z", pack) + rect(-46, 168, 92, 64, "#000", 12, ' opacity=".16"')
-        b += line("M-14 86C-14 70 14 70 14 86", pack, 8) + line("M-30 184H30", C["sun"], 6)
+    b += path("M-31 62C-16 76 16 76 31 62L36 76C16 92 -16 92 -36 76z", C["white"])
+    if chair:
+        b += path("M-92 232V150C-92 128 -80 118 -60 118H60C80 118 92 128 92 150V232z", chair) + rect(-70, 140, 140, 92, "#000", 12, ' opacity=".14"')
     b += path("M-52 -26C-56 -108 56 -108 52 -26C52 16 36 46 0 46C-36 46 -52 16 -52 -26z", hair)
     return at(x, y, s, b)
 
 
-def standing(x, y, s, skin, hair, top, legs, style="short", wave=False):
+def standing(x, y, s, skin, hair, top, legs, style="short", wave=False, extra=""):
     """A whole person. (x, y) is between their feet."""
     b = rect(-30, -132, 25, 126, legs, 4) + rect(5, -132, 25, 126, legs, 4) + path("M-38 0C-38 -12 -22 -14 -5 -12V0z", C["night"]) + path("M38 0C38 -12 22 -14 5 -12V0z", C["night"])
     b += line("M-40 -224C-56 -190 -56 -160 -50 -134", top, 21) + circ(-49, -124, 11, skin)
@@ -97,7 +110,7 @@ def standing(x, y, s, skin, hair, top, legs, style="short", wave=False):
     else:
         b += line("M40 -224C56 -190 56 -160 50 -134", top, 21) + circ(49, -124, 11, skin)
     b += path("M-46 -120V-222C-46 -242 -24 -246 0 -246C24 -246 46 -242 46 -222V-120z", top)
-    return at(x, y, s, b + at(0, -296, .74, (path(BACK_HAIR[style], hair) if style in BACK_HAIR else "") + head(skin, hair, style)))
+    return at(x, y, s, b + at(0, -296, .74, (path(BACK_HAIR[style], hair) if style in BACK_HAIR else "") + extra + head(skin, hair, style)))
 
 
 # ---------- things ----------
@@ -113,19 +126,37 @@ def skyline(x, y, w, h, seed=4, colors=("#e9a94e", "#dd9440", "#f0b860"), low=.2
 
 
 def window(x, y, w, h, seed=4, night=False, bars=2):
+    """A wall of glass with the city below, as seen from a high floor."""
     sky, sun, cols = (C["navy"], C["glow"], ("#1c3f7c", "#23498c", "#183668")) if night else (C["warm"], C["glow"], ("#e9a94e", "#dd9440", "#f0b860"))
-    s = rect(x, y, w, h, sky) + circ(round(x + w * .72), round(y + h * .4), round(h * (.11 if night else .17)), sun) + skyline(x, y, w, h, seed, cols)
+    s = rect(x, y, w, h, sky) + circ(round(x + w * .84), round(y + h * .3), round(min(w, h) * (.08 if night else .12)), sun) + skyline(x, y, w, h, seed, cols, .2, .6)
     if night:
         rnd = random.Random(seed + 1)
-        s += "".join(rect(rnd.randint(x + 8, x + w - 16), rnd.randint(int(y + h * .62), y + h - 14), 6, 8, C["sun"]) for _ in range(22))
-    s += "".join(rect(round(x + w * k / (bars + 1) - 4), y, 8, h, C["navy"]) for k in range(1, bars + 1))
-    return s + rect(x, y, w, h, "none", 0, f' stroke="{C["night"] if night else C["navy"]}" stroke-width="10"')
+        s += "".join(rect(rnd.randint(x + 8, x + w - 16), rnd.randint(int(y + h * .55), y + h - 14), 6, 8, C["sun"]) for _ in range(w // 10))
+    frame = C["night"] if night else C["navy"]
+    s += "".join(rect(round(x + w * k / (bars + 1) - 3), y, 6, h, frame) for k in range(1, bars + 1)) + rect(x, y + round(h * .16), w, 5, frame)
+    return s + rect(x, y, w, h, "none", 0, f' stroke="{frame}" stroke-width="8"')
+
+
+def ceiling(h=24):
+    """A row of recessed ceiling lights, over the picture side only: the headline sits on the left, and on
+    phones the picture sits under the words, so a full-width strip would cut the panel in two."""
+    return "".join(rect(x, h - 11, 96, 6, C["glow"], 3) for x in range(568, 1280, 176))
+
+
+def desk(x, y, w, h):
+    """A laminate desk or counter: pale top, dark front."""
+    return rect(x, y, w, h, C["navy"]) + "".join(rect(X, y + 12, 3, h - 12, "#17407f") for X in range(x + 180, x + w - 20, 180)) + rect(x, y, w, 12, C["mist"])
+
+
+def monitor(x, y, s=1, body="", back=False):
+    return at(x, y, s, rect(-8, -26, 16, 22, C["steel"]) + rect(-30, -6, 60, 6, C["steel"], 3) + rect(-62, -104, 124, 80, C["steel"] if back else C["night"], 6) + ("" if back else rect(-55, -97, 110, 66, C["white"], 2) + body))
 
 
 def lamp(x, drop=96, s=1, beam=380):
-    a = 62 * s
-    b = path(f"M{x - 51 * s} {drop + 44 * s}L{x - 51 * s - beam * .35} {drop + 44 * s + beam}H{x + 51 * s + beam * .35}L{x + 51 * s} {drop + 44 * s}z", C["sun"], ' opacity=".14"') if beam else ""
-    return rect(x - 2.5, 0, 5, drop, C["navy"]) + b + path(f"M{x - 51 * s} {drop + 44 * s}C{x - 51 * s} {drop + 44 * s - a} {x + 51 * s} {drop + 44 * s - a} {x + 51 * s} {drop + 44 * s}z", C["sun"])
+    """A slim office pendant, centered on x."""
+    w, y = 84 * s, drop + 26 * s
+    b = path(f"M{x - w} {y}L{x - w - beam * .22} {y + beam}H{x + w + beam * .22}L{x + w} {y}z", C["sun"], ' opacity=".14"') if beam else ""
+    return rect(x - w * .7 - 1.5, 0, 3, drop + 4, C["navy"]) + rect(x + w * .7 - 1.5, 0, 3, drop + 4, C["navy"]) + b + rect(x - w, drop, 2 * w, 16 * s, C["navy"], 4) + rect(x - w, drop + 14 * s, 2 * w, 12 * s, C["sun"], 4)
 
 
 def mug(x, y, s=1, c=None, steam="#dbe4f1"):
@@ -215,55 +246,58 @@ RING = ".ring{transform-box:fill-box;transform-origin:center;animation:r .12s li
 # ---------- big scenes ----------
 
 def hero_door():
-    """Home. The door opens and someone waves the student in."""
-    b = rect(0, 0, 1280, 520, C["room"]) + rect(0, 436, 1280, 84, "#143a78")
-    # a second door, still shut
-    b += rect(1150, 92, 150, 344, C["navy"]) + rect(1160, 102, 140, 334, "#17407f") + rect(1182, 126, 118, 120, "#1c4b96", 4) + circ(1178, 280, 7, C["mist"])
-    b += lamp(664, 70, .9, 0)
-    b += f'<g class="light">{path("M872 436H1076L1236 520H742z", C["sun"], OPEN_LIGHT)}</g>'
-    b += rect(862, 78, 224, 358, C["navy"])
-    b += f'<svg x="874" y="90" width="200" height="346" viewBox="874 90 200 346">{rect(874, 90, 200, 346, C["warm"])}{circ(1020, 170, 34, C["glow"])}{skyline(874, 90, 200, 260, 9, low=.25, high=.6)}{rect(874, 350, 200, 86, "#e9a94e")}</svg>'
-    b += standing(976, 432, .93, SKIN[1], HAIR[1], C["paper"], C["navy"], "bob", True)
-    b += f'<g class="shut">{rect(874, 90, 200, 346, C["wood"])}{rect(898, 116, 152, 130, C["plank"], 4)}{rect(898, 268, 152, 140, C["plank"], 4)}{circ(1050, 258, 9, C["sun"])}</g>'
-    b += f'<g class="leaf">{path("M874 90L786 52V482L874 436z", C["wood"])}{path("M862 116L798 90V250L862 246z", C["plank"])}{path("M862 270L798 278V446L862 414z", C["plank"])}{circ(798, 266, 8, C["sun"])}</g>'
+    """Home. A glass-walled office; the door opens and someone waves the student in from the lobby."""
+    b = rect(0, 0, 1280, 520, C["room"]) + rect(0, 436, 1280, 84, "#143a78") + ceiling(26)
+    # the office behind the glass: windows, then desks
+    b += window(748, 26, 540, 330, 9, bars=5) + rect(744, 356, 536, 80, "#2a5fb4")
+    b += person(1180, 262, .5, SKIN[0], HAIR[4], C["clay"], "long") + desk(1090, 330, 200, 106) + monitor(1252, 330, .8, back=True)
+    b += monitor(816, 330, .8, back=True) + desk(744, 330, 122, 106)
+    # the glass wall, with a frosted band
+    for x, w in ((748, 126), (1074, 206)):
+        b += rect(x, 26, w, 410, C["white"], 0, ' opacity=".16"') + rect(x, 304, w, 20, C["white"], 0, ' opacity=".5"')
+    b += f'<g class="light">{path("M880 436H1068L1220 520H760z", C["sun"], ' opacity=".4"')}</g>'
+    b += standing(974, 434, .98, SKIN[1], HAIR[1], C["navy"], C["night"], "bob", True, blazer())
+    b += f'<g class="shut">{rect(874, 66, 200, 370, C["pale"], 0, ' opacity=".55"')}{rect(1046, 210, 7, 120, C["navy"], 3)}</g>'
+    b += "".join(rect(x, 26, 8, 410, C["navy"]) for x in (742, 866, 1074)) + rect(742, 60, 538, 8, C["navy"]) + rect(742, 430, 126, 8, C["navy"]) + rect(1074, 430, 206, 8, C["navy"])
+    b += f'<g class="leaf">{path("M870 68L786 36V486L870 436z", C["pale"], ' opacity=".5"')}{path("M844 64L800 46V466L822 452z", C["white"], ' opacity=".28"')}<path d="M870 68L786 36V486L870 436z" fill="none" stroke="{C["navy"]}" stroke-width="7" stroke-linejoin="round"/>{line("M802 216V316", C["sun"], 8)}</g>'
+    b += plant(1206, 474, 1.15, C["white"])
+    b += lamp(664, 84, .74, 0)
     b += from_behind(664, 318, 1.12, SKIN[3], HAIR[3], C["night"], C["blue"])
     css = (".shut{transform:scaleX(0);transform-origin:874px 0;animation:o .5s .35s ease-in backwards}@keyframes o{from{transform:none}}"
-           ".leaf{transform-origin:874px 0;animation:l .45s .85s ease-out backwards}@keyframes l{from{transform:scaleX(0)}}"
+           ".leaf{transform-origin:870px 0;animation:l .45s .85s ease-out backwards}@keyframes l{from{transform:scaleX(0)}}"
            ".light{animation:f .7s .7s ease-out backwards}@keyframes f{from{opacity:0}}" + WAVE)
     return svg(1280, 520, b, css)
 
 
 def hero_interview():
-    """Skills. The scene Gabe picked on Dec 24, 2026."""
-    b = rect(0, 0, 1280, 520, C["room"]) + window(820, 50, 410, 220) + lamp(654)
-    b += person(972, 206, 1.28, SKIN[1], HAIR[1], C["paper"], "bob", collar())
-    b += rect(720, 404, 560, 116, C["wood"]) + rect(720, 404, 560, 13, C["plank"]) + papers(1050, 404) + mug(1184, 404)
+    """Skills. The scene Gabe picked on Dec 24, 2026, in a corner meeting room."""
+    b = rect(0, 0, 1280, 520, C["room"]) + ceiling() + window(806, 24, 482, 382, bars=3) + lamp(654, 92)
+    b += person(1010, 206, 1.28, SKIN[1], HAIR[1], C["navy"], "bob", blazer())
+    b += desk(720, 404, 560, 116) + papers(1066, 404) + mug(1196, 404, .9, C["white"])
     b += from_behind(654, 288, 1.0, SKIN[3], HAIR[3], C["night"])
     return svg(1280, 520, b, STEAM)
 
 
 def hero_playbook():
-    """Playbook. Reading under the lamp."""
-    b = rect(0, 0, 1280, 520, C["warm"])
-    b += rect(650, 128, 230, 12, C["wood"]) + books(662, 128, [C["blue"], C["clay"], C["navy"], C["white"], C["leaf"]]) + books(782, 128, [C["navy"], C["blue"]]) + plant(850, 128, .62)
-    b += window(1040, 50, 200, 230, 7, bars=1)
-    b += person(930, 236, 1.18, SKIN[2], HAIR[2], C["blue"], "curly")
-    b += rect(560, 420, 720, 100, C["wood"]) + rect(560, 420, 720, 13, C["plank"])
-    b += path("M930 330C880 300 810 302 780 314V430C814 418 884 418 930 440C976 418 1046 418 1080 430V314C1050 302 980 300 930 330z", C["navy"])
+    """Playbook. Reading at a desk on a high floor."""
+    b = rect(0, 0, 1280, 520, C["warm"]) + ceiling() + window(1010, 24, 278, 400, 7, bars=1)
+    # a storage wall
+    b += rect(640, 84, 260, 340, C["white"]) + "".join(rect(640, y, 260, 8, C["mist"]) for y in (84, 184, 284)) + "".join(rect(x, 84, 8, 340, C["mist"]) for x in (640, 766, 892))
+    b += books(658, 184, [C["blue"], C["clay"], C["navy"], C["leaf"]]) + plant(832, 184, .62, C["blue"]) + books(790, 284, [C["navy"], C["blue"], C["sun"]]) + rect(664, 232, 84, 52, C["sky"], 4) + rect(692, 246, 28, 7, C["white"], 3)
+    b += person(930, 236, 1.18, SKIN[2], HAIR[2], C["blue"], "curly", collar(C["white"]))
+    b += desk(560, 420, 720, 100)
+    b += path("M930 330C880 300 810 302 780 314V430C814 418 884 418 930 440C976 418 1046 418 1080 430V314C1050 302 980 300 930 330z", C["night"])
     b += path("M930 334C886 312 822 312 790 322V326C820 316 886 318 930 340C974 318 1040 316 1070 326V322C1038 312 974 312 930 334z", C["white"])
     b += circ(790, 408, 15, SKIN[2]) + circ(1070, 408, 15, SKIN[2])
-    b += mug(1150, 420, 1, C["white"], "#fff")
-    # desk lamp
-    b += line("M640 414L620 330L676 262", C["navy"], 9) + rect(604, 408, 74, 14, C["navy"], 6) + path("M652 236L712 276L664 304C642 292 638 258 652 236z", C["clay"])
+    b += mug(1160, 420, 1, C["white"], "#fff") + monitor(654, 420, 1.1, "".join(rect(-44, -86 + 16 * i, w, 8, C["blue"] if not i else C["mist"], 3) for i, w in enumerate((50, 84, 70))))
     return svg(1280, 520, b, STEAM)
 
 
 def hero_desk():
-    """Account. The student at a laptop with a match on the wall behind them."""
-    b = rect(0, 0, 1280, 520, C["room"]) + window(640, 56, 250, 210, 12, True, 1)
-    b += rect(1060, 60, 160, 190, C["navy"], 6) + rect(1070, 70, 140, 170, C["paper"], 4) + line("M1098 200L1128 164L1152 184L1186 120", C["blue"], 9) + circ(1186, 120, 10, C["sun"])
-    b += person(960, 214, 1.24, SKIN[0], HAIR[4], C["sun"], "long")
-    b += rect(580, 410, 700, 110, C["wood"]) + rect(580, 410, 700, 13, C["plank"]) + lid(960, 412, 1.3) + mug(1130, 410, 1, C["white"]) + plant(700, 410, .9) + papers(1200, 410, .8)
+    """Account. The student at a laptop, with a match on the screen beside them."""
+    b = rect(0, 0, 1280, 520, C["room"]) + ceiling() + window(600, 24, 688, 390, 12, True, 4)
+    b += person(930, 214, 1.24, SKIN[0], HAIR[4], C["sun"], "long", badge())
+    b += desk(580, 410, 700, 110) + monitor(1144, 410, 1.5, line("M-40 -46L-14 -70L4 -56L36 -84", C["blue"], 6) + circ(36, -84, 7, C["sun"])) + lid(930, 412, 1.3) + mug(766, 410, .9, C["white"]) + plant(680, 410, .9, C["white"])
     return svg(1280, 520, b, STEAM)
 
 
@@ -308,71 +342,74 @@ def wide_season(s):
 
 
 def wide_state():
-    """Any US state: a map with a pin, a road and a bus window's view of the city."""
-    b = rect(0, 0, 1280, 360, C["room"]) + circ(1180, 78, 36, C["glow"]) + skyline(620, 60, 660, 200, 8, ("#2a5fb4", "#22529f", "#3169c2"), .3, .8, (40, 84))
-    b += path("M430 360C560 262 860 220 1280 250V360z", C["leaf"]) + path("M500 360C680 290 1000 262 1280 300V360z", "#3fae72")
-    b += path("M820 360C840 316 900 292 960 262L974 262C940 300 930 326 960 360z", C["navy"]) + line("M884 346C894 322 914 302 936 284", C["sun"], 5, ' stroke-dasharray="14 14"')
-    b += path("M1040 262C1000 206 984 186 984 156a56 56 0 1 1 112 0C1096 186 1080 206 1040 262z", C["sun"]) + circ(1040, 156, 22, C["room"])
-    return svg(1280, 360, b + tree(700, 316, .8, "#26794c") + tree(1180, 318, .95, "#26794c") + tree(780, 300, .5, "#26794c"))
+    """Any US state: a pin over a business district."""
+    b = rect(0, 0, 1280, 360, C["room"]) + circ(1220, 62, 30, C["glow"]) + skyline(600, 60, 680, 256, 8, ("#22529f", "#2458ab", "#1f4d99"), .4, .85, (40, 84))
+    b += "".join(office(x, 316, w, h, c, .5, i, door=C["warm"]) for i, (x, w, h, c) in enumerate(((640, 120, 150, "#2a5fb4"), (770, 130, 214, C["navy"]), (1080, 180, 190, C["navy"]))))
+    b += rect(0, 316, 1280, 44, "#143a78") + line("M560 340H1280", C["sun"], 5, ' stroke-dasharray="26 22"')
+    b += rect(910, 262, 160, 54, C["navy"]) + rect(918, 270, 144, 46, C["warm"]) + "".join(rect(x, 270, 5, 46, C["navy"]) for x in (952, 988, 1024))
+    b += path("M990 258C950 202 934 182 934 152a56 56 0 1 1 112 0C1046 182 1030 202 990 258z", C["sun"]) + circ(990, 152, 22, C["room"])
+    return svg(1280, 360, b + tree(620, 324, .7, C["leaf"]) + tree(1254, 324, .8, C["leaf"]))
 
 
-def bench(c1=None, c2=None):
-    return rect(540, 296, 740, 64, c1 or C["wood"]) + rect(540, 296, 740, 10, c2 or C["plank"])
+def bench():
+    return desk(540, 296, 740, 64)
 
 
 def wide_group(g):
     if g == "engineering":
-        b = rect(0, 0, 1280, 360, C["room"]) + rect(640, 40, 260, 160, C["white"], 8) + line("M672 164L716 92H812L856 164zM716 92L746 164L764 92L794 164L812 92", C["blue"], 7) + rect(640, 200, 260, 8, C["mist"], 4)
-        b += person(1010, 146, .98, SKIN[1], HAIR[1], C["sun"], "bun") + bench()
+        b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(930, 18, 358, 280, 6, bars=2) + rect(640, 40, 260, 160, C["white"], 8) + line("M672 164L716 92H812L856 164zM716 92L746 164L764 92L794 164L812 92", C["blue"], 7) + rect(640, 200, 260, 8, C["mist"], 4)
+        b += person(1010, 146, .98, SKIN[1], HAIR[1], C["blue"], "bun", badge().replace(C["blue"], C["sun"])) + bench()
         b += at(1180, 296, 1, path("M-26 0V-96C-26 -140 0 -166 0 -166C0 -166 26 -140 26 -96V0z", C["white"]) + path("M-26 -96C-26 -140 0 -166 0 -166C0 -166 26 -140 26 -96z", C["red"]) + circ(0, -70, 12, C["blue"]) + path("M-26 -44L-50 0H-26zM26 -44L50 0H26z", C["red"]))
-        gear = "".join(rect(-7, -46, 14, 20, C["mist"], 3, f' transform="rotate({k * 45})"') for k in range(8)) + circ(0, 0, 34, C["mist"]) + circ(0, 0, 14, C["wood"])
+        gear = "".join(rect(-7, -46, 14, 20, C["mist"], 3, f' transform="rotate({k * 45})"') for k in range(8)) + circ(0, 0, 34, C["mist"]) + circ(0, 0, 14, C["room"])
         b += at(720, 254, .9, gear) + laptop(860, 288, .8, line("M-44 -30L-14 -58L8 -42L42 -76", C["blue"], 6))
     elif g == "business":
-        b = rect(0, 0, 1280, 360, C["room"]) + window(960, 36, 270, 150, 6) + rect(610, 36, 230, 160, C["white"], 8) + "".join(rect(640 + 44 * i, 176 - h, 28, h, c, 3) for i, (h, c) in enumerate(((40, C["sky"]), (64, C["sky"]), (86, C["blue"]), (118, C["sun"]))))
-        b += person(900, 160, .86, SKIN[4], HAIR[2], C["paper"], "short", collar(C["blue"])) + person(1090, 160, .86, SKIN[0], HAIR[4], C["clay"], "long") + bench()
+        b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(860, 18, 428, 280, 6, bars=3) + rect(610, 36, 230, 160, C["white"], 8) + "".join(rect(640 + 44 * i, 176 - h, 28, h, c, 3) for i, (h, c) in enumerate(((40, C["sky"]), (64, C["sky"]), (86, C["blue"]), (118, C["sun"]))))
+        b += person(900, 160, .86, SKIN[4], HAIR[2], C["navy"], "short", blazer(C["clay"])) + person(1090, 160, .86, SKIN[0], HAIR[4], C["blue"], "long", collar(C["white"])) + bench()
         b += laptop(720, 288, .78, "".join(rect(-46, -80 + 18 * i, w, 9, C["sky"] if i else C["blue"], 4) for i, w in enumerate((60, 92, 76)))) + papers(970, 296, .8) + mug(1200, 296, .9)
     elif g == "creative":
-        b = rect(0, 0, 1280, 360, C["warm"]) + line("M700 60L650 330M860 60L910 330", C["wood"], 10) + rect(660, 40, 240, 180, C["white"], 6) + circ(740, 110, 40, C["blue"]) + path("M700 200L790 90L880 200z", C["clay"]) + circ(850, 80, 18, C["sun"])
-        b += person(1010, 150, .98, SKIN[2], HAIR[2], C["navy"], "curly") + rect(540, 296, 740, 64, C["wood"]) + rect(540, 296, 740, 10, C["plank"])
+        b = rect(0, 0, 1280, 360, C["warm"]) + ceiling(18) + window(1100, 18, 188, 280, 6, bars=1) + rect(652, 34, 256, 188, C["navy"], 8) + rect(660, 42, 240, 172, C["white"], 4) + circ(740, 110, 40, C["blue"]) + path("M700 196L790 90L880 196z", C["clay"]) + circ(850, 80, 18, C["sun"])
+        b += person(1010, 150, .98, SKIN[2], HAIR[2], C["navy"], "curly", blazer()) + bench()
         b += at(1180, 296, 1, rect(-52, -70, 104, 70, C["night"], 10) + rect(-20, -84, 40, 18, C["night"], 4) + circ(0, -34, 25, C["steel"]) + circ(0, -34, 14, C["sky"]) + circ(38, -56, 5, C["red"]))
         b += at(610, 296, 1, rect(-20, -44, 40, 44, C["blue"], 4) + line("M-10 -44L-18 -84M2 -44V-92M12 -44L22 -80", C["clay"], 7)) + "".join(rect(796 + 30 * i, 280, 24, 16, c, 3) for i, c in enumerate((C["red"], C["blue"], C["leaf"], C["navy"])))
     elif g == "science":
-        b = rect(0, 0, 1280, 360, C["room"]) + rect(600, 96, 260, 10, C["navy"]) + books(614, 96, [C["sun"], C["white"], C["clay"]], .8) + plant(720, 96, .55) + plant(800, 96, .6, C["blue"])
-        b += person(980, 148, .98, SKIN[0], HAIR[0], C["white"], "short", path("M-19 74L0 104L19 74z", C["blue"])) + bench(C["steel"], C["mist"])
+        b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(890, 18, 398, 280, 6, bars=2) + rect(600, 96, 260, 10, C["navy"]) + books(614, 96, [C["sun"], C["white"], C["clay"]], .8) + plant(720, 96, .55) + plant(800, 96, .6, C["blue"])
+        b += person(980, 148, .98, SKIN[0], HAIR[0], C["white"], "short", path("M-19 74L0 104L19 74z", C["blue"])) + bench()
         flask = lambda x, c, s=1: at(x, 296, s, path("M-12 -96H12V-60L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10L-12 -60z", C["white"], ' opacity=".5"') + path("M-24 -36H24L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10z", c) + rect(-17, -102, 34, 9, C["white"], 4))
         b += flask(660, C["green"], 1.1) + flask(770, C["clay"], .85)
         b += at(1170, 296, 1.1, rect(-46, -12, 92, 12, C["night"], 5) + line("M22 -12C52 -44 44 -92 8 -100", C["night"], 11) + rect(-17, -120, 26, 62, C["night"], 6, ' transform="rotate(-14 -4 -90)"') + rect(-34, -44, 50, 8, C["night"], 3))
     else:  # people
-        b = rect(0, 0, 1280, 360, C["room"]) + rect(640, 34, 300, 150, "#134e3a", 8) + rect(640, 180, 300, 10, C["plank"], 4) + line("M676 78H790M676 108H850M676 138H760", "#d7efe2", 6) + line("M880 146V104M906 146V84", C["sun"], 9)
-        b += standing(1040, 330, .86, SKIN[4], C["clay"], C["sun"], C["navy"], "scarf", True)
-        b += rect(0, 330, 1280, 30, "#143a78") + person(700, 262, .62, SKIN[0], HAIR[0], C["blue"], "short") + person(840, 262, .62, SKIN[2], HAIR[2], C["white"], "curly") + person(1190, 262, .62, SKIN[1], HAIR[1], C["clay"], "bob")
+        b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(968, 18, 320, 312, 6, bars=2) + rect(632, 36, 308, 160, C["navy"], 8) + rect(642, 46, 288, 140, C["white"], 3) + line("M676 78H790M676 108H850M676 138H760", C["mist"], 7) + line("M880 146V104M906 146V84", C["sun"], 9)
+        b += standing(1040, 330, .86, SKIN[4], C["clay"], C["blue"], C["navy"], "scarf", True)
+        b += rect(0, 330, 1280, 30, "#143a78") + person(700, 262, .62, SKIN[0], HAIR[0], C["navy"], "short", blazer(C["blue"])) + person(840, 262, .62, SKIN[2], HAIR[2], C["white"], "curly") + person(1190, 262, .62, SKIN[1], HAIR[1], C["navy"], "bob", blazer())
         return svg(1280, 360, b, WAVE)
     return svg(1280, 360, b)
 
 
 def wide_mail():
-    b = rect(0, 0, 1280, 360, C["room"]) + circ(1010, 56, 30, C["glow"]) + rect(0, 300, 1280, 60, "#2f8f5b") + office(620, 300, 120, 130, "#2a5fb4", .5, 4) + tree(780, 306, .9, "#26794c")
-    b += rect(952, 210, 20, 100, C["wood"]) + path("M850 214V150a42 42 0 0 1 42 -42H1040a42 42 0 0 1 42 42V214z", C["blue"]) + path("M850 214V150a42 42 0 0 1 84 0V214z", C["navy"]) + rect(1050, 92, 10, 60, C["red"], 3) + rect(1050, 92, 40, 24, C["red"], 4)
-    return svg(1280, 360, b + envelope(858, 176, .74, turn=-10) + tick(910, 146, .8) + standing(1180, 336, .74, SKIN[3], HAIR[3], C["sun"], C["night"], "bun", True), WAVE)
+    """The front desk, with your mail on it."""
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(860, 18, 428, 262, 6, bars=3) + rect(610, 74, 200, 96, "#17407f", 8) + envelope(710, 122, .8)
+    b += person(1080, 142, .9, SKIN[3], HAIR[3], C["navy"], "bun", blazer()) + desk(600, 276, 680, 84)
+    b += monitor(1200, 276, .9, back=True) + plant(660, 276, .8, C["white"]) + rect(770, 262, 190, 14, C["steel"], 4) + envelope(864, 206, 1.4, C["white"], turn=-5) + tick(944, 154, 1.35)
+    return svg(1280, 360, b)
 
 
 def wide_friends():
-    b = rect(0, 0, 1280, 360, C["room"]) + window(610, 30, 220, 130, 3, bars=1) + lamp(1080, 30, .8, 260)
-    b += person(720, 178, .84, SKIN[0], HAIR[0], C["sun"], "short") + person(900, 160, .9, SKIN[2], HAIR[2], C["paper"], "curly") + person(1080, 176, .84, SKIN[1], C["clay"], C["navy"], "scarf") + bench()
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(600, 18, 688, 280, 3, bars=4) + lamp(900, 38, .9, 0)
+    b += person(720, 178, .84, SKIN[0], HAIR[0], C["blue"], "short", badge().replace(C["blue"], C["sun"])) + person(900, 160, .9, SKIN[2], HAIR[2], C["paper"], "curly", badge()) + person(1080, 176, .84, SKIN[1], C["clay"], C["navy"], "scarf") + bench()
     return svg(1280, 360, b + mug(780, 296, .9) + mug(980, 296, .9, C["white"]) + phone(1190, 256, .5, 12, bell(0, 0, .9, C["blue"])), STEAM)
 
 
 def wide_me():
     """Account, Matches: the student at a laptop."""
-    b = rect(0, 0, 1280, 360, C["room"]) + window(620, 34, 200, 150, 12, True, 1) + rect(1070, 40, 130, 140, C["navy"], 6) + rect(1079, 49, 112, 122, C["paper"], 4) + line("M1096 146L1120 118L1138 132L1168 84", C["blue"], 8) + circ(1168, 84, 9, C["sun"])
-    b += person(950, 148, .98, SKIN[0], HAIR[4], C["sun"], "long") + bench() + lid(950, 298, 1.04) + mug(1090, 296, .9, C["white"]) + plant(690, 296, .8) + papers(1170, 296, .7)
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(600, 18, 688, 280, 12, True, 4)
+    b += person(950, 148, .98, SKIN[0], HAIR[4], C["sun"], "long", badge()) + bench() + monitor(1150, 296, 1.25, line("M-40 -46L-14 -70L4 -56L36 -84", C["blue"], 6) + circ(36, -84, 7, C["sun"])) + lid(950, 298, 1.04) + mug(790, 296, .9, C["white"]) + plant(690, 296, .8, C["white"])
     return svg(1280, 360, b, STEAM)
 
 
 def wide_book():
     """Account, Playbook."""
-    b = rect(0, 0, 1280, 360, C["room"]) + rect(620, 110, 220, 10, C["navy"]) + books(632, 110, [C["sun"], C["clay"], C["white"], C["leaf"]], .95) + plant(780, 110, .6) + window(1080, 34, 160, 170, 7, bars=1)
-    b += person(950, 148, .98, SKIN[2], HAIR[2], C["sun"], "curly") + bench()
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + rect(620, 110, 220, 10, C["navy"]) + books(632, 110, [C["sun"], C["clay"], C["white"], C["leaf"]], .95) + plant(780, 110, .6) + window(900, 18, 388, 280, 7, bars=2)
+    b += person(950, 148, .98, SKIN[2], HAIR[2], C["blue"], "curly", collar(C["white"])) + bench()
     b += path("M950 232C908 208 854 210 828 220V310C858 300 912 300 950 318C988 300 1042 300 1072 310V220C1046 210 992 208 950 232z", C["navy"]) + path("M950 236C914 218 864 217 836 226V230C862 224 914 222 950 242C986 222 1038 224 1064 230V226C1036 217 986 218 950 236z", C["white"])
     b += circ(836, 292, 12, SKIN[2]) + circ(1064, 292, 12, SKIN[2]) + mug(1130, 296, .9, C["white"])
     return svg(1280, 360, b, STEAM)
@@ -380,13 +417,13 @@ def wide_book():
 
 def wide_interview():
     """Skills, once a session or a report is open."""
-    b = rect(0, 0, 1280, 360, C["room"]) + window(870, 30, 360, 160) + lamp(710, 30, .8, 300)
-    b += person(1010, 142, .98, SKIN[1], HAIR[1], C["paper"], "bob", collar()) + rect(740, 290, 540, 70, C["wood"]) + rect(740, 290, 540, 10, C["plank"]) + papers(1080, 290, .8) + mug(1196, 290, .9)
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(830, 18, 458, 276, bars=3) + lamp(710, 44, .75, 300)
+    b += person(1010, 142, .98, SKIN[1], HAIR[1], C["navy"], "bob", blazer()) + desk(740, 290, 540, 70) + papers(1080, 290, .8) + mug(1196, 290, .9)
     return svg(1280, 360, b + from_behind(710, 204, .78, SKIN[3], HAIR[3], C["night"]), STEAM)
 
 
 def wide_desk():
-    b = rect(0, 0, 1280, 360, C["room"]) + window(950, 34, 270, 160, 6) + bench() + laptop(820, 288, 1.2, tick(0, -52, 1.1)) + resume(1010, 250, .8, 8) + mug(1120, 296) + plant(660, 296)
+    b = rect(0, 0, 1280, 360, C["room"]) + ceiling(18) + window(600, 18, 688, 280, 6, bars=4) + bench() + laptop(820, 288, 1.2, tick(0, -52, 1.1)) + resume(1010, 250, .8, 8) + mug(1120, 296) + plant(660, 296)
     return svg(1280, 360, b, STEAM)
 
 
@@ -396,7 +433,7 @@ def tile(bg, *parts, css=""):
     return svg(220, 170, rect(0, 0, 220, 170, bg) + "".join(parts), css, "xMidYMid")
 
 
-DESK = rect(0, 134, 220, 36, C["wood"])
+DESK = rect(0, 134, 220, 36, C["navy"]) + rect(0, 134, 220, 8, C["mist"])
 WAVES = line("M44 58q-14 28 0 58M26 46q-20 40 0 82M178 58q14 28 0 58M196 46q20 40 0 82", C["white"], 7)
 
 
@@ -405,31 +442,32 @@ def tiles():
     call = person(0, -20, .36, SKIN[2], HAIR[2], C["night"]) + rect(-37, 26, 74, 42, pale) + circ(-17, 46, 11, C["red"]) + circ(17, 46, 11, C["green"])
     clip = lambda n, body: f'<clipPath id="{n}"><rect x="-37" y="-68" width="74" height="136" rx="10"/></clipPath><g clip-path="url(#{n})">{body}</g>'
     return {
-        "interview": tile(sky, person(110, 64, .62, SKIN[0], HAIR[0], blue), DESK, rect(140, 124, 46, 10, C["white"], 2)),
-        "coffee": tile(warm, rect(0, 128, 220, 42, C["wood"]), at(0, 0, 1, path("M34 76h64v36a20 20 0 0 1-20 20H54a20 20 0 0 1-20-20z", C["white"]) + line("M98 86h8a13 13 0 0 1 0 27h-8", C["white"], 8) + path("M126 76h64v36a20 20 0 0 1-20 20h-24a20 20 0 0 1-20-20z", blue) + line("M190 86h4a13 13 0 0 1 0 27h-4", blue, 8)), line("M54 62q-9-12 0-24M76 62q-9-12 0-24M146 62q-9-12 0-24M168 62q-9-12 0-24", C["white"], 6)),
+        "interview": tile(sky, rect(0, 0, 220, 134, warm), skyline(0, 0, 220, 134, 5), "".join(rect(x, 0, 5, 134, navy) for x in (52, 163)), person(110, 64, .62, SKIN[0], HAIR[0], navy, "short", blazer(blue)), DESK, rect(140, 124, 46, 10, C["white"], 2)),
+        "coffee": tile(warm, DESK, at(-11, 2, 1, path("M34 76h64v36a20 20 0 0 1-20 20H54a20 20 0 0 1-20-20z", C["white"]) + line("M98 86h8a13 13 0 0 1 0 27h-8", C["white"], 8) + path("M126 76h64v36a20 20 0 0 1-20 20h-24a20 20 0 0 1-20-20z", blue) + line("M190 86h4a13 13 0 0 1 0 27h-4", blue, 8) + line("M54 62q-9-12 0-24M76 62q-9-12 0-24M146 62q-9-12 0-24M168 62q-9-12 0-24", C["white"], 6))),
         "call": tile(blue, WAVES, phone(108, 104, 1, 8, clip("c", call))),
         "project": tile(navy, line("M50 132L38 170M170 132L182 170", "#8fb4ee", 7), rect(22, 20, 176, 112, C["white"], 6), line("M44 106L76 52H144L176 106zM76 52L98 106L110 52L132 106L144 52", blue, 6), line("M150 84a18 18 0 1 0 20 12", C["clay"], 5), rect(60, 134, 46, 8, C["sun"], 4)),
         "note": tile(pale, laptop(110, 128, 1, circ(-42, -72, 11, C["sun"]) + rect(-24, -80, 70, 16, C["mist"], 8) + path("M-44 -52h92v28H-34l-10 9z", blue) + line("M-32 -42h66M-32 -33h42", C["white"], 4))),
         "alert": tile(blue, WAVES, f'<g class="ring">{phone(110, 96, 1, 0, circ(0, -14, 29, blue) + bell(0, -14, .62) + rect(-26, 28, 52, 8, C["mist"], 4) + rect(-18, 42, 36, 8, C["mist"], 4))}</g>', css=RING),
-        "majors": tile(warm, rect(0, 134, 220, 36, C["wood"]), at(46, 134, .78, path("M-12 -96H12V-60L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10L-12 -60z", C["white"]) + path("M-24 -36H24L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10z", C["green"])),
-                       "".join(rect(88 + 17 * i, 134 - h, 13, h, c, 2) for i, (h, c) in enumerate(((30, blue), (48, blue), (70, navy)))), at(172, 134, .78, rect(-22, -46, 44, 46, C["clay"], 4) + line("M-10 -46L-18 -92M2 -46V-104M12 -46L24 -88", navy, 8)), path("M110 22L160 42L110 62L60 42z", navy) + path("M82 54V72C96 84 124 84 138 72V54L110 65z", navy) + line("M152 45V70", C["clay"], 4)),
+        # three things on a desk and the cap above them, with the same gap at both sides and nothing touching
+        "majors": tile(warm, DESK, at(46, 134, .62, path("M-12 -96H12V-60L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10L-12 -60z", C["white"]) + path("M-24 -36H24L38 -10C42 -2 36 0 30 0H-30C-36 0 -42 -2 -38 -10z", C["green"])),
+                       "".join(rect(86 + 18 * i, 134 - h, 14, h, c, 2) for i, (h, c) in enumerate(((20, blue), (32, blue), (44, navy)))), at(175, 134, .62, rect(-38, -46, 76, 46, C["clay"], 5) + line("M-22 -46L-28 -82M-7 -46V-94M8 -46V-80M22 -46L29 -90", navy, 8)), at(110, 45, .84, path("M0 -28L56 -4L0 20L-56 -4z", navy) + path("M-30 13V29C-16 40 16 40 30 29V13L0 26z", navy) + line("M46 0V24", C["clay"], 5))),
         "slider": tile(navy, path("M20 112C60 112 70 40 106 40C142 40 150 112 200 112z", "#2a5fb4"), f'<clipPath id="k"><rect x="128" width="92" height="170"/></clipPath><g clip-path="url(#k)">{path("M20 112C60 112 70 40 106 40C142 40 150 112 200 112z", C["sun"])}</g>', rect(20, 122, 180, 8, "#2a5fb4", 4), rect(128, 122, 72, 8, C["sun"], 4), circ(128, 126, 15, C["white"])),
         "fix": tile(sky, resume(92, 88, 1.08, -5), at(158, 92, 1, rect(-9, -52, 18, 74, C["sun"], 3) + path("M-9 22H9L0 42z", C["glow"]) + path("M-4 33H4L0 42z", C["night"]) + rect(-9, -60, 18, 12, C["clay"], 3), 28), line("M58 118H112", C["clay"], 6)),
         "learn": tile(warm, rect(34, 44, 74, 92, C["white"], 10, ' transform="rotate(-9 71 90)"'), rect(112, 44, 74, 92, blue, 10, ' transform="rotate(9 149 90)"'), at(70, 88, 1, line("M-13 -13L13 13M13 -13L-13 13", C["mist"], 9), -9), at(149, 88, 1, path("M0 22C-42 -8 -22 -34 0 -14C22 -34 42 -8 0 22z", C["sun"]), 9)),
-        "book": tile(blue, rect(0, 134, 220, 36, C["wood"]), path("M110 58C82 42 46 42 26 50V134C46 126 82 126 110 140C138 126 174 126 194 134V50C174 42 138 42 110 58z", C["night"]), path("M110 54C84 38 50 38 34 44V122C52 116 84 116 110 130C136 116 168 116 186 122V44C170 38 136 38 110 54z", C["white"]), line("M50 62H88M50 78H92M50 94H80M130 62H170M128 78H160", C["mist"], 6), path("M150 40h20v44l-10 -9l-10 9z", C["sun"])),
+        "book": tile(blue, DESK, path("M110 58C82 42 46 42 26 50V134C46 126 82 126 110 140C138 126 174 126 194 134V50C174 42 138 42 110 58z", C["night"]), path("M110 54C84 38 50 38 34 44V122C52 116 84 116 110 130C136 116 168 116 186 122V44C170 38 136 38 110 54z", C["white"]), line("M50 62H88M50 78H92M50 94H80M130 62H170M128 78H160", C["mist"], 6), path("M150 40h20v44l-10 -9l-10 9z", C["sun"])),
         "grant": tile(C["leaf"], rect(0, 134, 220, 36, "#26794c"), rect(66, 26, 88, 66, "#d7efe2", 5), circ(110, 58, 17, C["green"]), line("M115 51C104 46 101 57 110 58C119 59 116 70 105 65M110 46V70", C["white"], 3.6), path("M42 66L110 112L178 66V146H42z", C["white"]), line("M42 146L92 102M178 146L128 102", C["mist"], 5)),
         "people": tile(pale, person(46, 92, .44, SKIN[2], HAIR[2], navy, "curly"), person(174, 92, .44, SKIN[0], HAIR[4], C["clay"], "long"), rect(0, 154, 220, 16, pale), circ(110, 80, 48, C["white"]), f'<clipPath id="p"><circle cx="110" cy="80" r="42"/></clipPath><g clip-path="url(#p)">{rect(60, 30, 100, 100, C["sun"])}{person(110, 74, .52, SKIN[1], HAIR[1], blue, "bob")}</g>', line("M146 116L172 144", C["night"], 13)),
         "early": tile(C["warm"], circ(110, 150, 70, C["glow"]), rect(0, 142, 220, 28, C["clay"]), line("M76 132L66 146M144 132L154 146", C["night"], 9), circ(72, 46, 17, blue), circ(148, 46, 17, blue), circ(110, 92, 53, blue), circ(110, 92, 40, C["white"]), line("M110 92V66M110 92L128 100", C["night"], 6), circ(110, 92, 5, C["clay"])),
         "stairs": tile(sky, "".join(rect(14 + 48 * i, 134 - 26 * i, 206 - 48 * i, 170, c) for i, c in enumerate((navy, C["room"], blue, "#5b9bff"))), standing(134, 82, .24, SKIN[3], HAIR[3], C["clay"], C["night"]), line("M192 56V14", C["night"], 5), path("M192 14L164 24L192 36z", C["sun"])),
         "resume": tile(blue, resume(128, 92, 1.04, 7, False), resume(96, 90, 1.12, -4)),
-        "signpost": tile(sky, circ(180, 36, 18, C["glow"]), rect(0, 142, 220, 28, C["leaf"]), rect(104, 20, 12, 128, C["wood"]), path("M58 30H150L166 45L150 60H58z", blue), path("M162 66H72L56 81L72 96H162z", C["sun"]), path("M66 102H140L154 115L140 128H66z", C["clay"])),
-        "jobs": tile(C["wood"], rect(16, 14, 188, 142, "#d9a066", 6), at(66, 58, 1, rect(-34, -28, 68, 58, C["white"], 4) + circ(0, -26, 6, C["red"]) + line("M-20 -4H20M-20 10H8", C["mist"], 6), -4), at(148, 54, 1, rect(-34, -26, 68, 52, C["sun"], 4) + circ(0, -24, 6, blue) + line("M-20 -2H20M-20 11H4", C["clay"], 6), 3), at(74, 122, 1, rect(-34, -22, 68, 46, pale, 4) + circ(0, -20, 6, C["clay"]) + line("M-20 0H20", C["mist"], 6), 3), at(150, 116, 1, rect(-32, -26, 64, 54, blue, 4) + circ(0, -24, 6, C["sun"]) + line("M-10 3L-2 11L13 -7", C["white"], 7), -4)),
+        "signpost": tile(sky, circ(180, 36, 18, C["glow"]), rect(0, 142, 220, 28, C["leaf"]), rect(104, 20, 12, 128, C["steel"]), path("M58 30H150L166 45L150 60H58z", blue), path("M162 66H72L56 81L72 96H162z", C["sun"]), path("M66 102H140L154 115L140 128H66z", C["clay"])),
+        "jobs": tile(C["room"], rect(16, 14, 188, 142, C["navy"], 8), rect(23, 21, 174, 128, sky, 4), at(66, 58, 1, rect(-34, -28, 68, 58, C["white"], 4) + circ(0, -26, 6, C["red"]) + line("M-20 -4H20M-20 10H8", C["mist"], 6), -4), at(148, 54, 1, rect(-34, -26, 68, 52, C["sun"], 4) + circ(0, -24, 6, blue) + line("M-20 -2H20M-20 11H4", C["clay"], 6), 3), at(74, 122, 1, rect(-34, -22, 68, 46, pale, 4) + circ(0, -20, 6, C["clay"]) + line("M-20 0H20", C["mist"], 6), 3), at(150, 116, 1, rect(-32, -26, 64, 54, blue, 4) + circ(0, -24, 6, C["sun"]) + line("M-10 3L-2 11L13 -7", C["white"], 7), -4)),
         "calendar": tile(blue, rect(48, 34, 124, 110, C["white"], 10), path("M48 62V44a10 10 0 0 1 10-10H162a10 10 0 0 1 10 10V62z", C["clay"]), line("M78 26V42M142 26V42", C["night"], 8), "".join(rect(62 + 26 * (i % 4), 74 + 22 * (i // 4), 18, 15, C["sun"] if i in (6, 7) else pale, 3) for i in range(12)), tick(162, 134, .95)),
         "map": tile(sky, path("M24 44L82 28L138 44L196 28V130L138 146L82 130L24 146z", C["white"]), path("M82 28L138 44V146L82 130z", pale), path("M24 100C60 84 90 112 138 96L196 104V130L138 146L82 130L24 146z", "#8ad0a8"), line("M46 122C70 84 100 116 124 92", C["clay"], 5, ' stroke-dasharray="9 10"'), path("M136 92C118 66 110 58 110 46a26 26 0 1 1 52 0C162 58 154 66 136 92z", blue), circ(136, 46, 10, C["white"])),
-        "check": tile(warm, resume(92, 86, 1.14), circ(136, 92, 34, navy), circ(136, 92, 26, sky), line("M124 92L133 101L149 83", blue, 7), line("M160 118L182 144", navy, 13)),
+        "check": tile(warm, at(-7, 0, 1, resume(92, 86, 1.14) + circ(136, 92, 34, navy) + circ(136, 92, 26, sky) + line("M124 92L133 101L149 83", blue, 7) + line("M160 118L182 144", navy, 13))),
         "badge": tile(navy, line("M84 0L108 44M136 0L112 44", C["sun"], 9), rect(62, 40, 96, 118, C["white"], 10), rect(94, 48, 32, 8, C["mist"], 4), f'<clipPath id="b"><rect x="78" y="64" width="64" height="58" rx="6"/></clipPath><g clip-path="url(#b)">{rect(78, 64, 64, 58, sky)}{person(110, 88, .4, SKIN[1], HAIR[1], blue, "bun")}</g>', rect(80, 130, 60, 8, navy, 4), rect(90, 143, 40, 6, C["mist"], 3)),
         "dream": tile(blue, person(66, 116, .5, SKIN[2], HAIR[2], C["sun"], "curly"), circ(106, 92, 6, C["white"]), circ(118, 78, 9, C["white"]), circ(142, 54, 26, C["white"]), circ(172, 48, 30, C["white"]), circ(160, 72, 24, C["white"]), at(160, 82, .4, path("M-26 0V-96C-26 -140 0 -166 0 -166C0 -166 26 -140 26 -96V0z", sky) + path("M-26 -96C-26 -140 0 -166 0 -166C0 -166 26 -140 26 -96z", C["red"]) + path("M-26 -44L-50 0H-26zM26 -44L50 0H26z", C["red"]), 14)),
-        "door": tile(C["room"], rect(0, 138, 220, 32, "#143a78"), path("M88 138H158L204 170H50z", C["sun"], ' opacity=".55"'), rect(82, 18, 82, 120, navy), rect(88, 24, 70, 114, warm), circ(140, 50, 12, C["glow"]), standing(124, 137, .32, SKIN[1], HAIR[1], C["paper"], navy, "bob", True), path("M88 24L52 10V156L88 138z", C["wood"]), circ(60, 84, 4, C["sun"])),
+        "door": tile(C["room"], rect(0, 138, 220, 32, "#143a78"), path("M88 138H158L204 170H50z", C["sun"], ' opacity=".4"'), rect(88, 18, 132, 120, warm), skyline(88, 18, 132, 120, 5), rect(162, 18, 58, 120, C["white"], 0, ' opacity=".35"'), "".join(rect(x, 14, 6, 124, navy) for x in (82, 158)), rect(82, 14, 138, 6, navy), standing(122, 137, .34, SKIN[1], HAIR[1], navy, C["night"], "bob", True, blazer()), path("M85 18L48 4V160L85 138z", pale, f' fill-opacity=".6" stroke="{navy}" stroke-width="5" stroke-linejoin="round"'), line("M57 66V100", C["sun"], 5)),
         "mail": tile(C["clay"], envelope(110, 90, 1.22), at(170, 46, 1, circ(0, 0, 20, blue) + line("M-8 0L-2 7L9 -7", C["white"], 5))),
         "friends": tile(warm, person(48, 84, .5, SKIN[0], HAIR[0], blue), person(172, 84, .5, SKIN[1], C["clay"], navy, "scarf"), person(110, 76, .58, SKIN[2], HAIR[2], C["white"], "curly"), DESK),
     }
