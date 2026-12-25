@@ -274,5 +274,18 @@
   ],
   "every": 5,
   "note": "Not active: Greenhouse board 404 since Dec 22, 2026; careers now on Workable (unlimited-technology-inc), 0 open positions in the copy read Dec 23."
+ },
+ {
+  "key": "icon",
+  "name": "Icon",
+  "ats": "ashby",
+  "slug": "icon",
+  "fields": [
+   "electrical",
+   "mechanical",
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Ashby board 404 since Dec 24, 2026; no board found on Greenhouse, Lever or Ashby on Dec 25."
  }
 ]

@@ -7030,7 +7030,7 @@
   "key": "goldenpetbrands",
   "name": "Golden Pet Brands",
   "ats": "greenhouse",
-  "slug": "goldenpetbrands",
+  "slug": "goldenpet",
   "fields": [
    "software"
   ],
@@ -8075,18 +8075,6 @@
   "ats": "greenhouse",
   "slug": "icapitalnetwork",
   "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
-  "key": "icon",
-  "name": "Icon",
-  "ats": "ashby",
-  "slug": "icon",
-  "fields": [
-   "electrical",
-   "mechanical",
    "software"
   ],
   "every": 5
@@ -24467,6 +24455,50 @@
   ],
   "usual": [
    "health"
+  ],
+  "every": 5
+ },
+ {
+  "key": "elementbiosciences",
+  "name": "Element Biosciences",
+  "ats": "greenhouse",
+  "slug": "elementbiosciences",
+  "fields": [
+   "science",
+   "biomedical",
+   "software",
+   "sales"
+  ],
+  "usual": [
+   "science"
+  ],
+  "every": 5
+ },
+ {
+  "key": "feverup",
+  "name": "Fever",
+  "ats": "greenhouse",
+  "slug": "feverup",
+  "fields": [
+   "hospitality",
+   "business"
+  ],
+  "usual": [
+   "hospitality"
+  ],
+  "every": 5
+ },
+ {
+  "key": "hypebeast",
+  "name": "Hypebeast",
+  "ats": "lever",
+  "slug": "hypebeast",
+  "fields": [
+   "media",
+   "marketing"
+  ],
+  "usual": [
+   "media"
   ],
   "every": 5
  }
