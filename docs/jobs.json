@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:15Z",
+ "updated": "2026-12-25T08:52Z",
  "tracked": 2356,
  "jobs": [
   {
@@ -29152,20 +29152,6 @@
    "posted_at": "2026-11-10T04:07:37-05:00",
    "company": "Celonis",
    "ck": "celonis",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "gh:dept:8364817",
-   "title": "Intern Backend Developer",
-   "location": "Amsterdam, Rotterdam",
-   "url": "https://job-boards.greenhouse.io/dept/jobs/8364817",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T05:17:39-05:00",
-   "company": "DEPT",
-   "ck": "dept",
    "fields": [
     "software"
    ],
