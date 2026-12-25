@@ -573,3 +573,4 @@
 {"at": "2026-12-25T10:52Z", "companies_ok": 12, "companies_failed": 25, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "greenhouse: HTTP 404": {"n": 1, "keys": ["goldenpetbrands"]}, "workable: HTTP 429": {"n": 23, "keys": ["syntiant", "zaber", "scoutcleanenergy", "mila2", "mistywest"]}}}
 {"at": "2026-12-25T11:52Z", "companies_ok": 12, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "greenhouse: HTTP 404": {"n": 1, "keys": ["goldenpetbrands"]}}}
 {"at": "2026-12-25T12:53Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["icon"]}, "greenhouse: HTTP 404": {"n": 1, "keys": ["goldenpetbrands"]}}}
+{"at": "2026-12-25T13:12Z", "companies_ok": 14, "companies_failed": 0, "new": 0}
