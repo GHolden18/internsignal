@@ -577,3 +577,4 @@
 {"at": "2026-12-25T13:31Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vanguardemsinc"]}}}
 {"at": "2026-12-25T13:36Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["tecsa"]}}}
 {"at": "2026-12-25T14:36Z", "companies_ok": 8, "companies_failed": 4, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["employ"]}, "lever: TimeoutError": {"n": 2, "keys": ["zoox", "hive"]}, "workable: HTTP 429": {"n": 1, "keys": ["ubds"]}}}
+{"at": "2026-12-25T15:36Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ubds"]}}}
