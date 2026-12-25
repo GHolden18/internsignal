@@ -2,7 +2,7 @@
 // Models: PRACTICE_MODEL plans and scores (default Claude Sonnet 5.6), PRACTICE_CHAT_MODEL answers in a typed session
 // (default Claude Haiku 5.5). Out loud, OpenAI's GPT-Live plays the other person from voiceBrief(). Secrets: ANTHROPIC_API_KEY, OPENAI_API_KEY.
 import { ask, type Usage } from "./match-ai.ts";
-import { type Line, NOTE_MAX, type Partner, type Plan, RUBRICS, type Scenario, SCENARIOS, type Style, STYLES } from "./practice-rules.ts";
+import { type Line, NOTE_MAX, type Partner, type Plan, RUBRICS, type Scenario, SCENARIOS, type Style, STYLES, VOICES } from "./practice-rules.ts";
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 const DEEP = env("PRACTICE_MODEL") || "claude-sonnet-5-6", CHAT = env("PRACTICE_CHAT_MODEL") || "claude-haiku-5-5";
@@ -108,6 +108,7 @@ Out loud
 - The call lasts ${minutes} minutes. With about 2 minutes left, move to your last question. When it's over, say a short goodbye and stop.
 - You have no tools and nobody to pass work to. Do everything in the conversation.
 - If the student sounds in real distress or mentions harming themselves, drop the role, speak kindly, and tell them they can call or text 988 in the US at any hour, or reach their campus counseling center.`,
+  voice: VOICES[s.partner.name],
   greeting: `Start the call now by saying this, then stop and listen: "${opening(s, minutes)}"`,
 });
 

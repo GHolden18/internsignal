@@ -24,7 +24,10 @@ export type Scenario = keyof typeof SCENARIOS;
 export type Style = keyof typeof STYLES;
 export const isScenario = (v: unknown): v is Scenario => typeof v === "string" && Object.hasOwn(SCENARIOS, v);
 export const isStyle = (v: unknown): v is Style => typeof v === "string" && Object.hasOwn(STYLES, v);
-export const NAMES = ["Dana", "Marcus", "Priya", "Elena", "Sam", "Theo", "Grace", "Omar"];
+/** Each partner's voice out loud. OpenAI lists gleam, halo and delta as feminine, and meridian, vesper, ripple and cinder as masculine. Marin, its default, sounds like a woman.
+ *  Keep them in step with the drawings in docs/account/skills.js: Dana, Priya, Elena and Grace are drawn as women, the others as men. */
+export const VOICES: Record<string, string> = { Dana: "delta", Marcus: "vesper", Priya: "gleam", Elena: "marin", Sam: "cinder", Theo: "meridian", Grace: "halo", Omar: "ripple" };
+export const NAMES = Object.keys(VOICES);
 export const REDO_MINUTES = 2, REDO_TURNS = 2, NOTE_MAX = 200; // LinkedIn's limit on a free account
 
 /** The match's drawbacks that make a fair interview question. Citizenship, visas, GPA and distance never do. */
@@ -144,7 +147,15 @@ export function cleanReport(raw: any, kind: string, lines: Line[], mode: "text" 
   };
 }
 
-/** A voice call's captions, as the browser sends them when the call ends. */
+/** A listener's "Mm-hmm" while the other person talks. It can arrive in pieces, like "Mm-h" and "mm." */
+const NOD = /^(m+|h+m+|m+[- ]?h+m*|uh[- ]?huh)[.,!]?$/i;
+/** The captions of a call, checked. A nod in the middle of an answer doesn't split it in two. */
 export const cleanLines = (v: unknown, limitS: number): Line[] => (Array.isArray(v) ? v : []).slice(0, 400)
   .map((l: any) => { const t = Math.max(0, Math.min(limitS, Number(l?.t) || 0)); return { who: l?.who === "S" ? "S" as const : "I" as const, t, end: Math.max(t, Math.min(limitS, Number(l?.end) || t)), text: text(l?.text, 4000) }; })
-  .filter((l) => l.text);
+  .filter((l) => l.text && !(l.who === "I" && NOD.test(l.text)))
+  .reduce<Line[]>((out, l) => {
+    const last = out.at(-1);
+    if (last?.who !== l.who) out.push(l);
+    else { last.text = (last.text + (/^[,.!?;:]/.test(l.text) ? "" : " ") + l.text).slice(0, 4000); last.end = Math.max(last.end ?? last.t, l.end ?? l.t); }
+    return out;
+  }, []);
