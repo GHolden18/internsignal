@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:31Z",
+ "updated": "2026-12-25T13:36Z",
  "tracked": 2358,
  "jobs": [
   {
@@ -42921,20 +42921,6 @@
    "ck": "dlrgroup",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:eqtcorporation:5424754008",
-   "title": "Production Services Intern",
-   "location": "Canonsburg, PA",
-   "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5424754008",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T12:47:47-04:00",
-   "company": "EQT Corporation",
-   "ck": "eqtcorporation",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
