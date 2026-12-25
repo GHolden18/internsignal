@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-25T13:12Z",
+ "updated": "2026-12-25T13:31Z",
  "tracked": 2358,
  "jobs": [
+  {
+   "id": "wk:helical:8D97280173",
+   "title": "Operations Analyst - Internship",
+   "location": "London, England, United Kingdom",
+   "url": "https://apply.workable.com/j/8D97280173",
+   "posted": "2026-12-25",
+   "posted_at": "",
+   "company": "Helical",
+   "ck": "helical",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-25T13:31Z"
+  },
+  {
+   "id": "wk:helical:8D97280173",
+   "title": "Operations Analyst - Internship",
+   "location": "Luxembourg, Luxembourg, Luxembourg",
+   "url": "https://apply.workable.com/j/8D97280173",
+   "posted": "2026-12-25",
+   "posted_at": "",
+   "company": "Helical",
+   "ck": "helical",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-25T13:31Z"
+  },
   {
    "id": "gh:point72:8999287002",
    "title": "Quantitative Researcher Intern",
@@ -40086,20 +40114,6 @@
    "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5448034008",
    "posted": "2026-10-09",
    "posted_at": "2026-10-09T09:17:38-04:00",
-   "company": "EQT Corporation",
-   "ck": "eqtcorporation",
-   "fields": [
-    "education"
-   ],
-   "first_seen": "2026-10-09T00:00Z"
-  },
-  {
-   "id": "gh:eqtcorporation:5448044008",
-   "title": "Community Relations Intern",
-   "location": "Canonsburg, PA",
-   "url": "https://job-boards.greenhouse.io/eqtcorporation/jobs/5448044008",
-   "posted": "2026-10-09",
-   "posted_at": "2026-10-09T10:26:58-04:00",
    "company": "EQT Corporation",
    "ck": "eqtcorporation",
    "fields": [
