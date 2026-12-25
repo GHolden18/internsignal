@@ -43,9 +43,15 @@ class NotModified(Exception):
     """The board hasn't changed since our last check (HTTP 304), so nothing was downloaded."""
 
 
+class HostResting(Exception):
+    """This hiring system asked us to slow down, so its other boards wait for a later run."""
+
+
 # ETag per board URL, so an unchanged board answers "304 not modified" with no download.
 ETAGS = {}
 _host_locks, _host_last = {}, {}
+REST_WHOLE_HOST = {"apply.workable.com"}
+RESTING = set()  # hosts that refused us this run
 _host_guard = threading.Lock()
 _local = threading.local()  # _local.full: skip the ETag for this thread's current company
 
@@ -64,6 +70,9 @@ def host_wait(host, gap):
 
 
 def http_json(url, body=None, timeout=30, gap=0):
+    host = url.split("/")[2]
+    if host in RESTING:
+        raise HostResting()
     data = None
     headers = {"User-Agent": UA, "Accept": "application/json", "Accept-Encoding": "gzip"}
     if body is not None:
@@ -71,10 +80,11 @@ def http_json(url, body=None, timeout=30, gap=0):
         headers["Content-Type"] = "application/json"
     elif url in ETAGS and not getattr(_local, "full", False):
         headers["If-None-Match"] = ETAGS[url]
-    host = url.split("/")[2]
     for attempt in range(2):
         if gap:
             host_wait(host, gap)
+        if host in RESTING:  # another thread was told to slow down while we waited our turn
+            raise HostResting()
         req = urllib.request.Request(url, data=data, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -92,6 +102,10 @@ def http_json(url, body=None, timeout=30, gap=0):
                 wait = int(e.headers.get("Retry-After") or 15)
                 time.sleep(min(wait, 30))
                 continue
+            # Workable limits us across all its boards, not per company: asking the rest only earns
+            # more refusals, each with a wait that holds up every other company's check.
+            if e.code == 429 and host in REST_WHOLE_HOST:
+                RESTING.add(host)
             raise
 
 
@@ -102,7 +116,7 @@ def fetch_greenhouse(c):
     for j in d.get("jobs", []):
         yield {
             "id": f"gh:{c['slug']}:{j['id']}",
-            "title": j.get("title", "").strip(),
+            "title": re.sub(r"^copy of ", "", j.get("title", "").strip(), flags=re.I),  # left over when a recruiter duplicates a job
             "location": (j.get("location") or {}).get("name", ""),
             "url": j.get("absolute_url", ""),
             "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
@@ -217,6 +231,9 @@ WORKERS = {"greenhouse": 4, "lever": 3, "ashby": 2, "workday": 3, "smartrecruite
 # Default minutes between checks of one company. Hand-picked companies (no "every" set) are
 # checked on every run; the big list rotates so each run only touches a slice of it.
 DEFAULT_EVERY = {"workday": 5}
+# Most boards of one hiring system to check in a single run, longest-waiting first. Keeps a rest or
+# a restart from turning into one big burst, which is what gets us refused.
+MAX_PER_RUN = {"workable": 60}
 
 
 # ---------- main run ----------
@@ -358,10 +375,17 @@ def main():
             return c, list(FETCHERS[c["ats"]](c)), None
         except NotModified:
             return c, None, "unchanged"
+        except HostResting:
+            return c, None, "resting"
         except (urllib.error.URLError, TimeoutError, ValueError, KeyError, OSError) as e:
             return c, None, e
 
     todo = [c for c in companies if due(c)]
+    if not args.only:
+        for ats, most in MAX_PER_RUN.items():
+            waiting = sorted((c for c in todo if c["ats"] == ats), key=lambda c: last_at.get(c["key"], 0))
+            later = {c["key"] for c in waiting[most:]}
+            todo = [c for c in todo if c["key"] not in later]
     results = {}
     pools = {ats: cf.ThreadPoolExecutor(WORKERS.get(ats, 2)) for ats in {c["ats"] for c in todo}}
     futures = [pools[c["ats"]].submit(check, c) for c in todo]
@@ -378,6 +402,9 @@ def main():
             open_now.extend(carried.get(c["key"], []))
             continue
         postings, err = results[c["key"]]
+        if err == "resting":  # not checked, so it stays first in line for the next run
+            open_now.extend(carried.get(c["key"], []))
+            continue
         if err == "unchanged":
             last_at[c["key"]] = t_now
             open_now.extend(carried.get(c["key"], []))
