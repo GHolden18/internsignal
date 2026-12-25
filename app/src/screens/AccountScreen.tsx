@@ -1,7 +1,7 @@
 import * as WebBrowser from 'expo-web-browser';
 import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Linking, ScrollView, Text, View } from 'react-native';
-import { Button, Card, Hero, Say } from '../components/ui';
+import { Button, Card, Say, Scene } from '../components/ui';
 import { SITE } from '../lib/api';
 import { biller, day } from '../lib/rules';
 import { useStore } from '../lib/store';
@@ -57,7 +57,7 @@ export default function AccountScreen() {
 
   return (
     <ScrollView style={{ backgroundColor: c.bg }} contentContainerStyle={{ paddingBottom: 28 }}>
-      <Hero title="Account" sub={me?.email} />
+      <Scene title="Account" sub={me?.email} art="wide-company" />
       <View style={{ padding: 16, gap: 14 }}>
         <Card style={{ gap: 12 }}>
           {!plan ? <ActivityIndicator color={c.accent} accessibilityLabel="Loading your plan" /> : (
@@ -74,7 +74,7 @@ export default function AccountScreen() {
         <Card style={{ gap: 8 }}>
           <Button look="line" title="Log out" disabled={busy} onPress={signOut} />
           <Button look="line" title="Privacy" onPress={() => { web(`${SITE}/privacy.html`); }} />
-          <Button look="line" title="Terms" onPress={() => { web(`${SITE}/terms.html`); }} />
+          <Button look="line" title="Terms, refunds and contact" onPress={() => { web(`${SITE}/terms.html`); }} />
         </Card>
         {plan && plan.state !== 'unknown' ? (
           <Card style={{ gap: 12 }}>

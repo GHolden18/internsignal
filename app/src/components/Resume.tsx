@@ -1,21 +1,23 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { KINDS } from '../lib/kinds';
+import { useNav } from '../lib/nav';
 import { pickPdf } from '../lib/pdf';
 import { useStore } from '../lib/store';
 import type { Block, Profile } from '../lib/types';
 import { c, type } from '../theme';
-import { Button, Card, Field, Say } from './ui';
+import { Button, Field, Pick, Say, Section } from './ui';
 
 type Found = Partial<Pick<Profile, 'name' | 'school' | 'major' | 'level' | 'year' | 'grad' | 'gpa'>>;
 type Read = { blocks: Block[]; found: Found };
 
 /** Upload or paste a résumé, then fix, add or delete the blocks. Nothing is stored until the profile is saved. */
-export default function Resume({ blocks, change, onRead, agreed }: {
+export default function Resume({ blocks, change, onRead, start }: {
   blocks: Block[]; change: (b: Block[]) => void; onRead: (r: Read) => void;
-  /** Runs the job once they've agreed to share with the AI. */
-  agreed: (job: () => void) => void;
+  /** A block to open for editing, when a practice report adds one. */
+  start: { i: number; n: number } | null;
 }) {
+  const { agreed } = useNav();
   const { api } = useStore();
   const [editing, setEditing] = useState(-1);
   const [pasting, setPasting] = useState(false);
@@ -23,6 +25,7 @@ export default function Resume({ blocks, change, onRead, agreed }: {
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<{ text: string; bad?: boolean }>({ text: '' });
   const reading = useRef(false);
+  useEffect(() => { if (start) setEditing(start.i); }, [start]);
 
   const read = (source: () => Promise<{ pdf: string } | { text: string } | null>) => agreed(async () => {
     if (reading.current) return;
@@ -47,8 +50,7 @@ export default function Resume({ blocks, change, onRead, agreed }: {
   const empty = KINDS.filter(([k]) => !blocks.some((b) => b.kind === k));
 
   return (
-    <Card style={{ gap: 14 }}>
-      <Text style={type.h2}>Résumé</Text>
+    <Section art="t-resume" title="Your résumé" text="We read the file once and don't keep it.">
       <Button title={busy ? 'Reading your résumé' : blocks.length ? 'Upload a new PDF' : 'Upload a PDF'} busy={busy} onPress={() => read(async () => { const pdf = await pickPdf(); return pdf ? { pdf } : null; })} />
       {pasting ? (
         <>
@@ -66,6 +68,7 @@ export default function Resume({ blocks, change, onRead, agreed }: {
               <Field label={title} value={b.title} maxLength={140} onChangeText={(t) => put(i, { title: t })} />
               {org ? <Field label={org} value={b.org} maxLength={140} onChangeText={(t) => put(i, { org: t })} /> : null}
               {org ? <Field label="Dates" value={b.dates} maxLength={60} onChangeText={(t) => put(i, { dates: t })} /> : null}
+              <Pick label="Category" list={KINDS.map(([k, t]) => [k, t] as const)} value={b.kind} set={(k) => { if (k) put(i, { kind: k }); }} />
               <Field label={what} multiline value={b.text} maxLength={1200} onChangeText={(t) => put(i, { text: t })} />
               <View style={{ flexDirection: 'row', gap: 8 }}>
                 <Button small title="Done" onPress={done} />
@@ -86,11 +89,11 @@ export default function Resume({ blocks, change, onRead, agreed }: {
       ))}
       <Text style={type.label}>{blocks.length ? 'Add a section' : 'Or build it by hand'}</Text>
       <View style={s.adds}>{empty.map(([k, name]) => <Button key={k} small look="line" title={`+ ${name}`} disabled={busy} onPress={() => add(k)} />)}</View>
-    </Card>
+    </Section>
   );
 }
 const s = StyleSheet.create({
   head: { flexDirection: 'row', alignItems: 'center', gap: 10 },
-  block: { borderWidth: 1, borderColor: c.line, borderRadius: 12, padding: 14, gap: 8 },
+  block: { borderWidth: 2, borderColor: c.line, borderRadius: 14, padding: 14, gap: 8 },
   adds: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
 });

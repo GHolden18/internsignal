@@ -7,7 +7,7 @@
     "icon": "./assets/icon.png",
     "scheme": "internsignal",
     "userInterfaceStyle": "light",
-    "backgroundColor": "#f7f8fa",
+    "backgroundColor": "#ffffff",
     "ios": {
       "supportsTablet": false,
       "bundleIdentifier": "com.calsteadstudios.internsignal",
@@ -30,9 +30,16 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#07090d",
+          "backgroundColor": "#1c4b96",
           "image": "./assets/splash.png",
           "imageWidth": 120
+        }
+      ],
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "microphonePermission": "InternSignal uses the microphone when you practice an interview out loud.",
+          "cameraPermission": "InternSignal only makes voice calls. It never turns on the camera."
         }
       ]
     ]
