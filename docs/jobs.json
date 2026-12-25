@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:14Z",
+ "updated": "2026-12-25T22:15Z",
  "tracked": 2358,
  "jobs": [
   {
@@ -30003,20 +30003,6 @@
    "first_seen": "2026-11-09T00:00Z"
   },
   {
-   "id": "gh:lilasciences:4472540009",
-   "title": "Co-op, Software, Applied AI Platform Engineer",
-   "location": "San Francisco, CA USA",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4472540009",
-   "posted": "2026-11-09",
-   "posted_at": "2026-11-09T13:29:55-05:00",
-   "company": "Lila Sciences",
-   "ck": "lilasciences",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-09T00:00Z"
-  },
-  {
    "id": "lv:pivotal:442a0450-f911-4ac1-a112-03374217f7fb",
    "title": "Internship, Electrical Engineering (Summer 2027)",
    "location": "Palo Alto, CA",
@@ -35779,20 +35765,6 @@
    "ck": "hivefinancialsystems",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "gh:lilasciences:4462594009",
-   "title": "Co-Op, Automated Systems Engineer",
-   "location": "Cambridge, MA USA",
-   "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4462594009",
-   "posted": "2026-10-26",
-   "posted_at": "2026-10-26T16:49:59-04:00",
-   "company": "Lila Sciences",
-   "ck": "lilasciences",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
