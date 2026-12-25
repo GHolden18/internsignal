@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:27Z",
+ "updated": "2026-12-25T20:14Z",
  "tracked": 2358,
  "jobs": [
   {
@@ -53156,20 +53156,6 @@
     "software"
    ],
    "first_seen": "2026-08-31T00:00Z"
-  },
-  {
-   "id": "ab:build-ai:14e404c4-e189-4e49-9ef7-238da9655caf",
-   "title": "Research Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/build-ai/14e404c4-e189-4e49-9ef7-238da9655caf",
-   "posted": "2026-08-30",
-   "posted_at": "2026-08-30T12:52:54.484+00:00",
-   "company": "Build AI",
-   "ck": "buildai",
-   "fields": [
-    "science"
-   ],
-   "first_seen": "2026-08-30T00:00Z"
   },
   {
    "id": "lv:thea.energy:a2396f89-49c9-4ff4-adc5-37b91e227df5",
