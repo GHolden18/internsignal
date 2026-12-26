@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-26T17:40Z",
+ "updated": "2026-12-26T18:31Z",
  "tracked": 2360,
  "jobs": [
+  {
+   "id": "sr:Wabtec:3743990017617316",
+   "title": "Intern",
+   "location": "Shanghai, SD, CN",
+   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990017617316",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T02:23:23.374Z",
+   "company": "Wabtec",
+   "ck": "wabtec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-26T18:31Z"
+  },
+  {
+   "id": "sr:Wabtec:3743990017617266",
+   "title": "Intern",
+   "location": "Shanghai, SD, CN",
+   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990017617266",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T02:20:50.329Z",
+   "company": "Wabtec",
+   "ck": "wabtec",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-26T18:31Z"
+  },
   {
    "id": "ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48",
    "title": "AI Engineering Intern",
@@ -35028,20 +35056,6 @@
    "ck": "eurofins",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-10-28T00:00Z"
-  },
-  {
-   "id": "sr:Wabtec:3743990016452226",
-   "title": "Wabtec Spring 2027 Software Engineering Co-Op (10-Week)",
-   "location": "Schenectady, NY, US",
-   "url": "https://jobs.smartrecruiters.com/Wabtec/3743990016452226",
-   "posted": "2026-10-28",
-   "posted_at": "2026-10-28T03:21:34.357Z",
-   "company": "Wabtec",
-   "ck": "wabtec",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-28T00:00Z"
   },

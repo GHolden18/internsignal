@@ -611,3 +611,4 @@
 {"at": "2026-12-26T17:06Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bestexresearch"]}}}
 {"at": "2026-12-26T17:11Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
 {"at": "2026-12-26T17:40Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
+{"at": "2026-12-26T18:31Z", "companies_ok": 10, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["sliprobotics"]}}}

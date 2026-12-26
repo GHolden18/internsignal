@@ -291,3 +291,5 @@
 {"id": "gh:point72:8999284002", "company": "Point72", "title": "Quantitative Researcher Intern", "posted_at": "2026-12-24T12:40:20-05:00", "first_seen": "2026-12-24T17:42Z", "lag_min": 2, "suspect": false}
 {"id": "gh:point72:8999287002", "company": "Point72", "title": "Quantitative Researcher Intern", "posted_at": "2026-12-24T12:47:45-05:00", "first_seen": "2026-12-24T17:52Z", "lag_min": 4, "suspect": false}
 {"id": "ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48", "company": "Clera", "title": "AI Engineering Intern", "posted_at": "2026-12-25T17:19:29.042+00:00", "first_seen": "2026-12-25T17:21Z", "lag_min": 2, "suspect": false}
+{"id": "sr:Wabtec:3743990017617316", "company": "Wabtec", "title": "Intern", "posted_at": "2026-12-24T02:23:23.374Z", "first_seen": "2026-12-26T18:31Z", "lag_min": 3848, "suspect": false}
+{"id": "sr:Wabtec:3743990017617266", "company": "Wabtec", "title": "Intern", "posted_at": "2026-12-24T02:20:50.329Z", "first_seen": "2026-12-26T18:31Z", "lag_min": 3850, "suspect": false}
