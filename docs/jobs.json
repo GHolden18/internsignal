@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T16:35Z",
- "tracked": 2358,
+ "updated": "2026-12-26T16:52Z",
+ "tracked": 2360,
  "jobs": [
   {
    "id": "ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48",
@@ -337,7 +337,7 @@
    "company": "Ramboll",
    "ck": "ramboll3",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-24T15:27Z"
   },
@@ -351,7 +351,7 @@
    "company": "Ramboll",
    "ck": "ramboll3",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-24T15:27Z"
   },
@@ -365,7 +365,7 @@
    "company": "Ramboll",
    "ck": "ramboll3",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-12-24T15:27Z"
   },
@@ -421,7 +421,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-24T03:30Z"
   },
@@ -951,7 +951,7 @@
    "company": "Detroit Lions",
    "ck": "detroitlions",
    "fields": [
-    "other"
+    "hospitality"
    ],
    "first_seen": "2026-12-23T14:26Z"
   },
@@ -2804,7 +2804,8 @@
    "company": "Crystal Dynamics",
    "ck": "crystaldynamics",
    "fields": [
-    "other"
+    "media",
+    "design"
    ],
    "first_seen": "2026-12-18T20:55Z"
   },
@@ -2973,7 +2974,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-18T20:07Z"
   },
@@ -3488,7 +3489,7 @@
    "company": "Red Bull",
    "ck": "redbull",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-18T18:14Z"
   },
@@ -3516,7 +3517,8 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "data"
+    "data",
+    "business"
    ],
    "first_seen": "2026-12-18T17:56Z"
   },
@@ -3786,7 +3788,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-12-18T00:00Z"
   },
@@ -4030,6 +4032,21 @@
     "software",
     "industrial",
     "systems"
+   ],
+   "first_seen": "2026-12-18T00:00Z"
+  },
+  {
+   "id": "gh:revolutionmedicines:8238215003",
+   "title": "Intern, R&D Information Operations, Research Informatics",
+   "location": "Redwood City, California, United States",
+   "url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+   "posted": "2026-12-18",
+   "posted_at": "2026-12-18T19:17:08-05:00",
+   "company": "Revolution Medicines",
+   "ck": "revolutionmedicines",
+   "fields": [
+    "business",
+    "science"
    ],
    "first_seen": "2026-12-18T00:00Z"
   },
@@ -4328,7 +4345,8 @@
    "company": "Brunswick Group",
    "ck": "brunswickgroup",
    "fields": [
-    "other"
+    "marketing",
+    "law"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -4671,7 +4689,8 @@
    "company": "Third Bridge Group",
    "ck": "thirdbridge",
    "fields": [
-    "other"
+    "business",
+    "finance"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -5057,7 +5076,7 @@
    "company": "Bertelsmann",
    "ck": "bertelsmannjobs",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -5199,6 +5218,36 @@
    "ck": "feverup",
    "fields": [
     "hospitality"
+   ],
+   "first_seen": "2026-12-17T00:00Z"
+  },
+  {
+   "id": "gh:revolutionmedicines:8237475003",
+   "title": "Intern, Clinical Operations",
+   "location": "Redwood City, California, United States",
+   "url": "https://www.revmed.com/careers-list/?gh_jid=8237475003",
+   "posted": "2026-12-17",
+   "posted_at": "2026-12-17T21:31:01-05:00",
+   "company": "Revolution Medicines",
+   "ck": "revolutionmedicines",
+   "fields": [
+    "business",
+    "health"
+   ],
+   "first_seen": "2026-12-17T00:00Z"
+  },
+  {
+   "id": "gh:revolutionmedicines:8237477003",
+   "title": "Intern, Clinical Operations, CORE",
+   "location": "Redwood City, California, United States",
+   "url": "https://www.revmed.com/careers-list/?gh_jid=8237477003",
+   "posted": "2026-12-17",
+   "posted_at": "2026-12-17T21:49:57-05:00",
+   "company": "Revolution Medicines",
+   "ck": "revolutionmedicines",
+   "fields": [
+    "business",
+    "health"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -8056,6 +8105,7 @@
    "company": "WPP Media",
    "ck": "wppmedia",
    "fields": [
+    "marketing",
     "media"
    ],
    "first_seen": "2026-12-14T00:00Z"
@@ -8325,7 +8375,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -8438,7 +8488,8 @@
    "company": "Klick",
    "ck": "klick1",
    "fields": [
-    "other"
+    "marketing",
+    "health"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -9705,7 +9756,7 @@
    "company": "SpaceX",
    "ck": "spacex",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-12-10T00:00Z"
   },
@@ -10367,6 +10418,7 @@
    "company": "Bosch",
    "ck": "boschgroup",
    "fields": [
+    "electrical",
     "systems"
    ],
    "first_seen": "2026-12-10T00:00Z"
@@ -10808,7 +10860,7 @@
    "company": "Cowboy Space",
    "ck": "cowboyspace",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -12395,7 +12447,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -12566,7 +12618,7 @@
    "company": "Validus Risk Management",
    "ck": "validusriskmanagement",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -12935,7 +12987,7 @@
    "company": "Phlair",
    "ck": "phlair",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -12979,7 +13031,7 @@
    "company": "The Exploration Company",
    "ck": "theexplorationcompany",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -13399,7 +13451,7 @@
    "company": "AltaLink",
    "ck": "altalink",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-07T00:00Z"
   },
@@ -14718,7 +14770,7 @@
    "company": "OpenSesame",
    "ck": "opensesame",
    "fields": [
-    "other"
+    "education"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -15170,7 +15222,8 @@
    "company": "Klick",
    "ck": "klick1",
    "fields": [
-    "other"
+    "marketing",
+    "health"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -15375,6 +15428,20 @@
    "ck": "feverup",
    "fields": [
     "finance"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8221691003",
+   "title": "Intern, Office of Hillary R. Clinton",
+   "location": "New York, New York",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003",
+   "posted": "2026-12-03",
+   "posted_at": "2026-12-03T15:35:52-05:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "education"
    ],
    "first_seen": "2026-12-03T00:00Z"
   },
@@ -16243,7 +16310,7 @@
    "company": "Bertelsmann",
    "ck": "bertelsmannjobs",
    "fields": [
-    "other"
+    "people"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -16358,7 +16425,7 @@
    "company": "Klick",
    "ck": "klick1",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -17638,7 +17705,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17652,7 +17719,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17681,7 +17748,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17695,7 +17762,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17709,7 +17776,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -17794,6 +17861,138 @@
    "posted_at": "2026-12-01T13:13:36.734000+00:00",
    "company": "BioAgilytix",
    "ck": "bioagilytix",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967950002",
+   "title": "Intern, Lysosomal Metabolism (BS)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967950002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:27:03-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967953002",
+   "title": "Intern, Machine Learning and Genomics (MS or PhD)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967953002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:28:49-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "software",
+    "data",
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967959002",
+   "title": "Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967959002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:29:01-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "software",
+    "data",
+    "science",
+    "health"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967962002",
+   "title": "Intern, Machine Learning for Molecule Design (MS or PhD)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:29:19-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "software",
+    "data"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967963002",
+   "title": "Intern, Parkinson's Disease Research (PhD Only)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967963002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:28:24-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967952002",
+   "title": "Intern, Proteomics (BS or MS)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967952002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:28:11-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967947002",
+   "title": "Intern, Structure-Based Drug Discovery (BS)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967947002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:29:43-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967958002",
+   "title": "Intern, Targeted Delivery (MS or PhD)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967958002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:29:59-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "gh:calicolabs:8967933002",
+   "title": "Intern, Vascular Cell Biology (BS)",
+   "location": "South San Francisco, CA",
+   "url": "https://www.calicolabs.com/careers/?gh_jid=8967933002",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T22:30:10-05:00",
+   "company": "Calico",
+   "ck": "calicolabs",
    "fields": [
     "science"
    ],
@@ -19269,7 +19468,8 @@
    "company": "Fideres",
    "ck": "fideres",
    "fields": [
-    "other"
+    "business",
+    "law"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -20752,6 +20952,7 @@
    "company": "QuEra Computing",
    "ck": "queracomputinginc",
    "fields": [
+    "electrical",
     "systems"
    ],
    "first_seen": "2026-11-24T00:00Z"
@@ -21309,7 +21510,7 @@
    "company": "GoFundMe",
    "ck": "gofundme",
    "fields": [
-    "other"
+    "sales"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -23215,7 +23416,7 @@
    "company": "True Anomaly",
    "ck": "trueanomalyinc",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -23443,7 +23644,7 @@
    "company": "Galaxy",
    "ck": "galaxydigitalservices",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -24213,7 +24414,7 @@
    "company": "iCapital Network",
    "ck": "icapitalnetwork",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },
@@ -28589,7 +28790,7 @@
    "company": "Schonfeld",
    "ck": "schonfeld",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -28603,7 +28804,7 @@
    "company": "SharkNinja",
    "ck": "sharkninjaoperatingllc",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -30477,7 +30678,7 @@
    "company": "Galaxy",
    "ck": "galaxydigitalservices",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -32327,7 +32528,7 @@
    "company": "Hive Financial Systems",
    "ck": "hivefinancialsystems",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -33103,7 +33304,7 @@
    "company": "Qube Research & Technologies",
    "ck": "quberesearchandtechnologies",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-11-02T00:00Z"
   },
@@ -36662,7 +36863,8 @@
    "company": "Prophet",
    "ck": "prophet",
    "fields": [
-    "other"
+    "business",
+    "marketing"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -37090,7 +37292,8 @@
    "company": "Zynga",
    "ck": "zyngacareers",
    "fields": [
-    "other"
+    "media",
+    "design"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },
@@ -37174,7 +37377,7 @@
    "company": "Faraday Future",
    "ck": "faradayfuture",
    "fields": [
-    "other"
+    "sales"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -37375,7 +37578,7 @@
    "company": "Vestwell",
    "ck": "vestwell",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -37418,7 +37621,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
@@ -40117,7 +40320,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-10-09T00:00Z"
   },
@@ -40934,7 +41137,8 @@
    "company": "Third Bridge Group",
    "ck": "thirdbridge",
    "fields": [
-    "other"
+    "business",
+    "finance"
    ],
    "first_seen": "2026-10-06T00:00Z"
   },
@@ -41411,7 +41615,8 @@
    "company": "DreamWorks Animation",
    "ck": "nbcuniversal3",
    "fields": [
-    "other"
+    "media",
+    "design"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
@@ -44688,7 +44893,7 @@
    "company": "Astranis",
    "ck": "astranis",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-09-24T00:00Z"
   },
@@ -44945,7 +45150,7 @@
    "company": "Oklo",
    "ck": "oklo",
    "fields": [
-    "other"
+    "nuclear"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
@@ -45208,6 +45413,77 @@
    "ck": "dreamgolf",
    "fields": [
     "hospitality"
+   ],
+   "first_seen": "2026-09-23T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8004001003",
+   "title": "2027 Spring Admission/Museum Store Intern (Onsite)",
+   "location": "Little Rock, Arkansas",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8004001003",
+   "posted": "2026-09-23",
+   "posted_at": "2026-09-23T18:50:47-04:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "education"
+   ],
+   "first_seen": "2026-09-23T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8004013003",
+   "title": "2027 Spring Communications Intern (Onsite)",
+   "location": "Little Rock, Arkansas",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8004013003",
+   "posted": "2026-09-23",
+   "posted_at": "2026-09-23T18:54:40-04:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-09-23T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8004025003",
+   "title": "2027 Spring Education Programs Intern (onsite)",
+   "location": "Little Rock, Arkansas",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8004025003",
+   "posted": "2026-09-23",
+   "posted_at": "2026-09-23T19:00:37-04:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "education"
+   ],
+   "first_seen": "2026-09-23T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8004035003",
+   "title": "2027 Spring Food, Beverage, and Events Intern (onsite)",
+   "location": "Clinton Presidential Center",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8004035003",
+   "posted": "2026-09-23",
+   "posted_at": "2026-09-23T19:04:59-04:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "hospitality"
+   ],
+   "first_seen": "2026-09-23T00:00Z"
+  },
+  {
+   "id": "gh:clintonfoundation:8004015003",
+   "title": "2027 Spring Philanthropy and Partnerships Intern",
+   "location": "Little Rock, Arkansas",
+   "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8004015003",
+   "posted": "2026-09-23",
+   "posted_at": "2026-09-23T18:56:14-04:00",
+   "company": "Clinton Foundation",
+   "ck": "clintonfoundation",
+   "fields": [
+    "business",
+    "education"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
@@ -45827,7 +46103,7 @@
    "company": "HawkEye 360",
    "ck": "hawkeye360",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-09-21T00:00Z"
   },
@@ -47385,7 +47661,7 @@
    "company": "SOCOTEC Global",
    "ck": "socotec",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-09-16T00:00Z"
   },
@@ -48349,7 +48625,7 @@
    "company": "Graham Capital Management",
    "ck": "grahamcapitalmanagement",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -48363,7 +48639,7 @@
    "company": "Graham Capital Management",
    "ck": "grahamcapitalmanagement",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -49157,7 +49433,7 @@
    "company": "E-Space",
    "ck": "espace",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -49227,7 +49503,7 @@
    "company": "McAdams",
    "ck": "mcadams",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-11T00:00Z"
   },
@@ -49954,7 +50230,7 @@
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
@@ -51127,7 +51403,7 @@
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51141,7 +51417,7 @@
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51155,7 +51431,7 @@
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51996,7 +52272,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-09-03T00:00Z"
   },
@@ -52123,7 +52399,7 @@
    "company": "Dynamic Catholic",
    "ck": "dynamiccatholic",
    "fields": [
-    "other"
+    "education"
    ],
    "first_seen": "2026-09-02T00:00Z"
   },
@@ -52752,7 +53028,7 @@
    "company": "Olsson",
    "ck": "olsson",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-09-01T00:00Z"
   },
@@ -54676,7 +54952,7 @@
    "company": "McAdams",
    "ck": "mcadams",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2026-08-18T00:00Z"
   },
@@ -55960,7 +56236,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -55974,7 +56250,7 @@
    "company": "Eurofins",
    "ck": "eurofins",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-08-03T00:00Z"
   },
@@ -56104,22 +56380,6 @@
    "ck": "forus",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-07-30T00:00Z"
-  },
-  {
-   "id": "ab:282fac21-5bf2-4821-b2e2-c3b80daa375d:6fc5dcac-5449-493b-af25-2dfd90646c60",
-   "title": "AI Research Intern (PhD) – 3D Computer Vision",
-   "location": "Munich",
-   "url": "https://jobs.ashbyhq.com/Helsing/6fc5dcac-5449-493b-af25-2dfd90646c60",
-   "posted": "2026-07-30",
-   "posted_at": "2026-07-30T17:19:19.802+00:00",
-   "company": "Helsing",
-   "ck": "282fac215bf24821b2e2c3b80daa375d",
-   "fields": [
-    "software",
-    "design",
-    "science"
    ],
    "first_seen": "2026-07-30T00:00Z"
   },
@@ -56555,7 +56815,8 @@
    "company": "Brunswick Group",
    "ck": "brunswickgroup",
    "fields": [
-    "other"
+    "marketing",
+    "law"
    ],
    "first_seen": "2026-07-22T00:00Z"
   },
@@ -57036,7 +57297,8 @@
    "company": "Impiricus",
    "ck": "impiricus",
    "fields": [
-    "other"
+    "health",
+    "marketing"
    ],
    "first_seen": "2026-07-10T00:00Z"
   },
@@ -57580,7 +57842,7 @@
    "company": "Starfish Space",
    "ck": "starfishspaceinc",
    "fields": [
-    "other"
+    "aerospace"
    ],
    "first_seen": "2026-06-25T00:00Z"
   },
@@ -58057,7 +58319,7 @@
    "company": "Quaise Energy",
    "ck": "quaise",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-05-27T00:00Z"
   },
@@ -58402,7 +58664,8 @@
    "company": "Third Bridge Group",
    "ck": "thirdbridge",
    "fields": [
-    "other"
+    "business",
+    "finance"
    ],
    "first_seen": "2026-05-04T00:00Z"
   },
@@ -59090,7 +59353,7 @@
    "company": "QuEra Computing",
    "ck": "queracomputinginc",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2026-03-17T00:00Z"
   },
@@ -59754,7 +60017,7 @@
    "company": "Ramiel Capital",
    "ck": "ramielcapital",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-01-26T00:00Z"
   },
@@ -59971,7 +60234,7 @@
    "company": "SciTec",
    "ck": "scitec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-08T00:00Z"
   },
@@ -59985,7 +60248,7 @@
    "company": "SciTec",
    "ck": "scitec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-08T00:00Z"
   },
@@ -59999,7 +60262,7 @@
    "company": "SciTec",
    "ck": "scitec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-08T00:00Z"
   },
@@ -60013,7 +60276,7 @@
    "company": "SciTec",
    "ck": "scitec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-08T00:00Z"
   },
@@ -60027,7 +60290,7 @@
    "company": "SciTec",
    "ck": "scitec",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2026-01-08T00:00Z"
   },
@@ -60426,7 +60689,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-10-30T00:00Z"
   },
@@ -60454,7 +60717,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-10-27T00:00Z"
   },
@@ -60610,7 +60873,7 @@
    "company": "Woolpert",
    "ck": "woolpert",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2025-09-18T00:00Z"
   },
@@ -60936,7 +61199,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-01T00:00Z"
   },
@@ -60950,7 +61213,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2025-08-01T00:00Z"
   },
@@ -61163,7 +61426,7 @@
    "company": "AMEND Consulting",
    "ck": "amendconsulting",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2025-06-26T00:00Z"
   },
@@ -61378,7 +61641,7 @@
    "company": "Olsson",
    "ck": "olsson",
    "fields": [
-    "other"
+    "civil"
    ],
    "first_seen": "2025-04-14T00:00Z"
   },
@@ -61579,7 +61842,7 @@
    "company": "Prosidian Consulting",
    "ck": "prosidianconsulting",
    "fields": [
-    "other"
+    "sales"
    ],
    "first_seen": "2025-01-09T00:00Z"
   },
@@ -61692,7 +61955,7 @@
    "company": "QuEra Computing",
    "ck": "queracomputinginc",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2024-10-21T00:00Z"
   },
@@ -61958,7 +62221,7 @@
    "company": "RMF Engineering",
    "ck": "rmfengineeringinc",
    "fields": [
-    "other"
+    "engineering"
    ],
    "first_seen": "2024-07-19T00:00Z"
   },
@@ -62797,7 +63060,7 @@
    "company": "LCBC Church",
    "ck": "lcbcchurch",
    "fields": [
-    "other"
+    "education"
    ],
    "first_seen": "2021-03-03T00:00Z"
   },
