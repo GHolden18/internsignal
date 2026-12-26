@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:31Z",
+ "updated": "2026-12-26T22:16Z",
  "tracked": 2360,
  "jobs": [
   {
@@ -45718,21 +45718,6 @@
    "ck": "tanium",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-09-22T00:00Z"
-  },
-  {
-   "id": "lv:xcimer:4b031cd4-5f45-4d53-9332-dd23bc349480",
-   "title": "Summer 2027 Internship - Controls Systems Engineering",
-   "location": "Denver, CO",
-   "url": "https://jobs.lever.co/xcimer/4b031cd4-5f45-4d53-9332-dd23bc349480",
-   "posted": "2026-09-22",
-   "posted_at": "2026-09-22T14:19:48.245000+00:00",
-   "company": "Xcimer Energy",
-   "ck": "xcimer",
-   "fields": [
-    "electrical",
-    "systems"
    ],
    "first_seen": "2026-09-22T00:00Z"
   },
