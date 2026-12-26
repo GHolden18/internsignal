@@ -176,6 +176,17 @@ const isCoop = j => /co-?op/i.test(j.title);
 const isIntern = j => /intern/i.test(j.title) || !isCoop(j);
 const term = j => { const m = j.title.match(/\b(summer|fall|spring|winter)\b/i); return m ? m[1][0].toUpperCase() + m[1].slice(1).toLowerCase() : ""; };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+// Words the search box looks through. Boards write "Austin, TX", so the full state name is added and "texas" finds it too.
+const plain = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const STATES = Object.fromEntries("AL Alabama,AK Alaska,AZ Arizona,AR Arkansas,CA California,CO Colorado,CT Connecticut,DE Delaware,DC Washington DC,FL Florida,GA Georgia,HI Hawaii,ID Idaho,IL Illinois,IN Indiana,IA Iowa,KS Kansas,KY Kentucky,LA Louisiana,ME Maine,MD Maryland,MA Massachusetts,MI Michigan,MN Minnesota,MS Mississippi,MO Missouri,MT Montana,NE Nebraska,NV Nevada,NH New Hampshire,NJ New Jersey,NM New Mexico,NY New York,NC North Carolina,ND North Dakota,OH Ohio,OK Oklahoma,OR Oregon,PA Pennsylvania,RI Rhode Island,SC South Carolina,SD South Dakota,TN Tennessee,TX Texas,UT Utah,VT Vermont,VA Virginia,WA Washington,WV West Virginia,WI Wisconsin,WY Wyoming".split(",").map(s => [s.slice(0, 2), s.slice(3)]));
+const CITY_STATE = Object.fromEntries(Object.entries({ CA: "san francisco,los angeles,san jose,san diego,santa clara,palo alto,mountain view,sunnyvale", TX: "austin,houston,dallas", NY: "new york,new york city,nyc", MA: "boston,cambridge", WA: "seattle", IL: "chicago", CO: "denver", GA: "atlanta", PA: "pittsburgh", MI: "detroit", AL: "huntsville" }).flatMap(([st, cities]) => cities.split(",").map(c => [c, st])));
+const states = loc => String(loc ?? "").split(/[;|/]| or /).map(place => { // the same rules as state_of in pages.py, for every place listed
+  const parts = place.replace(/\(.*?\)/g, "").split(",").map(p => p.trim()).filter(Boolean), last = parts.at(-1) || "";
+  if (last === "DE" && !/^(wilmington|newark|dover|new castle|middletown|lewes|georgetown|milford|seaford)$/i.test(parts[0])) return "Germany";
+  if (parts.length > 1 && /^(us|usa|united states( of america)?)$/i.test(last)) parts.pop();
+  else if (parts.length > 2) return ""; // "Bengaluru, KA, IN": the last part is a country
+  return STATES[parts.length > 1 ? parts[1].replace(/ (usa?|united states)$/i, "") : CITY_STATE[(parts[0] || "").toLowerCase()]] || "";
+}).join(" ");
 const seenAt = j => Date.parse(String(j.first_seen).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
 function ago(t) {
   const h = (Date.now() - t) / 36e5;
@@ -191,7 +202,7 @@ const places = rest => rest.length ? `<details class="places"><summary>${rest.le
 
 function render() {
   const roles = jobs.filter(j => (field ? j.fields.includes(field) : group === "All" || j.fields.some(f => GROUPS[group].includes(f))) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j)))
-    && (!words.length || words.every(w => `${j.title} ${j.company} ${j.location}`.toLowerCase().includes(w))));
+    && (!words.length || words.every(w => j.find.includes(w))));
   // One row per role: the same title at the same company in several places shares a row, newest first.
   const same = new Map();
   for (const j of roles) { const k = j.company + "|" + j.title.replace(/[–—]/g, "-").toLowerCase(); same.has(k) ? same.get(k).push(j) : same.set(k, [j]); }
@@ -213,11 +224,11 @@ function filters() {
   menu(); fld.onchange = () => { field = fld.value; shown = 25; render(); };
   box.onclick = e => { const k = e.target.dataset.k; if (!k) return; group = k; field = ""; menu(); shown = 25; box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k)); render(); }; // keeps keyboard focus on the button
 }
-document.getElementById("q").oninput = e => { words = e.target.value.toLowerCase().split(/\s+/).filter(Boolean); shown = 25; render(); };
+document.getElementById("q").oninput = e => { words = plain(e.target.value).split(/\s+/).filter(Boolean); shown = 25; render(); };
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
 fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  jobs = (d.jobs || []).map(j => ({ ...j, fields: Array.isArray(j.fields) ? j.fields : [] }));
+  jobs = (d.jobs || []).map(j => ({ ...j, fields: Array.isArray(j.fields) ? j.fields : [], find: plain(`${j.title} ${j.company} ${j.location} ${states(j.location)}`) }));
   jobs.sort((a, b) => seenAt(b) - seenAt(a));
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;

@@ -104,6 +104,7 @@ CITY_STATE = {  # big cities that boards often list without a state
     "new york": "NY", "new york city": "NY", "nyc": "NY", "boston": "MA", "cambridge": "MA", "seattle": "WA",
     "chicago": "IL", "denver": "CO", "atlanta": "GA", "pittsburgh": "PA", "detroit": "MI", "huntsville": "AL",
 }
+DELAWARE = {"wilmington", "newark", "dover", "new castle", "middletown", "lewes", "georgetown", "milford", "seaford"}
 NON_US = re.compile(r"\b(canada|united kingdom|uk|india|germany|france|singapore|japan|china|mexico|netherlands|"
                     r"ireland|australia|israel|poland|spain|italy|switzerland|sweden|korea|taiwan|vietnam|brazil)\b", re.I)
 
@@ -123,6 +124,8 @@ def state_of(j):
         return ""  # "Bengaluru, KA, IN": the last part is a country, and it isn't the US
     if len(parts) >= 2:
         p = parts[1]
+        if p == "DE" and parts[0].lower() not in DELAWARE:
+            return ""  # "Berlin, DE" is Germany
         if p.upper() in STATES and p.isupper():
             return p.upper()
         if p.lower() in STATE_BY_NAME:

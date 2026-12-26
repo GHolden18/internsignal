@@ -9,6 +9,9 @@
    "mechanical",
    "electrical",
    "software"
+  ],
+  "usual": [
+   "aerospace"
   ]
  },
  {
@@ -30,6 +33,9 @@
   "fields": [
    "aerospace",
    "mechanical"
+  ],
+  "usual": [
+   "aerospace"
   ]
  },
  {
@@ -70,6 +76,9 @@
   "fields": [
    "aerospace",
    "electrical"
+  ],
+  "usual": [
+   "aerospace"
   ]
  },
  {
@@ -218,6 +227,9 @@
   "fields": [
    "nuclear",
    "mechanical"
+  ],
+  "usual": [
+   "nuclear"
   ]
  },
  {
@@ -456,6 +468,9 @@
    "aerospace",
    "electrical",
    "software"
+  ],
+  "usual": [
+   "aerospace"
   ]
  },
  {
@@ -1676,7 +1691,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "business"
+  ]
  },
  {
   "key": "acog",
@@ -3275,7 +3293,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "marketing",
+   "law"
+  ]
  },
  {
   "key": "bti36021",
@@ -4450,7 +4472,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "aerospace"
+  ]
  },
  {
   "key": "cpisecurity",
@@ -4562,7 +4587,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "media",
+   "design"
+  ]
  },
  {
   "key": "cscgeneration2",
@@ -4893,7 +4922,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "hospitality"
+  ]
  },
  {
   "key": "devtechnology",
@@ -5215,7 +5247,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "education"
+  ]
  },
  {
   "key": "esource",
@@ -5236,7 +5271,10 @@
    "electrical",
    "mechanical"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "aerospace"
+  ]
  },
  {
   "key": "earnin",
@@ -6079,7 +6117,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "business",
+   "law"
+  ]
  },
  {
   "key": "fieldai",
@@ -6593,7 +6635,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "gallup",
@@ -7115,7 +7160,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "grailbio",
@@ -7573,16 +7621,6 @@
   "every": 5
  },
  {
-  "key": "282fac215bf24821b2e2c3b80daa375d",
-  "name": "Helsing",
-  "ats": "ashby",
-  "slug": "282fac21-5bf2-4821-b2e2-c3b80daa375d",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "hermeus",
   "name": "Hermeus",
   "ats": "lever",
@@ -7714,7 +7752,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "hiverge",
@@ -8077,7 +8118,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "iconiqhandshake",
@@ -8210,7 +8254,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "health",
+   "marketing"
+  ]
  },
  {
   "key": "imprint",
@@ -9185,7 +9233,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "education"
+  ]
  },
  {
   "key": "leantechniques",
@@ -9853,7 +9904,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "civil"
+  ]
  },
  {
   "key": "mcmastercarr",
@@ -11456,7 +11510,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "education"
+  ]
  },
  {
   "key": "opentable",
@@ -12626,7 +12683,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "business",
+   "marketing"
+  ]
  },
  {
   "key": "prosper",
@@ -12847,7 +12908,10 @@
    "electrical",
    "mechanical"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "queracomputinginc",
@@ -12859,7 +12923,10 @@
    "mechanical",
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "science"
+  ]
  },
  {
   "key": "questanalytics",
@@ -13003,7 +13070,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "ramp",
@@ -13907,7 +13977,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "schoolmint",
@@ -14944,7 +15017,10 @@
    "mechanical",
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "aerospace"
+  ]
  },
  {
   "key": "stateaffairs",
@@ -15298,7 +15374,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "engineering"
+  ]
  },
  {
   "key": "tacit",
@@ -15697,7 +15776,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "aerospace"
+  ]
  },
  {
   "key": "themjcos",
@@ -15822,7 +15904,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "business",
+   "finance"
+  ]
  },
  {
   "key": "tandh",
@@ -16630,7 +16716,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "viamrobotics",
@@ -17152,7 +17241,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "civil"
+  ]
  },
  {
   "key": "workshop",
@@ -17611,7 +17703,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "media",
+   "design"
+  ]
  },
  {
   "key": "nbcuniversal3",
@@ -17621,7 +17717,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "media",
+   "design"
+  ]
  },
  {
   "key": "boschgroup",
@@ -17766,7 +17866,10 @@
    "mechanical",
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "science"
+  ]
  },
  {
   "key": "wabtec",
@@ -18634,7 +18737,11 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "marketing",
+   "health"
+  ]
  },
  {
   "key": "ukatomicenergyauthority",
@@ -20519,7 +20626,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "geoprobe",
@@ -20559,7 +20669,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "engineering"
+  ]
  },
  {
   "key": "trexquant",
@@ -21267,7 +21380,10 @@
    "electrical",
    "mechanical"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "engineering"
+  ]
  },
  {
   "key": "aerones",
@@ -22060,6 +22176,9 @@
    "aerospace",
    "electrical",
    "software"
+  ],
+  "usual": [
+   "aerospace"
   ]
  },
  {
@@ -22113,6 +22232,9 @@
    "mechanical",
    "electrical",
    "energy"
+  ],
+  "usual": [
+   "engineering"
   ]
  },
  {
@@ -23829,7 +23951,10 @@
    "law",
    "marketing"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "media"
+  ]
  },
  {
   "key": "democracyforward",
@@ -24123,7 +24248,10 @@
    "environment",
    "industrial"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "civil"
+  ]
  },
  {
   "key": "khaite",
@@ -24416,7 +24544,11 @@
    "design",
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "media",
+   "design"
+  ]
  },
  {
   "key": "mboothcommunications",
@@ -24499,6 +24631,48 @@
   ],
   "usual": [
    "media"
+  ],
+  "every": 5
+ },
+ {
+  "key": "calicolabs",
+  "name": "Calico",
+  "ats": "greenhouse",
+  "slug": "calicolabs",
+  "fields": [
+   "science",
+   "health"
+  ],
+  "usual": [
+   "science"
+  ],
+  "every": 5
+ },
+ {
+  "key": "clintonfoundation",
+  "name": "Clinton Foundation",
+  "ats": "greenhouse",
+  "slug": "clintonfoundation",
+  "fields": [
+   "education",
+   "law"
+  ],
+  "usual": [
+   "education"
+  ],
+  "every": 5
+ },
+ {
+  "key": "revolutionmedicines",
+  "name": "Revolution Medicines",
+  "ats": "greenhouse",
+  "slug": "revolutionmedicines",
+  "fields": [
+   "science",
+   "health"
+  ],
+  "usual": [
+   "science"
   ],
   "every": 5
  }
