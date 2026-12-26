@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:16Z",
+ "updated": "2026-12-26T13:34Z",
  "tracked": 2358,
  "jobs": [
   {
@@ -41140,21 +41140,6 @@
    "ck": "bobyard",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-10-05T00:00Z"
-  },
-  {
-   "id": "ab:exponential:8e3653a1-c168-4926-ac21-9f2c6e2d7074",
-   "title": "Research Intern - AI Security",
-   "location": "Tübingen",
-   "url": "https://jobs.ashbyhq.com/exponential/8e3653a1-c168-4926-ac21-9f2c6e2d7074",
-   "posted": "2026-10-05",
-   "posted_at": "2026-10-05T13:14:40.523+00:00",
-   "company": "Exponential Security Labs",
-   "ck": "exponential",
-   "fields": [
-    "software",
-    "science"
    ],
    "first_seen": "2026-10-05T00:00Z"
   },
