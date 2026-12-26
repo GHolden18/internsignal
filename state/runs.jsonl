@@ -594,3 +594,4 @@
 {"at": "2026-12-26T02:15Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-26T03:15Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["cwillus"]}}}
 {"at": "2026-12-26T04:15Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
+{"at": "2026-12-26T05:15Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["282fac215bf24821b2e2c3b80daa375d"]}, "workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
