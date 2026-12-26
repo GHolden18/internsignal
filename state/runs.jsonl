@@ -614,3 +614,4 @@
 {"at": "2026-12-26T18:31Z", "companies_ok": 10, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["sliprobotics"]}}}
 {"at": "2026-12-26T19:31Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["willisaviation"]}}}
 {"at": "2026-12-26T20:31Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["espace"]}, "lever: TimeoutError": {"n": 1, "keys": ["cfsenergy"]}, "workable: HTTP 429": {"n": 1, "keys": ["trexquant"]}}}
+{"at": "2026-12-26T21:31Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["sei"]}}}
