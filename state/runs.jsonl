@@ -647,3 +647,4 @@
 {"at": "2026-12-27T20:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
 {"at": "2026-12-27T21:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
 {"at": "2026-12-27T22:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["genetecinc"]}}}
+{"at": "2026-12-27T23:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
