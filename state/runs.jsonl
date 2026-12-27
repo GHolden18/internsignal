@@ -645,3 +645,4 @@
 {"at": "2026-12-27T19:21Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["theshipyard"]}}}
 {"at": "2026-12-27T19:49Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-27T20:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
+{"at": "2026-12-27T21:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
