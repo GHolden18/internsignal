@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:20Z",
+ "updated": "2026-12-27T07:25Z",
  "tracked": 2360,
  "jobs": [
   {
@@ -7282,6 +7282,20 @@
    "fields": [
     "software",
     "data"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
+   "id": "ab:zuru:201a1786-d630-4fcc-9cf9-2915dd670b48",
+   "title": "Expression of Interest - ZURU Internships 2027/2028",
+   "location": "Auckland | New Zealand",
+   "url": "https://jobs.ashbyhq.com/zuru/201a1786-d630-4fcc-9cf9-2915dd670b48",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15T23:22:40.588+00:00",
+   "company": "Zuru",
+   "ck": "zuru",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-15T00:00Z"
   },
