@@ -1877,7 +1877,6 @@ gh:lyft:8802332002
 gh:lyft:8817900002
 gh:lyft:8817930002
 gh:lyft:8817974002
-gh:lyft:8843341002
 gh:lyft:8862215002
 gh:machindustries:4397035009
 gh:machindustries:4420611009

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:21Z",
+ "updated": "2026-12-27T19:49Z",
  "tracked": 2360,
  "jobs": [
   {
@@ -44054,20 +44054,6 @@
    "fields": [
     "software",
     "data",
-    "science"
-   ],
-   "first_seen": "2026-09-28T00:00Z"
-  },
-  {
-   "id": "gh:lyft:8843341002",
-   "title": "Applied Scientist Intern, PhD (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-   "posted": "2026-09-28",
-   "posted_at": "2026-09-28T17:44:14-04:00",
-   "company": "Lyft",
-   "ck": "lyft",
-   "fields": [
     "science"
    ],
    "first_seen": "2026-09-28T00:00Z"
