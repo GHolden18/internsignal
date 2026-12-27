@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T17:11Z",
+ "updated": "2026-12-27T17:16Z",
  "tracked": 2360,
  "jobs": [
+  {
+   "id": "ab:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+   "title": "Product Engineer Intern, Mobile",
+   "location": "United States",
+   "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
+   "posted": "2026-12-27",
+   "posted_at": "2026-12-27T17:14:40.276+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-27T17:16Z"
+  },
   {
    "id": "gh:clear:8501848",
    "title": "Engineering Intern",

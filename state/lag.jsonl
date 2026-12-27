@@ -304,3 +304,4 @@
 {"id": "gh:clear:8507034", "company": "CLEAR", "title": "Product Intern, C1", "posted_at": "2026-12-26T23:13:31-05:00", "first_seen": "2026-12-27T04:15Z", "lag_min": 1, "suspect": false}
 {"id": "gh:clear:8507148", "company": "CLEAR", "title": "Product Intern, Travel", "posted_at": "2026-12-26T23:14:07-05:00", "first_seen": "2026-12-27T04:15Z", "lag_min": 1, "suspect": false}
 {"id": "gh:clear:8501848", "company": "CLEAR", "title": "Engineering Intern", "posted_at": "2026-12-26T23:17:15-05:00", "first_seen": "2026-12-27T04:20Z", "lag_min": 3, "suspect": false}
+{"id": "ab:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a", "company": "Clera", "title": "Product Engineer Intern, Mobile", "posted_at": "2026-12-27T17:14:40.276+00:00", "first_seen": "2026-12-27T17:16Z", "lag_min": 1, "suspect": false}
