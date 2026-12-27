@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:25Z",
+ "updated": "2026-12-27T08:02Z",
  "tracked": 2360,
  "jobs": [
   {
@@ -49142,6 +49142,20 @@
    "fields": [
     "business",
     "science"
+   ],
+   "first_seen": "2026-09-14T00:00Z"
+  },
+  {
+   "id": "sr:TTP1:744000149301389",
+   "title": "Year In Industry Placement - Electronic Engineering Consultant - 2027",
+   "location": "Melbourn, England, GB",
+   "url": "https://jobs.smartrecruiters.com/TTP1/744000149301389",
+   "posted": "2026-09-14",
+   "posted_at": "2026-09-14T10:55:57.618Z",
+   "company": "TTP",
+   "ck": "ttp1",
+   "fields": [
+    "electrical"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },

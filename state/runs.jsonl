@@ -628,3 +628,4 @@
 {"at": "2026-12-27T06:20Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bestexresearch"]}}}
 {"at": "2026-12-27T07:20Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rmfengineeringinc"]}}}
 {"at": "2026-12-27T07:25Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["avksegukltd"]}}}
+{"at": "2026-12-27T08:02Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
