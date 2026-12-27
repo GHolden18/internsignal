@@ -116,7 +116,7 @@ def fetch_greenhouse(c):
     for j in d.get("jobs", []):
         yield {
             "id": f"gh:{c['slug']}:{j['id']}",
-            "title": re.sub(r"^copy of ", "", j.get("title", "").strip(), flags=re.I),  # left over when a recruiter duplicates a job
+            "title": j.get("title", "").strip(),
             "location": (j.get("location") or {}).get("name", ""),
             "url": j.get("absolute_url", ""),
             "posted": (j.get("first_published") or j.get("updated_at") or "")[:10],
@@ -303,6 +303,11 @@ def speed_summary(lag_path, days=30):
     }
 
 
+def clean_title(title):
+    """Drops doubled spaces and the "Copy of" left over when a recruiter duplicates a job."""
+    return re.sub(r"^(?:copy of )+", "", " ".join(title.split()), flags=re.I)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seed", action="store_true", help="record everything as seen, alert nothing")
@@ -418,6 +423,8 @@ def main():
             open_now.extend(carried.get(c["key"], []))
             continue
         last_at[c["key"]] = t_now
+        for p in postings:
+            p["title"] = clean_title(p["title"])
         interns = [p for p in postings if is_intern(p["title"])]
         report.append(f"ok   {c['name']}: {len(postings)} postings, {len(interns)} intern")
         for p in interns:
@@ -454,6 +461,9 @@ def main():
         scanned.add(c["key"])
 
     usual = {c["key"]: c.get("usual", ()) for c in companies}
+    names = {c["key"]: c["name"] for c in companies}
+    for p in open_now:  # carried-over postings get the current title clean-up and company names too
+        p["title"], p["company"] = clean_title(p["title"]), names.get(p.get("ck"), p["company"])
     open_now = [p for p in open_now if is_intern(p["title"])]  # carried-over postings get the current rules too
     for p in open_now:
         p["fields"] = tag_fields(p["title"], usual.get(p.get("ck"), ()))
