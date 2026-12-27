@@ -638,3 +638,4 @@
 {"at": "2026-12-27T15:03Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["veeva"]}, "workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
 {"at": "2026-12-27T16:03Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["aetossystemsinc"]}}}
 {"at": "2026-12-27T17:03Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["longshotsystemsltd"]}}}
+{"at": "2026-12-27T17:11Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
