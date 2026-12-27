@@ -6,14 +6,14 @@ As of Dec 27, 2026: 4,445 internships and co-ops open at 840 companies.
 
 ## Open internships by field
 - [Software and computing internships](https://internsignal.com/internships/field/software/): 1,066 open
-- [Business and operations internships](https://internsignal.com/internships/field/business/): 504 open
-- [Science and research internships](https://internsignal.com/internships/field/science/): 467 open
+- [Business and operations internships](https://internsignal.com/internships/field/business/): 503 open
+- [Science and research internships](https://internsignal.com/internships/field/science/): 466 open
 - [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 385 open
 - [Data and analytics internships](https://internsignal.com/internships/field/data/): 354 open
 - [Finance and accounting internships](https://internsignal.com/internships/field/finance/): 342 open
 - [Civil engineering internships](https://internsignal.com/internships/field/civil/): 294 open
-- [Marketing and communications internships](https://internsignal.com/internships/field/marketing/): 277 open
-- [General engineering internships](https://internsignal.com/internships/field/engineering/): 267 open
+- [Marketing and communications internships](https://internsignal.com/internships/field/marketing/): 278 open
+- [General engineering internships](https://internsignal.com/internships/field/engineering/): 268 open
 - [Electrical engineering internships](https://internsignal.com/internships/field/electrical/): 248 open
 - [Design and creative internships](https://internsignal.com/internships/field/design/): 207 open
 - [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 171 open
