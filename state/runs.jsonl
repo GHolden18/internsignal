@@ -635,3 +635,4 @@
 {"at": "2026-12-27T12:03Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-27T13:03Z", "companies_ok": 1, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["digitalcontrol"]}}}
 {"at": "2026-12-27T14:03Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["paxtonaccess"]}}}
+{"at": "2026-12-27T15:03Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["veeva"]}, "workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
