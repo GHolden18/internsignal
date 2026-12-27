@@ -626,3 +626,4 @@
 {"at": "2026-12-27T04:20Z", "companies_ok": 9, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vortexa"]}}}
 {"at": "2026-12-27T05:20Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["eagleseven"]}}}
 {"at": "2026-12-27T06:20Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bestexresearch"]}}}
+{"at": "2026-12-27T07:20Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rmfengineeringinc"]}}}
