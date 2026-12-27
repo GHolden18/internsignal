@@ -619,3 +619,4 @@
 {"at": "2026-12-26T23:16Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"greenhouse: TimeoutError": {"n": 1, "keys": ["spacex"]}, "workable: HTTP 429": {"n": 1, "keys": ["bipventures"]}}}
 {"at": "2026-12-27T00:16Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
 {"at": "2026-12-27T01:16Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["navionsl"]}}}
+{"at": "2026-12-27T02:16Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ageo"]}}}
