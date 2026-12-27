@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-27T04:15Z",
+ "updated": "2026-12-27T04:20Z",
  "tracked": 2360,
  "jobs": [
+  {
+   "id": "gh:clear:8501848",
+   "title": "Engineering Intern",
+   "location": "New York, NY, United States ",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T23:17:15-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-27T04:20Z"
+  },
   {
    "id": "gh:clear:8507034",
    "title": "Product Intern, C1",
