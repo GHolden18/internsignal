@@ -631,3 +631,4 @@
 {"at": "2026-12-27T08:02Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
 {"at": "2026-12-27T09:02Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-27T10:02Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["jccgreaterboston"]}}}
+{"at": "2026-12-27T11:02Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["sila", "wovenbytoyota"]}, "workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
