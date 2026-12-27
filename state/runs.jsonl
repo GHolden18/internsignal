@@ -634,3 +634,4 @@
 {"at": "2026-12-27T11:02Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["sila", "wovenbytoyota"]}, "workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
 {"at": "2026-12-27T12:03Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-27T13:03Z", "companies_ok": 1, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["digitalcontrol"]}}}
+{"at": "2026-12-27T14:03Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["paxtonaccess"]}}}
