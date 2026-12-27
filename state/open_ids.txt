@@ -1060,6 +1060,14 @@ gh:charlesriverassociates:8413002
 gh:charlesriverassociates:8416829
 gh:charlesriverassociates:8420886
 gh:clarityinnovates:5327575007
+gh:clear:8506270
+gh:clear:8506272
+gh:clear:8506274
+gh:clear:8506276
+gh:clear:8506278
+gh:clear:8507032
+gh:clear:8507036
+gh:clear:8507392
 gh:clenera:5320504007
 gh:clintonfoundation:8004001003
 gh:clintonfoundation:8004013003

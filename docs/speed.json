@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 276,
+ "postings_measured": 284,
  "median_min": 4,
- "p90_min": 703,
- "within_60_min_pct": 68,
+ "p90_min": 678,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -24,6 +24,7 @@
   "Bosch": 215,
   "Boskalis": 3,
   "Braze": 4,
+  "CLEAR": 3,
   "Celonis": 2,
   "Centerfield": 0,
   "Clera": 2,
@@ -114,5 +115,5 @@
   "Woven": 854,
   "stow Group": 720
  },
- "updated": "2026-12-27T02:16Z"
+ "updated": "2026-12-27T02:20Z"
 }

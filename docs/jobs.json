@@ -1,7 +1,123 @@
 {
- "updated": "2026-12-27T02:16Z",
+ "updated": "2026-12-27T02:20Z",
  "tracked": 2360,
  "jobs": [
+  {
+   "id": "gh:clear:8506274",
+   "title": "Brand Protection & Security Intelligence Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8506274",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:18:10-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "marketing",
+    "law"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8507032",
+   "title": "Channel Partnerships MBA Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507032",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:18:26-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8506272",
+   "title": "Content & Creative Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8506272",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:16:41-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8507036",
+   "title": "Conversational AI & Member Experience Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:17:53-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "software",
+    "sales"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8506276",
+   "title": "Marketing Project Coordinator Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8506276",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:17:18-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "business",
+    "marketing"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8506270",
+   "title": "Revenue Enablement Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8506270",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:16:52-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "sales"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8507392",
+   "title": "Revenue Operations Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507392",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:17:02-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "business",
+    "sales"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
+  {
+   "id": "gh:clear:8506278",
+   "title": "Strategic Operations Intern",
+   "location": "New York, New York, United States",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8506278",
+   "posted": "2026-12-26",
+   "posted_at": "2026-12-26T21:17:34-05:00",
+   "company": "CLEAR",
+   "ck": "clear",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-27T02:20Z"
+  },
   {
    "id": "sr:Wabtec:3743990017617316",
    "title": "Intern",
