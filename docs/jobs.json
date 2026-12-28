@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T23:08Z",
+ "updated": "2026-12-28T23:18Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "gh:formlabs:8517789",
+   "title": "Social Media Producer Intern (Summer 2027)",
+   "location": "Somerville, MA",
+   "url": "https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T18:17:11-05:00",
+   "company": "Formlabs",
+   "ck": "formlabs",
+   "fields": [
+    "marketing",
+    "media"
+   ],
+   "first_seen": "2026-12-28T23:18Z"
+  },
   {
    "id": "lv:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
    "title": "Data Center AI and Software Development Intern",
