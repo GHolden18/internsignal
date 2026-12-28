@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:08Z",
+ "updated": "2026-12-28T14:16Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -3556,7 +3556,7 @@
   },
   {
    "id": "gh:bgeinc:5515449008",
-   "title": "DALLAS - Transportation, Internship",
+   "title": "DALLAS - Structural Engineering - Transportation, Internship",
    "location": "2200 Ross Ave, Suite 2550, Dallas, TX 75201",
    "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5515449008",
    "posted": "2026-12-18",
@@ -3984,7 +3984,7 @@
   },
   {
    "id": "gh:bgeinc:5514966008",
-   "title": "TAMPA - Transportation, Internship",
+   "title": "TAMPA - Roadway Transportation, Internship",
    "location": "5426 Bay Center Dr., Suite 100, Tampa, Florida 33609",
    "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5514966008",
    "posted": "2026-12-18",
@@ -45709,20 +45709,6 @@
    "ck": "basepower",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-09-23T00:00Z"
-  },
-  {
-   "id": "gh:bgeinc:5371249008",
-   "title": "North Austin - Construction Management, Internship",
-   "location": "101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728",
-   "url": "https://job-boards.greenhouse.io/bgeinc/jobs/5371249008",
-   "posted": "2026-09-23",
-   "posted_at": "2026-09-23T08:22:55-04:00",
-   "company": "BGE",
-   "ck": "bgeinc",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-09-23T00:00Z"
   },
