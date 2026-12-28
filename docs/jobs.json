@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:58Z",
+ "updated": "2026-12-28T18:06Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -623,20 +623,6 @@
     "health"
    ],
    "first_seen": "2026-12-24T17:37Z"
-  },
-  {
-   "id": "ab:clera:31c994f1-1661-4147-a742-8b78ee0aeaad",
-   "title": "Founder Associate Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/31c994f1-1661-4147-a742-8b78ee0aeaad",
-   "posted": "2026-12-24",
-   "posted_at": "2026-12-24T17:03:59.182+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-24T17:06Z"
   },
   {
    "id": "sr:Socotec:744000168909285",

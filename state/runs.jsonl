@@ -700,3 +700,4 @@
 {"at": "2026-12-28T17:48Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["wearesocial1"]}}}
 {"at": "2026-12-28T17:52Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
 {"at": "2026-12-28T17:58Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vectoratomic"]}}}
+{"at": "2026-12-28T18:06Z", "companies_ok": 23, "companies_failed": 2, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["arcteryxcom"]}, "workable: HTTP 429": {"n": 1, "keys": ["porscheretailgroup"]}}}
