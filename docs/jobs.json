@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:27Z",
+ "updated": "2026-12-28T04:22Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -44192,20 +44192,6 @@
    "first_seen": "2026-09-28T00:00Z"
   },
   {
-   "id": "gh:lyft:8802222002",
-   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
-   "location": "Toronto, Canada",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
-   "posted": "2026-09-28",
-   "posted_at": "2026-09-28T17:33:25-04:00",
-   "company": "Lyft",
-   "ck": "lyft",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-28T00:00Z"
-  },
-  {
    "id": "gh:lyft:8817930002",
    "title": "Industrialization Engineer Intern (Summer 2027)",
    "location": "Longueuil, Canada",
@@ -49493,12 +49479,12 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "gh:lyft:8767723002",
+   "id": "gh:lyft:8796124002",
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "location": "San Francisco, CA",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+   "location": "New York, NY",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
    "posted": "2026-09-11",
-   "posted_at": "2026-09-11T12:47:05-04:00",
+   "posted_at": "2026-09-11T12:47:07-04:00",
    "company": "Lyft",
    "ck": "lyft",
    "fields": [
@@ -49509,12 +49495,12 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "gh:lyft:8796124002",
+   "id": "gh:lyft:8767723002",
    "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-   "location": "New York, NY",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+   "location": "San Francisco, CA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
    "posted": "2026-09-11",
-   "posted_at": "2026-09-11T12:47:07-04:00",
+   "posted_at": "2026-09-11T12:47:05-04:00",
    "company": "Lyft",
    "ck": "lyft",
    "fields": [
