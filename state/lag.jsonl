@@ -312,3 +312,4 @@
 {"id": "sr:BoschGroup:744000168893289", "company": "Bosch", "title": "Digital Projects & Analytics Intern", "posted_at": "2026-12-24T12:53:18.821Z", "first_seen": "2026-12-28T02:30Z", "lag_min": 5137, "suspect": true}
 {"id": "sr:BoschGroup:744000168869530", "company": "Bosch", "title": "Supplier Quality Assurance Intern", "posted_at": "2026-12-24T09:22:55.269Z", "first_seen": "2026-12-28T02:30Z", "lag_min": 5347, "suspect": true}
 {"id": "sr:BoschGroup:744000168853259", "company": "Bosch", "title": "[Internship] Digital Engagement & Operations Assistant Intern", "posted_at": "2026-12-24T04:04:08.409Z", "first_seen": "2026-12-28T02:30Z", "lag_min": 5666, "suspect": true}
+{"id": "lv:woven-by-toyota:e2af2a7e-84af-4805-8813-ac94af948f45", "company": "Woven", "title": "ML Engineer, Offboard ML Behavior (FY27 Internship)", "posted_at": "2026-12-25T01:17:34.360000+00:00", "first_seen": "2026-12-28T03:22Z", "lag_min": 4444, "suspect": true}
