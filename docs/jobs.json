@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T16:40Z",
+ "updated": "2026-12-28T16:42Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "gh:hydritechemicalco:8517533",
+   "title": "Technical Sales Intern",
+   "location": "Cleveland, OH",
+   "url": "https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T11:38:51-05:00",
+   "company": "Hydrite",
+   "ck": "hydritechemicalco",
+   "fields": [
+    "sales"
+   ],
+   "first_seen": "2026-12-28T16:42Z"
+  },
   {
    "id": "gh:fccincinnati:8243928003",
    "title": "Performance Analyst Intern",

@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 299,
+ "postings_measured": 300,
  "median_min": 4,
  "p90_min": 720,
  "within_60_min_pct": 69,
@@ -58,6 +58,7 @@
   "Heron Power": 3,
   "Hudson Pacific Properties": 2,
   "Human Computer Lab": 1,
+  "Hydrite": 3,
   "Intuitive Surgical": 1592,
   "Kensington": 4,
   "Kepler Communications": 2,
@@ -117,5 +118,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T16:40Z"
+ "updated": "2026-12-28T16:42Z"
 }
