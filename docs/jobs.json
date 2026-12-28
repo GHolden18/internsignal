@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:00Z",
+ "updated": "2026-12-28T12:23Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -31662,20 +31662,6 @@
    "ck": "acluinternships",
    "fields": [
     "law"
-   ],
-   "first_seen": "2026-11-05T00:00Z"
-  },
-  {
-   "id": "ab:alta-ares:1b5bbaef-5f12-4844-b9a3-e4ee826fa454",
-   "title": "ML Engineer - Internship",
-   "location": "Paris",
-   "url": "https://jobs.ashbyhq.com/alta-ares/1b5bbaef-5f12-4844-b9a3-e4ee826fa454",
-   "posted": "2026-11-05",
-   "posted_at": "2026-11-05T15:37:57.900+00:00",
-   "company": "Alta Ares",
-   "ck": "altaares",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
