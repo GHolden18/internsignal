@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:16Z",
+ "updated": "2026-12-28T14:33Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -16979,22 +16979,6 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:olsson:5499141008",
-   "title": "Student Internship - Environmental Sciences",
-   "location": "Denver, CO",
-   "url": "https://job-boards.greenhouse.io/olsson/jobs/5499141008",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T12:53:23-05:00",
-   "company": "Olsson",
-   "ck": "olsson",
-   "fields": [
-    "civil",
-    "science",
-    "environment"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
    "id": "gh:andurilindustries:5313298007",
    "title": "2027 Optical Engineer Intern",
    "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
@@ -33028,12 +33012,12 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
-   "id": "gh:olsson:5473398008",
+   "id": "gh:olsson:5473405008",
    "title": "Student Internship - Construction Materials Testing",
-   "location": "Lincoln, NE",
-   "url": "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
+   "location": "La Vista, NE; Omaha, NE",
+   "url": "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
    "posted": "2026-11-04",
-   "posted_at": "2026-11-04T14:21:25-05:00",
+   "posted_at": "2026-11-04T14:24:21-05:00",
    "company": "Olsson",
    "ck": "olsson",
    "fields": [
@@ -33044,12 +33028,12 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
-   "id": "gh:olsson:5473405008",
+   "id": "gh:olsson:5473398008",
    "title": "Student Internship - Construction Materials Testing",
-   "location": "La Vista, NE; Omaha, NE",
-   "url": "https://job-boards.greenhouse.io/olsson/jobs/5473405008",
+   "location": "Lincoln, NE",
+   "url": "https://job-boards.greenhouse.io/olsson/jobs/5473398008",
    "posted": "2026-11-04",
-   "posted_at": "2026-11-04T14:24:21-05:00",
+   "posted_at": "2026-11-04T14:21:25-05:00",
    "company": "Olsson",
    "ck": "olsson",
    "fields": [
