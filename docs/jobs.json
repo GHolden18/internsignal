@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:29Z",
+ "updated": "2026-12-28T19:30Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -51551,20 +51551,6 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177291",
-   "title": "Electrical Engineer Summer Intern",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177291",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T12:11:28-04:00",
-   "company": "Syska Hennessy Group",
-   "ck": "syskahennessy",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
    "id": "gh:syskahennessy:8177537",
    "title": "Electrical Engineer Summer Intern",
    "location": "Boston, MA",
@@ -51585,6 +51571,20 @@
    "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177987",
    "posted": "2026-09-08",
    "posted_at": "2026-09-08T11:42:38-04:00",
+   "company": "Syska Hennessy Group",
+   "ck": "syskahennessy",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-09-08T00:00Z"
+  },
+  {
+   "id": "gh:syskahennessy:8177291",
+   "title": "Electrical Engineer Summer Intern",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177291",
+   "posted": "2026-09-08",
+   "posted_at": "2026-09-08T12:11:28-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
@@ -51663,20 +51663,6 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177276",
-   "title": "Mechanical Engineer Summer Intern",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177276",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T12:12:04-04:00",
-   "company": "Syska Hennessy Group",
-   "ck": "syskahennessy",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
    "id": "gh:syskahennessy:8177511",
    "title": "Mechanical Engineer Summer Intern",
    "location": "Dallas, TX",
@@ -51691,16 +51677,16 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8175610",
-   "title": "Plumbing Engineering Summer Intern",
-   "location": "Los Angeles, CA",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175610",
+   "id": "gh:syskahennessy:8177276",
+   "title": "Mechanical Engineer Summer Intern",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177276",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:53:48-04:00",
+   "posted_at": "2026-09-08T12:12:04-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "engineering"
+    "mechanical"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
