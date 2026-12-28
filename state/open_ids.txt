@@ -1833,9 +1833,6 @@ gh:lincolninternational:8024097
 gh:lincolninternational:8106841
 gh:lincolninternational:8255813
 gh:lincolninternational:8293683
-gh:lincolninternational:8348465
-gh:lincolninternational:8348492
-gh:lincolninternational:8348513
 gh:lincolninternational:8506359
 gh:lincolninternational:8508833
 gh:lucidmotors:5290756007

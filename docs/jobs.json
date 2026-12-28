@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:50Z",
+ "updated": "2026-12-28T14:56Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -33446,48 +33446,6 @@
    "ck": "auterion",
    "fields": [
     "aerospace"
-   ],
-   "first_seen": "2026-11-03T00:00Z"
-  },
-  {
-   "id": "gh:lincolninternational:8348492",
-   "title": "2028 Summer Analyst Intern | CAG",
-   "location": "Chicago, IL; New York, NY; Los Angeles, CA",
-   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8348492",
-   "posted": "2026-11-03",
-   "posted_at": "2026-11-03T09:23:52-05:00",
-   "company": "Lincoln International",
-   "ck": "lincolninternational",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-11-03T00:00Z"
-  },
-  {
-   "id": "gh:lincolninternational:8348465",
-   "title": "2028 Summer Analyst Intern | M&A",
-   "location": "Chicago, IL; New York, NY; Los Angeles, CA; San Francisco, CA; Richmond, VA; Dallas, TX",
-   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8348465",
-   "posted": "2026-11-03",
-   "posted_at": "2026-11-03T09:22:17-05:00",
-   "company": "Lincoln International",
-   "ck": "lincolninternational",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-11-03T00:00Z"
-  },
-  {
-   "id": "gh:lincolninternational:8348513",
-   "title": "2028 Summer Analyst Intern | PFA",
-   "location": "New York, NY",
-   "url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8348513",
-   "posted": "2026-11-03",
-   "posted_at": "2026-11-03T09:26:40-05:00",
-   "company": "Lincoln International",
-   "ck": "lincolninternational",
-   "fields": [
-    "finance"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
