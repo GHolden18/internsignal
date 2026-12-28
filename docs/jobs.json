@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:21Z",
+ "updated": "2026-12-28T19:24Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -55067,20 +55067,6 @@
    "ck": "zipline",
    "fields": [
     "education"
-   ],
-   "first_seen": "2026-08-18T00:00Z"
-  },
-  {
-   "id": "gh:flyzipline:7891152003",
-   "title": "Global Supply Management Intern (Summer 2027)",
-   "location": "South San Francisco, California, USA",
-   "url": "https://www.zipline.com/open-roles/7891152003?gh_jid=7891152003",
-   "posted": "2026-08-18",
-   "posted_at": "2026-08-18T11:50:54-04:00",
-   "company": "Zipline",
-   "ck": "zipline",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-08-18T00:00Z"
   },
