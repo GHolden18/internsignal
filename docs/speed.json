@@ -1,7 +1,7 @@
 {
  "window_days": 30,
- "postings_measured": 306,
- "median_min": 4,
+ "postings_measured": 307,
+ "median_min": 3,
  "p90_min": 703,
  "within_60_min_pct": 69,
  "by_company_median_min": {
@@ -31,6 +31,7 @@
   "Cloudflare": 0,
   "Coalition": 0,
   "Collaborative Robotics": 5,
+  "Cologix": 2,
   "Commonwealth Fusion Systems": 0,
   "Comstock Companies": 2,
   "Continental": 829,
@@ -123,5 +124,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T20:28Z"
+ "updated": "2026-12-28T20:38Z"
 }

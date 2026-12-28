@@ -713,3 +713,4 @@
 {"at": "2026-12-28T19:29Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
 {"at": "2026-12-28T19:30Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"ashby: URLError": {"n": 1, "keys": ["abakaai"]}, "workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-28T20:28Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["matternet"]}}}
+{"at": "2026-12-28T20:38Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
