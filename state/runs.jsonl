@@ -659,3 +659,4 @@
 {"at": "2026-12-28T06:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["szns"]}}}
 {"at": "2026-12-28T07:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
 {"at": "2026-12-28T08:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["alexanderdennis"]}}}
+{"at": "2026-12-28T09:00Z", "companies_ok": 10, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["xodusgroup"]}}}

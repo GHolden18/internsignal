@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T08:23Z",
+ "updated": "2026-12-28T09:00Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "sr:BoschGroup:744000169084239",
+   "title": "[Bosch HcP – Internship] Production Intern",
+   "location": "An Phuoc Commune, VN",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169084239",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T07:48:47.387Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-28T09:00Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000169079849",
+   "title": "Workshop Intern (Balikpapan)",
+   "location": "Balikpapan, ID",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169079849",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T07:14:44.302Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-28T09:00Z"
+  },
   {
    "id": "lv:woven-by-toyota:75a328dd-3cc4-4fd9-ac35-d5cd2cfa5ad8",
    "title": "Data Engineer, Data and Model Enablement (FY27 Internship)",
@@ -6372,20 +6400,6 @@
    "ck": "boschgroup",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000167369139",
-   "title": "Tax Admin Intern (VAT)",
-   "location": "South Jakarta, DKI Jakarta, ID",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167369139",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T07:31:32.832Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "finance"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -17757,20 +17771,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000164525060",
-   "title": "Technical Sales Internship",
-   "location": "Torino, Piemonte, IT",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164525060",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T10:36:19.322Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "sales"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "sr:Solidigm:744000164654760",
    "title": "Competitive Intelligence Undergraduate Intern",
    "location": "Rancho Cordova, CA, US",
@@ -22146,20 +22146,6 @@
     "electrical",
     "software",
     "industrial"
-   ],
-   "first_seen": "2026-11-23T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163210699",
-   "title": "Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.)",
-   "location": "Waltenhofen, BY, DE",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163210699",
-   "posted": "2026-11-23",
-   "posted_at": "2026-11-23T12:26:49.401Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
