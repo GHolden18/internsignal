@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:21Z",
+ "updated": "2026-12-28T16:23Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -42478,21 +42478,6 @@
    "ck": "muonspace",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-10-02T00:00Z"
-  },
-  {
-   "id": "gh:muonspace:5255938007",
-   "title": "People Operations Intern (Summer 2027)",
-   "location": "Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5255938007",
-   "posted": "2026-10-02",
-   "posted_at": "2026-10-02T15:59:39-04:00",
-   "company": "Muon Space",
-   "ck": "muonspace",
-   "fields": [
-    "business",
-    "people"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },

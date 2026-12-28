@@ -681,3 +681,4 @@
 {"at": "2026-12-28T16:06Z", "companies_ok": 16, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["commonai"]}}}
 {"at": "2026-12-28T16:09Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["flexcompute"]}}}
 {"at": "2026-12-28T16:21Z", "companies_ok": 20, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
+{"at": "2026-12-28T16:23Z", "companies_ok": 20, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
