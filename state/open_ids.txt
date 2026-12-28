@@ -3509,9 +3509,6 @@ sr:AxleInformaticsLLC:87331012
 sr:BEUMERGroup1:744000168308493
 sr:Bertelsmann-Jobs:744000144240019
 sr:Bertelsmann-Jobs:744000155423231
-sr:Bertelsmann-Jobs:744000157041270
-sr:Bertelsmann-Jobs:744000157041948
-sr:Bertelsmann-Jobs:744000157042028
 sr:Bertelsmann-Jobs:744000157042138
 sr:Bertelsmann-Jobs:744000157042158
 sr:Bertelsmann-Jobs:744000157546634

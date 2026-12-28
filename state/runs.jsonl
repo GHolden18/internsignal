@@ -679,3 +679,4 @@
 {"at": "2026-12-28T15:28Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["matternet"]}}}
 {"at": "2026-12-28T16:02Z", "companies_ok": 25, "companies_failed": 2, "new": 2, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["sila"]}, "workable: HTTP 429": {"n": 1, "keys": ["nuquantum"]}}}
 {"at": "2026-12-28T16:06Z", "companies_ok": 16, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["commonai"]}}}
+{"at": "2026-12-28T16:09Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["flexcompute"]}}}

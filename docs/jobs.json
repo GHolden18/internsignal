@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:06Z",
+ "updated": "2026-12-28T16:09Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -37669,49 +37669,6 @@
    "first_seen": "2026-10-22T00:00Z"
   },
   {
-   "id": "sr:Bertelsmann-Jobs:744000157042028",
-   "title": "AIP Intern - Finance (Controlling) Track",
-   "location": "Kuala Lumpur, MY",
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157042028",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T06:16:44.181Z",
-   "company": "Bertelsmann",
-   "ck": "bertelsmannjobs",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
-   "id": "sr:Bertelsmann-Jobs:744000157041948",
-   "title": "AIP Intern - Software Quality Assurance Track",
-   "location": "Kuala Lumpur, MY",
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157041948",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T06:16:03.258Z",
-   "company": "Bertelsmann",
-   "ck": "bertelsmannjobs",
-   "fields": [
-    "mechanical",
-    "software"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
-   "id": "sr:Bertelsmann-Jobs:744000157041270",
-   "title": "AIP Intern - Java/Python Track",
-   "location": "Kuala Lumpur, MY",
-   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000157041270",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T06:14:49.628Z",
-   "company": "Bertelsmann",
-   "ck": "bertelsmannjobs",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
    "id": "sr:RESPECInc:744000157189739",
    "title": "Student Engineering Intern (Structural)",
    "location": "Anchorage, AK, US",
@@ -54432,6 +54389,20 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
+   "id": "gh:arco:4381615009",
+   "title": "Construction Superintendent Intern (Summer 2027)",
+   "location": "Columbia, MD, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4381615009",
+   "posted": "2026-08-25",
+   "posted_at": "2026-08-25T09:10:06-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-25T00:00Z"
+  },
+  {
    "id": "gh:arco:4381639009",
    "title": "Construction Superintendent Intern (Summer 2027)",
    "location": "Pittsburgh, PA, US",
@@ -54466,20 +54437,6 @@
    "url": "https://job-boards.greenhouse.io/arco/jobs/4381634009",
    "posted": "2026-08-25",
    "posted_at": "2026-08-25T09:16:35-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-25T00:00Z"
-  },
-  {
-   "id": "gh:arco:4381615009",
-   "title": "Construction Superintendent Intern (Summer 2027)",
-   "location": "Columbia, MD, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4381615009",
-   "posted": "2026-08-25",
-   "posted_at": "2026-08-25T09:10:06-04:00",
    "company": "ARCO",
    "ck": "arco",
    "fields": [
@@ -54705,6 +54662,20 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
+   "id": "gh:arco:4380953009",
+   "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
+   "location": "Memphis, TN, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380953009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T15:58:29-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
    "id": "gh:arco:4380596009",
    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
    "location": "Atlanta, GA, US",
@@ -54747,40 +54718,12 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
-   "id": "gh:arco:4380953009",
-   "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
-   "location": "Memphis, TN, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380953009",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T15:58:29-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
    "id": "gh:arco:4380961009",
    "title": "Construction Project Manager Intern or Co-Op (Summer 2027)",
    "location": "Salt Lake City, UT, US",
    "url": "https://job-boards.greenhouse.io/arco/jobs/4380961009",
    "posted": "2026-08-24",
    "posted_at": "2026-08-24T16:02:19-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:arco:4380030009",
-   "title": "Construction Project Manager Intern (Summer 2027)",
-   "location": "Fort Myers, FL, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380030009",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T09:26:59-04:00",
    "company": "ARCO",
    "ck": "arco",
    "fields": [
@@ -54803,12 +54746,12 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
-   "id": "gh:arco:4380772009",
-   "title": "Construction Superintendent Intern (Summer 2027)",
-   "location": "Raleigh, NC, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380772009",
+   "id": "gh:arco:4380030009",
+   "title": "Construction Project Manager Intern (Summer 2027)",
+   "location": "Fort Myers, FL, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380030009",
    "posted": "2026-08-24",
-   "posted_at": "2026-08-24T14:43:52-04:00",
+   "posted_at": "2026-08-24T09:26:59-04:00",
    "company": "ARCO",
    "ck": "arco",
    "fields": [
@@ -54831,54 +54774,12 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
-   "id": "gh:arco:4380240009",
+   "id": "gh:arco:4380734009",
    "title": "Construction Superintendent Intern (Summer 2027)",
    "location": "Charleston, SC, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380240009",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380734009",
    "posted": "2026-08-24",
-   "posted_at": "2026-08-24T11:07:37-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:arco:4380894009",
-   "title": "Construction Superintendent Intern (Summer 2027)",
-   "location": "Ponte Vedra Beach, FL, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380894009",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T15:38:32-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:arco:4380480009",
-   "title": "Construction Superintendent Intern (Summer 2027)",
-   "location": "Charlotte, NC, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380480009",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T12:40:33-04:00",
-   "company": "ARCO",
-   "ck": "arco",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:arco:4380793009",
-   "title": "Construction Superintendent Intern (Summer 2027)",
-   "location": "Richmond, VA, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380793009",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T14:54:04-04:00",
+   "posted_at": "2026-08-24T14:31:43-04:00",
    "company": "ARCO",
    "ck": "arco",
    "fields": [
@@ -54901,12 +54802,68 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
-   "id": "gh:arco:4380734009",
+   "id": "gh:arco:4380894009",
+   "title": "Construction Superintendent Intern (Summer 2027)",
+   "location": "Ponte Vedra Beach, FL, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380894009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T15:38:32-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "gh:arco:4380240009",
    "title": "Construction Superintendent Intern (Summer 2027)",
    "location": "Charleston, SC, US",
-   "url": "https://job-boards.greenhouse.io/arco/jobs/4380734009",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380240009",
    "posted": "2026-08-24",
-   "posted_at": "2026-08-24T14:31:43-04:00",
+   "posted_at": "2026-08-24T11:07:37-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "gh:arco:4380793009",
+   "title": "Construction Superintendent Intern (Summer 2027)",
+   "location": "Richmond, VA, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380793009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T14:54:04-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "gh:arco:4380772009",
+   "title": "Construction Superintendent Intern (Summer 2027)",
+   "location": "Raleigh, NC, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380772009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T14:43:52-04:00",
+   "company": "ARCO",
+   "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "gh:arco:4380480009",
+   "title": "Construction Superintendent Intern (Summer 2027)",
+   "location": "Charlotte, NC, US",
+   "url": "https://job-boards.greenhouse.io/arco/jobs/4380480009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T12:40:33-04:00",
    "company": "ARCO",
    "ck": "arco",
    "fields": [
