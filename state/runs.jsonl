@@ -716,3 +716,4 @@
 {"at": "2026-12-28T20:38Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
 {"at": "2026-12-28T20:48Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["tecsa"]}}}
 {"at": "2026-12-28T20:58Z", "companies_ok": 13, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
+{"at": "2026-12-28T21:08Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}

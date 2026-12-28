@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T20:58Z",
+ "updated": "2026-12-28T21:08Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:cologix:f1f41a6a-05d0-45d2-9c69-a32a69b39ade",
+   "title": "Summer Internship: Business Intelligence & Data Analytics",
+   "location": "Denver,  CO",
+   "url": "https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T21:06:11.324000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "data"
+   ],
+   "first_seen": "2026-12-28T21:08Z"
+  },
   {
    "id": "lv:cologix:c94dd807-4b22-47bc-af89-5c1403ff4fb5",
    "title": "Summer Internship - IT Project Management / Analyst",
