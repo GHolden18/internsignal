@@ -4440,6 +4440,7 @@ wk:scitec:3650732037
 wk:scout-clean-energy:30CCB1602D
 wk:sorting-robotics:05B01A3981
 wk:thorlabs:7244C35BA3
+wk:tmeic-corporation-americas:7AE4167707
 wk:trexquant:C08D3575FF
 wk:utilisave-llc-1:6638DD2261
 wk:validus-risk-management:61D0F5E0CF
