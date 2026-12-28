@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T23:00Z",
+ "updated": "2026-12-28T23:08Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
+   "title": "Data Center AI and Software Development Intern",
+   "location": "Columbus, OH",
+   "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T23:08:40.756000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-28T23:08Z"
+  },
   {
    "id": "lv:cologix:1964746c-d49b-4271-ae09-f401d25d2073",
    "title": "Summer Internship - Business Development",
