@@ -660,3 +660,4 @@
 {"at": "2026-12-28T07:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
 {"at": "2026-12-28T08:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["alexanderdennis"]}}}
 {"at": "2026-12-28T09:00Z", "companies_ok": 10, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["xodusgroup"]}}}
+{"at": "2026-12-28T10:00Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"smartrecruiters: URLError": {"n": 1, "keys": ["respecinc"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
