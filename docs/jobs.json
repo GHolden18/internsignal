@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:29Z",
+ "updated": "2026-12-28T17:37Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -50073,21 +50073,6 @@
    "fields": [
     "mechanical",
     "industrial"
-   ],
-   "first_seen": "2026-09-10T00:00Z"
-  },
-  {
-   "id": "gh:vast:4711400006",
-   "title": "Emerging Talent - Mechanical/Aerospace Engineering Internship",
-   "location": "Long Beach, California, United States",
-   "url": "https://boards.greenhouse.io/vast/jobs/4711400006?gh_jid=4711400006",
-   "posted": "2026-09-10",
-   "posted_at": "2026-09-10T14:53:47-04:00",
-   "company": "Vast",
-   "ck": "vast",
-   "fields": [
-    "aerospace",
-    "mechanical"
    ],
    "first_seen": "2026-09-10T00:00Z"
   },
