@@ -699,3 +699,4 @@
 {"at": "2026-12-28T17:44Z", "companies_ok": 18, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["frazernash15"]}}}
 {"at": "2026-12-28T17:48Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["wearesocial1"]}}}
 {"at": "2026-12-28T17:52Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
+{"at": "2026-12-28T17:58Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vectoratomic"]}}}

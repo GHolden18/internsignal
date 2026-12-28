@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:52Z",
+ "updated": "2026-12-28T17:58Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -37937,21 +37937,6 @@
    "ck": "trace3",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-10-21T00:00Z"
-  },
-  {
-   "id": "gh:trace3:8289367",
-   "title": "Sales Operations Intern",
-   "location": "Grand Rapids, MI",
-   "url": "https://job-boards.greenhouse.io/trace3/jobs/8289367?gh_jid=8289367",
-   "posted": "2026-10-21",
-   "posted_at": "2026-10-21T15:47:56-04:00",
-   "company": "Trace3",
-   "ck": "trace3",
-   "fields": [
-    "business",
-    "sales"
    ],
    "first_seen": "2026-10-21T00:00Z"
   },
