@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:09Z",
+ "updated": "2026-12-28T16:21Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -22996,20 +22996,6 @@
     "business",
     "marketing",
     "hospitality"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "gh:muonspace:5304452007",
-   "title": "Harness Design Co-Op",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5304452007",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T19:07:46-05:00",
-   "company": "Muon Space",
-   "ck": "muonspace",
-   "fields": [
-    "design"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
