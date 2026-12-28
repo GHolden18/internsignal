@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T18:33Z",
+ "updated": "2026-12-28T18:42Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "gh:dropbox:8509807",
+   "title": "Global Marketing Campaigns Intern (Summer 2027)",
+   "location": "Remote - US: All locations",
+   "url": "https://jobs.dropbox.com/listing/8509807?gh_jid=8509807",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T13:40:56-05:00",
+   "company": "Dropbox",
+   "ck": "dropbox",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-28T18:42Z"
+  },
   {
    "id": "gh:vast:4738248006",
    "title": "Space Food Systems Intern",
@@ -10311,7 +10325,7 @@
   },
   {
    "id": "gh:dropbox:8471857",
-   "title": "Global Collections Analyst Intern",
+   "title": "Global Collections Analyst Intern (Summer 2027)",
    "location": "Remote - Ireland",
    "url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
    "posted": "2026-12-10",
