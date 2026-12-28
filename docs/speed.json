@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 297,
+ "postings_measured": 299,
  "median_min": 4,
  "p90_min": 720,
- "within_60_min_pct": 68,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -29,6 +29,7 @@
   "Centerfield": 0,
   "Clera": 2,
   "Cloudflare": 0,
+  "Coalition": 0,
   "Collaborative Robotics": 5,
   "Commonwealth Fusion Systems": 0,
   "Continental": 829,
@@ -47,6 +48,7 @@
   "Financial Times": 3,
   "Formlabs": 0,
   "Forward Networks": 4,
+  "Fussball Club Cincinnati LLC (“FC Cincinnati”)": 5,
   "GoFundMe": 1,
   "GuidePoint Security": 2,
   "Hadrian": 5,
@@ -115,5 +117,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T15:28Z"
+ "updated": "2026-12-28T16:02Z"
 }
