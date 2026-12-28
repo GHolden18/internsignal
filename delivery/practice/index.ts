@@ -55,7 +55,7 @@ async function inBudget(s: Settings, moreS = 0): Promise<boolean> {
 // ---------- who has Skills ----------
 async function stripe(path: string, form?: Record<string, string>): Promise<any | null> {
   const r = await fetch((env("STRIPE_URL") || "https://api.stripe.com") + `/v1/${path}`, {
-    method: form ? "POST" : "GET", headers: { Authorization: `Bearer ${env("STRIPE_API_KEY")}`, ...(form ? { "Content-Type": "application/x-www-form-urlencoded" } : {}) },
+    method: form ? "POST" : "GET", headers: { Authorization: `Bearer ${env("STRIPE_API_KEY")}`, "Stripe-Version": "2026-11-18.endive", ...(form ? { "Content-Type": "application/x-www-form-urlencoded" } : {}) },
     body: form ? new URLSearchParams(form) : undefined, signal: AbortSignal.timeout(form ? 25000 : 8000),
   }).catch((e) => { console.error("stripe", e); return null; });
   if (!r?.ok) { if (r) console.error("stripe", path.split("/")[0], r.status, (await r.text()).slice(0, 300)); return null; }
@@ -107,7 +107,7 @@ async function changePlan(a: Account, s: Settings, up: boolean): Promise<Respons
       "items[0][id]": sub.item, "items[0][price]": price, ...(up ? { "metadata[regular_price]": sub.price } : {}), // so we know what to go back to
       // In a free week nothing is due yet. Otherwise a new month starts today, less what's left of the old one, and the
       // plan only changes if the card goes through. Going back changes nothing until the next charge.
-      ...(up && sub.status !== "trialing" ? { proration_behavior: "always_invoice", billing_cycle_anchor: "now", payment_behavior: "pending_if_incomplete" } : { proration_behavior: "none" }),
+      ...(up && sub.status !== "trialing" ? { proration_behavior: "always_invoice", "billing_cycle_anchor[type]": "now", payment_behavior: "pending_if_incomplete" } : { proration_behavior: "none" }),
     });
     if (!r) return no(up ? "That didn't go through, so your plan hasn't changed. Check your card in the Account menu and try again." : cant, 502);
     if (r.pending_update || r.items?.data?.[0]?.price?.id !== price) return no("Your card didn't go through, so your plan hasn't changed. Update your card in the Account menu and try again.", 402);

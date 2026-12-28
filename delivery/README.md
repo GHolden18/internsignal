@@ -208,19 +208,19 @@ Launch: 1) run `delivery/match/schema.sql`; 2) add the secret `ANTHROPIC_API_KEY
 
 ## Skills tab (`practice` function, `docs/account/skills.js`)
 
-Practice interviews and calls, typed or out loud, with a score. Claude plans and scores, a smaller Claude plays the other person when it's typed, and OpenAI's GPT-Live plays them out loud (the browser talks to it directly; our server opens the call and hangs up). Off by default: nobody sees the tab until `practice_settings.stage` changes.
+Practice interviews and calls, typed or out loud, with a score. Claude plans and scores, a smaller Claude plays the other person when it's typed, and OpenAI's GPT-Live plays them out loud (the browser talks to it directly; our server opens the call and hangs up). On for every student since Dec 27, 2026 (`practice_settings.stage`).
 
 **Switches** (`update practice_settings set ...`): `stage` = `off`, `testers` (only the emails in `testers`, with full access) or `on`. `voice_on` needs the `OPENAI_API_KEY` secret too; without it everything is typed. Caps: `month_minutes` 120, `session_minutes` 15, `trial_minutes` 10 (a free week gets one session), `typed_a_day` 5. `month_budget` is the most we spend on all students together in a month, in dollars; practice stops there until the 1st. `select * from practice_usage` shows what was spent.
 
 **Setup, once:** run `practice/schema.sql`, `practice/sweep.sql` and `match/lockdown.sql`, then deploy `practice` with verify_jwt off. The sweep runs every minute and hangs up calls that ran past their limit.
 
 **Launch:**
-1. Stripe: make a $19.99 monthly price. Put its id in `price_ids`, and check `price_text` matches. The Stripe key needs Subscriptions: write.
+1. Stripe: the $19.99 monthly price is `price_1UrRySKlHFAa6WPwFycWd47W` (made Dec 27, 2026). Its id goes in `price_ids`, and `price_text` must match. The Stripe key needs Subscriptions: write.
 2. OpenAI: make an API key on an account with a card and a monthly limit, and save it as the `OPENAI_API_KEY` secret.
 3. `update practice_settings set stage = 'testers', voice_on = true, testers = '{you@example.com}'` and make one real call. The first real call worked on Dec 24, 2026. Each partner's voice is set in `VOICES` (`_shared/practice-rules.ts`) and must match their drawing in `docs/account/skills.js`.
 4. `update practice_settings set stage = 'on'`.
 
-**Plan:** "Add Skills" moves the student's $9.99 subscription to the first price in `price_ids`. A new month starts that day, less what's left of the old one, and nothing changes if the card fails. In a free week nothing is due until it ends. "Go back" keeps Skills until the next charge.
+**Plan:** "Add Skills" moves the student's $9.99 subscription to the first price in `price_ids`. A new month starts that day, less what's left of the old one, and nothing changes if the card fails. In a free week nothing is due until it ends. "Go back" keeps Skills until the next charge. The Stripe calls were checked in Stripe's sandbox on Dec 27, 2026 (upgrade, failed card, going back, free week). `practice` pins its Stripe API version, because the September 2026 one changed how `billing_cycle_anchor` is sent.
 
 Never sent to the AI: email, name, GPA, work status. Audio is never stored. Erasing a session removes its words, plan and score, and keeps the minutes.
 
