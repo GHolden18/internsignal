@@ -6774,7 +6774,7 @@
  },
  {
   "key": "generalintuitionmedal",
-  "name": "General Intuition &amp; Medal",
+  "name": "General Intuition & Medal",
   "ats": "ashby",
   "slug": "generalintuition-medal",
   "fields": [
@@ -17711,7 +17711,7 @@
  },
  {
   "key": "nbcuniversal3",
-  "name": "DreamWorks Animation",
+  "name": "NBCUniversal",
   "ats": "smartrecruiters",
   "slug": "NBCUniversal3",
   "fields": [
@@ -24673,6 +24673,46 @@
   ],
   "usual": [
    "science"
+  ],
+  "every": 5
+ },
+ {
+  "key": "joelefrank",
+  "name": "Joele Frank",
+  "ats": "lever",
+  "slug": "joelefrank",
+  "fields": [
+   "marketing",
+   "business"
+  ],
+  "usual": [
+   "marketing"
+  ],
+  "every": 5
+ },
+ {
+  "key": "teneo",
+  "name": "Teneo",
+  "ats": "greenhouse",
+  "slug": "teneo",
+  "fields": [
+   "marketing",
+   "business"
+  ],
+  "usual": [
+   "business",
+   "marketing"
+  ],
+  "every": 5
+ },
+ {
+  "key": "ixllearning",
+  "name": "IXL Learning",
+  "ats": "greenhouse",
+  "slug": "ixllearning",
+  "fields": [
+   "education",
+   "software"
   ],
   "every": 5
  }
