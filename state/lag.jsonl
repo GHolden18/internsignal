@@ -326,3 +326,4 @@
 {"id": "ab:clera:b45df272-e51b-44c6-a301-832c74aa46b0", "company": "Clera", "title": "Operations Intern", "posted_at": "2026-12-28T17:27:00.295+00:00", "first_seen": "2026-12-28T17:29Z", "lag_min": 2, "suspect": false}
 {"id": "gh:vast:4738248006", "company": "Vast", "title": "Space Food Systems Intern", "posted_at": "2026-12-28T12:40:02-05:00", "first_seen": "2026-12-28T17:40Z", "lag_min": 0, "suspect": false}
 {"id": "gh:dropbox:8509807", "company": "Dropbox", "title": "Global Marketing Campaigns Intern (Summer 2027)", "posted_at": "2026-12-28T13:40:56-05:00", "first_seen": "2026-12-28T18:42Z", "lag_min": 1, "suspect": false}
+{"id": "gh:trace3:8517788", "company": "Trace3", "title": "Program Management Intern", "posted_at": "2026-12-28T14:10:48-05:00", "first_seen": "2026-12-28T19:13Z", "lag_min": 2, "suspect": false}
