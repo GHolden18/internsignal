@@ -2514,8 +2514,6 @@ gh:sonymusicentertainment:8966034002
 gh:sonymusicentertainment:8966042002
 gh:sonymusicentertainment:8966372002
 gh:sothebys:6212456004
-gh:southernpovertylawcenter:8965539002
-gh:southernpovertylawcenter:8967767002
 gh:southernpovertylawcenter:8985982002
 gh:southernpovertylawcenter:8993166002
 gh:southernpovertylawcenter:8993279002

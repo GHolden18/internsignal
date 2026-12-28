@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:56Z",
+ "updated": "2026-12-28T23:00Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -18146,20 +18146,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:southernpovertylawcenter:8967767002",
-   "title": "Intern, Monitoring, Evaluation, Accountability and Learning (MEAL) (Summer 2027)",
-   "location": "Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8967767002",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T17:04:55-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "education"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "lv:syntax:ef96708d-142c-47d0-9d8f-645d933cb149",
    "title": "Product Marketing Intern, Indices and Syntax Direct",
    "location": "New York City",
@@ -19192,20 +19178,6 @@
    "ck": "snowflake",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-11-30T00:00Z"
-  },
-  {
-   "id": "gh:southernpovertylawcenter:8965539002",
-   "title": "Intern, Development - Systems & Data Integrity (Summer 2027)",
-   "location": "Atlanta, GA; Montgomery, AL",
-   "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
-   "posted": "2026-11-30",
-   "posted_at": "2026-11-30T12:59:06-05:00",
-   "company": "SPLC",
-   "ck": "southernpovertylawcenter",
-   "fields": [
-    "data"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
