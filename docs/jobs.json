@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:28Z",
+ "updated": "2026-12-28T22:34Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -50573,22 +50573,6 @@
    "ck": "accuweather",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "ab:apex-technology-inc:aea24b77-7673-4478-83af-4f16f5337673",
-   "title": "Avionics Test Engineering Internship (Summer 2027)",
-   "location": "Los Angeles",
-   "url": "https://jobs.ashbyhq.com/apex-technology-inc/aea24b77-7673-4478-83af-4f16f5337673",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T23:47:11.657+00:00",
-   "company": "Apex",
-   "ck": "apextechnologyinc",
-   "fields": [
-    "aerospace",
-    "mechanical",
-    "systems"
    ],
    "first_seen": "2026-09-09T00:00Z"
   },
