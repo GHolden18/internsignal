@@ -697,3 +697,4 @@
 {"at": "2026-12-28T17:40Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["aetossystemsinc"]}}}
 {"at": "2026-12-28T17:42Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["zippd"]}}}
 {"at": "2026-12-28T17:44Z", "companies_ok": 18, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["frazernash15"]}}}
+{"at": "2026-12-28T17:48Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["wearesocial1"]}}}

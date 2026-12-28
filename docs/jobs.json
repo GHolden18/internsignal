@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T17:44Z",
+ "updated": "2026-12-28T17:48Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "gh:vast:4738248006",
+   "title": "Space Food Systems Intern",
+   "location": "Long Beach, California, United States",
+   "url": "https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T12:40:02-05:00",
+   "company": "Vast",
+   "ck": "vast",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-12-28T17:40Z"
+  },
   {
    "id": "ab:clera:b45df272-e51b-44c6-a301-832c74aa46b0",
    "title": "Operations Intern",
