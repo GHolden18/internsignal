@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:49Z",
- "tracked": 2360,
+ "updated": "2026-12-28T00:45Z",
+ "tracked": 2363,
  "jobs": [
   {
    "id": "ab:clera:d67d29be-fc00-4881-9a21-2d740b899a14",
@@ -469,7 +469,7 @@
   },
   {
    "id": "sr:Ramboll3:744000168750439",
-   "title": "Copy of Intern, Environment & Health",
+   "title": "Intern, Environment & Health",
    "location": "Hartford, Connecticut, US",
    "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168750439",
    "posted": "2026-12-23",
@@ -544,7 +544,7 @@
   },
   {
    "id": "sr:Ramboll3:744000168582109",
-   "title": "Copy of Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
+   "title": "Werkstudent:in Verkehrsanlagenplanung (m/w/d)",
    "location": "München, DE",
    "url": "https://jobs.smartrecruiters.com/Ramboll3/744000168582109",
    "posted": "2026-12-22",
@@ -900,7 +900,7 @@
   },
   {
    "id": "sr:Wavestone1:744000168797987",
-   "title": "Internship Summer 2027 - Undergraduate Level  (Cybersecurity)",
+   "title": "Internship Summer 2027 - Undergraduate Level (Cybersecurity)",
    "location": "Pittsburgh, PA, US",
    "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168797987",
    "posted": "2026-12-23",
@@ -1557,7 +1557,7 @@
   },
   {
    "id": "gh:waymo:8508232",
-   "title": "2027 Summer Intern,  MS/PhD, Machine Learning Intern",
+   "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
    "location": "Mountain View, California",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
    "posted": "2026-12-22",
@@ -1999,7 +1999,7 @@
   },
   {
    "id": "gh:motional:8241034003",
-   "title": "2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation)",
+   "title": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
    "location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
    "url": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
    "posted": "2026-12-21",
@@ -4890,7 +4890,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000167548517",
    "posted": "2026-12-17",
    "posted_at": "2026-12-17T01:17:26.694Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -7315,12 +7315,12 @@
   },
   {
    "id": "sr:NBCUniversal3:744000167083010",
-   "title": "KVDA  Tech Ops Internship",
+   "title": "KVDA Tech Ops Internship",
    "location": "San Antonio, TEXAS, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000167083010",
    "posted": "2026-12-15",
    "posted_at": "2026-12-15T04:09:45.672Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -7855,6 +7855,34 @@
    "first_seen": "2026-12-15T00:00Z"
   },
   {
+   "id": "lv:joelefrank:4bb9fac3-d31c-44fa-b2a8-26d9d694add5",
+   "title": "2027 Summer Internship (New York)",
+   "location": "New York",
+   "url": "https://jobs.lever.co/joelefrank/4bb9fac3-d31c-44fa-b2a8-26d9d694add5",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15T15:45:27.137000+00:00",
+   "company": "Joele Frank",
+   "ck": "joelefrank",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
+   "id": "lv:joelefrank:242e7e22-9436-477a-9c24-e07308f4643f",
+   "title": "2027 Summer Internship (San Francisco)",
+   "location": "San Francisco",
+   "url": "https://jobs.lever.co/joelefrank/242e7e22-9436-477a-9c24-e07308f4643f",
+   "posted": "2026-12-15",
+   "posted_at": "2026-12-15T15:47:25.882000+00:00",
+   "company": "Joele Frank",
+   "ck": "joelefrank",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-15T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5291693007",
    "title": "2027 Operational Support Specialist Intern",
    "location": "Quincy, Massachusetts, United States",
@@ -8085,7 +8113,7 @@
   },
   {
    "id": "ab:mistral.ai:5aad1970-d552-4de6-a677-4ecee946508e",
-   "title": "Applied Scientist  (Internship)",
+   "title": "Applied Scientist (Internship)",
    "location": "San Francisco",
    "url": "https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e",
    "posted": "2026-12-14",
@@ -8318,7 +8346,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000167014879",
    "posted": "2026-12-14",
    "posted_at": "2026-12-14T18:15:44.953Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -9601,7 +9629,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166575809",
    "posted": "2026-12-11",
    "posted_at": "2026-12-11T02:50:04.303Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -10468,7 +10496,7 @@
   },
   {
    "id": "gh:scopely:5495176008",
-   "title": "Intern  Art - Royal Lounge Casino",
+   "title": "Intern Art - Royal Lounge Casino",
    "location": "IN - Bangalore, India",
    "url": "https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008",
    "posted": "2026-12-10",
@@ -10852,6 +10880,21 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
+   "id": "gh:teneo:8231473003",
+   "title": "Intern",
+   "location": "Paris, France",
+   "url": "https://www.teneo.com/careers/open-positions/8231473003?gh_jid=8231473003",
+   "posted": "2026-12-10",
+   "posted_at": "2026-12-10T09:00:34-05:00",
+   "company": "Teneo",
+   "ck": "teneo",
+   "fields": [
+    "business",
+    "marketing"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5290774007",
    "title": "Intern, IT Salesforce Engineering, Summer 2027",
    "location": "Newark, CA",
@@ -10931,7 +10974,7 @@
    "company": "Aptura",
    "ck": "aptura",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
@@ -12312,12 +12355,12 @@
   },
   {
    "id": "sr:NBCUniversal3:744000166029138",
-   "title": "NBC Bay Area - News Internship  – Spring 2027",
+   "title": "NBC Bay Area - News Internship – Spring 2027",
    "location": "San Jose, CALIFORNIA, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166029138",
    "posted": "2026-12-08",
    "posted_at": "2026-12-08T17:04:15.785Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -12326,12 +12369,12 @@
   },
   {
    "id": "sr:NBCUniversal3:744000166026480",
-   "title": "Telemundo Area de la Bahia 48 - News Internship  – Spring 2027",
+   "title": "Telemundo Area de la Bahia 48 - News Internship – Spring 2027",
    "location": "San Jose, CALIFORNIA, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166026480",
    "posted": "2026-12-08",
    "posted_at": "2026-12-08T17:02:46.178Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -12340,12 +12383,12 @@
   },
   {
    "id": "sr:NBCUniversal3:744000166028689",
-   "title": "NBC Bay Area - News Internship  – Spring 2027",
+   "title": "NBC Bay Area - News Internship – Spring 2027",
    "location": "San Jose, CALIFORNIA, US",
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166028689",
    "posted": "2026-12-08",
    "posted_at": "2026-12-08T17:02:22.908Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -13273,7 +13316,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000165801504",
    "posted": "2026-12-07",
    "posted_at": "2026-12-07T16:54:09.781Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -14229,7 +14272,7 @@
   },
   {
    "id": "gh:tanium:8181019",
-   "title": "Product Management Intern – Summer 2027",
+   "title": "Product Management Intern – Summer 2027",
    "location": "Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181019",
    "posted": "2026-12-04",
@@ -15153,7 +15196,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000164941629",
    "posted": "2026-12-03",
    "posted_at": "2026-12-03T02:00:17.475Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "law"
@@ -16675,7 +16718,7 @@
   },
   {
    "id": "sr:Sia:744000164841159",
-   "title": "Final Year Internship Consultant  - Risk & Sustainability",
+   "title": "Final Year Internship Consultant - Risk & Sustainability",
    "location": "Paris, IDF, FR",
    "url": "https://jobs.smartrecruiters.com/Sia/744000164841159",
    "posted": "2026-12-02",
@@ -17438,7 +17481,7 @@
   },
   {
    "id": "gh:snorkelai:6275583004",
-   "title": "Research Internship —  Frontier Benchmarks & Environments",
+   "title": "Research Internship — Frontier Benchmarks & Environments",
    "location": "San Francisco, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004?gh_jid=6275583004",
    "posted": "2026-12-01",
@@ -19059,7 +19102,7 @@
   },
   {
    "id": "gh:artefactlinkedin:8964062002",
-   "title": "Intern - Financial Controller  - Paris",
+   "title": "Intern - Financial Controller - Paris",
    "location": "9th arrondissement of Paris, 75009, Paris, France",
    "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8964062002",
    "posted": "2026-11-27",
@@ -20601,6 +20644,20 @@
    "first_seen": "2026-11-25T00:00Z"
   },
   {
+   "id": "gh:ixllearning:8963039002",
+   "title": "Software Engineer, Intern",
+   "location": "San Mateo, CA",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963039002",
+   "posted": "2026-11-25",
+   "posted_at": "2026-11-25T16:16:45-05:00",
+   "company": "IXL Learning",
+   "ck": "ixllearning",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-11-25T00:00Z"
+  },
+  {
    "id": "gh:neuralink:8197808003",
    "title": "Electrical Test Engineer Intern",
    "location": "South San Francisco, California, United States",
@@ -20811,7 +20868,7 @@
    "company": "Carta",
    "ck": "carta",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -21525,7 +21582,7 @@
    "company": "Capital Technology Group",
    "ck": "capitaltg",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -24881,7 +24938,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162317315",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:53:55.698Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -24895,7 +24952,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162315360",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:41:39.856Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "marketing",
@@ -24911,7 +24968,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162316389",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:40:20.636Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "design",
@@ -24926,7 +24983,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162312217",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:39:13.150Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "sales",
@@ -24941,7 +24998,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162314763",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:37:57.939Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media",
@@ -24956,7 +25013,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162312681",
    "posted": "2026-11-18",
    "posted_at": "2026-11-18T14:35:40.338Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -25122,7 +25179,7 @@
   },
   {
    "id": "ab:basis-research:d3a40705-2e66-4ed0-8bf1-f5fe4bb6dfc3",
-   "title": "Electronics & Sensing Engineer (Intern or Contractor,  Winter 2027)",
+   "title": "Electronics & Sensing Engineer (Intern or Contractor, Winter 2027)",
    "location": "New York Office",
    "url": "https://jobs.ashbyhq.com/basis-research/d3a40705-2e66-4ed0-8bf1-f5fe4bb6dfc3",
    "posted": "2026-11-17",
@@ -26068,7 +26125,7 @@
   },
   {
    "id": "sr:BoschGroup:744000161771380",
-   "title": "Working Student -  S/4 Master Data Rollouts",
+   "title": "Working Student - S/4 Master Data Rollouts",
    "location": "Timișoara, TM, RO",
    "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161771380",
    "posted": "2026-11-16",
@@ -31836,7 +31893,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000159988539",
    "posted": "2026-11-05",
    "posted_at": "2026-11-05T23:00:43.404Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "sales",
@@ -31852,7 +31909,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000159947792",
    "posted": "2026-11-05",
    "posted_at": "2026-11-05T18:37:15.882Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media",
@@ -31867,7 +31924,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000159947900",
    "posted": "2026-11-05",
    "posted_at": "2026-11-05T18:35:34.573Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media",
@@ -32324,7 +32381,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000159681142",
    "posted": "2026-11-04",
    "posted_at": "2026-11-04T16:46:21.957Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -32620,7 +32677,7 @@
   },
   {
    "id": "lv:cfsenergy:deff5f97-d48c-45fe-800b-55cc0f359568",
-   "title": "Intern - R&D Multiphysics Simulation Intern  - Spring or Summer 2027",
+   "title": "Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027",
    "location": "Somerville, MA",
    "url": "https://jobs.lever.co/cfsenergy/deff5f97-d48c-45fe-800b-55cc0f359568",
    "posted": "2026-11-03",
@@ -35744,7 +35801,7 @@
    "company": "Trace3",
    "ck": "trace3",
    "fields": [
-    "other"
+    "sales"
    ],
    "first_seen": "2026-10-27T00:00Z"
   },
@@ -36394,7 +36451,7 @@
    "company": "AbbVie",
    "ck": "abbvie",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -39874,7 +39931,7 @@
   },
   {
    "id": "ab:armadin:571d7673-ce4b-414c-b736-38297d1d2b8b",
-   "title": "Summer 2027 Internship -  Member of Technical Staff -  Frontend",
+   "title": "Summer 2027 Internship - Member of Technical Staff - Frontend",
    "location": "Palo Alto",
    "url": "https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b",
    "posted": "2026-10-13",
@@ -40010,7 +40067,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000155271954",
    "posted": "2026-10-13",
    "posted_at": "2026-10-13T13:55:23.135Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -40745,7 +40802,7 @@
   },
   {
    "id": "gh:sharkninjaoperatingllc:4718791006",
-   "title": "Spring 2027: Mechanical Engineering Co-op, Shark (January to June)",
+   "title": "Spring 2027: Mechanical Engineering Co-op, Shark (January to June)",
    "location": "Needham, MA, United States",
    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4718791006",
    "posted": "2026-10-08",
@@ -40959,7 +41016,7 @@
   },
   {
    "id": "gh:waymo:8257801",
-   "title": "2027 Summer Intern, MS/PhD,  Research, Perception Foundation Models",
+   "title": "2027 Summer Intern, MS/PhD, Research, Perception Foundation Models",
    "location": "Mountain View, CA, USA",
    "url": "https://careers.withwaymo.com/jobs?gh_jid=8257801",
    "posted": "2026-10-07",
@@ -41627,7 +41684,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153468399",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T11:01:50.655Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "sales",
@@ -41642,7 +41699,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153465305",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T11:00:46.377Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "design"
@@ -41656,7 +41713,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153467047",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:58:58.417Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -41671,7 +41728,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153466646",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:57:00.720Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "sales",
@@ -41686,7 +41743,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153467509",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:56:08.636Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "design"
@@ -41700,7 +41757,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153464645",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:52:56.734Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -41714,7 +41771,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153465874",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:51:36.788Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -41728,7 +41785,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153463899",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:40:30.979Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -41743,7 +41800,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153461044",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:24:30.884Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "design"
@@ -41757,7 +41814,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153460879",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:21:07.075Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -41771,7 +41828,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153459779",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:17:04.187Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media",
@@ -41786,7 +41843,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153457842",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T10:14:43.479Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "design"
@@ -41800,7 +41857,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153450751",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:45:04.866Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -41815,7 +41872,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153449351",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:44:04.353Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -41829,7 +41886,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153451169",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:41:31.355Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -41843,7 +41900,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153450969",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:40:34.058Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -41858,7 +41915,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153447699",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:27:27.882Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business",
@@ -41873,7 +41930,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153444885",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:19:49.680Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -41887,7 +41944,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153444475",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:18:15.936Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "software",
@@ -41903,7 +41960,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153442579",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:07:52.841Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "media"
@@ -41917,7 +41974,7 @@
    "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000153436493",
    "posted": "2026-10-05",
    "posted_at": "2026-10-05T09:04:53.485Z",
-   "company": "DreamWorks Animation",
+   "company": "NBCUniversal",
    "ck": "nbcuniversal3",
    "fields": [
     "business"
@@ -42819,7 +42876,7 @@
   },
   {
    "id": "gh:cambridgeconsultantslimited:4988779101",
-   "title": "Electronics Engineering Internship - 6 or 12 months  (2027 start)",
+   "title": "Electronics Engineering Internship - 6 or 12 months (2027 start)",
    "location": "United Kingdom",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4988779101",
    "posted": "2026-10-01",
@@ -42933,7 +42990,7 @@
   },
   {
    "id": "gh:cambridgeconsultantslimited:4981173101",
-   "title": "Product Design Engineering Internship - 6 or 12 months  (2027 start)",
+   "title": "Product Design Engineering Internship - 6 or 12 months (2027 start)",
    "location": "United Kingdom",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981173101",
    "posted": "2026-10-01",
@@ -42947,7 +43004,7 @@
   },
   {
    "id": "gh:cambridgeconsultantslimited:4981237101",
-   "title": "RF & Electronics Engineering Internship -  Summer Placement (2027 start)",
+   "title": "RF & Electronics Engineering Internship - Summer Placement (2027 start)",
    "location": "United Kingdom",
    "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981237101",
    "posted": "2026-10-01",
@@ -43836,7 +43893,7 @@
    "url": "https://jobs.ashbyhq.com/generalintuition-medal/69448319-5261-4828-a5c2-af35dc8c42b0",
    "posted": "2026-09-29",
    "posted_at": "2026-09-29T12:03:02.966+00:00",
-   "company": "General Intuition &amp; Medal",
+   "company": "General Intuition & Medal",
    "ck": "generalintuitionmedal",
    "fields": [
     "other"
@@ -44326,7 +44383,7 @@
   },
   {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4419508009",
-   "title": "Intern/Co-op – Geotechnical Engineering  (Summer 2027)",
+   "title": "Intern/Co-op – Geotechnical Engineering (Summer 2027)",
    "location": "Houston, TX",
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4419508009",
    "posted": "2026-09-28",
@@ -44939,7 +44996,7 @@
    "company": "Veeam Software",
    "ck": "veeamsoftware",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-09-25T00:00Z"
   },
@@ -44953,7 +45010,7 @@
    "company": "Accor",
    "ck": "accorcorpo",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-09-25T00:00Z"
   },
@@ -46910,7 +46967,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47996,7 +48053,7 @@
   },
   {
    "id": "gh:dvtrading:4733880005",
-   "title": "2027 Software Developer Intern  (DV QES)",
+   "title": "2027 Software Developer Intern (DV QES)",
    "location": "Hong Kong",
    "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733880005",
    "posted": "2026-09-15",
@@ -48081,7 +48138,7 @@
   },
   {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4393480009",
-   "title": "Intern/Co-op - Environmental  (Summer 2027)",
+   "title": "Intern/Co-op - Environmental (Summer 2027)",
    "location": "Phoenix, Arizona, United States",
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393480009",
    "posted": "2026-09-15",
@@ -48486,7 +48543,7 @@
    "company": "Formlabs",
    "ck": "formlabs",
    "fields": [
-    "other"
+    "mechanical"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
@@ -50240,7 +50297,7 @@
   },
   {
    "id": "gh:tanium:8181017",
-   "title": "Software Engineering Intern – Summer 2027",
+   "title": "Software Engineering Intern – Summer 2027",
    "location": "Durham, NC (Hybrid); Walnut Creek, CA (Hybrid)",
    "url": "https://job-boards.greenhouse.io/tanium/jobs/8181017",
    "posted": "2026-09-10",
@@ -51047,7 +51104,7 @@
    "company": "Planet",
    "ck": "planetlabs",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51986,7 +52043,7 @@
    "company": "Fab2",
    "ck": "fab2",
    "fields": [
-    "engineering"
+    "mechanical"
    ],
    "first_seen": "2026-09-05T00:00Z"
   },
@@ -53319,7 +53376,7 @@
   },
   {
    "id": "lv:hermeus:1bc5c858-1b04-4093-80a0-2ba3491afc60",
-   "title": "Mechanical Engineering Intern  - Fall 2027",
+   "title": "Mechanical Engineering Intern - Fall 2027",
    "location": "Los Angeles, CA",
    "url": "https://jobs.lever.co/hermeus/1bc5c858-1b04-4093-80a0-2ba3491afc60",
    "posted": "2026-08-31",
@@ -53672,7 +53729,7 @@
    "company": "Reply",
    "ck": "reply",
    "fields": [
-    "other"
+    "marketing"
    ],
    "first_seen": "2026-08-27T00:00Z"
   },
@@ -56515,7 +56572,7 @@
   },
   {
    "id": "ab:forus:82e10191-232e-4e8d-9c5e-cb82940cdfc7",
-   "title": "Engineering Intern  (Spring/Summer '27)",
+   "title": "Engineering Intern (Spring/Summer '27)",
    "location": "New York office",
    "url": "https://jobs.ashbyhq.com/forus/82e10191-232e-4e8d-9c5e-cb82940cdfc7",
    "posted": "2026-07-30",
@@ -60490,7 +60547,7 @@
    "company": "Kirin",
    "ck": "kirin",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2025-12-27T00:00Z"
   },
@@ -63479,20 +63536,6 @@
     "marketing"
    ],
    "first_seen": "2016-03-16T00:00Z"
-  },
-  {
-   "id": "sr:Collabera2:90191807",
-   "title": "Home Service Specialist (Condo/Coop)",
-   "location": "Concord, CA, US",
-   "url": "https://jobs.smartrecruiters.com/Collabera2/90191807",
-   "posted": "2016-03-05",
-   "posted_at": "2016-03-05T00:29:53.000Z",
-   "company": "Collabera",
-   "ck": "collabera2",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2016-03-05T00:00Z"
   },
   {
    "id": "sr:ClinicalInk:89163444",

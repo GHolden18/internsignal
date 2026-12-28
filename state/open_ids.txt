@@ -1608,6 +1608,7 @@ gh:inversionspace:4744390005
 gh:inversionspace:4744391005
 gh:inversionspace:4745083005
 gh:isam:4949792101
+gh:ixllearning:8963039002
 gh:jomboymedia:4477954009
 gh:jomboymedia:4478036009
 gh:jomboymedia:4478071009
@@ -2608,6 +2609,7 @@ gh:tanium:8181017
 gh:tanium:8181019
 gh:technergetics:4345298006
 gh:tegnainc:5249414007
+gh:teneo:8231473003
 gh:teneolinkedin:8231522003
 gh:tensordyne:8926410002
 gh:terrapowerllc:4535350009
@@ -3054,6 +3056,8 @@ lv:ifm-us:3eec355c-6dde-4a3e-8cdf-b2a8930d5678
 lv:ifm-us:5342e333-61b9-406d-bfea-61a687a94d1f
 lv:immuta:3c4cb235-6138-4a50-add2-666a5216427e
 lv:intropic:04c2808b-f2ca-459c-8cde-2ac2c6a09196
+lv:joelefrank:242e7e22-9436-477a-9c24-e07308f4643f
+lv:joelefrank:4bb9fac3-d31c-44fa-b2a8-26d9d694add5
 lv:kepler:0cfe3ce0-5f42-4e77-9c3f-c51146628307
 lv:kepler:5e0ef66e-59c3-48ba-9315-52f5c50fcd05
 lv:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25
@@ -3683,7 +3687,6 @@ sr:Carlisle:3743990017352306
 sr:CircleLogistics1:3743990017468856
 sr:ClinicalInk:89163444
 sr:Collabera2:82528810
-sr:Collabera2:90191807
 sr:Collabera2:92663105
 sr:ColliersInternationalEMEA:744000166887989
 sr:Continental:744000123840299
