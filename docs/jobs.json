@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:53Z",
+ "updated": "2026-12-28T22:56Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -27392,20 +27392,6 @@
    "first_seen": "2026-11-13T00:00Z"
   },
   {
-   "id": "ab:reliable-robotics:0cd44e07-169f-4664-bf31-cded94b93deb",
-   "title": "Flight Simulation Engineering Intern (Summer 2027)",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb",
-   "posted": "2026-11-13",
-   "posted_at": "2026-11-13T18:33:10.523+00:00",
-   "company": "Reliable Robotics",
-   "ck": "reliablerobotics",
-   "fields": [
-    "aerospace"
-   ],
-   "first_seen": "2026-11-13T00:00Z"
-  },
-  {
    "id": "ab:reliable-robotics:131987a0-ede9-4291-9cd2-1aaadabd2a54",
    "title": "FPGA Engineering Intern (Summer 2027)",
    "location": "Mountain View, CA",
@@ -32110,6 +32096,22 @@
    "ck": "apextechnologyinc",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-11-05T00:00Z"
+  },
+  {
+   "id": "gh:betterhelpcom:5439919008",
+   "title": "Data Science Extern",
+   "location": "US - Remote",
+   "url": "https://job-boards.greenhouse.io/betterhelpcom/jobs/5439919008",
+   "posted": "2026-11-05",
+   "posted_at": "2026-11-05T12:28:36-05:00",
+   "company": "BetterHelp",
+   "ck": "betterhelpcom",
+   "fields": [
+    "software",
+    "data",
+    "science"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },

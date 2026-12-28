@@ -723,3 +723,4 @@
 {"at": "2026-12-28T22:34Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
 {"at": "2026-12-28T22:41Z", "companies_ok": 12, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
 {"at": "2026-12-28T22:53Z", "companies_ok": 5, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["scitec"]}}}
+{"at": "2026-12-28T22:56Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["zaizi"]}}}
