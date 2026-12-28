@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:40Z",
+ "updated": "2026-12-28T17:42Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -58289,6 +58289,20 @@
     "engineering"
    ],
    "first_seen": "2026-06-16T00:00Z"
+  },
+  {
+   "id": "gh:verkada:5162206007",
+   "title": "Technical Support Engineer - Industrial Placement 2027 (12-months)",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5162206007",
+   "posted": "2026-06-15",
+   "posted_at": "2026-06-15T06:33:21-04:00",
+   "company": "Verkada",
+   "ck": "verkada",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-06-15T00:00Z"
   },
   {
    "id": "lv:ifm-us:3eec355c-6dde-4a3e-8cdf-b2a8930d5678",
