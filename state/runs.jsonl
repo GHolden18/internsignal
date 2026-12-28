@@ -688,3 +688,4 @@
 {"at": "2026-12-28T16:49Z", "companies_ok": 18, "companies_failed": 2, "new": 1, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["aprio"]}, "workable: HTTP 429": {"n": 1, "keys": ["sliprobotics"]}}}
 {"at": "2026-12-28T16:54Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
 {"at": "2026-12-28T17:04Z", "companies_ok": 19, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ssci"]}}}
+{"at": "2026-12-28T17:06Z", "companies_ok": 18, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["palantir"]}, "workable: HTTP 429": {"n": 1, "keys": ["keycafe"]}}}

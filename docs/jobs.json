@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:04Z",
+ "updated": "2026-12-28T17:06Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -2614,20 +2614,6 @@
    "first_seen": "2026-12-21T17:40Z"
   },
   {
-   "id": "ab:clera:c8d13f78-c168-4ced-b1ee-bf7968a48d74",
-   "title": "Founders Associate Intern",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/c8d13f78-c168-4ced-b1ee-bf7968a48d74",
-   "posted": "2026-12-21",
-   "posted_at": "2026-12-21T17:26:15.113+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-21T17:31Z"
-  },
-  {
    "id": "gh:bgeinc:5517281008",
    "title": "HOUSTON - Survey, Internship",
    "location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
@@ -2669,20 +2655,6 @@
     "design"
    ],
    "first_seen": "2026-12-21T17:19Z"
-  },
-  {
-   "id": "ab:clera:d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
-   "title": "Working Student GTM",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/d5ce2943-036a-4b00-9f3d-65120f7b3b5e",
-   "posted": "2026-12-21",
-   "posted_at": "2026-12-21T17:13:36.148+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-21T17:16Z"
   },
   {
    "id": "ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
