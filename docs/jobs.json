@@ -1,7 +1,35 @@
 {
- "updated": "2026-12-28T20:48Z",
+ "updated": "2026-12-28T20:58Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:cologix:c94dd807-4b22-47bc-af89-5c1403ff4fb5",
+   "title": "Summer Internship - IT Project Management / Analyst",
+   "location": "Denver,  CO",
+   "url": "https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T20:55:00.362000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-28T20:58Z"
+  },
+  {
+   "id": "gh:comstock:4570638009",
+   "title": "Commercial Real Estate Internship",
+   "location": "Reston VA",
+   "url": "https://job-boards.greenhouse.io/comstock/jobs/4570638009",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T15:54:43-05:00",
+   "company": "Comstock Companies",
+   "ck": "comstock",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-12-28T20:58Z"
+  },
   {
    "id": "gh:comstock:4570598009",
    "title": "Asset Management Internship (Real Estate)",

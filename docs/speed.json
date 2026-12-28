@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 308,
- "median_min": 4,
+ "postings_measured": 310,
+ "median_min": 3,
  "p90_min": 703,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -31,9 +31,9 @@
   "Cloudflare": 0,
   "Coalition": 0,
   "Collaborative Robotics": 5,
-  "Cologix": 2,
+  "Cologix": 3,
   "Commonwealth Fusion Systems": 0,
-  "Comstock Companies": 4,
+  "Comstock Companies": 3,
   "Continental": 829,
   "Cortica": 3,
   "Cortland": 4,
@@ -124,5 +124,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T20:48Z"
+ "updated": "2026-12-28T20:58Z"
 }
