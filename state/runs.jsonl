@@ -650,3 +650,4 @@
 {"at": "2026-12-27T23:49Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
 {"at": "2026-12-28T00:45Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["xodusgroup"]}}}
 {"at": "2026-12-28T01:45Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["aerones"]}}}
+{"at": "2026-12-28T02:30Z", "companies_ok": 9, "companies_failed": 1, "new": 6, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
