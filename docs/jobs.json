@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:15Z",
+ "updated": "2026-12-28T17:16Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -31145,20 +31145,6 @@
    "posted_at": "2026-11-06T17:30:11-05:00",
    "company": "Astranis",
    "ck": "astranis",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "gh:waymo:8350832",
-   "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-   "location": "San Francisco, California, USA",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T09:21:23-05:00",
-   "company": "Waymo",
-   "ck": "waymo",
    "fields": [
     "software"
    ],

@@ -690,3 +690,4 @@
 {"at": "2026-12-28T17:04Z", "companies_ok": 19, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ssci"]}}}
 {"at": "2026-12-28T17:06Z", "companies_ok": 18, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["palantir"]}, "workable: HTTP 429": {"n": 1, "keys": ["keycafe"]}}}
 {"at": "2026-12-28T17:15Z", "companies_ok": 12, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["alphax"]}}}
+{"at": "2026-12-28T17:16Z", "companies_ok": 22, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["castletrust"]}}}
