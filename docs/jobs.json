@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T22:41Z",
+ "updated": "2026-12-28T22:53Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:cologix:1964746c-d49b-4271-ae09-f401d25d2073",
+   "title": "Summer Internship - Business Development",
+   "location": "Dallas, TX",
+   "url": "https://jobs.lever.co/cologix/1964746c-d49b-4271-ae09-f401d25d2073",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T22:48:36.947000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "business",
+    "sales"
+   ],
+   "first_seen": "2026-12-28T22:53Z"
+  },
   {
    "id": "lv:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
    "title": "AI Research Intern - Product",
