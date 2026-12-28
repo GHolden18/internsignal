@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-28T22:34Z",
+ "updated": "2026-12-28T22:41Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
+   "title": "AI Research Intern - Product",
+   "location": "Sunnyvale, CA",
+   "url": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T22:37:04.905000+00:00",
+   "company": "Institute of Foundation Models",
+   "ck": "ifmus",
+   "fields": [
+    "software",
+    "science"
+   ],
+   "first_seen": "2026-12-28T22:41Z"
+  },
   {
    "id": "lv:cologix:4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
    "title": "Summer Internship - IT Helpdesk",

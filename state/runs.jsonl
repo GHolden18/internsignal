@@ -721,3 +721,4 @@
 {"at": "2026-12-28T22:10Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
 {"at": "2026-12-28T22:28Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
 {"at": "2026-12-28T22:34Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
+{"at": "2026-12-28T22:41Z", "companies_ok": 12, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
