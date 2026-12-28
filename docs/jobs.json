@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:37Z",
+ "updated": "2026-12-28T16:40Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -25457,20 +25457,6 @@
    "ck": "sia",
    "fields": [
     "people"
-   ],
-   "first_seen": "2026-11-18T00:00Z"
-  },
-  {
-   "id": "wk:thorlabs:FD5D518250",
-   "title": "Summer 2027 Technical Marketing Internship",
-   "location": "Newton, New Jersey, United States",
-   "url": "https://apply.workable.com/j/FD5D518250",
-   "posted": "2026-11-18",
-   "posted_at": "",
-   "company": "Thorlabs",
-   "ck": "thorlabs",
-   "fields": [
-    "marketing"
    ],
    "first_seen": "2026-11-18T00:00Z"
   },

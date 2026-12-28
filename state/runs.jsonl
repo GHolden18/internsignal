@@ -683,3 +683,4 @@
 {"at": "2026-12-28T16:21Z", "companies_ok": 20, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
 {"at": "2026-12-28T16:23Z", "companies_ok": 20, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
 {"at": "2026-12-28T16:37Z", "companies_ok": 25, "companies_failed": 13, "new": 0, "fails": {"greenhouse: HTTP 429": {"n": 12, "keys": ["octagon", "peloton", "onrunning", "reformation", "glossier"]}, "workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
+{"at": "2026-12-28T16:40Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["validusriskmanagement"]}}}
