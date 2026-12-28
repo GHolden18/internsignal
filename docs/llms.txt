@@ -1,28 +1,28 @@
 # InternSignal
 
-> InternSignal lists internships and co-ops for every major the moment they open on company job boards. It checks 2,360 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook, a step-by-step guide to landing internships with one chapter free, written by a student with two NASA internships and a defense-industry return offer. Paid option: an account (https://internsignal.com/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, emails instant alerts, and includes the full playbook. Free for 7 days, then $9.99 a month until cancelled.
+> InternSignal lists internships and co-ops for every major the moment they open on company job boards. It checks 2,363 company job boards every few minutes and sends a free weekly roundup by email. It also publishes The Internship Playbook, a step-by-step guide to landing internships with one chapter free, written by a student with two NASA internships and a defense-industry return offer. Paid option: an account (https://internsignal.com/start/) that compares a student's résumé and preferences with every open role using AI, shows the best matches with reasons, emails instant alerts, and includes the full playbook. Free for 7 days, then $9.99 a month until cancelled.
 
-As of Dec 27, 2026: 4,445 internships and co-ops open at 840 companies.
+As of Dec 28, 2026: 4,452 internships and co-ops open at 843 companies.
 
 ## Open internships by field
-- [Software and computing internships](https://internsignal.com/internships/field/software/): 1,066 open
-- [Business and operations internships](https://internsignal.com/internships/field/business/): 503 open
-- [Science and research internships](https://internsignal.com/internships/field/science/): 466 open
-- [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 385 open
-- [Data and analytics internships](https://internsignal.com/internships/field/data/): 354 open
-- [Finance and accounting internships](https://internsignal.com/internships/field/finance/): 342 open
+- [Software and computing internships](https://internsignal.com/internships/field/software/): 1,071 open
+- [Business and operations internships](https://internsignal.com/internships/field/business/): 508 open
+- [Science and research internships](https://internsignal.com/internships/field/science/): 467 open
+- [Mechanical engineering internships](https://internsignal.com/internships/field/mechanical/): 391 open
+- [Data and analytics internships](https://internsignal.com/internships/field/data/): 356 open
+- [Finance and accounting internships](https://internsignal.com/internships/field/finance/): 344 open
 - [Civil engineering internships](https://internsignal.com/internships/field/civil/): 294 open
-- [Marketing and communications internships](https://internsignal.com/internships/field/marketing/): 278 open
-- [General engineering internships](https://internsignal.com/internships/field/engineering/): 268 open
+- [Marketing and communications internships](https://internsignal.com/internships/field/marketing/): 283 open
+- [General engineering internships](https://internsignal.com/internships/field/engineering/): 267 open
 - [Electrical engineering internships](https://internsignal.com/internships/field/electrical/): 248 open
 - [Design and creative internships](https://internsignal.com/internships/field/design/): 207 open
-- [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 171 open
+- [Industrial engineering internships](https://internsignal.com/internships/field/industrial/): 173 open
 - [Sales and customer success internships](https://internsignal.com/internships/field/sales/): 159 open
-- [Systems and test engineering internships](https://internsignal.com/internships/field/systems/): 158 open
+- [Systems and test engineering internships](https://internsignal.com/internships/field/systems/): 157 open
 - [Law and policy internships](https://internsignal.com/internships/field/law/): 118 open
 - [Health and medicine internships](https://internsignal.com/internships/field/health/): 117 open
 - [Human resources internships](https://internsignal.com/internships/field/people/): 102 open
-- [Media and writing internships](https://internsignal.com/internships/field/media/): 101 open
+- [Media and writing internships](https://internsignal.com/internships/field/media/): 102 open
 - [Aerospace engineering internships](https://internsignal.com/internships/field/aerospace/): 97 open
 - [Environment and agriculture internships](https://internsignal.com/internships/field/environment/): 92 open
 - [Education and social impact internships](https://internsignal.com/internships/field/education/): 76 open
@@ -32,7 +32,7 @@ As of Dec 27, 2026: 4,445 internships and co-ops open at 840 companies.
 - [Biomedical internships](https://internsignal.com/internships/field/biomedical/): 11 open
 
 ## Companies with the most open internships
-- [Bosch](https://internsignal.com/internships/bosch/): 153 open
+- [Bosch](https://internsignal.com/internships/bosch/): 154 open
 - [Langan Engineering & Environmental Services](https://internsignal.com/internships/langan-engineering-environmental-services/): 100 open
 - [AECOM](https://internsignal.com/internships/aecom/): 61 open
 - [Bask Health](https://internsignal.com/internships/bask-health/): 52 open
@@ -43,7 +43,7 @@ As of Dec 27, 2026: 4,445 internships and co-ops open at 840 companies.
 - [Palantir](https://internsignal.com/internships/palantir/): 45 open
 - [Toyota Research Institute](https://internsignal.com/internships/toyota-research-institute/): 43 open
 - [Anduril](https://internsignal.com/internships/anduril/): 41 open
-- [DreamWorks Animation](https://internsignal.com/internships/dreamworks-animation/): 41 open
+- [NBCUniversal](https://internsignal.com/internships/nbcuniversal/): 41 open
 - [Waymo](https://internsignal.com/internships/waymo/): 39 open
 - [Astranis](https://internsignal.com/internships/astranis/): 35 open
 - [Rocket Lab](https://internsignal.com/internships/rocket-lab/): 34 open
@@ -68,10 +68,10 @@ As of Dec 27, 2026: 4,445 internships and co-ops open at 840 companies.
 - [REGENT](https://internsignal.com/internships/regent/): 22 open
 - [Sia Partners](https://internsignal.com/internships/sia-partners/): 22 open
 - [Western Digital](https://internsignal.com/internships/western-digital/): 22 open
+- [Woven](https://internsignal.com/internships/woven/): 22 open
 - [Hermeus](https://internsignal.com/internships/hermeus/): 21 open
 - [Samsung Research America](https://internsignal.com/internships/samsung-research-america/): 21 open
 - [Elk Valley Resources](https://internsignal.com/internships/elk-valley-resources/): 20 open
-- [Fanatics](https://internsignal.com/internships/fanatics/): 20 open
 
 ## More
 - [The Internship Playbook: how to find people at almost any company (free chapter)](https://internsignal.com/playbook/)
