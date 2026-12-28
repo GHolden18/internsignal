@@ -653,3 +653,4 @@
 {"at": "2026-12-28T02:30Z", "companies_ok": 9, "companies_failed": 1, "new": 6, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
 {"at": "2026-12-28T03:15Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
 {"at": "2026-12-28T03:22Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["libertymutualcanada"]}}}
+{"at": "2026-12-28T03:27Z", "companies_ok": 9, "companies_failed": 1, "new": 3, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
