@@ -2728,7 +2728,6 @@ gh:vardaspace:8010632003
 gh:vardaspace:8198267003
 gh:vardaspace:8222826003
 gh:vardaspace:8227114003
-gh:vast:4711403006
 gh:veeamsoftware:4955350101
 gh:veeamsoftware:4955482101
 gh:veeamsoftware:4971207101
