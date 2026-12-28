@@ -727,3 +727,4 @@
 {"at": "2026-12-28T23:00Z", "companies_ok": 12, "companies_failed": 3, "new": 0, "fails": {"lever: URLError": {"n": 1, "keys": ["conversica"]}, "smartrecruiters: URLError": {"n": 1, "keys": ["msxinternational"]}, "workable: HTTP 429": {"n": 1, "keys": ["fiftyfive"]}}}
 {"at": "2026-12-28T23:08Z", "companies_ok": 9, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["dcthomson"]}}}
 {"at": "2026-12-28T23:18Z", "companies_ok": 15, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
+{"at": "2026-12-28T23:43Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["tecsa"]}}}
