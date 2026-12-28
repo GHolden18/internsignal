@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:49Z",
+ "updated": "2026-12-28T19:08Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -20881,21 +20881,6 @@
    "first_seen": "2026-11-25T00:00Z"
   },
   {
-   "id": "wk:digital-control:A481153EA8",
-   "title": "Quality Control Intern",
-   "location": "Kent, Washington, United States",
-   "url": "https://apply.workable.com/j/A481153EA8",
-   "posted": "2026-11-25",
-   "posted_at": "",
-   "company": "Digital Control",
-   "ck": "digitalcontrol",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
    "id": "wk:jcc-greater-boston:D2899ACF0F",
    "title": "Summer 2027 Day Camp Kitchen Manager, Camp Grossman",
    "location": "Dover, Massachusetts, United States",
@@ -40789,7 +40774,7 @@
   {
    "id": "gh:doordashusa:8263774",
    "title": "Software Engineer, Intern - Labs (Summer 2027)",
-   "location": " San Francisco, CA; Sunnyvale, CA",
+   "location": "San Francisco, CA",
    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774",
    "posted": "2026-10-08",
    "posted_at": "2026-10-08T02:50:12-04:00",
