@@ -671,3 +671,4 @@
 {"at": "2026-12-28T14:16Z", "companies_ok": 12, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["zoox"]}, "workable: HTTP 429": {"n": 1, "keys": ["falcomm"]}}}
 {"at": "2026-12-28T14:33Z", "companies_ok": 19, "companies_failed": 2, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["ro"]}, "workable: HTTP 429": {"n": 1, "keys": ["porscheretailgroup"]}}}
 {"at": "2026-12-28T14:37Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["theanywherecompany"]}}}
+{"at": "2026-12-28T14:43Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["aetossystemsinc"]}}}
