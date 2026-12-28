@@ -686,3 +686,4 @@
 {"at": "2026-12-28T16:40Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["validusriskmanagement"]}}}
 {"at": "2026-12-28T16:42Z", "companies_ok": 16, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["alexanderdennis"]}}}
 {"at": "2026-12-28T16:49Z", "companies_ok": 18, "companies_failed": 2, "new": 1, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["aprio"]}, "workable: HTTP 429": {"n": 1, "keys": ["sliprobotics"]}}}
+{"at": "2026-12-28T16:54Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
