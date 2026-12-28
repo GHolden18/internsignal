@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:17Z",
+ "updated": "2026-12-28T15:28Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -49129,20 +49129,6 @@
    "first_seen": "2026-09-14T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4403604009",
-   "title": "Customer Experience and Transformation Intern – Summer 2027",
-   "location": "Addison, TX; Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403604009",
-   "posted": "2026-09-14",
-   "posted_at": "2026-09-14T16:41:07-04:00",
-   "company": "National Life",
-   "ck": "nationallifeinsurancecompany",
-   "fields": [
-    "sales"
-   ],
-   "first_seen": "2026-09-14T00:00Z"
-  },
-  {
    "id": "gh:nationallifeinsurancecompany:4403684009",
    "title": "Digital Marketing Intern – Summer 2027",
    "location": "Addison, TX; Montpelier, VT",
@@ -51581,12 +51567,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51595,12 +51581,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
