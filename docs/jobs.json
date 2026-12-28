@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T14:56Z",
+ "updated": "2026-12-28T15:09Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "sr:TheWonderfulCompany:744000168919069",
+   "title": "Wonderful CSR Internship, Strategy",
+   "location": "Los Angeles, CA, US",
+   "url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168919069",
+   "posted": "2026-12-24",
+   "posted_at": "2026-12-24T19:49:27.051Z",
+   "company": "The Wonderful Company",
+   "ck": "thewonderfulcompany",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-28T15:09Z"
+  },
   {
    "id": "sr:BoschGroup:744000169084239",
    "title": "[Bosch HcP – Internship] Production Intern",

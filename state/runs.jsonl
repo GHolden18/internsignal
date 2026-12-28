@@ -674,3 +674,4 @@
 {"at": "2026-12-28T14:43Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["aetossystemsinc"]}}}
 {"at": "2026-12-28T14:50Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["blacklinesafety"]}}}
 {"at": "2026-12-28T14:56Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["fuseintegration"]}}}
+{"at": "2026-12-28T15:09Z", "companies_ok": 13, "companies_failed": 3, "new": 1, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["sunsrce", "tsmg"]}, "workable: HTTP 429": {"n": 1, "keys": ["tplinkusacorp"]}}}

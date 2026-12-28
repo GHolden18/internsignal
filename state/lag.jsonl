@@ -318,3 +318,4 @@
 {"id": "lv:woven-by-toyota:0be724fc-85ea-4dff-a511-e0ef69cd05f8", "company": "Woven", "title": "Robotics Operations Engineer, Robot PF Software (FY27 Internship)", "posted_at": "2026-12-28T02:21:45.649000+00:00", "first_seen": "2026-12-28T03:27Z", "lag_min": 65, "suspect": false}
 {"id": "sr:BoschGroup:744000169084239", "company": "Bosch", "title": "[Bosch HcP \u2013 Internship] Production Intern", "posted_at": "2026-12-28T07:48:47.387Z", "first_seen": "2026-12-28T09:00Z", "lag_min": 71, "suspect": false}
 {"id": "sr:BoschGroup:744000169079849", "company": "Bosch", "title": "Workshop Intern (Balikpapan)", "posted_at": "2026-12-28T07:14:44.302Z", "first_seen": "2026-12-28T09:00Z", "lag_min": 105, "suspect": false}
+{"id": "sr:TheWonderfulCompany:744000168919069", "company": "The Wonderful Company", "title": "Wonderful CSR Internship, Strategy", "posted_at": "2026-12-24T19:49:27.051Z", "first_seen": "2026-12-28T15:09Z", "lag_min": 5480, "suspect": true}
