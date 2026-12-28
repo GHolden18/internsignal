@@ -719,3 +719,4 @@
 {"at": "2026-12-28T21:08Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
 {"at": "2026-12-28T21:09Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["tsmg"]}, "workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
 {"at": "2026-12-28T22:10Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
+{"at": "2026-12-28T22:28Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}

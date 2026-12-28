@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-28T22:10Z",
+ "updated": "2026-12-28T22:28Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "lv:cologix:4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
+   "title": "Summer Internship - IT Helpdesk",
+   "location": "Denver,  CO",
+   "url": "https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T22:26:12.878000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-28T22:28Z"
+  },
   {
    "id": "lv:cologix:f1f41a6a-05d0-45d2-9c69-a32a69b39ade",
    "title": "Summer Internship: Business Intelligence & Data Analytics",
