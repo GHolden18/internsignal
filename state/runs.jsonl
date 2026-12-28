@@ -662,3 +662,4 @@
 {"at": "2026-12-28T09:00Z", "companies_ok": 10, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["xodusgroup"]}}}
 {"at": "2026-12-28T10:00Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"smartrecruiters: URLError": {"n": 1, "keys": ["respecinc"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
 {"at": "2026-12-28T11:00Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
+{"at": "2026-12-28T12:00Z", "companies_ok": 10, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["loftorbital", "rainfocus"]}, "workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
