@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:33Z",
+ "updated": "2026-12-28T14:37Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -1013,21 +1013,6 @@
     "systems"
    ],
    "first_seen": "2026-12-23T19:42Z"
-  },
-  {
-   "id": "gh:guidepointsecurity:6306082004",
-   "title": "Product Marketing Intern - GPSU",
-   "location": "Remote",
-   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004",
-   "posted": "2026-12-23",
-   "posted_at": "2026-12-23T14:29:42-05:00",
-   "company": "GuidePoint Security",
-   "ck": "guidepointsecurity",
-   "fields": [
-    "business",
-    "marketing"
-   ],
-   "first_seen": "2026-12-23T19:32Z"
   },
   {
    "id": "gh:rocketlab:8241098003",
@@ -19091,20 +19076,6 @@
    "ck": "uberfreight",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-11-30T00:00Z"
-  },
-  {
-   "id": "gh:uberfreight:5497041008",
-   "title": "TM Operations Intern - Summer 2027",
-   "location": "Exton, PA 19341, United States",
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5497041008",
-   "posted": "2026-11-30",
-   "posted_at": "2026-11-30T16:19:38-05:00",
-   "company": "Uber Freight",
-   "ck": "uberfreight",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
@@ -39336,20 +39307,6 @@
    "fields": [
     "electrical",
     "data"
-   ],
-   "first_seen": "2026-10-16T00:00Z"
-  },
-  {
-   "id": "gh:uberfreight:5443939008",
-   "title": "TM Operations Intern - Summer 2027",
-   "location": "Newport, KY 41071, United States",
-   "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5443939008",
-   "posted": "2026-10-16",
-   "posted_at": "2026-10-16T14:59:40-04:00",
-   "company": "Uber Freight",
-   "ck": "uberfreight",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-10-16T00:00Z"
   },

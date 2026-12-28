@@ -1511,7 +1511,6 @@ gh:groma:4743496005
 gh:grvty:4404766009
 gh:gsacapital:8570661002
 gh:gsacapital:8570668002
-gh:guidepointsecurity:6306082004
 gh:hasbro:4424981009
 gh:hasbro:4439483009
 gh:hasbro:4470038009
@@ -2712,8 +2711,6 @@ gh:twosixtechnologies:6236149004
 gh:twosixtechnologies:6239627004
 gh:twosixtechnologies:6288562004
 gh:uberfreight:5443920008
-gh:uberfreight:5443939008
-gh:uberfreight:5497041008
 gh:upstart:8213476
 gh:ursamajor:4744833005
 gh:ursamajor:4745112005
