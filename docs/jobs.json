@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:23Z",
+ "updated": "2026-12-28T13:04Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -17361,6 +17361,356 @@
    "fields": [
     "software",
     "data"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:8ed5d9bd-eb07-48d7-89b2-04717c13240e",
+   "title": "1L Summer Associate",
+   "location": "South Bend",
+   "url": "https://jobs.ashbyhq.com/barnes/8ed5d9bd-eb07-48d7-89b2-04717c13240e",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:30:33.002+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:a296a842-fd3d-456c-87a6-95143b90ea65",
+   "title": "1L Summer Associate",
+   "location": "Atlanta",
+   "url": "https://jobs.ashbyhq.com/barnes/a296a842-fd3d-456c-87a6-95143b90ea65",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:27:00.679+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:2a9b02ce-d549-4993-a97b-46f8eb115e1e",
+   "title": "1L Summer Associate",
+   "location": "Chicago",
+   "url": "https://jobs.ashbyhq.com/barnes/2a9b02ce-d549-4993-a97b-46f8eb115e1e",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:27:38.423+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:8ee551c4-4797-427b-9090-49fd857bbafa",
+   "title": "1L Summer Associate",
+   "location": "Dallas",
+   "url": "https://jobs.ashbyhq.com/barnes/8ee551c4-4797-427b-9090-49fd857bbafa",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:27:54.338+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:ba68eb20-0a57-4a82-a969-ab56c49adda5",
+   "title": "1L Summer Associate",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.ashbyhq.com/barnes/ba68eb20-0a57-4a82-a969-ab56c49adda5",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:30:52.241+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:69c05d22-15ce-4f47-a94a-ed60c7a6ed8b",
+   "title": "1L Summer Associate",
+   "location": "Grand Rapids",
+   "url": "https://jobs.ashbyhq.com/barnes/69c05d22-15ce-4f47-a94a-ed60c7a6ed8b",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:28:09.881+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:5b967f5c-7ce9-4b78-821d-7918821f38c6",
+   "title": "1L Summer Associate",
+   "location": "Indianapolis",
+   "url": "https://jobs.ashbyhq.com/barnes/5b967f5c-7ce9-4b78-821d-7918821f38c6",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:28:25.682+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:3a9e8651-e861-4f92-970d-c056c3a0b3ba",
+   "title": "1L Summer Associate",
+   "location": "Minneapolis",
+   "url": "https://jobs.ashbyhq.com/barnes/3a9e8651-e861-4f92-970d-c056c3a0b3ba",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:28:43.494+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:dadd6976-741c-4e50-bbec-953d7f16cdc6",
+   "title": "1L Summer Associate",
+   "location": "Research Triangle Park",
+   "url": "https://jobs.ashbyhq.com/barnes/dadd6976-741c-4e50-bbec-953d7f16cdc6",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:30:21.830+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:edd25332-7cf2-491d-950c-bb0eeb6d5aea",
+   "title": "2L Summer Associate",
+   "location": "Grand Rapids",
+   "url": "https://jobs.ashbyhq.com/barnes/edd25332-7cf2-491d-950c-bb0eeb6d5aea",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:33:07.499+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:08c075ed-d5f4-4c4d-88d4-3f73b05b42cd",
+   "title": "2L Summer Associate",
+   "location": "Research Triangle Park",
+   "url": "https://jobs.ashbyhq.com/barnes/08c075ed-d5f4-4c4d-88d4-3f73b05b42cd",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:35:33.629+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:59f1e092-edf7-43c7-897e-8d6e42859e06",
+   "title": "2L Summer Associate",
+   "location": "Nashville",
+   "url": "https://jobs.ashbyhq.com/barnes/59f1e092-edf7-43c7-897e-8d6e42859e06",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:34:20.011+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:37710e1c-f21d-4c99-ba78-0de881100612",
+   "title": "2L Summer Associate",
+   "location": "South Bend",
+   "url": "https://jobs.ashbyhq.com/barnes/37710e1c-f21d-4c99-ba78-0de881100612",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:36:08.274+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:48f83e1f-ae52-4e7f-99dc-3be4ae1726c0",
+   "title": "2L Summer Associate",
+   "location": "Delaware",
+   "url": "https://jobs.ashbyhq.com/barnes/48f83e1f-ae52-4e7f-99dc-3be4ae1726c0",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:32:54.678+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:46195761-4000-4005-9880-a7e3a29b8a0c",
+   "title": "2L Summer Associate",
+   "location": "New Jersey",
+   "url": "https://jobs.ashbyhq.com/barnes/46195761-4000-4005-9880-a7e3a29b8a0c",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:34:31.676+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:9037b9f5-f358-450c-8f1a-08890d16bf98",
+   "title": "2L Summer Associate",
+   "location": "Indianapolis",
+   "url": "https://jobs.ashbyhq.com/barnes/9037b9f5-f358-450c-8f1a-08890d16bf98",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:33:35.995+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:892a89fa-7a9f-4fa3-ae58-f599555ccb57",
+   "title": "2L Summer Associate",
+   "location": "Dallas",
+   "url": "https://jobs.ashbyhq.com/barnes/892a89fa-7a9f-4fa3-ae58-f599555ccb57",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:32:39.045+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:b3da0ad1-cd1d-42b3-a455-18c123aa518a",
+   "title": "2L Summer Associate",
+   "location": "San Diego",
+   "url": "https://jobs.ashbyhq.com/barnes/b3da0ad1-cd1d-42b3-a455-18c123aa518a",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:35:46.965+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:8fc414e8-b22d-40e7-9b87-b0d745c2e23d",
+   "title": "2L Summer Associate",
+   "location": "Atlanta",
+   "url": "https://jobs.ashbyhq.com/barnes/8fc414e8-b22d-40e7-9b87-b0d745c2e23d",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:31:07.092+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:a79aa283-79bd-4f8f-a7b0-e548ac6ad989",
+   "title": "2L Summer Associate",
+   "location": "Boston",
+   "url": "https://jobs.ashbyhq.com/barnes/a79aa283-79bd-4f8f-a7b0-e548ac6ad989",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:31:19.122+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:8a12e218-46d7-4fc5-868b-3c4565dfa06a",
+   "title": "2L Summer Associate",
+   "location": "Chicago",
+   "url": "https://jobs.ashbyhq.com/barnes/8a12e218-46d7-4fc5-868b-3c4565dfa06a",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:31:47.531+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:224732cb-82c7-448a-b806-9a27c8fd0815",
+   "title": "2L Summer Associate",
+   "location": "Columbus",
+   "url": "https://jobs.ashbyhq.com/barnes/224732cb-82c7-448a-b806-9a27c8fd0815",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:31:59.804+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:403b4ceb-168a-4bfb-9cb2-ccb9e104b2c7",
+   "title": "2L Summer Associate",
+   "location": "Los Angeles",
+   "url": "https://jobs.ashbyhq.com/barnes/403b4ceb-168a-4bfb-9cb2-ccb9e104b2c7",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:33:50.206+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:52673721-38d4-401f-968b-f90963007ce5",
+   "title": "2L Summer Associate",
+   "location": "Philadelphia",
+   "url": "https://jobs.ashbyhq.com/barnes/52673721-38d4-401f-968b-f90963007ce5",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:34:55.579+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
+   "id": "ab:barnes:a91154e2-9df4-4618-8fab-631c23044505",
+   "title": "2L Summer Associate",
+   "location": "Washington, D.C.",
+   "url": "https://jobs.ashbyhq.com/barnes/a91154e2-9df4-4618-8fab-631c23044505",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:36:30.096+00:00",
+   "company": "Barnes & Thornburg",
+   "ck": "barnes",
+   "fields": [
+    "other"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
