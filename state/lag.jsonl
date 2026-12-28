@@ -322,3 +322,4 @@
 {"id": "gh:fccincinnati:8243928003", "company": "Fussball Club Cincinnati LLC (\u201cFC Cincinnati\u201d)", "title": "Performance Analyst Intern", "posted_at": "2026-12-28T10:57:28-05:00", "first_seen": "2026-12-28T16:02Z", "lag_min": 5, "suspect": false}
 {"id": "gh:coalition:4767176005", "company": "Coalition", "title": "Actuarial Analyst Intern", "posted_at": "2026-12-28T11:01:49-05:00", "first_seen": "2026-12-28T16:02Z", "lag_min": 0, "suspect": false}
 {"id": "gh:hydritechemicalco:8517533", "company": "Hydrite", "title": "Technical Sales Intern", "posted_at": "2026-12-28T11:38:51-05:00", "first_seen": "2026-12-28T16:42Z", "lag_min": 3, "suspect": false}
+{"id": "ab:voleon:0aecd38f-0338-4772-9523-99308a90a980", "company": "The Voleon Group", "title": "Operations Associate Intern", "posted_at": "2026-12-28T17:13:47.544+00:00", "first_seen": "2026-12-28T17:15Z", "lag_min": 1, "suspect": false}

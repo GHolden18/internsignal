@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 300,
+ "postings_measured": 301,
  "median_min": 4,
- "p90_min": 720,
+ "p90_min": 703,
  "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
@@ -104,6 +104,7 @@
   "Syngenta Group": 86,
   "Tanium": 2,
   "The New York Times": 3,
+  "The Voleon Group": 1,
   "The Wonderful Company": 180,
   "Toshiba Global Commerce": 0,
   "US Conec": 0,
@@ -118,5 +119,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T17:06Z"
+ "updated": "2026-12-28T17:15Z"
 }
