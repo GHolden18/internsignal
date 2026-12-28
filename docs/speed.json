@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 302,
+ "postings_measured": 303,
  "median_min": 4,
  "p90_min": 703,
  "within_60_min_pct": 69,
@@ -108,6 +108,7 @@
   "The Wonderful Company": 180,
   "Toshiba Global Commerce": 0,
   "US Conec": 0,
+  "Vast": 0,
   "Verkada": 0,
   "Vusion": 657,
   "Wabtec": 3850,
@@ -119,5 +120,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T17:38Z"
+ "updated": "2026-12-28T17:40Z"
 }
