@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 305,
+ "postings_measured": 306,
  "median_min": 4,
  "p90_min": 703,
  "within_60_min_pct": 69,
@@ -32,6 +32,7 @@
   "Coalition": 0,
   "Collaborative Robotics": 5,
   "Commonwealth Fusion Systems": 0,
+  "Comstock Companies": 2,
   "Continental": 829,
   "Cortica": 3,
   "Cortland": 4,
@@ -122,5 +123,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-28T19:30Z"
+ "updated": "2026-12-28T20:28Z"
 }
