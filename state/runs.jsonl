@@ -665,3 +665,4 @@
 {"at": "2026-12-28T12:00Z", "companies_ok": 10, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["loftorbital", "rainfocus"]}, "workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
 {"at": "2026-12-28T12:23Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["alexanderdennis"]}}}
 {"at": "2026-12-28T13:04Z", "companies_ok": 16, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["kanbrick"]}}}
+{"at": "2026-12-28T14:01Z", "companies_ok": 15, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["g20advisorsag"]}}}

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:04Z",
+ "updated": "2026-12-28T14:01Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -35168,20 +35168,6 @@
    "fields": [
     "mechanical",
     "science"
-   ],
-   "first_seen": "2026-10-29T00:00Z"
-  },
-  {
-   "id": "gh:twosixtechnologies:6236518004",
-   "title": "Systems Software Engineering Intern",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004",
-   "posted": "2026-10-29",
-   "posted_at": "2026-10-29T10:26:33-04:00",
-   "company": "Two Six Technologies",
-   "ck": "twosixtechnologies",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
