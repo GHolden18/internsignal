@@ -768,3 +768,4 @@
 {"at": "2026-12-29T16:47Z", "companies_ok": 18, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "workable: HTTP 429": {"n": 1, "keys": ["alexanderdennis"]}}}
 {"at": "2026-12-29T16:49Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["viewlineventures"]}}}
 {"at": "2026-12-29T17:06Z", "companies_ok": 15, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["lovey"]}}}
+{"at": "2026-12-29T17:09Z", "companies_ok": 12, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["zoox", "ion"]}, "workable: HTTP 429": {"n": 1, "keys": ["digitalmediaservices"]}}}
