@@ -366,3 +366,4 @@
 {"id": "lv:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02", "company": "Woven", "title": "Software Engineer, Embedded (Internship)", "posted_at": "2026-12-29T15:44:50+00:00", "first_seen": "2026-12-29T15:47Z", "lag_min": 2, "suspect": false}
 {"id": "sr:RenesasElectronics:744000169227119", "company": "Renesas Electronics", "title": "Analog IC Design Intern (f/m/d)", "posted_at": "2026-12-29T12:48:06.199Z", "first_seen": "2026-12-29T16:42Z", "lag_min": 234, "suspect": false}
 {"id": "sr:RenesasElectronics:744000169204869", "company": "Renesas Electronics", "title": "Intern Verification Engineer", "posted_at": "2026-12-29T09:30:36.177Z", "first_seen": "2026-12-29T16:42Z", "lag_min": 431, "suspect": false}
+{"id": "gh:engineersgate:8521152", "company": "Engineers Gate", "title": "Quantitative Researcher Intern", "posted_at": "2026-12-29T12:11:25-05:00", "first_seen": "2026-12-29T17:12Z", "lag_min": 1, "suspect": false}

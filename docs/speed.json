@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 333,
+ "postings_measured": 334,
  "median_min": 4,
  "p90_min": 703,
- "within_60_min_pct": 68,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -45,6 +45,7 @@
   "Divergent": 1,
   "Dropbox": 1,
   "Engelhart": 5,
+  "Engineers Gate": 1,
   "Eulerity": 5,
   "Eurofins": 116,
   "Exowatt": 1,
@@ -129,5 +130,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T17:09Z"
+ "updated": "2026-12-29T17:12Z"
 }

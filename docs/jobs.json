@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T17:09Z",
+ "updated": "2026-12-29T17:12Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:engineersgate:8521152",
+   "title": "Quantitative Researcher Intern",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/engineersgate/jobs/8521152",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T12:11:25-05:00",
+   "company": "Engineers Gate",
+   "ck": "engineersgate",
+   "fields": [
+    "data",
+    "finance",
+    "science"
+   ],
+   "first_seen": "2026-12-29T17:12Z"
+  },
   {
    "id": "sr:RenesasElectronics:744000169227119",
    "title": "Analog IC Design Intern (f/m/d)",
