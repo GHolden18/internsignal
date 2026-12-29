@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 328,
+ "postings_measured": 329,
  "median_min": 4,
  "p90_min": 719,
  "within_60_min_pct": 69,
@@ -117,7 +117,7 @@
   "Trace3": 2,
   "US Conec": 0,
   "Vast": 0,
-  "Veeam Software": 3,
+  "Veeam Software": 14,
   "Verkada": 0,
   "Vusion": 657,
   "Wabtec": 3850,
@@ -129,5 +129,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-29T09:34Z"
+ "updated": "2026-12-29T09:49Z"
 }
