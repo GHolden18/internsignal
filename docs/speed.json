@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 329,
+ "postings_measured": 330,
  "median_min": 4,
  "p90_min": 719,
  "within_60_min_pct": 69,
@@ -126,8 +126,8 @@
   "Waymo": 0,
   "Weave": 4,
   "Western Digital": 116,
-  "Woven": 135,
+  "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T14:41Z"
+ "updated": "2026-12-29T15:17Z"
 }
