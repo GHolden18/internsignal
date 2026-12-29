@@ -27,8 +27,9 @@
   .plan.voiced { grid-column:1/-1; flex-direction:row; } .plan.voiced img { width:calc(50% - 9px); height:auto; object-fit:cover; } .plan.voiced .fine { margin:0; text-align:left; }
   .refer { display:none; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:20px 40px; align-items:center; margin-top:var(--gap); padding:28px; border-radius:26px; background:var(--pale); } .refer h2 { font-size:34px; letter-spacing:-.035em; } .refer ol { margin:14px 0 0; padding-left:22px; } .refer li { margin:6px 0; }
   .bar { display:grid; grid-template-columns:auto 1fr; gap:18px 40px; align-items:end; margin-bottom:18px; } #updated { margin-top:8px; color:var(--muted); font-size:15px; } .pick { display:flex; flex-wrap:wrap; gap:10px; grid-column:1/-1; } .pick #q { flex:1 1 100%; } .pick .filters { order:-1; flex-basis:100%; }
+  .found { display:flex; flex-wrap:wrap; align-items:center; gap:4px 16px; min-height:44px; margin:0 0 6px; } .found p { margin:0; font-weight:600; } .found button { min-height:44px; padding:0 4px; border:0; background:none; color:#1558c0; font:600 16px Inter,sans-serif; text-decoration:underline; text-underline-offset:4px; cursor:pointer; }
   .tnote { margin:0 0 14px; color:var(--muted); font-size:15px; }
-  #q, .pick select { min-width:0; min-height:50px; padding:11px 14px; border:2px solid #8492a8; border-radius:12px; background:#fff; color:var(--ink); font:inherit; font-size:16px; } .pick select { flex:1 1 220px; } #q::placeholder { color:#5f6f86; opacity:1; }
+  #q, .pick select { min-width:0; min-height:50px; padding:11px 14px; border:2px solid #8492a8; border-radius:12px; background:#fff; color:var(--ink); font:inherit; font-size:16px; } .pick select { flex:1 1 200px; } #q::placeholder { color:#5f6f86; opacity:1; }
   .filters { display:flex; flex-wrap:wrap; gap:8px; } .filters button { min-height:44px; padding:9px 17px; border:0; border-radius:999px; background:var(--pale); color:var(--ink); font:600 16px Inter,sans-serif; cursor:pointer; } .filters button[aria-pressed=true] { background:var(--night); color:#fff; }
   .row:has(.places[open]) { align-items:start; } .places { position:relative; z-index:1; width:fit-content; max-width:100%; margin-top:4px; font-size:14.5px; } .places summary { padding:6px 0; color:#1558c0; font-weight:600; cursor:pointer; } .places ul { margin:2px 0 4px; padding-left:20px; } .places li { padding:4px 0; } .places a { color:#1558c0; }
   .co { font-weight:600; font-size:16px; } .co small { display:block; color:var(--muted); font-weight:400; font-size:14.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .age { color:var(--muted); font-size:14.5px; text-align:right; white-space:nowrap; } .age.fresh { color:#0a7a3e; font-weight:700; } .more { margin:20px 0 0; text-align:center; }
@@ -118,9 +119,9 @@
   <section class="sec" id="openings" aria-labelledby="openings-h">
     <div class="bar">
       <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
-      <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="when" aria-label="Filter by start term"><option value="">Any start term</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
+      <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="when" aria-label="Filter by start term"><option value="">Any start term</option></select><select id="place" aria-label="Filter by place"><option value="">Anywhere</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
-    <p class="sr" id="count" role="status"></p>
+    <div class="found"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear filters</button></div>
     <p class="tnote" id="tnote" hidden></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="b ink" id="moreBtn" type="button" hidden>Show more</button></p>
@@ -178,7 +179,17 @@ document.addEventListener("submit", e => {
   else if (start === "roundup" || location.hash === "#signup") openSignup();
 }
 const GROUPS = Object.fromEntries(FIELD_GROUPS);
-let jobs = [], group = "All", field = "", company = "", kind = "", start = "", words = [], shown = 25;
+// The filters live in the address too (?place=Texas&term=Summer 2027), so a filtered list can be bookmarked, shared or
+// reopened. ("start" already means the signup form in links from emails, so the start term is "term".)
+const inAddress = new URLSearchParams(location.search);
+function remember() {
+  const u = new URL(location.href), now = { group: group === "All" ? "" : group, field, kind, term: start, place, company, q: $id("q").value.trim() };
+  for (const [k, v] of Object.entries(now)) v ? u.searchParams.set(k, v) : u.searchParams.delete(k);
+  if (Object.values(now).some(Boolean)) u.hash = "openings";
+  try { history.replaceState(null, "", u); } catch (e) {} // Safari refuses more than 100 changes in 30 seconds
+}
+const changed = () => { shown = 25; render(); remember(); };
+let jobs = [], group = "All", field = "", company = "", kind = "", start = "", place = "", words = [], shown = 25;
 const isCoop = j => /co-?op/i.test(j.title);
 const isIntern = j => /\bintern(s|ships?)?\b/i.test(j.title) || !isCoop(j);
 // The terms a title names: "Spring/Summer 2027" is both. A season with no year means its next start after the role
@@ -196,13 +207,24 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const plain = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const STATES = Object.fromEntries("AL Alabama,AK Alaska,AZ Arizona,AR Arkansas,CA California,CO Colorado,CT Connecticut,DE Delaware,DC Washington DC,FL Florida,GA Georgia,HI Hawaii,ID Idaho,IL Illinois,IN Indiana,IA Iowa,KS Kansas,KY Kentucky,LA Louisiana,ME Maine,MD Maryland,MA Massachusetts,MI Michigan,MN Minnesota,MS Mississippi,MO Missouri,MT Montana,NE Nebraska,NV Nevada,NH New Hampshire,NJ New Jersey,NM New Mexico,NY New York,NC North Carolina,ND North Dakota,OH Ohio,OK Oklahoma,OR Oregon,PA Pennsylvania,RI Rhode Island,SC South Carolina,SD South Dakota,TN Tennessee,TX Texas,UT Utah,VT Vermont,VA Virginia,WA Washington,WV West Virginia,WI Wisconsin,WY Wyoming".split(",").map(s => [s.slice(0, 2), s.slice(3)]));
 const CITY_STATE = Object.fromEntries(Object.entries({ CA: "san francisco,los angeles,san jose,san diego,santa clara,palo alto,mountain view,sunnyvale", TX: "austin,houston,dallas", NY: "new york,new york city,nyc", MA: "boston,cambridge", WA: "seattle", IL: "chicago", CO: "denver", GA: "atlanta", PA: "pittsburgh", MI: "detroit", AL: "huntsville" }).flatMap(([st, cities]) => cities.split(",").map(c => [c, st])));
-const states = loc => String(loc ?? "").split(/[;|/]| or /).map(place => { // the same rules as state_of in pages.py, for every place listed
+// Full state names in a location, one per place listed. The same rules as state_of in pages.py.
+const states = j => [...new Set(String(j.location ?? "").replace(/\bD\.C\.?|\bDistrict of Columbia\b/g, "DC").split(/[;|/•]| or /).map(place => {
   const parts = place.replace(/\(.*?\)/g, "").split(",").map(p => p.trim()).filter(Boolean), last = parts.at(-1) || "";
-  if (last === "DE" && !/^(wilmington|newark|dover|new castle|middletown|lewes|georgetown|milford|seaford)$/i.test(parts[0])) return "Germany";
+  if (/^(uk|united kingdom|canada|mexico|india)$/i.test(last)) return ""; // "Cambridge, UK"
+  if (last === "DE" && !/^(wilmington|newark|dover|new castle|middletown|lewes|georgetown|milford|seaford)$/i.test(parts[0])) return "";
   if (parts.length > 1 && /^(us|usa|united states( of america)?)$/i.test(last)) parts.pop();
-  else if (parts.length > 2) return ""; // "Bengaluru, KA, IN": the last part is a country
-  return STATES[parts.length > 1 ? parts[1].replace(/ (usa?|united states)$/i, "") : CITY_STATE[(parts[0] || "").toLowerCase()]] || "";
-}).join(" ");
+  else if (parts.length > 2 || String(j.id).startsWith("sr:")) return ""; // "Bengaluru, KA, IN" and SmartRecruiters' "Balikpapan, ID": the last part is a country
+  const st = (parts.length > 1 ? parts[1] : "").replace(/ (usa?|united states)$/i, "");
+  return STATES[st] || STATE_NAMES[st.toLowerCase()] || STATES[CITY_STATE[(parts[0] || "").toLowerCase()]] || "";
+}).filter(Boolean))];
+const STATE_NAMES = Object.fromEntries(Object.values(STATES).map(n => [n.toLowerCase(), n]));
+// Looser than states(): boards also write "San Diego - Headquarters", "Plano TX 75024" or just "United States".
+const US_PLACE = new RegExp(`\\b(?:US|USA|U\\.S\\.|United States|${Object.values(STATES).join("|")}|New York City|NYC|D\\.C\\.|San Francisco|SF|Bay Area|Los Angeles|San Diego|San Mateo|Palo Alto|Long Beach|Berkeley|Emeryville|Redwood City|Alameda|Irvine|San Jose|Santa Clara|Scotts Valley|Los Altos|Milpitas|Fremont|Golden Valley|Seattle|Kirkland|Bellevue|Denver|Chicago|Boston|Philadelphia|Atlanta|Indianapolis|Cincinnati|Ann Arbor|Brooklyn|Ashburn)\\b|[a-z.],? (?:${Object.keys(STATES).join("|")})(?: \\d{5}|\\)| -|$)|^DC$`);
+const FOREIGN = /, (?:[A-Z]{2}|Canada|United Kingdom|Mexico)$/; // after a third comma part, two letters name a country
+const inUS = j => j.states.length > 0 || String(j.location ?? "").split(/[;|/•]/).some(p => {
+  p = p.trim();
+  return US_PLACE.test(p) && !(FOREIGN.test(p) && !/, US$/.test(p) && (p.split(",").length > 2 || String(j.id).startsWith("sr:")) && !/\d{5}/.test(p));
+});
 const seenAt = j => Date.parse(String(j.first_seen).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
 function ago(t) {
   const h = (Date.now() - t) / 36e5;
@@ -217,7 +239,7 @@ const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + j
 const places = rest => rest.length ? `<details class="places"><summary>${rest.length} more opening${rest.length > 1 ? "s" : ""}<span class="sr"> for ${esc(rest[0].title)} at ${esc(rest[0].company)}</span></summary><ul>${rest.map(j => `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.location || "Location not listed")}</a></li>`).join("")}</ul></details>` : "";
 
 function render() {
-  const roles = jobs.filter(j => (field ? j.fields.includes(field) : group === "All" || j.fields.some(f => GROUPS[group].includes(f))) && (!start || j.terms.includes(start)) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j)))
+  const roles = jobs.filter(j => (field ? j.fields.includes(field) : group === "All" || j.fields.some(f => GROUPS[group].includes(f))) && (!start || j.terms.includes(start)) && (!place || (place === "us" ? j.us : place === "remote" ? j.remote : j.states.includes(place))) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j)))
     && (!words.length || words.every(w => j.find.includes(w))));
   // One row per role: the same title at the same company in several places shares a row, newest first.
   const same = new Map();
@@ -226,12 +248,13 @@ function render() {
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(([j, ...rest]) => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
     return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div>${places(rest)}</div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
-  }).join("") || `<div class="row">${words.length ? "No open roles match that search. Try fewer words or another filter." : "Nothing open here right now. Check back soon."}</div>`;
+  }).join("") || `<div class="row">${words.length || place || start || kind || company ? "No open roles match. Try fewer words or another filter." : "Nothing open here right now. Check back soon."}</div>`;
   const note = document.getElementById("tnote");
   note.hidden = !start;
   note.textContent = start ? `Showing roles whose title points to ${start}. Many postings don't name a term, so check the others too.` : "";
   document.getElementById("moreBtn").hidden = list.length <= shown;
-  document.getElementById("count").textContent = `${roles.length} open roles, showing ${list.slice(0, shown).reduce((n, r) => n + r.length, 0)}`;
+  document.getElementById("count").textContent = `${roles.length.toLocaleString("en-US")} open role${roles.length === 1 ? "" : "s"}`;
+  document.getElementById("clear").hidden = !(field || group !== "All" || company || kind || start || place || words.length);
 }
 
 function filters() {
@@ -240,14 +263,21 @@ function filters() {
   const fld = document.getElementById("fld"), menu = () => { // the menu lists the fields in the chosen group, with how many are open
     fld.innerHTML = `<option value="">${group === "All" ? "All fields" : "All of " + esc(group.toLowerCase())}</option>` + FIELD_GROUPS.filter(([g]) => group === "All" || g === group).map(([g, ks]) => `<optgroup label="${esc(g)}">${ks.map(k => `<option value="${k}">${esc(FIELDS[k])} (${jobs.filter(j => j.fields.includes(k)).length})</option>`).join("")}</optgroup>`).join("");
   };
-  menu(); fld.onchange = () => { field = fld.value; shown = 25; render(); };
-  box.onclick = e => { const k = e.target.dataset.k; if (!k) return; group = k; field = ""; menu(); shown = 25; box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k)); render(); }; // keeps keyboard focus on the button
+  menu(); fld.value = field; fld.onchange = () => { field = fld.value; changed(); };
+  box.onclick = e => { const k = e.target.dataset.k; if (!k) return; group = k; field = ""; menu(); box.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === k)); changed(); }; // keeps keyboard focus on the button
 }
-document.getElementById("q").oninput = e => { words = plain(e.target.value).split(/\s+/).filter(Boolean); shown = 25; render(); };
+let typing;
+document.getElementById("q").oninput = e => { words = plain(e.target.value).split(/\s+/).filter(Boolean); shown = 25; render(); clearTimeout(typing); typing = setTimeout(remember, 400); };
+$id("clear").onclick = () => {
+  group = "All"; field = company = kind = start = place = ""; words = []; clearTimeout(typing);
+  for (const id of ["q", "kind", "when", "place", "co"]) $id(id).value = "";
+  filters(); changed(); $id("q").focus();
+};
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
 fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  jobs = (d.jobs || []).map(j => ({ ...j, fields: Array.isArray(j.fields) ? j.fields : [], terms: terms(j), find: plain(`${j.title} ${j.company} ${j.location} ${states(j.location)}`) }));
+  jobs = (d.jobs || []).map(j => ({ ...j, fields: Array.isArray(j.fields) ? j.fields : [], terms: terms(j), states: states(j) }));
+  for (const j of jobs) { j.us = inUS(j); j.remote = /remote/i.test(j.location || ""); j.find = plain(`${j.title} ${j.company} ${j.location} ${j.states.join(" ")}`); }
   jobs.sort((a, b) => seenAt(b) - seenAt(a));
   const cos = [...new Set(jobs.map(j => j.company))].sort();
   const weekAgo = Date.now() - 7 * 864e5;
@@ -257,17 +287,27 @@ fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   document.getElementById("s-week").textContent = jobs.filter(j => seenAt(j) > weekAgo).length.toLocaleString("en-US");
   const sel = document.getElementById("co");
   sel.innerHTML += cos.map(c => `<option value="${esc(c)}">${esc(c)} (${jobs.filter(j => j.company === c).length})</option>`).join("");
-  sel.onchange = () => { company = sel.value; shown = 25; render(); };
-  const kd = document.getElementById("kind"); kd.onchange = () => { kind = kd.value; shown = 25; render(); };
+  sel.onchange = () => { company = sel.value; changed(); };
+  const kd = document.getElementById("kind"); kd.onchange = () => { kind = kd.value; changed(); };
+  const pl = document.getElementById("place"), perState = {}, n = x => x.toLocaleString("en-US");
+  for (const st of jobs.flatMap(j => j.states)) perState[st] = (perState[st] || 0) + 1;
+  pl.innerHTML += `<option value="us">United States (${n(jobs.filter(j => j.us).length)})</option><option value="remote">Remote (${n(jobs.filter(j => j.remote).length)})</option><optgroup label="By state">${Object.keys(perState).sort().map(st => `<option value="${st}">${st === "Washington DC" ? "Washington, D.C." : st} (${n(perState[st])})</option>`).join("")}</optgroup>`;
+  pl.onchange = () => { place = pl.value; changed(); };
   const wn = document.getElementById("when"), perTerm = {}, today = new Date();
   for (const t of jobs.flatMap(j => j.terms)) perTerm[t] = (perTerm[t] || 0) + 1;
   // Terms that haven't started yet, or started this month, with at least 5 roles.
   const open = Object.keys(perTerm).filter(t => perTerm[t] >= 5 && termOrder(t) >= today.getFullYear() * 12 + today.getMonth() + 1);
   wn.innerHTML += open.sort((a, b) => termOrder(a) - termOrder(b)).map(t => `<option value="${t}">${t} (${perTerm[t].toLocaleString("en-US")})</option>`).join("");
-  wn.onchange = () => { start = wn.value; shown = 25; render(); };
+  wn.onchange = () => { start = wn.value; changed(); };
   document.getElementById("h-cos").textContent = tracked;
   const when = new Date(String(d.updated).replace(/T(\d\d:\d\d)Z$/, "T$1:00Z"));
   document.getElementById("updated").textContent = "Checked " + (isNaN(when) ? d.updated : when.toLocaleString([], { dateStyle: "medium", timeStyle: "short" }));
+  // Filters named in the address. A value that isn't in its menu any more (say, a company with nothing open) is ignored.
+  const asked = (id, key) => { $id(id).value = inAddress.get(key) || ""; if ($id(id).selectedIndex < 0) $id(id).value = ""; return $id(id).value; };
+  kind = asked("kind", "kind"); start = asked("when", "term"); place = asked("place", "place"); company = asked("co", "company");
+  if (GROUPS[inAddress.get("group")]) group = inAddress.get("group");
+  if (FIELDS[inAddress.get("field")] && (group === "All" || GROUPS[group].includes(inAddress.get("field")))) field = inAddress.get("field");
+  if (inAddress.get("q")) { $id("q").value = inAddress.get("q"); words = plain(inAddress.get("q")).split(/\s+/).filter(Boolean); }
   filters(); render();
 }).catch(() => { document.getElementById("rows").innerHTML = '<div class="row">Could not load listings. Try refreshing.</div>'; });
 // Median minutes from a company posting a role to it showing here (docs/speed.json, last 30 days).

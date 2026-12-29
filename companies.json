@@ -1105,7 +1105,7 @@
  },
  {
   "key": "acluinternships",
-  "name": "ACLU Kentucky",
+  "name": "ACLU",
   "ats": "greenhouse",
   "slug": "acluinternships",
   "fields": [
@@ -6589,7 +6589,7 @@
  },
  {
   "key": "fccincinnati",
-  "name": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
+  "name": "FC Cincinnati",
   "ats": "greenhouse",
   "slug": "fccincinnati",
   "fields": [
@@ -8514,7 +8514,7 @@
  },
  {
   "key": "agency",
-  "name": "Invisible Technologies",
+  "name": "Meridial",
   "ats": "greenhouse",
   "slug": "agency",
   "fields": [
@@ -9745,7 +9745,7 @@
  },
  {
   "key": "baltimoreorioles",
-  "name": "Major League Baseball",
+  "name": "Baltimore Orioles",
   "ats": "greenhouse",
   "slug": "baltimoreorioles",
   "fields": [
@@ -10052,7 +10052,7 @@
  },
  {
   "key": "morsecorpcoop",
-  "name": "Meridian Partners",
+  "name": "MORSE Corp",
   "ats": "greenhouse",
   "slug": "morsecorpcoop",
   "fields": [
@@ -12761,7 +12761,7 @@
  },
  {
   "key": "purestorage",
-  "name": "Pure Storage",
+  "name": "Everpure (Pure Storage)",
   "ats": "greenhouse",
   "slug": "purestorage",
   "fields": [
@@ -22986,7 +22986,7 @@
  },
  {
   "key": "codeorg",
-  "name": "Code.org",
+  "name": "CodeAI (Code.org)",
   "ats": "greenhouse",
   "slug": "codeorg",
   "fields": [
@@ -24713,6 +24713,72 @@
   "fields": [
    "education",
    "software"
+  ],
+  "every": 5
+ },
+ {
+  "key": "majorleaguebaseball",
+  "name": "Major League Baseball",
+  "ats": "greenhouse",
+  "slug": "majorleaguebaseball",
+  "fields": [
+   "hospitality",
+   "marketing",
+   "sales"
+  ],
+  "usual": [
+   "hospitality"
+  ],
+  "every": 5
+ },
+ {
+  "key": "ppfa",
+  "name": "Planned Parenthood",
+  "ats": "lever",
+  "slug": "ppfa",
+  "fields": [
+   "law",
+   "health",
+   "education"
+  ],
+  "every": 5
+ },
+ {
+  "key": "nationalwomenslawcenter",
+  "name": "National Women's Law Center",
+  "ats": "greenhouse",
+  "slug": "nationalwomenslawcenter",
+  "fields": [
+   "law",
+   "education"
+  ],
+  "usual": [
+   "law"
+  ],
+  "every": 5
+ },
+ {
+  "key": "sphereentertainment",
+  "name": "Sphere Entertainment",
+  "ats": "greenhouse",
+  "slug": "sphereentertainment",
+  "fields": [
+   "hospitality",
+   "media",
+   "design"
+  ],
+  "usual": [
+   "hospitality"
+  ],
+  "every": 5
+ },
+ {
+  "key": "charliehealth",
+  "name": "Charlie Health",
+  "ats": "greenhouse",
+  "slug": "charliehealth",
+  "fields": [
+   "health"
   ],
   "every": 5
  }
