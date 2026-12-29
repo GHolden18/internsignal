@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 339,
+ "postings_measured": 346,
  "median_min": 4,
  "p90_min": 703,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -21,7 +21,7 @@
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
-  "Bosch": 271,
+  "Bosch": 274,
   "Boskalis": 3,
   "Braze": 5,
   "CLEAR": 2,
@@ -76,6 +76,7 @@
   "MongoDB": 0,
   "Motional": 0,
   "NORY": 1,
+  "Nielsen": 167,
   "NielsenIQ": 703,
   "Nuro": 0,
   "OpusClip": 3,
@@ -88,6 +89,7 @@
   "Planet": 1,
   "Point72": 4,
   "QuEra Computing": 3,
+  "Quantum Space": 3,
   "Qube Research & Technologies": 4,
   "REGENT": 2,
   "Ramboll": 1531,
@@ -117,6 +119,7 @@
   "The Wonderful Company": 180,
   "Toshiba Global Commerce": 0,
   "Trace3": 2,
+  "Turner & Townsend": 137,
   "US Conec": 0,
   "Vast": 0,
   "Veeam Software": 14,
@@ -131,5 +134,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T19:49Z"
+ "updated": "2026-12-29T20:28Z"
 }

@@ -1,7 +1,105 @@
 {
- "updated": "2026-12-29T19:49Z",
+ "updated": "2026-12-29T20:28Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:quantumspacellc:4571774009",
+   "title": "Propulsion Engineering Intern",
+   "location": "Rockville, MD or Hawthorne, CA ",
+   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T15:24:42-05:00",
+   "company": "Quantum Space",
+   "ck": "quantumspacellc",
+   "fields": [
+    "aerospace"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000169206670",
+   "title": "Intern for Direct Delivery Transport",
+   "location": "Beograd, RS",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169206670",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T09:47:26.953Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:BoschGroup:744000169206559",
+   "title": "Junior Controller Internship",
+   "location": "Milano, Lombardia, IT",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169206559",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T09:45:45.764Z",
+   "company": "Bosch",
+   "ck": "boschgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:AECOM2:744000169274592",
+   "title": "Interior Design Intern",
+   "location": "Boston, MA, US",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000169274592",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T19:05:52.077Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:AECOM2:744000169199129",
+   "title": "Audiovisual (AV) Intern",
+   "location": "Singapore, SG",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000169199129",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T08:27:46.144Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:TurnerTownsend:744000169267954",
+   "title": "Digital Co-op/Intern",
+   "location": "Toronto, Canada, CA",
+   "url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000169267954",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T18:11:09.178Z",
+   "company": "Turner & Townsend",
+   "ck": "turnertownsend",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
+  {
+   "id": "sr:TheNielsenCompany:3743990017651726",
+   "title": "Summer Finance Internship",
+   "location": "New York, NY, US",
+   "url": "https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017651726",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T17:41:09.966Z",
+   "company": "Nielsen",
+   "ck": "thenielsencompany",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-12-29T20:28Z"
+  },
   {
    "id": "gh:braze:8506448",
    "title": "Integrated Marketing & Campaigns Intern, LATAM",
@@ -11779,12 +11877,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321869007",
+   "id": "gh:lucidmotors:5321776007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Phoenix, AZ",
-   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+   "location": "Newark, CA",
+   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T15:14:07-05:00",
+   "posted_at": "2026-12-09T14:38:16-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -11793,12 +11891,12 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:lucidmotors:5321776007",
+   "id": "gh:lucidmotors:5321869007",
    "title": "Intern, Supply Chain - Summer 2027",
-   "location": "Newark, CA",
-   "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+   "location": "Phoenix, AZ",
+   "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
    "posted": "2026-12-09",
-   "posted_at": "2026-12-09T14:38:16-05:00",
+   "posted_at": "2026-12-09T15:14:07-05:00",
    "company": "Lucid Motors",
    "ck": "lucid",
    "fields": [
@@ -12921,12 +13019,12 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4530607009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4532610009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Phoenix, Arizona, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4530607009",
+   "location": "Columbus, Ohio, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009",
    "posted": "2026-12-08",
-   "posted_at": "2026-12-08T15:14:45-05:00",
+   "posted_at": "2026-12-08T09:54:15-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -12949,12 +13047,12 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4540281009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4530607009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Detroit, MI",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4540281009",
+   "location": "Phoenix, Arizona, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4530607009",
    "posted": "2026-12-08",
-   "posted_at": "2026-12-08T16:52:27-05:00",
+   "posted_at": "2026-12-08T15:14:45-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -12963,12 +13061,12 @@
    "first_seen": "2026-12-08T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4532610009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4540281009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Columbus, Ohio, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009",
+   "location": "Detroit, MI",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4540281009",
    "posted": "2026-12-08",
-   "posted_at": "2026-12-08T09:54:15-05:00",
+   "posted_at": "2026-12-08T16:52:27-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -16801,12 +16899,12 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4519576009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4519474009",
    "title": "Intern/Co-op - GIS (Summer 2027)",
-   "location": "Denver, Colorado, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+   "location": "Charlotte, NC",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
    "posted": "2026-12-02",
-   "posted_at": "2026-12-02T11:47:14-05:00",
+   "posted_at": "2026-12-02T11:46:41-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -16815,12 +16913,12 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4519474009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4519576009",
    "title": "Intern/Co-op - GIS (Summer 2027)",
-   "location": "Charlotte, NC",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+   "location": "Denver, Colorado, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
    "posted": "2026-12-02",
-   "posted_at": "2026-12-02T11:46:41-05:00",
+   "posted_at": "2026-12-02T11:47:14-05:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -17515,20 +17613,6 @@
    "posted_at": "2026-12-02T16:05:17.512Z",
    "company": "Accor",
    "ck": "accorcorpo",
-   "fields": [
-    "people"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
-   "id": "sr:MissionCriticalGroup:3743990017192676",
-   "title": "2027 Summer Internship - Human Resources",
-   "location": "Belle Chasse, Louisiana, US",
-   "url": "https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017192676",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T17:47:24.540Z",
-   "company": "Mission Critical Group",
-   "ck": "missioncriticalgroup",
    "fields": [
     "people"
    ],
@@ -18813,20 +18897,6 @@
    "fields": [
     "finance",
     "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "sr:MissionCriticalGroup:3743990017164956",
-   "title": "2027 Summer Internship - Electrical Engineering",
-   "location": "Belle Chasse, Louisiana, US",
-   "url": "https://jobs.smartrecruiters.com/MissionCriticalGroup/3743990017164956",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T19:34:22.863Z",
-   "company": "Mission Critical Group",
-   "ck": "missioncriticalgroup",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -20798,62 +20868,6 @@
    "first_seen": "2026-11-26T00:00Z"
   },
   {
-   "id": "sr:BoschGroup:744000163824439",
-   "title": "Extracurricular Internship: Demand Planner (f/m/div.)",
-   "location": "Aveiro, PT",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163824439",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T08:32:49.726Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163813869",
-   "title": "【BTC】Internship: Bosch Training Center East Asia",
-   "location": "Yokohama, Kanagawa, JP",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163813869",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T07:11:44.665Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163810359",
-   "title": "[SO] Project Management Intern (EN)",
-   "location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163810359",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T06:23:38.131Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163808919",
-   "title": "[Bosch HcP - Internship] Production Maintenance Intern",
-   "location": "An Phuoc Commune, Dong Nai, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163808919",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T05:52:32.894Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
    "id": "sr:NielsenIQ:744000163928175",
    "title": "Intern - Operations",
    "location": "Mexico City, CDMX, MX",
@@ -21319,20 +21333,6 @@
    "ck": "superhuman20platform20inc",
    "fields": [
     "law"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163608739",
-   "title": "[SO] Supply Chain Intern (Japanese N2)",
-   "location": "Ho Chi Minh City, VN",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163608739",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T05:21:21.449Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "industrial"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
@@ -22292,21 +22292,6 @@
    "ck": "xsolla",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-11-24T00:00Z"
-  },
-  {
-   "id": "sr:BoschGroup:744000163539719",
-   "title": "Quality & Continuous Improvement Intern",
-   "location": "Welland, ON, CA",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163539719",
-   "posted": "2026-11-24",
-   "posted_at": "2026-11-24T20:02:50.112Z",
-   "company": "Bosch",
-   "ck": "boschgroup",
-   "fields": [
-    "mechanical",
-    "industrial"
    ],
    "first_seen": "2026-11-24T00:00Z"
   },
@@ -24310,21 +24295,6 @@
    "ck": "llnl",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "sr:Resultant:744000162782371",
-   "title": "Data & Analytics Consultant Intern - Summer 2027 (Hybrid in Indianapolis)",
-   "location": "Indianapolis, IN, US",
-   "url": "https://jobs.smartrecruiters.com/Resultant/744000162782371",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T17:02:25.022Z",
-   "company": "Resultant",
-   "ck": "resultant",
-   "fields": [
-    "data",
-    "business"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
@@ -29834,12 +29804,12 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "gh:schonfeld:8346891",
+   "id": "gh:schonfeld:8356747",
    "title": "2027 Software Engineering Intern",
-   "location": "Hong Kong, Hong Kong",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
+   "location": "Singapore, Central, Singapore",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
    "posted": "2026-11-11",
-   "posted_at": "2026-11-11T11:22:21-05:00",
+   "posted_at": "2026-11-11T11:23:39-05:00",
    "company": "Schonfeld",
    "ck": "schonfeld",
    "fields": [
@@ -29848,12 +29818,12 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "gh:schonfeld:8356747",
+   "id": "gh:schonfeld:8346891",
    "title": "2027 Software Engineering Intern",
-   "location": "Singapore, Central, Singapore",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8356747",
+   "location": "Hong Kong, Hong Kong",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346891",
    "posted": "2026-11-11",
-   "posted_at": "2026-11-11T11:23:39-05:00",
+   "posted_at": "2026-11-11T11:22:21-05:00",
    "company": "Schonfeld",
    "ck": "schonfeld",
    "fields": [
@@ -30557,12 +30527,12 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
-   "id": "gh:addepar1:8927531002",
+   "id": "gh:addepar1:8927507002",
    "title": "Software Engineering Intern - Summer 2027",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
+   "location": "Edinburgh, UK",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
    "posted": "2026-11-10",
-   "posted_at": "2026-11-10T11:17:30-05:00",
+   "posted_at": "2026-11-10T11:16:17-05:00",
    "company": "Addepar",
    "ck": "addepar1",
    "fields": [
@@ -30571,12 +30541,12 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
-   "id": "gh:addepar1:8927507002",
+   "id": "gh:addepar1:8927531002",
    "title": "Software Engineering Intern - Summer 2027",
-   "location": "Edinburgh, UK",
-   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927507002",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
    "posted": "2026-11-10",
-   "posted_at": "2026-11-10T11:16:17-05:00",
+   "posted_at": "2026-11-10T11:17:30-05:00",
    "company": "Addepar",
    "ck": "addepar1",
    "fields": [
@@ -32427,12 +32397,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332681",
+   "id": "gh:stripe:8332683",
    "title": "Product Design Intern",
-   "location": "San Francisco, Seattle, New York City",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:20-05:00",
+   "posted_at": "2026-11-05T18:57:43-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -32441,12 +32411,12 @@
    "first_seen": "2026-11-05T00:00Z"
   },
   {
-   "id": "gh:stripe:8332683",
+   "id": "gh:stripe:8332681",
    "title": "Product Design Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+   "location": "San Francisco, Seattle, New York City",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332681",
    "posted": "2026-11-05",
-   "posted_at": "2026-11-05T18:57:43-05:00",
+   "posted_at": "2026-11-05T18:57:20-05:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -33441,12 +33411,12 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
-   "id": "gh:roku:8345963",
+   "id": "gh:roku:8345967",
    "title": "Software Engineering Internship Program (Summer 2027)",
-   "location": "Cambridge, United Kingdom",
-   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
+   "location": "Manchester, United Kingdom",
+   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
    "posted": "2026-11-04",
-   "posted_at": "2026-11-04T06:58:10-05:00",
+   "posted_at": "2026-11-04T06:59:03-05:00",
    "company": "Roku",
    "ck": "roku",
    "fields": [
@@ -33455,12 +33425,12 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
-   "id": "gh:roku:8345967",
+   "id": "gh:roku:8345963",
    "title": "Software Engineering Internship Program (Summer 2027)",
-   "location": "Manchester, United Kingdom",
-   "url": "https://www.weareroku.com/jobs/8345967?gh_jid=8345967",
+   "location": "Cambridge, United Kingdom",
+   "url": "https://www.weareroku.com/jobs/8345963?gh_jid=8345963",
    "posted": "2026-11-04",
-   "posted_at": "2026-11-04T06:59:03-05:00",
+   "posted_at": "2026-11-04T06:58:10-05:00",
    "company": "Roku",
    "ck": "roku",
    "fields": [
@@ -34614,12 +34584,12 @@
    "first_seen": "2026-11-02T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919174002",
+   "id": "gh:knowbe4:8919154002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
+   "location": "Clearwater, FL",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:20:46-05:00",
+   "posted_at": "2026-11-01T14:21:41-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -34628,12 +34598,12 @@
    "first_seen": "2026-11-01T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8919154002",
+   "id": "gh:knowbe4:8919174002",
    "title": "Sales Development Representative Summer Internship (Hybrid)",
-   "location": "Clearwater, FL",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919154002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8919174002",
    "posted": "2026-11-01",
-   "posted_at": "2026-11-01T14:21:41-05:00",
+   "posted_at": "2026-11-01T14:20:46-05:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -34942,21 +34912,6 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8333122",
-   "title": "Master's Machine Learning Engineer, Intern",
-   "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
-   "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:21-04:00",
-   "company": "Stripe",
-   "ck": "stripe",
-   "fields": [
-    "software",
-    "data"
-   ],
-   "first_seen": "2026-10-30T00:00Z"
-  },
-  {
    "id": "gh:stripe:8333074",
    "title": "Master's Machine Learning Engineer, Intern",
    "location": "San Francisco, New York City, Seattle",
@@ -34972,12 +34927,12 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
-   "id": "gh:stripe:8328664",
-   "title": "PhD Machine Learning Engineer, Intern",
+   "id": "gh:stripe:8333122",
+   "title": "Master's Machine Learning Engineer, Intern",
    "location": "Toronto",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "posted": "2026-10-30",
-   "posted_at": "2026-10-30T12:19:24-04:00",
+   "posted_at": "2026-10-30T12:19:21-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -34993,6 +34948,21 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "posted": "2026-10-30",
    "posted_at": "2026-10-30T12:19:28-04:00",
+   "company": "Stripe",
+   "ck": "stripe",
+   "fields": [
+    "software",
+    "data"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:stripe:8328664",
+   "title": "PhD Machine Learning Engineer, Intern",
+   "location": "Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T12:19:24-04:00",
    "company": "Stripe",
    "ck": "stripe",
    "fields": [
@@ -39598,12 +39568,12 @@
    "first_seen": "2026-10-16T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4451447009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4451484009",
    "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
-   "location": "New Haven, Connecticut, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451447009",
+   "location": "Boston, MA",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451484009",
    "posted": "2026-10-16",
-   "posted_at": "2026-10-16T16:29:05-04:00",
+   "posted_at": "2026-10-16T14:52:20-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -39613,12 +39583,12 @@
    "first_seen": "2026-10-16T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4451484009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4451447009",
    "title": "Intern/Co-op – Landscape Architecture + Planning (Summer 2027)",
-   "location": "Boston, MA",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451484009",
+   "location": "New Haven, Connecticut, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4451447009",
    "posted": "2026-10-16",
-   "posted_at": "2026-10-16T14:52:20-04:00",
+   "posted_at": "2026-10-16T16:29:05-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -41889,12 +41859,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870388002",
+   "id": "gh:knowbe4:8870350002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Arlington, Virginia",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
+   "location": "Clearwater, Florida",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:35-04:00",
+   "posted_at": "2026-10-06T08:47:44-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -41903,12 +41873,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:knowbe4:8870350002",
+   "id": "gh:knowbe4:8870388002",
    "title": "Sales Development Representative Intern (Hybrid)",
-   "location": "Clearwater, Florida",
-   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870350002",
+   "location": "Arlington, Virginia",
+   "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8870388002",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T08:47:44-04:00",
+   "posted_at": "2026-10-06T08:47:35-04:00",
    "company": "KnowBe4",
    "ck": "knowbe4",
    "fields": [
@@ -46954,6 +46924,36 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4408781009",
+   "title": "Intern/Co-op - Environmental (Summer 2027)",
+   "location": "West Palm Beach, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
+   "posted": "2026-09-18",
+   "posted_at": "2026-09-18T17:01:15-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil",
+    "environment"
+   ],
+   "first_seen": "2026-09-18T00:00Z"
+  },
+  {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403320009",
+   "title": "Intern/Co-op - Environmental (Summer 2027)",
+   "location": "Fort Lauderdale, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403320009",
+   "posted": "2026-09-18",
+   "posted_at": "2026-09-18T16:14:54-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil",
+    "environment"
+   ],
+   "first_seen": "2026-09-18T00:00Z"
+  },
+  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4407654009",
    "title": "Intern/Co-op - Environmental (Summer 2027)",
    "location": "Parsippany, NJ",
@@ -46999,36 +46999,6 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403320009",
-   "title": "Intern/Co-op - Environmental (Summer 2027)",
-   "location": "Fort Lauderdale, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403320009",
-   "posted": "2026-09-18",
-   "posted_at": "2026-09-18T16:14:54-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil",
-    "environment"
-   ],
-   "first_seen": "2026-09-18T00:00Z"
-  },
-  {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4408781009",
-   "title": "Intern/Co-op - Environmental (Summer 2027)",
-   "location": "West Palm Beach, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408781009",
-   "posted": "2026-09-18",
-   "posted_at": "2026-09-18T17:01:15-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil",
-    "environment"
-   ],
-   "first_seen": "2026-09-18T00:00Z"
-  },
-  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4403254009",
    "title": "Intern/Co-op – Land Surveying (Summer 2027)",
    "location": "Pittsburgh, PA",
@@ -47043,12 +47013,12 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4408667009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4390486009",
    "title": "Intern/Co-op – Traffic Engineering (Summer 2027)",
-   "location": "West Palm Beach, Florida, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408667009",
+   "location": "Chicago, IL; Cleveland, OH; Pittsburgh, PA",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4390486009",
    "posted": "2026-09-18",
-   "posted_at": "2026-09-18T16:47:11-04:00",
+   "posted_at": "2026-09-18T16:12:49-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -47057,12 +47027,12 @@
    "first_seen": "2026-09-18T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4390486009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4408667009",
    "title": "Intern/Co-op – Traffic Engineering (Summer 2027)",
-   "location": "Chicago, IL; Cleveland, OH; Pittsburgh, PA",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4390486009",
+   "location": "West Palm Beach, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4408667009",
    "posted": "2026-09-18",
-   "posted_at": "2026-09-18T16:12:49-04:00",
+   "posted_at": "2026-09-18T16:47:11-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -47346,12 +47316,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47360,12 +47330,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47402,20 +47372,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
    "location": "Chantilly, VA",
@@ -47436,6 +47392,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T14:15:29-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990270003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47863,12 +47833,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
+   "id": "gh:rocketlab:7987020003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
+   "posted_at": "2026-09-16T15:02:20-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47878,12 +47848,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7987020003",
+   "id": "gh:rocketlab:7984943003",
    "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
+   "posted_at": "2026-09-16T15:02:01-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -48668,12 +48638,12 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403087009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4402396009",
    "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Pittsburgh, PA; United States of America",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009",
+   "location": "Arlington, VA",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009",
    "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:08:31-04:00",
+   "posted_at": "2026-09-15T15:55:25-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -48696,12 +48666,12 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4402396009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403087009",
    "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Arlington, VA",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4402396009",
+   "location": "Pittsburgh, PA; United States of America",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403087009",
    "posted": "2026-09-15",
-   "posted_at": "2026-09-15T15:55:25-04:00",
+   "posted_at": "2026-09-15T16:08:31-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -48739,6 +48709,20 @@
    "first_seen": "2026-09-15T00:00Z"
   },
   {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4403078009",
+   "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
+   "location": "Milwaukee, WI",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T16:03:37-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4403070009",
    "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
    "location": "Pittsburgh, PA",
@@ -48759,20 +48743,6 @@
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403064009",
    "posted": "2026-09-15",
    "posted_at": "2026-09-15T16:01:03-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-15T00:00Z"
-  },
-  {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4403078009",
-   "title": "Intern/Co-op - Site/Civil Engineering (Spring 2027)",
-   "location": "Milwaukee, WI",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4403078009",
-   "posted": "2026-09-15",
-   "posted_at": "2026-09-15T16:03:37-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -49361,12 +49331,12 @@
    "first_seen": "2026-09-14T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4386908009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4342428009",
    "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-   "location": "Denver, Colorado, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009",
+   "location": "Parsippany, NJ",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4342428009",
    "posted": "2026-09-14",
-   "posted_at": "2026-09-14T13:42:38-04:00",
+   "posted_at": "2026-09-14T14:49:22-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -49375,12 +49345,12 @@
    "first_seen": "2026-09-14T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4342428009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4386908009",
    "title": "Intern/Co-op - Site/Civil Engineering (Summer 2027)",
-   "location": "Parsippany, NJ",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4342428009",
+   "location": "Denver, Colorado, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386908009",
    "posted": "2026-09-14",
-   "posted_at": "2026-09-14T14:49:22-04:00",
+   "posted_at": "2026-09-14T13:42:38-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -50583,20 +50553,6 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4393315009",
-   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Celina, TX",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393315009",
-   "posted": "2026-09-10",
-   "posted_at": "2026-09-10T15:08:24-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-10T00:00Z"
-  },
-  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4388898009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
    "location": "Fort Worth, TX",
@@ -50617,6 +50573,20 @@
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4391566009",
    "posted": "2026-09-10",
    "posted_at": "2026-09-10T15:06:50-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-10T00:00Z"
+  },
+  {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4393315009",
+   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+   "location": "Celina, TX",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4393315009",
+   "posted": "2026-09-10",
+   "posted_at": "2026-09-10T15:08:24-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -50697,12 +50667,12 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4401585009",
+   "id": "gh:secretariatadvisorsllc:4401579009",
    "title": "Intern, Damages & Valuations (Summer 2027)",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
    "posted": "2026-09-10",
-   "posted_at": "2026-09-10T12:06:59-04:00",
+   "posted_at": "2026-09-10T12:06:38-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -50711,12 +50681,12 @@
    "first_seen": "2026-09-10T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4401579009",
+   "id": "gh:secretariatadvisorsllc:4401585009",
    "title": "Intern, Damages & Valuations (Summer 2027)",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
    "posted": "2026-09-10",
-   "posted_at": "2026-09-10T12:06:38-04:00",
+   "posted_at": "2026-09-10T12:06:59-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -51138,6 +51108,20 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4386074009",
+   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
+   "location": "Portland, OR",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386074009",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T15:21:45-04:00",
+   "company": "Langan Engineering & Environmental Services",
+   "ck": "langanengineeringandenvironmentalservicesllc",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
    "id": "gh:langanengineeringandenvironmentalservicesllc:4382581009",
    "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
    "location": "Bellevue, WA",
@@ -51158,20 +51142,6 @@
    "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386056009",
    "posted": "2026-09-09",
    "posted_at": "2026-09-09T15:21:26-04:00",
-   "company": "Langan Engineering & Environmental Services",
-   "ck": "langanengineeringandenvironmentalservicesllc",
-   "fields": [
-    "civil"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4386074009",
-   "title": "Intern/Co-op – Site/Civil Engineering (Summer 2027)",
-   "location": "Portland, OR",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4386074009",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T15:21:45-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -51309,26 +51279,12 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4399027009",
+   "id": "gh:secretariatadvisorsllc:4399038009",
    "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Atlanta, Georgia, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399027009",
+   "location": "Houston, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399038009",
    "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:53:05-04:00",
-   "company": "Secretariat",
-   "ck": "secretariatadvisorsllc",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:secretariatadvisorsllc:4399032009",
-   "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Downtown Boston, MA",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399032009",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:53:26-04:00",
+   "posted_at": "2026-09-09T08:54:21-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -51351,12 +51307,26 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4399038009",
+   "id": "gh:secretariatadvisorsllc:4399032009",
    "title": "Intern, Engineering Sciences (Summer 2027)",
-   "location": "Houston, Texas, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399038009",
+   "location": "Downtown Boston, MA",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399032009",
    "posted": "2026-09-09",
-   "posted_at": "2026-09-09T08:54:21-04:00",
+   "posted_at": "2026-09-09T08:53:26-04:00",
+   "company": "Secretariat",
+   "ck": "secretariatadvisorsllc",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:secretariatadvisorsllc:4399027009",
+   "title": "Intern, Engineering Sciences (Summer 2027)",
+   "location": "Atlanta, Georgia, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4399027009",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T08:53:05-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -51781,12 +51751,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394376009",
+   "id": "gh:nationallifeinsurancecompany:4394380009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Montpelier, VT",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
+   "location": "Addison, TX",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:39:31-04:00",
+   "posted_at": "2026-09-08T11:37:41-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51795,12 +51765,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:nationallifeinsurancecompany:4394380009",
+   "id": "gh:nationallifeinsurancecompany:4394376009",
    "title": "Distribution Sales Intern – Summer 2027",
-   "location": "Addison, TX",
-   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394380009",
+   "location": "Montpelier, VT",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4394376009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:37:41-04:00",
+   "posted_at": "2026-09-08T11:39:31-04:00",
    "company": "National Life",
    "ck": "nationallifeinsurancecompany",
    "fields": [
@@ -51910,12 +51880,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4396459009",
+   "id": "gh:secretariatadvisorsllc:4396514009",
    "title": "Intern, Construction Delay",
-   "location": "Los Angeles, California, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
+   "location": "Washington, District of Columbia, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T09:17:08-04:00",
+   "posted_at": "2026-09-08T09:17:26-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -51924,12 +51894,12 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:secretariatadvisorsllc:4396514009",
+   "id": "gh:secretariatadvisorsllc:4396459009",
    "title": "Intern, Construction Delay",
-   "location": "Washington, District of Columbia, United States",
-   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396514009",
+   "location": "Los Angeles, California, United States",
+   "url": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4396459009",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T09:17:26-04:00",
+   "posted_at": "2026-09-08T09:17:08-04:00",
    "company": "Secretariat",
    "ck": "secretariatadvisorsllc",
    "fields": [
@@ -53332,20 +53302,6 @@
    "fields": [
     "mechanical",
     "biomedical"
-   ],
-   "first_seen": "2026-09-02T00:00Z"
-  },
-  {
-   "id": "sr:SyngentaGroup:744000146967988",
-   "title": "HSE Intern",
-   "location": "Greensboro, North Carolina, US",
-   "url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000146967988",
-   "posted": "2026-09-02",
-   "posted_at": "2026-09-02T11:58:00.216Z",
-   "company": "Syngenta Group",
-   "ck": "syngentagroup",
-   "fields": [
-    "environment"
    ],
    "first_seen": "2026-09-02T00:00Z"
   },
@@ -55919,12 +55875,12 @@
    "first_seen": "2026-08-14T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4361721009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4360750009",
    "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Salt Lake City, UT",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361721009",
+   "location": "Denver, Colorado, United States",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360750009",
    "posted": "2026-08-13",
-   "posted_at": "2026-08-13T17:13:11-04:00",
+   "posted_at": "2026-08-13T17:10:54-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -55933,12 +55889,12 @@
    "first_seen": "2026-08-13T00:00Z"
   },
   {
-   "id": "gh:langanengineeringandenvironmentalservicesllc:4360750009",
+   "id": "gh:langanengineeringandenvironmentalservicesllc:4361721009",
    "title": "Intern/Co-op - Geotechnical Engineering (Summer 2027)",
-   "location": "Denver, Colorado, United States",
-   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4360750009",
+   "location": "Salt Lake City, UT",
+   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4361721009",
    "posted": "2026-08-13",
-   "posted_at": "2026-08-13T17:10:54-04:00",
+   "posted_at": "2026-08-13T17:13:11-04:00",
    "company": "Langan Engineering & Environmental Services",
    "ck": "langanengineeringandenvironmentalservicesllc",
    "fields": [
@@ -57753,12 +57709,12 @@
    "first_seen": "2026-07-14T00:00Z"
   },
   {
-   "id": "gh:drweng:7957756",
+   "id": "gh:drweng:7818540",
    "title": "Quantitative Research Intern",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
+   "location": "Chicago, New York City",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
    "posted": "2026-07-13",
-   "posted_at": "2026-07-13T05:11:55-04:00",
+   "posted_at": "2026-07-13T10:32:14-04:00",
    "company": "DRW",
    "ck": "drweng",
    "fields": [
@@ -57769,12 +57725,12 @@
    "first_seen": "2026-07-13T00:00Z"
   },
   {
-   "id": "gh:drweng:7818540",
+   "id": "gh:drweng:7957756",
    "title": "Quantitative Research Intern",
-   "location": "Chicago, New York City",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7957756",
    "posted": "2026-07-13",
-   "posted_at": "2026-07-13T10:32:14-04:00",
+   "posted_at": "2026-07-13T05:11:55-04:00",
    "company": "DRW",
    "ck": "drweng",
    "fields": [
@@ -57800,12 +57756,12 @@
    "first_seen": "2026-07-13T00:00Z"
   },
   {
-   "id": "gh:drweng:8020364",
+   "id": "gh:drweng:7942281",
    "title": "Software Developer Intern",
-   "location": "Amsterdam",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
    "posted": "2026-07-13",
-   "posted_at": "2026-07-13T05:14:33-04:00",
+   "posted_at": "2026-07-13T05:04:35-04:00",
    "company": "DRW",
    "ck": "drweng",
    "fields": [
@@ -57814,12 +57770,12 @@
    "first_seen": "2026-07-13T00:00Z"
   },
   {
-   "id": "gh:drweng:7942281",
+   "id": "gh:drweng:8020364",
    "title": "Software Developer Intern",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/drweng/jobs/7942281",
+   "location": "Amsterdam",
+   "url": "https://job-boards.greenhouse.io/drweng/jobs/8020364",
    "posted": "2026-07-13",
-   "posted_at": "2026-07-13T05:04:35-04:00",
+   "posted_at": "2026-07-13T05:14:33-04:00",
    "company": "DRW",
    "ck": "drweng",
    "fields": [
