@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T15:36Z",
+ "updated": "2026-12-29T15:47Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02",
+   "title": "Software Engineer, Embedded (Internship)",
+   "location": "Ann Arbor, MI",
+   "url": "https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T15:44:50+00:00",
+   "company": "Woven",
+   "ck": "wovenbytoyota",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-29T15:47Z"
+  },
   {
    "id": "lv:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296",
    "title": "Software Engineer, Tooling (Internship)",
