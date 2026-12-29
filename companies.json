@@ -6589,7 +6589,7 @@
  },
  {
   "key": "fccincinnati",
-  "name": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
+  "name": "FC Cincinnati",
   "ats": "greenhouse",
   "slug": "fccincinnati",
   "fields": [
@@ -24740,6 +24740,45 @@
    "law",
    "health",
    "education"
+  ],
+  "every": 5
+ },
+ {
+  "key": "nationalwomenslawcenter",
+  "name": "National Women's Law Center",
+  "ats": "greenhouse",
+  "slug": "nationalwomenslawcenter",
+  "fields": [
+   "law",
+   "education"
+  ],
+  "usual": [
+   "law"
+  ],
+  "every": 5
+ },
+ {
+  "key": "sphereentertainment",
+  "name": "Sphere Entertainment",
+  "ats": "greenhouse",
+  "slug": "sphereentertainment",
+  "fields": [
+   "hospitality",
+   "media",
+   "design"
+  ],
+  "usual": [
+   "hospitality"
+  ],
+  "every": 5
+ },
+ {
+  "key": "charliehealth",
+  "name": "Charlie Health",
+  "ats": "greenhouse",
+  "slug": "charliehealth",
+  "fields": [
+   "health"
   ],
   "every": 5
  }

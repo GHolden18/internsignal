@@ -11,7 +11,7 @@ subscriber's free first week; see delivery/alerts).
 People who picked fields (tags f-mechanical, f-finance, ...) only hear about those fields. People who never picked
 joined when this was engineering only, so they hear about every engineering role.
 """
-import atexit, json, os, subprocess, sys, time, urllib.error, urllib.request
+import atexit, datetime as dt, json, os, subprocess, sys, time, urllib.error, urllib.request
 
 from fields import LABEL, is_eng
 
@@ -21,6 +21,24 @@ new = json.load(open(os.path.join(root, "out", "new.json")))
 # Once the alerts are out (or there were none), pass new roles on to the AI matching. It hangs off this script
 # because the Orgo runner loop only picks up a changed runner.sh when someone restarts it.
 atexit.register(lambda: subprocess.run([sys.executable, os.path.join(root, "match_push.py")], timeout=120, check=False))
+# The Monday roundup (Gabe: 7 AM Central). GitHub starts its timer 8 to 10 hours late, so the always-on scanner starts it
+# on time from here. weekly.py skips if a roundup went out in the last 5 days, so GitHub's late run doesn't send a second one.
+def monday_roundup(now=None):
+    from zoneinfo import ZoneInfo  # imported here so a problem with it could never stop the alerts
+    now = now or dt.datetime.now(ZoneInfo("America/Chicago"))
+    if not key or os.environ.get("GITHUB_ACTIONS") or now.weekday() != 0 or not 7 <= now.hour < 12:
+        return
+    mark = os.path.join(root, "out", "roundup-tried.txt")  # out/ stays on the scanner's disk
+    try:
+        if open(mark).read().strip() == f"{now:%Y-%m-%d}":
+            return
+    except FileNotFoundError:
+        pass
+    # Marked before trying: one try a day, so an unclear failure can never email everyone twice. GitHub's run is the backup.
+    with open(mark, "w") as f:
+        f.write(f"{now:%Y-%m-%d}")
+    subprocess.run([sys.executable, os.path.join(root, "weekly.py")], timeout=120, check=False)
+atexit.register(monday_roundup)
 # Mailings Buttondown refused on an earlier run wait here (out/ stays on the scanner's disk) and go out
 # with the next one. Anything older than 6 hours is dropped: it isn't "just opened" any more.
 UNSENT = os.path.join(root, "out", "unsent.json")
