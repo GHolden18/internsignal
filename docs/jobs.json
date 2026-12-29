@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:13Z",
+ "updated": "2026-12-29T13:23Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -43234,21 +43234,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:cambridgeconsultantslimited:4989420101",
-   "title": "Electronics Systems Engineering Internship - Summer Placement (2027 start)",
-   "location": "United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989420101",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T04:51:42-04:00",
-   "company": "Cambridge Consultants",
-   "ck": "cambridgeconsultantslimited",
-   "fields": [
-    "electrical",
-    "systems"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:cambridgeconsultantslimited:4970056101",
    "title": "Industrial Design Internship (2027 start)",
    "location": "United Kingdom",
@@ -43330,20 +43315,6 @@
    "ck": "cambridgeconsultantslimited",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:cambridgeconsultantslimited:4981237101",
-   "title": "RF & Electronics Engineering Internship - Summer Placement (2027 start)",
-   "location": "United Kingdom",
-   "url": "https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4981237101",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T04:52:39-04:00",
-   "company": "Cambridge Consultants",
-   "ck": "cambridgeconsultantslimited",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
