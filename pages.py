@@ -122,6 +122,8 @@ def state_of(j):
         parts = parts[:-1]
     elif len(parts) >= 3:
         return ""  # "Bengaluru, KA, IN": the last part is a country, and it isn't the US
+    elif len(parts) == 2 and str(j.get("id")).startswith("sr:"):
+        return ""  # SmartRecruiters always ends with the country: "Balikpapan, ID" is Indonesia
     if len(parts) >= 2:
         p = parts[1]
         if p == "DE" and parts[0].lower() not in DELAWARE:
