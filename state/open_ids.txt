@@ -577,7 +577,6 @@ ab:saronic:c7779462-3c4c-44d9-8314-1be93a0e478a
 ab:saronic:f52ae6eb-7eba-4c64-97c7-57e2a234e088
 ab:saronic:fc6124a1-85a2-4c3f-82f5-4534ae443411
 ab:scout-ai:3b639e39-abd7-4a0c-9bea-e1cd0a72db99
-ab:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292
 ab:scout-ai:b332579a-7c3b-42ab-955d-cd5688edb2b0
 ab:semgrep:8e64dc7f-e925-4361-86d5-b01ee518c987
 ab:serval:d7fb089c-db8a-4877-a5f3-73a09e67f54b

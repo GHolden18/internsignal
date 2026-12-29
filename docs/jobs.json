@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:34Z",
+ "updated": "2026-12-29T00:38Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -12621,20 +12621,6 @@
    "posted_at": "2026-12-08T19:32:28-05:00",
    "company": "Samsung Research America",
    "ck": "samsungresearchamericainternship",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-08T00:00Z"
-  },
-  {
-   "id": "ab:scout-ai:58cb9e6d-c026-4318-8f0f-4f34ca159292",
-   "title": "Embedded Software Engineer Intern (Summer 2027)",
-   "location": "Sunnyvale, CA",
-   "url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292",
-   "posted": "2026-12-08",
-   "posted_at": "2026-12-08T22:49:05.244+00:00",
-   "company": "Scout AI",
-   "ck": "scoutai",
    "fields": [
     "software"
    ],
