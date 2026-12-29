@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:49Z",
+ "updated": "2026-12-29T17:06Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -2413,20 +2413,6 @@
     "health"
    ],
    "first_seen": "2026-12-22T17:41Z"
-  },
-  {
-   "id": "ab:clera:ce30ed3a-b2a5-4ce0-acb4-b9114210a815",
-   "title": "Marketing Intern",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/ce30ed3a-b2a5-4ce0-acb4-b9114210a815",
-   "posted": "2026-12-22",
-   "posted_at": "2026-12-22T17:12:31.820+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-22T17:16Z"
   },
   {
    "id": "gh:phoenixcontact:8241719003",
