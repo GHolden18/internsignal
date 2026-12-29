@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:34Z",
+ "updated": "2026-12-29T02:39Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -23295,20 +23295,6 @@
    "ck": "geocomply2",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-20T00:00Z"
-  },
-  {
-   "id": "lv:geocomply-2:1f8eab30-b4c4-4db1-8d8e-df35a928ab6f",
-   "title": "QA Intern (Anti-Spoofing Testing)",
-   "location": "Ho Chi Minh, Vietnam",
-   "url": "https://jobs.lever.co/geocomply-2/1f8eab30-b4c4-4db1-8d8e-df35a928ab6f",
-   "posted": "2026-11-20",
-   "posted_at": "2026-11-20T07:18:15.066000+00:00",
-   "company": "GeoComply",
-   "ck": "geocomply2",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-11-20T00:00Z"
   },
