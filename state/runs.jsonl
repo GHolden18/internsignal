@@ -735,3 +735,4 @@
 {"at": "2026-12-29T00:51Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vectoratomic"]}}}
 {"at": "2026-12-29T00:55Z", "companies_ok": 12, "companies_failed": 2, "new": 0, "fails": {"lever: HTTP 502": {"n": 1, "keys": ["conversica"]}, "workable: HTTP 429": {"n": 1, "keys": ["aetossystemsinc"]}}}
 {"at": "2026-12-29T01:55Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["blacklinesafety"]}}}
+{"at": "2026-12-29T02:34Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}

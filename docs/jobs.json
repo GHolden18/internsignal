@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:55Z",
+ "updated": "2026-12-29T02:34Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -20625,20 +20625,6 @@
    "ck": "eulerity",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "lv:geocomply-2:11ad6237-db76-46e5-8ee9-43db2855fa22",
-   "title": "Data Analyst Intern",
-   "location": "Ho Chi Minh, Vietnam",
-   "url": "https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T08:16:02.242000+00:00",
-   "company": "GeoComply",
-   "ck": "geocomply2",
-   "fields": [
-    "data"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },
