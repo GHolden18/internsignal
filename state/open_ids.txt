@@ -4060,6 +4060,8 @@ sr:RenesasElectronics:744000166023959
 sr:RenesasElectronics:744000166642639
 sr:RenesasElectronics:744000167214530
 sr:RenesasElectronics:744000167955439
+sr:RenesasElectronics:744000169204869
+sr:RenesasElectronics:744000169227119
 sr:Resultant:744000162782371
 sr:Resultant:744000164854304
 sr:SGS:744000143536639

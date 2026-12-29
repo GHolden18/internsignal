@@ -764,3 +764,4 @@
 {"at": "2026-12-29T16:15Z", "companies_ok": 14, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
 {"at": "2026-12-29T16:27Z", "companies_ok": 12, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "workable: HTTP 429": {"n": 1, "keys": ["openworksengineering"]}}}
 {"at": "2026-12-29T16:31Z", "companies_ok": 17, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "lever: TimeoutError": {"n": 1, "keys": ["sunsrce"]}, "workable: HTTP 429": {"n": 1, "keys": ["albertbartlett"]}}}
+{"at": "2026-12-29T16:42Z", "companies_ok": 15, "companies_failed": 3, "new": 2, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "lever: TimeoutError": {"n": 1, "keys": ["cscgeneration2"]}, "workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}

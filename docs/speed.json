@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 331,
+ "postings_measured": 333,
  "median_min": 4,
  "p90_min": 703,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -93,7 +93,7 @@
   "Red Bull": 134,
   "Relling": 4,
   "Renaissance": 0,
-  "Renesas Electronics": 30,
+  "Renesas Electronics": 234,
   "Robert Bosch Venture Capital": 173,
   "Rocket Lab": 0,
   "SOCOTEC Global": 8,
@@ -129,5 +129,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T16:31Z"
+ "updated": "2026-12-29T16:42Z"
 }
