@@ -1269,8 +1269,6 @@ gh:echodyneinternships:4734265006
 gh:echodyneinternships:4734266006
 gh:echodyneinternships:4735121006
 gh:echodyneinternships:4736983006
-gh:ecjobb:8230675
-gh:ecjobb:8230676
 gh:ecjobb:8230726
 gh:ecjobb:8230763
 gh:ecjobb:8230777

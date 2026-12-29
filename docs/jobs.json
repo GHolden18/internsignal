@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:42Z",
+ "updated": "2026-12-29T16:47Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -44197,34 +44197,6 @@
    "ck": "basepower",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "gh:ecjobb:8230675",
-   "title": "Consumer Marketing Intern",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230675",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T16:54:11-04:00",
-   "company": "CarGurus",
-   "ck": "ecjobb",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "gh:ecjobb:8230676",
-   "title": "Dealer Marketing Intern",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230676",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T16:56:29-04:00",
-   "company": "CarGurus",
-   "ck": "ecjobb",
-   "fields": [
-    "marketing"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
