@@ -741,3 +741,4 @@
 {"at": "2026-12-29T04:41Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["lovey"]}}}
 {"at": "2026-12-29T05:01Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
 {"at": "2026-12-29T06:01Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["palantir"]}, "workable: HTTP 429": {"n": 1, "keys": ["eagleseven"]}}}
+{"at": "2026-12-29T07:01Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["arcteryxcom"]}, "workable: HTTP 429": {"n": 1, "keys": ["ubds"]}}}
