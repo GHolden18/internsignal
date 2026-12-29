@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:12Z",
+ "updated": "2026-12-29T23:16Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -38208,20 +38208,6 @@
    "fields": [
     "mechanical",
     "systems"
-   ],
-   "first_seen": "2026-10-22T00:00Z"
-  },
-  {
-   "id": "gh:fanduel:8314961",
-   "title": "Canada Commercial Co-Op - Winter/Summer 2027",
-   "location": "Toronto, Ontario, Canada",
-   "url": "https://www.fanduel.careers/open-positions?gh_jid=8314961",
-   "posted": "2026-10-22",
-   "posted_at": "2026-10-22T14:11:14-04:00",
-   "company": "FanDuel",
-   "ck": "fanduel",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-10-22T00:00Z"
   },

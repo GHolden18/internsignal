@@ -1333,7 +1333,6 @@ gh:fanaticscollectibles:4507830009
 gh:fanaticscollectibles:4515586009
 gh:fanaticscollectibles:4515611009
 gh:fanaticscollectibles:4519886009
-gh:fanduel:8314961
 gh:faradayfuture:7799326003
 gh:faradayfuture:7828531003
 gh:faradayfuture:8040377003
