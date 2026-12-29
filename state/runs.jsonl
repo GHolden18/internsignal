@@ -759,3 +759,4 @@
 {"at": "2026-12-29T13:40Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["paxtonaccess"]}}}
 {"at": "2026-12-29T14:41Z", "companies_ok": 14, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
 {"at": "2026-12-29T15:17Z", "companies_ok": 16, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "lever: TimeoutError": {"n": 1, "keys": ["sila"]}, "workable: HTTP 429": {"n": 1, "keys": ["tecsys"]}}}
+{"at": "2026-12-29T15:36Z", "companies_ok": 23, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["jobsatphamily"]}, "workable: HTTP 429": {"n": 1, "keys": ["keycafe"]}}}
