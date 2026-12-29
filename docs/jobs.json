@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:41Z",
+ "updated": "2026-12-29T05:01Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -1830,6 +1830,20 @@
     "electrical"
    ],
    "first_seen": "2026-12-23T01:04Z"
+  },
+  {
+   "id": "sr:HenryFordHealth1:3743990017612256",
+   "title": "Respiratory Therapy Extern",
+   "location": "West Bloomfield, MI, US",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017612256",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T18:33:56.762Z",
+   "company": "Henry Ford Health",
+   "ck": "henryfordhealth1",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
   },
   {
    "id": "gh:astranis:4706026006",
@@ -18433,6 +18447,20 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
+   "id": "sr:HenryFordHealth1:3743990017151646",
+   "title": "Respiratory Therapy Extern",
+   "location": "Southfield, MI, US",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017151646",
+   "posted": "2026-12-01",
+   "posted_at": "2026-12-01T14:18:28.820Z",
+   "company": "Henry Ford Health",
+   "ck": "henryfordhealth1",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-01T00:00Z"
+  },
+  {
    "id": "wk:healthcorpsorg:1497997B99",
    "title": "Teens Make Health Happen Marketing & Communications Internship",
    "location": "Philadelphia, Pennsylvania, United States",
@@ -26018,20 +26046,6 @@
    "first_seen": "2026-11-17T00:00Z"
   },
   {
-   "id": "sr:HenryFordHealth1:3743990016902456",
-   "title": "Social Worker Intern",
-   "location": "Jackson, MI, US",
-   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016902456",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T14:06:23.280Z",
-   "company": "Henry Ford Health",
-   "ck": "henryfordhealth1",
-   "fields": [
-    "education"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
    "id": "wk:bask-health-1:7D52D03235",
    "title": "Sales Development Intern",
    "location": "United States",
@@ -31883,6 +31897,20 @@
    "ck": "accorcorpo",
    "fields": [
     "business"
+   ],
+   "first_seen": "2026-11-06T00:00Z"
+  },
+  {
+   "id": "sr:HenryFordHealth1:3743990016695306",
+   "title": "Respiratory Therapy Extern",
+   "location": "Detroit, MI, US",
+   "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990016695306",
+   "posted": "2026-11-06",
+   "posted_at": "2026-11-06T16:16:54.784Z",
+   "company": "Henry Ford Health",
+   "ck": "henryfordhealth1",
+   "fields": [
+    "health"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },

@@ -739,3 +739,4 @@
 {"at": "2026-12-29T02:39Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
 {"at": "2026-12-29T03:40Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["tecsa"]}}}
 {"at": "2026-12-29T04:41Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["lovey"]}}}
+{"at": "2026-12-29T05:01Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
