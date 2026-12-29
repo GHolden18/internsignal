@@ -4399,7 +4399,6 @@ wk:javelin-global-commodities:E8A0DF125D
 wk:jcc-greater-boston:74EE238474
 wk:jcc-greater-boston:77FA274252
 wk:jcc-greater-boston:D2899ACF0F
-wk:luminance-1:E045EF5A7A
 wk:matternet:E030ADEC67
 wk:oceancomm:78353F7951
 wk:oceancomm:AB7EE4F02B
