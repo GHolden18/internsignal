@@ -752,3 +752,4 @@
 {"at": "2026-12-29T09:54Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
 {"at": "2026-12-29T10:55Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["frazernash15"]}}}
 {"at": "2026-12-29T11:08Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["szns"]}}}
+{"at": "2026-12-29T12:09Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["kanbrick"]}}}
