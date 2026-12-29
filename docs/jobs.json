@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T21:12Z",
+ "updated": "2026-12-29T21:31Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:sandstonecare:8386203",
+   "title": "Clinical Internship",
+   "location": "Maryland or Virginia ",
+   "url": "https://job-boards.greenhouse.io/sandstonecare/jobs/8386203",
+   "posted": "2026-11-16",
+   "posted_at": "2026-11-16T08:17:48-05:00",
+   "company": "Sandstone Care",
+   "ck": "sandstonecare",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-29T21:31Z"
+  },
   {
    "id": "gh:fervoenergy:4435834009",
    "title": "Construction Intern",
@@ -63551,12 +63565,12 @@
    "first_seen": "2021-12-06T00:00Z"
   },
   {
-   "id": "gh:compasshealthcenter:4844423003",
+   "id": "gh:compasshealthcenter:4844469003",
    "title": "Group Therapist Intern",
-   "location": "Chicago, Illinois, United States",
-   "url": "https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003",
+   "location": "Northbrook, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844469003",
    "posted": "2021-12-03",
-   "posted_at": "2021-12-03T09:46:21-05:00",
+   "posted_at": "2021-12-03T09:59:34-05:00",
    "company": "Compass Health Center",
    "ck": "compasshealthcenter",
    "fields": [
@@ -63565,12 +63579,12 @@
    "first_seen": "2021-12-03T00:00Z"
   },
   {
-   "id": "gh:compasshealthcenter:4844469003",
+   "id": "gh:compasshealthcenter:4844423003",
    "title": "Group Therapist Intern",
-   "location": "Northbrook, Illinois, United States",
-   "url": "https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844469003",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/compasshealthcenter/jobs/4844423003",
    "posted": "2021-12-03",
-   "posted_at": "2021-12-03T09:59:34-05:00",
+   "posted_at": "2021-12-03T09:46:21-05:00",
    "company": "Compass Health Center",
    "ck": "compasshealthcenter",
    "fields": [
