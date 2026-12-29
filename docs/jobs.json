@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:36Z",
+ "updated": "2026-12-29T23:41Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -47370,20 +47370,6 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990063003",
-   "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:41-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "industrial"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
    "id": "gh:rocketlab:7984568003",
    "title": "Supply Chain Intern Summer 2027",
    "location": "Long Beach, CA",
@@ -47398,16 +47384,16 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "id": "gh:rocketlab:7990063003",
+   "title": "Supply Chain Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
+   "posted_at": "2026-09-17T12:04:41-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "systems"
+    "industrial"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -47432,6 +47418,20 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:59:30-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
+   "id": "gh:rocketlab:7990272003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47857,21 +47857,6 @@
     "mechanical"
    ],
    "first_seen": "2026-09-17T00:00Z"
-  },
-  {
-   "id": "gh:rocketlab:7987020003",
-   "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987020003",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:20-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-09-16T00:00Z"
   },
   {
    "id": "gh:rocketlab:7984943003",
