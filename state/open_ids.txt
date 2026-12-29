@@ -2702,7 +2702,6 @@ gh:transmarketgroup:5151581007
 gh:trueanomalyinc:5302813007
 gh:truveta:6249810004
 gh:truveta:6290567004
-gh:tulip:7763800003
 gh:tulip:7763805003
 gh:tulip:7789985003
 gh:twitch:8886605002
