@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:31Z",
+ "updated": "2026-12-29T21:55Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -51615,21 +51615,6 @@
    "ck": "datadog",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
-   "id": "ab:allen-control-systems:a7831fef-7125-4c03-b828-5f0472989037",
-   "title": "Computer Vision/Machine Learning Intern, 2027",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/allen-control-systems/a7831fef-7125-4c03-b828-5f0472989037",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T21:21:47.890+00:00",
-   "company": "Allen Control Systems",
-   "ck": "allencontrolsystems",
-   "fields": [
-    "software",
-    "data"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
