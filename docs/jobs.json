@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T00:38Z",
+ "updated": "2026-12-29T00:44Z",
  "tracked": 2363,
  "jobs": [
+  {
+   "id": "ab:nory-co:21328e4a-2abd-485b-9847-14412f27de0e",
+   "title": "Summer Day Camp Site Coordinator - Summer 2027 (NYC)",
+   "location": "New York, NY",
+   "url": "https://jobs.ashbyhq.com/nory-co/21328e4a-2abd-485b-9847-14412f27de0e",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T00:42:59.180+00:00",
+   "company": "NORY",
+   "ck": "noryco",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-29T00:44Z"
+  },
   {
    "id": "lv:cologix:7b42871a-5a97-45da-997e-b42f4e3f1545",
    "title": "Summer Internship: Solutions Engineering",

@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 317,
+ "postings_measured": 318,
  "median_min": 3,
  "p90_min": 678,
  "within_60_min_pct": 70,
@@ -74,6 +74,7 @@
   "Moloco": 5,
   "MongoDB": 0,
   "Motional": 0,
+  "NORY": 1,
   "NielsenIQ": 703,
   "Nuro": 0,
   "OpusClip": 3,
@@ -125,5 +126,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-29T00:38Z"
+ "updated": "2026-12-29T00:44Z"
 }
