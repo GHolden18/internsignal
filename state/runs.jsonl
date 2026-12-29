@@ -732,3 +732,4 @@
 {"at": "2026-12-29T00:34Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["blacklinesafety"]}}}
 {"at": "2026-12-29T00:38Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["nuquantum"]}}}
 {"at": "2026-12-29T00:44Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["xodusgroup"]}}}
+{"at": "2026-12-29T00:51Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["vectoratomic"]}}}
