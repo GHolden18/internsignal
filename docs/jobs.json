@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:47Z",
+ "updated": "2026-12-29T21:12Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -39680,20 +39680,6 @@
    "ck": "rrdonnelley",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-10-16T00:00Z"
-  },
-  {
-   "id": "gh:peakenergy:5265015007",
-   "title": "Supplier Industrialization Engineer Intern (Spring 2027)",
-   "location": "Burlingame, CA",
-   "url": "https://job-boards.greenhouse.io/peakenergy/jobs/5265015007",
-   "posted": "2026-10-16",
-   "posted_at": "2026-10-16T14:36:00-04:00",
-   "company": "Peak Energy",
-   "ck": "peakenergy",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-10-16T00:00Z"
   },

@@ -782,3 +782,4 @@
 {"at": "2026-12-29T19:49Z", "companies_ok": 18, "companies_failed": 1, "new": 2, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
 {"at": "2026-12-29T20:28Z", "companies_ok": 2136, "companies_failed": 7, "new": 7, "fails": {"greenhouse: HTTP 429": {"n": 4, "keys": ["netcraft", "networkbio", "nyisocoops", "newsbreak"]}, "lever: TimeoutError": {"n": 2, "keys": ["synergyecp", "tsmg"]}, "workable: HTTP 429": {"n": 1, "keys": ["ecareers"]}}}
 {"at": "2026-12-29T20:47Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["libertymutualcanada"]}}}
+{"at": "2026-12-29T21:12Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["cfsenergy"]}, "workable: HTTP 429": {"n": 1, "keys": ["swooneditions"]}}}
