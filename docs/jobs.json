@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29T19:32Z",
+ "updated": "2026-12-29T19:37Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:braze:8506837",
+   "title": "Marketing Data & Analytics Intern, LATAM",
+   "location": "São Paulo",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8506837",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T14:32:09-05:00",
+   "company": "Braze",
+   "ck": "braze",
+   "fields": [
+    "data",
+    "marketing"
+   ],
+   "first_seen": "2026-12-29T19:37Z"
+  },
   {
    "id": "gh:braze:8506450",
    "title": "Field Marketing & Events Intern, LATAM",
@@ -51923,20 +51938,6 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177987",
-   "title": "Electrical Engineer Summer Intern",
-   "location": "Charlotte, NC",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177987",
-   "posted": "2026-09-08",
-   "posted_at": "2026-09-08T11:42:38-04:00",
-   "company": "Syska Hennessy Group",
-   "ck": "syskahennessy",
-   "fields": [
-    "electrical"
-   ],
-   "first_seen": "2026-09-08T00:00Z"
-  },
-  {
    "id": "gh:syskahennessy:8177291",
    "title": "Electrical Engineer Summer Intern",
    "location": "San Francisco, CA",
@@ -51951,16 +51952,16 @@
    "first_seen": "2026-09-08T00:00Z"
   },
   {
-   "id": "gh:syskahennessy:8177878",
-   "title": "ICT Summer Intern",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177878",
+   "id": "gh:syskahennessy:8177987",
+   "title": "Electrical Engineer Summer Intern",
+   "location": "Charlotte, NC",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177987",
    "posted": "2026-09-08",
-   "posted_at": "2026-09-08T12:06:38-04:00",
+   "posted_at": "2026-09-08T11:42:38-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [
-    "engineering"
+    "electrical"
    ],
    "first_seen": "2026-09-08T00:00Z"
   },
@@ -51985,6 +51986,20 @@
    "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8175613",
    "posted": "2026-09-08",
    "posted_at": "2026-09-08T11:52:41-04:00",
+   "company": "Syska Hennessy Group",
+   "ck": "syskahennessy",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-09-08T00:00Z"
+  },
+  {
+   "id": "gh:syskahennessy:8177878",
+   "title": "ICT Summer Intern",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/syskahennessy/jobs/8177878",
+   "posted": "2026-09-08",
+   "posted_at": "2026-09-08T12:06:38-04:00",
    "company": "Syska Hennessy Group",
    "ck": "syskahennessy",
    "fields": [

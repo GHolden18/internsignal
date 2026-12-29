@@ -370,3 +370,4 @@
 {"id": "lv:cfsenergy:8a8ad837-3770-444f-8c5b-ae2cf883da77", "company": "Commonwealth Fusion Systems", "title": "Intern - Microwave Engineer - Summer 2027", "posted_at": "2026-12-29T17:14:18.547000+00:00", "first_seen": "2026-12-29T17:14Z", "lag_min": 0, "suspect": false}
 {"id": "gh:syskahennessy:8189745", "company": "Syska Hennessy Group", "title": "Plumbing Engineering Summer Intern", "posted_at": "2026-12-29T12:48:06-05:00", "first_seen": "2026-12-29T17:50Z", "lag_min": 2, "suspect": false}
 {"id": "gh:braze:8506450", "company": "Braze", "title": "Field Marketing & Events Intern, LATAM", "posted_at": "2026-12-29T14:25:54-05:00", "first_seen": "2026-12-29T19:30Z", "lag_min": 4, "suspect": false}
+{"id": "gh:braze:8506837", "company": "Braze", "title": "Marketing Data & Analytics Intern, LATAM", "posted_at": "2026-12-29T14:32:09-05:00", "first_seen": "2026-12-29T19:37Z", "lag_min": 5, "suspect": false}

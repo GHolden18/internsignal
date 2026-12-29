@@ -777,3 +777,4 @@
 {"at": "2026-12-29T18:40Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ballotpedia"]}}}
 {"at": "2026-12-29T19:30Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["zippd"]}}}
 {"at": "2026-12-29T19:32Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["navionsl"]}}}
+{"at": "2026-12-29T19:37Z", "companies_ok": 16, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["starlingbank"]}}}
