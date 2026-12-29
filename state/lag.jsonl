@@ -380,3 +380,4 @@
 {"id": "sr:AECOM2:744000169199129", "company": "AECOM", "title": "Audiovisual (AV) Intern", "posted_at": "2026-12-29T08:27:46.144Z", "first_seen": "2026-12-29T20:28Z", "lag_min": 720, "suspect": false}
 {"id": "sr:TurnerTownsend:744000169267954", "company": "Turner & Townsend", "title": "Digital Co-op/Intern", "posted_at": "2026-12-29T18:11:09.178Z", "first_seen": "2026-12-29T20:28Z", "lag_min": 137, "suspect": false}
 {"id": "sr:TheNielsenCompany:3743990017651726", "company": "Nielsen", "title": "Summer Finance Internship", "posted_at": "2026-12-29T17:41:09.966Z", "first_seen": "2026-12-29T20:28Z", "lag_min": 167, "suspect": false}
+{"id": "gh:fervoenergy:4435834009", "company": "Fervo Energy", "title": "Construction Intern", "posted_at": "2026-12-29T15:46:36-05:00", "first_seen": "2026-12-29T20:47Z", "lag_min": 0, "suspect": false}

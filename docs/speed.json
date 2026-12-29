@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 346,
+ "postings_measured": 347,
  "median_min": 4,
  "p90_min": 703,
  "within_60_min_pct": 68,
@@ -49,6 +49,7 @@
   "Eulerity": 5,
   "Eurofins": 116,
   "Exowatt": 1,
+  "Fervo Energy": 0,
   "Financial Times": 3,
   "Formlabs": 1,
   "Forward Networks": 4,
@@ -134,5 +135,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T20:28Z"
+ "updated": "2026-12-29T20:47Z"
 }
