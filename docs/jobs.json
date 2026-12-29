@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:54Z",
+ "updated": "2026-12-29T18:28Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -48490,21 +48490,6 @@
    "ck": "basepower",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-09-15T00:00Z"
-  },
-  {
-   "id": "ab:base-power:35b85c17-d6bc-4645-83f0-782049febce7",
-   "title": "Finance & Business Operations, MBA Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/base-power/35b85c17-d6bc-4645-83f0-782049febce7",
-   "posted": "2026-09-15",
-   "posted_at": "2026-09-15T01:23:20.722+00:00",
-   "company": "Base Power",
-   "ck": "basepower",
-   "fields": [
-    "finance",
-    "business"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },

@@ -131,7 +131,6 @@ ab:base-power:0594dd17-1291-4802-90fb-14e0d775d2d6
 ab:base-power:0f7fefdb-7218-40c6-893f-859b08fb3935
 ab:base-power:1b275bc7-7ea3-49f2-a41a-209431458d36
 ab:base-power:21470d4f-c3bd-4e04-a15a-2b45f8fe7b64
-ab:base-power:35b85c17-d6bc-4645-83f0-782049febce7
 ab:base-power:5353ea33-57d4-46fa-9a96-e392a3f841bc
 ab:base-power:5b89ac7c-732a-460a-bf28-ed729ee057af
 ab:base-power:5edd4bd5-ed18-4bb6-bad4-ab67d95f00bd
