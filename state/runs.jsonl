@@ -749,3 +749,4 @@
 {"at": "2026-12-29T09:34Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["sila"]}, "workable: HTTP 429": {"n": 1, "keys": ["accellor"]}}}
 {"at": "2026-12-29T09:49Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["employeeownedholdingsinc"]}}}
 {"at": "2026-12-29T09:50Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["palantir"]}, "workable: HTTP 429": {"n": 1, "keys": ["nuquantum"]}}}
+{"at": "2026-12-29T09:54Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
