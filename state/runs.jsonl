@@ -774,3 +774,4 @@
 {"at": "2026-12-29T17:50Z", "companies_ok": 15, "companies_failed": 2, "new": 1, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["gopuff"]}, "workable: HTTP 429": {"n": 1, "keys": ["genetecinc"]}}}
 {"at": "2026-12-29T17:54Z", "companies_ok": 10, "companies_failed": 3, "new": 0, "fails": {"lever: TimeoutError": {"n": 2, "keys": ["ion", "zeneducate"]}, "workable: HTTP 429": {"n": 1, "keys": ["frazernash15"]}}}
 {"at": "2026-12-29T18:28Z", "companies_ok": 17, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
+{"at": "2026-12-29T18:40Z", "companies_ok": 13, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ballotpedia"]}}}
