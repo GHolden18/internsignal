@@ -746,3 +746,4 @@
 {"at": "2026-12-29T07:46Z", "companies_ok": 10, "companies_failed": 5, "new": 0, "fails": {"greenhouse: HTTP 429": {"n": 4, "keys": ["reddit", "fanduel", "underdog", "majorleaguesoccer"]}, "workable: HTTP 429": {"n": 1, "keys": ["altalink"]}}}
 {"at": "2026-12-29T08:46Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["oxfordquantumcircuits8"]}}}
 {"at": "2026-12-29T09:29Z", "companies_ok": 16, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
+{"at": "2026-12-29T09:34Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["sila"]}, "workable: HTTP 429": {"n": 1, "keys": ["accellor"]}}}
