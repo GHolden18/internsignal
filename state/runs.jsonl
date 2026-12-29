@@ -756,3 +756,4 @@
 {"at": "2026-12-29T13:09Z", "companies_ok": 14, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["cscgeneration2"]}, "workable: HTTP 429": {"n": 1, "keys": ["teguarcorporation"]}}}
 {"at": "2026-12-29T13:13Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["xsolla"]}, "workable: HTTP 429": {"n": 1, "keys": ["vectoratomic"]}}}
 {"at": "2026-12-29T13:23Z", "companies_ok": 13, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["sila"]}, "workable: HTTP 429": {"n": 1, "keys": ["accora"]}}}
+{"at": "2026-12-29T13:40Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["paxtonaccess"]}}}
