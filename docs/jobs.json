@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:09Z",
+ "updated": "2026-12-29T13:13Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -3490,20 +3490,6 @@
    "ck": "iceye",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-12-21T00:00Z"
-  },
-  {
-   "id": "gh:williamblair:5331089007",
-   "title": "London Investment Banking Summer Analyst, Debt Advisory",
-   "location": "EMEA; London, England",
-   "url": "https://www.williamblair.com/Careers/job-description?gh_jid=5331089007",
-   "posted": "2026-12-21",
-   "posted_at": "2026-12-21T09:08:12-05:00",
-   "company": "William Blair",
-   "ck": "williamblair",
-   "fields": [
-    "finance"
    ],
    "first_seen": "2026-12-21T00:00Z"
   },
