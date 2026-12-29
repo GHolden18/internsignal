@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:55Z",
+ "updated": "2026-12-29T22:07Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -40482,22 +40482,6 @@
    "fields": [
     "software",
     "data"
-   ],
-   "first_seen": "2026-10-13T00:00Z"
-  },
-  {
-   "id": "gh:muonspace:5256288007",
-   "title": "Spacecraft Test Engineering Intern (Summer 2027)",
-   "location": "San Jose, CA",
-   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
-   "posted": "2026-10-13",
-   "posted_at": "2026-10-13T13:54:37-04:00",
-   "company": "Muon Space",
-   "ck": "muonspace",
-   "fields": [
-    "aerospace",
-    "mechanical",
-    "systems"
    ],
    "first_seen": "2026-10-13T00:00Z"
   },
