@@ -728,3 +728,4 @@
 {"at": "2026-12-28T23:08Z", "companies_ok": 9, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["dcthomson"]}}}
 {"at": "2026-12-28T23:18Z", "companies_ok": 15, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["hokali"]}}}
 {"at": "2026-12-28T23:43Z", "companies_ok": 13, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["tecsa"]}}}
+{"at": "2026-12-29T00:33Z", "companies_ok": 11, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["rovextechnologiescorporation"]}}}
