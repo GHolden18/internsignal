@@ -2868,7 +2868,6 @@ lv:acronaviation:eaebe6c7-a38f-404f-ba93-210861faf184
 lv:advancedagrilytics:11fa3d9c-0194-440a-9f49-019e3a83c220
 lv:advancedagrilytics:de6bf9d4-8eaa-4347-b0dc-5578a8e6c19a
 lv:allegiantair:c53a133e-b93c-4b6b-aaa7-d6622b5c84cb
-lv:allegiantair:e3de3667-7288-46b2-b004-f4777f75f6de
 lv:bioagilytix:15cf94be-093e-49a6-ad47-e5aea261829e
 lv:bosonai:3b66f322-55eb-4c4b-9b36-028dfcdd85e9
 lv:camstex:20d232eb-986a-449c-aff4-e50086aed060
