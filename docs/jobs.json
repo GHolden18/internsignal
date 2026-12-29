@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:51Z",
+ "updated": "2026-12-29T00:55Z",
  "tracked": 2363,
  "jobs": [
   {
@@ -20569,20 +20569,6 @@
    "ck": "ariesglobal",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-11-25T00:00Z"
-  },
-  {
-   "id": "lv:diamondfoundry:b1099358-52d2-42e6-b49b-b55f84a1cf8a",
-   "title": "Engineering Intern",
-   "location": "Bay Area, California",
-   "url": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a",
-   "posted": "2026-11-25",
-   "posted_at": "2026-11-25T21:01:49.176000+00:00",
-   "company": "Diamond Foundry",
-   "ck": "diamondfoundry",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-11-25T00:00Z"
   },

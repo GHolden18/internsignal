@@ -2882,7 +2882,6 @@ lv:dga:66e687c3-3d1b-4164-bf48-0c6a69c80b98
 lv:dga:7a7dffa8-4641-4344-b22e-0720310c9dcb
 lv:dga:c7264d81-a636-41a6-8822-2fdbf1738ecf
 lv:diamondfoundry:05e79467-c1fc-4235-b8b6-26b6a45ca8be
-lv:diamondfoundry:b1099358-52d2-42e6-b49b-b55f84a1cf8a
 lv:diamondfoundry:dbc873fa-215c-4eaf-b571-49eb34f47a85
 lv:dodmg:c83a4640-9804-4c03-9964-f148665318c4
 lv:dreamgolf:07493547-74d6-4f1d-8eba-9a9d5043c4f2
