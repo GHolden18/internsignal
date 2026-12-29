@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 318,
- "median_min": 3,
- "p90_min": 678,
- "within_60_min_pct": 70,
+ "postings_measured": 327,
+ "median_min": 4,
+ "p90_min": 719,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AbbVie": 50,
@@ -21,7 +21,7 @@
   "BEUMER Group": 121,
   "BGE": 3,
   "Bertelsmann": 354,
-  "Bosch": 215,
+  "Bosch": 271,
   "Boskalis": 3,
   "Braze": 4,
   "CLEAR": 2,
@@ -99,9 +99,11 @@
   "SOCOTEC Global": 8,
   "SPAICE Technology": 0,
   "SPLC": 4,
+  "STCU": 665,
   "Samsung Research America": 2,
   "SharkNinja": 3,
   "Silna Health": 2,
+  "Smiths Detection Group": 592,
   "Snowflake": 6,
   "Société Générale de Surveillance (SGS)": 421,
   "Strava": 1,
@@ -126,5 +128,5 @@
   "Woven": 135,
   "stow Group": 720
  },
- "updated": "2026-12-29T07:01Z"
+ "updated": "2026-12-29T07:40Z"
 }
