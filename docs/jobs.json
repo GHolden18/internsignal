@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:46Z",
+ "updated": "2026-12-30T14:02Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -36789,12 +36789,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466386009",
+   "id": "gh:hearst:4466419009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:49:10-04:00",
+   "posted_at": "2026-10-26T12:40:26-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -36803,12 +36803,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466419009",
+   "id": "gh:hearst:4466386009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:40:26-04:00",
+   "posted_at": "2026-10-26T12:49:10-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -62078,22 +62078,6 @@
     "finance"
    ],
    "first_seen": "2025-06-10T00:00Z"
-  },
-  {
-   "id": "gh:point72:8018862002",
-   "title": "Quantitative Research Intern (NLP)",
-   "location": "New York",
-   "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
-   "posted": "2025-05-31",
-   "posted_at": "2025-05-31T11:00:10-04:00",
-   "company": "Point72",
-   "ck": "point72",
-   "fields": [
-    "data",
-    "finance",
-    "science"
-   ],
-   "first_seen": "2025-05-31T00:00Z"
   },
   {
    "id": "gh:neuralink:6594261003",
