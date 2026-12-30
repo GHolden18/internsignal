@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:16Z",
+ "updated": "2026-12-30T19:29Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -46662,22 +46662,6 @@
     "hospitality"
    ],
    "first_seen": "2026-09-22T00:00Z"
-  },
-  {
-   "id": "gh:flyzipline:7999929003",
-   "title": "Flight Test Engineer Intern (Spring 2027)",
-   "location": "South San Francisco, California, USA",
-   "url": "https://www.zipline.com/open-roles/7999929003?gh_jid=7999929003",
-   "posted": "2026-09-21",
-   "posted_at": "2026-09-21T13:12:41-04:00",
-   "company": "Zipline",
-   "ck": "zipline",
-   "fields": [
-    "aerospace",
-    "mechanical",
-    "systems"
-   ],
-   "first_seen": "2026-09-21T00:00Z"
   },
   {
    "id": "gh:astranis:4704761006",
