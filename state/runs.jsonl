@@ -807,3 +807,4 @@
 {"at": "2026-12-30T05:30Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["zippd"]}}}
 {"at": "2026-12-30T06:31Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["getwingapp"]}, "workable: HTTP 429": {"n": 1, "keys": ["kanbrick"]}}}
 {"at": "2026-12-30T07:31Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "greenhouse: TimeoutError": {"n": 1, "keys": ["anduril"]}, "workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
+{"at": "2026-12-30T08:01Z", "companies_ok": 12, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 2, "keys": ["arcteryxcom", "wyetechllc"]}, "workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}

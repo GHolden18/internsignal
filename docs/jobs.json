@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:31Z",
+ "updated": "2026-12-30T08:01Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -20473,20 +20473,6 @@
    "ck": "auterion",
    "fields": [
     "aerospace"
-   ],
-   "first_seen": "2026-11-27T00:00Z"
-  },
-  {
-   "id": "gh:laclippers:4732385006",
-   "title": "2027 Business Operations Intern",
-   "location": "Inglewood, CA",
-   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006",
-   "posted": "2026-11-27",
-   "posted_at": "2026-11-27T14:31:27-05:00",
-   "company": "LA Clippers",
-   "ck": "laclippers",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-27T00:00Z"
   },
