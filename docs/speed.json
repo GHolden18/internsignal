@@ -1,11 +1,11 @@
 {
  "window_days": 30,
- "postings_measured": 370,
+ "postings_measured": 371,
  "median_min": 3,
- "p90_min": 678,
+ "p90_min": 665,
  "within_60_min_pct": 70,
  "by_company_median_min": {
-  "AECOM": 82,
+  "AECOM": 86,
   "AEG": 5,
   "AbbVie": 50,
   "Accor": 786,
@@ -143,5 +143,5 @@
   "Woven": 65,
   "stow Group": 720
  },
- "updated": "2026-12-30T21:59Z"
+ "updated": "2026-12-30T22:28Z"
 }
