@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:49Z",
+ "updated": "2026-12-30T17:52Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -7143,20 +7143,6 @@
    "fields": [
     "systems",
     "finance"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "gh:quantumspacellc:4551277009",
-   "title": "Engineering Intern (Spring 2027)",
-   "location": "Tulsa, OK",
-   "url": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009",
-   "posted": "2026-12-16",
-   "posted_at": "2026-12-16T11:49:25-05:00",
-   "company": "Quantum Space",
-   "ck": "quantumspacellc",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
