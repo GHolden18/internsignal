@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T04:35Z",
+ "updated": "2026-12-30T04:40Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:asteraearlycareer2026:4767530005",
+   "title": "Physical Design AMS Engineer (Intern)",
+   "location": "Singapore, Singapore",
+   "url": "https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4767530005",
+   "posted": "2026-12-29",
+   "posted_at": "2026-12-29T23:40:23-05:00",
+   "company": "Astera Labs",
+   "ck": "asteraearlycareer2026",
+   "fields": [
+    "electrical"
+   ],
+   "first_seen": "2026-12-30T04:40Z"
+  },
   {
    "id": "gh:asteraearlycareer2026:4767528005",
    "title": "Analog/Mixed Signal Design Engineer (Intern)",

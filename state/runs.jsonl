@@ -801,3 +801,4 @@
 {"at": "2026-12-30T03:34Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["lovingly"]}}}
 {"at": "2026-12-30T03:55Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
 {"at": "2026-12-30T04:35Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
+{"at": "2026-12-30T04:40Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}

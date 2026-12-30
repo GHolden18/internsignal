@@ -389,3 +389,4 @@
 {"id": "lv:diamondfoundry:f8007144-e63d-4bea-8936-85af8a1697ff", "company": "Diamond Foundry", "title": "Summer R&D Intern", "posted_at": "2026-12-28T20:53:21.042000+00:00", "first_seen": "2026-12-30T01:43Z", "lag_min": 1730, "suspect": false}
 {"id": "gh:asteraearlycareer2026:4767526005", "company": "Astera Labs", "title": "Layout Engineer Intern", "posted_at": "2026-12-29T22:52:21-05:00", "first_seen": "2026-12-30T03:55Z", "lag_min": 3, "suspect": false}
 {"id": "gh:asteraearlycareer2026:4767528005", "company": "Astera Labs", "title": "Analog/Mixed Signal Design Engineer (Intern)", "posted_at": "2026-12-29T23:31:58-05:00", "first_seen": "2026-12-30T04:35Z", "lag_min": 3, "suspect": false}
+{"id": "gh:asteraearlycareer2026:4767530005", "company": "Astera Labs", "title": "Physical Design AMS Engineer (Intern)", "posted_at": "2026-12-29T23:40:23-05:00", "first_seen": "2026-12-30T04:40Z", "lag_min": 0, "suspect": false}
