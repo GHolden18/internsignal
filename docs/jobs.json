@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:03Z",
+ "updated": "2026-12-30T18:14Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -16715,20 +16715,6 @@
    "first_seen": "2026-12-02T00:00Z"
   },
   {
-   "id": "gh:celonis:8222490003",
-   "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
-   "location": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
-   "posted": "2026-12-02",
-   "posted_at": "2026-12-02T12:53:15-05:00",
-   "company": "Celonis",
-   "ck": "celonis",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-02T00:00Z"
-  },
-  {
    "id": "lv:dga:7a7dffa8-4641-4344-b22e-0720310c9dcb",
    "title": "Spring 2027 Compliance Internship",
    "location": "Washington, DC",
@@ -20384,20 +20370,6 @@
    "ck": "artefactlinkedin",
    "fields": [
     "finance"
-   ],
-   "first_seen": "2026-11-27T00:00Z"
-  },
-  {
-   "id": "gh:celonis:8213877003",
-   "title": "Intern AI Solutions & Value Engineering (Agentic Customer Journey)",
-   "location": "Madrid, Spain",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003",
-   "posted": "2026-11-27",
-   "posted_at": "2026-11-27T11:32:51-05:00",
-   "company": "Celonis",
-   "ck": "celonis",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-27T00:00Z"
   },
@@ -47356,12 +47328,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47370,12 +47342,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47412,12 +47384,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47426,12 +47398,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
+   "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
