@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:14Z",
+ "updated": "2026-12-30T18:30Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -53594,20 +53594,6 @@
    "first_seen": "2026-08-31T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5409802008",
-   "title": "Intern Appraisal Operations",
-   "location": "WI-Janesville; MN-Lakeville; IL-Bloomington; WI-Sun Prairie; Open to any Compeer location",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5409802008",
-   "posted": "2026-08-31",
-   "posted_at": "2026-08-31T15:34:08-04:00",
-   "company": "Compeer Financial",
-   "ck": "compeerfinancial",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-08-31T00:00Z"
-  },
-  {
    "id": "lv:crestoperations:c0c5625b-1b11-4314-9e2f-e3cad468bd16",
    "title": "DIS-TRAN Steel 2027 Internship",
    "location": "Pineville, Louisiana",
@@ -54311,12 +54297,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404850008",
+   "id": "gh:compeerfinancial:5404994008",
    "title": "Intern Engineering",
-   "location": "IL-Bloomington; WI-SunPrairie",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
+   "location": "WI-Sun Prairie; IL-Bloomington",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:18:47-04:00",
+   "posted_at": "2026-08-25T10:26:30-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
@@ -54325,12 +54311,12 @@
    "first_seen": "2026-08-25T00:00Z"
   },
   {
-   "id": "gh:compeerfinancial:5404994008",
+   "id": "gh:compeerfinancial:5404850008",
    "title": "Intern Engineering",
-   "location": "WI-Sun Prairie; IL-Bloomington",
-   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404994008",
+   "location": "IL-Bloomington; WI-SunPrairie",
+   "url": "https://job-boards.greenhouse.io/compeerfinancial/jobs/5404850008",
    "posted": "2026-08-25",
-   "posted_at": "2026-08-25T10:26:30-04:00",
+   "posted_at": "2026-08-25T10:18:47-04:00",
    "company": "Compeer Financial",
    "ck": "compeerfinancial",
    "fields": [
