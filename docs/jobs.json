@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:02Z",
+ "updated": "2026-12-30T15:05Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -9145,20 +9145,6 @@
    "ck": "esrtreit",
    "fields": [
     "sales"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "gh:fschumacherco:5509951008",
-   "title": "Design Intern",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/fschumacherco/jobs/5509951008",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T11:53:10-05:00",
-   "company": "F. Schumacher & Co.",
-   "ck": "fschumacherco",
-   "fields": [
-    "design"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
