@@ -2631,7 +2631,6 @@ gh:teneolinkedin:8231522003
 gh:tensordyne:8926410002
 gh:terrapowerllc:4535350009
 gh:terrapowerllc:4535490009
-gh:terrapowerllc:4535500009
 gh:terrapowerllc:4535607009
 gh:terrapowerllc:4535613009
 gh:terrapowerllc:4535618009

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:51Z",
+ "updated": "2026-12-30T15:56Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -15307,20 +15307,6 @@
    "ck": "terrapowerllc",
    "fields": [
     "other"
-   ],
-   "first_seen": "2026-12-04T00:00Z"
-  },
-  {
-   "id": "gh:terrapowerllc:4535500009",
-   "title": "Fuel Performance Model Validation Intern",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009",
-   "posted": "2026-12-04",
-   "posted_at": "2026-12-04T17:59:56-05:00",
-   "company": "TerraPower",
-   "ck": "terrapowerllc",
-   "fields": [
-    "systems"
    ],
    "first_seen": "2026-12-04T00:00Z"
   },
