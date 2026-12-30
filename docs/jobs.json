@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:54Z",
+ "updated": "2026-12-30T15:02Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -1965,6 +1965,21 @@
     "systems"
    ],
    "first_seen": "2026-12-23T19:42Z"
+  },
+  {
+   "id": "gh:guidepointsecurity:6306082004",
+   "title": "Product Marketing Intern - GPSU",
+   "location": "Remote",
+   "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T14:29:42-05:00",
+   "company": "GuidePoint Security",
+   "ck": "guidepointsecurity",
+   "fields": [
+    "business",
+    "marketing"
+   ],
+   "first_seen": "2026-12-23T19:32Z"
   },
   {
    "id": "gh:rocketlab:8241098003",
