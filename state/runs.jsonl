@@ -828,3 +828,4 @@
 {"at": "2026-12-30T15:51Z", "companies_ok": 11, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["seeq"]}}}
 {"at": "2026-12-30T15:56Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["jccgreaterboston"]}}}
 {"at": "2026-12-30T16:31Z", "companies_ok": 17, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["murphyresearch"]}}}
+{"at": "2026-12-30T16:47Z", "companies_ok": 15, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["libertymutualcanada"]}}}

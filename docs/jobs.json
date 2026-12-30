@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:31Z",
+ "updated": "2026-12-30T16:47Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -50034,51 +50034,6 @@
    "first_seen": "2026-09-11T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4733133005",
-   "title": "Quantitative Research Intern - Summer 2027 (DV Equities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733133005",
-   "posted": "2026-09-11",
-   "posted_at": "2026-09-11T10:45:34-04:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "data",
-    "finance",
-    "science"
-   ],
-   "first_seen": "2026-09-11T00:00Z"
-  },
-  {
-   "id": "gh:dvtrading:4702083005",
-   "title": "Quantitative Trading Intern - Summer 2027 (DV Equities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4702083005",
-   "posted": "2026-09-11",
-   "posted_at": "2026-09-11T10:38:34-04:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "data",
-    "finance"
-   ],
-   "first_seen": "2026-09-11T00:00Z"
-  },
-  {
-   "id": "gh:dvtrading:4733138005",
-   "title": "Software Developer Intern - Summer 2027 (DV Equities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4733138005",
-   "posted": "2026-09-11",
-   "posted_at": "2026-09-11T10:48:29-04:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-09-11T00:00Z"
-  },
-  {
    "id": "lv:espace:296ec3b9-550d-440a-a2c4-1e8fc6dd648b",
    "title": "E-Space 2027 Summer Internship, Arlington TX",
    "location": "Arlington, TX",
@@ -56067,12 +56022,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719119005",
+   "id": "gh:dvtrading:4719125005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:40:33-04:00",
+   "posted_at": "2026-08-10T18:43:54-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
@@ -56081,12 +56036,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719125005",
+   "id": "gh:dvtrading:4719119005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:43:54-04:00",
+   "posted_at": "2026-08-10T18:40:33-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [

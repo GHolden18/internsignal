@@ -1240,15 +1240,12 @@ gh:duolingo:8974212002
 gh:duolingo:8974248002
 gh:duolingo:8974266002
 gh:dvtrading:4691295005
-gh:dvtrading:4702083005
 gh:dvtrading:4719119005
 gh:dvtrading:4719125005
 gh:dvtrading:4719135005
 gh:dvtrading:4722749005
 gh:dvtrading:4732429005
 gh:dvtrading:4732700005
-gh:dvtrading:4733133005
-gh:dvtrading:4733138005
 gh:dvtrading:4733877005
 gh:dvtrading:4733880005
 gh:earlycareers-px:5033938101
