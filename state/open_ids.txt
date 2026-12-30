@@ -876,6 +876,7 @@ gh:artefactlinkedin:8964062002
 gh:asana:8443370
 gh:asana:8443383
 gh:asana:8443434
+gh:asteraearlycareer2026:4767526005
 gh:astranis:4704276006
 gh:astranis:4704335006
 gh:astranis:4704569006

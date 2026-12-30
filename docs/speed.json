@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 352,
+ "postings_measured": 353,
  "median_min": 4,
  "p90_min": 703,
  "within_60_min_pct": 68,
@@ -16,6 +16,7 @@
   "Apex": 1,
   "AppLovin": 2,
   "Astera": 3,
+  "Astera Labs": 3,
   "Astranis": 0,
   "Atoms": 3,
   "BEUMER Group": 121,
@@ -137,5 +138,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-30T03:34Z"
+ "updated": "2026-12-30T03:55Z"
 }
