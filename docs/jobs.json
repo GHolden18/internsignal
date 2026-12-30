@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:18Z",
+ "updated": "2026-12-30T23:33Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -31870,20 +31870,6 @@
    "ck": "etched",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "gh:galaxydigitalservices:6250002004",
-   "title": "2027 Digital Infrastructure Intern - NYC",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T09:12:05-05:00",
-   "company": "Galaxy",
-   "ck": "galaxydigitalservices",
-   "fields": [
-    "finance"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },

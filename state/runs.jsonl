@@ -858,3 +858,4 @@
 {"at": "2026-12-30T21:59Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
 {"at": "2026-12-30T22:28Z", "companies_ok": 11, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["bipventures"]}}}
 {"at": "2026-12-30T23:18Z", "companies_ok": 12, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["willisaviation"]}}}
+{"at": "2026-12-30T23:33Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
