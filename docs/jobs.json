@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:12Z",
+ "updated": "2026-12-30T15:43Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -10377,20 +10377,6 @@
    "ck": "basepower",
    "fields": [
     "electrical"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "gh:blueskyinnovators:5509134008",
-   "title": "DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible",
-   "location": "Reston, VA",
-   "url": "https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T15:30:33-05:00",
-   "company": "Blue Sky Innovators",
-   "ck": "blueskyinnovators",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
