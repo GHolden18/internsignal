@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 350,
+ "postings_measured": 351,
  "median_min": 4,
- "p90_min": 703,
+ "p90_min": 678,
  "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
@@ -37,7 +37,7 @@
   "Continental": 829,
   "Cortica": 3,
   "Cortland": 4,
-  "Cowboy Space": 4,
+  "Cowboy Space": 3,
   "Crusoe": 7,
   "Crystal Dynamics": 1,
   "DLH": 2,
@@ -136,5 +136,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-29T23:41Z"
+ "updated": "2026-12-30T00:04Z"
 }

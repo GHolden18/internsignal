@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-29T23:41Z",
+ "updated": "2026-12-30T00:04Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "ab:cowboyspace:d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd",
+   "title": "Legal Intern",
+   "location": "San Carlos, California",
+   "url": "https://jobs.ashbyhq.com/cowboyspace/d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T00:01:23.473+00:00",
+   "company": "Cowboy Space",
+   "ck": "cowboyspace",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-12-30T00:04Z"
+  },
   {
    "id": "gh:glydways:5340331007",
    "title": "Autonomy Software Engineering Intern",
@@ -22,7 +36,7 @@
    "location": "Kent, Washington",
    "url": "https://jobs.ashbyhq.com/cowboyspace/25fc1ea3-4811-4a81-9c31-57b2ed2652d3",
    "posted": "2026-12-29",
-   "posted_at": "2026-12-29T23:09:30.628+00:00",
+   "posted_at": "2026-12-29T23:24:51.958+00:00",
    "company": "Cowboy Space",
    "ck": "cowboyspace",
    "fields": [
