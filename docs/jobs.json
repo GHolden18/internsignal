@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:02Z",
+ "updated": "2026-12-30T14:35Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -1709,20 +1709,6 @@
     "civil"
    ],
    "first_seen": "2026-12-24T15:27Z"
-  },
-  {
-   "id": "gh:kensingtontours:5323877007",
-   "title": "Intern - QA & Support",
-   "location": "Toronto, ON, Canada",
-   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
-   "posted": "2026-12-24",
-   "posted_at": "2026-12-24T09:18:38-05:00",
-   "company": "Kensington",
-   "ck": "kensingtontours",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-12-24T14:23Z"
   },
   {
    "id": "ab:snowflake:896c7fd4-7eb4-4d61-95f5-4b9d07502f52",
@@ -9173,20 +9159,6 @@
    "ck": "gofundme",
    "fields": [
     "design"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "gh:kensingtontours:5316042007",
-   "title": "Event Intern (12-month)",
-   "location": "Toronto, ON, Canada",
-   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5316042007",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T23:53:35-05:00",
-   "company": "Kensington",
-   "ck": "kensingtontours",
-   "fields": [
-    "hospitality"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
