@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:44Z",
+ "updated": "2026-12-30T03:34Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -54779,22 +54779,6 @@
    "ck": "morsecorpcoop",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:quberesearchandtechnologies:8581570002",
-   "title": "2027 – Internship or Graduate, Quantitative Research and Trading",
-   "location": "Hong Kong, Singapore, Shanghai, Beijing",
-   "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8581570002",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T06:56:45-04:00",
-   "company": "Qube Research & Technologies",
-   "ck": "quberesearchandtechnologies",
-   "fields": [
-    "data",
-    "finance",
-    "science"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },

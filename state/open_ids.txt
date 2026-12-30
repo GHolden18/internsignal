@@ -2212,7 +2212,6 @@ gh:psiquantum:7821980003
 gh:purestorage:8249749
 gh:quaise:4259386009
 gh:quantumspacellc:4571774009
-gh:quberesearchandtechnologies:8581570002
 gh:quberesearchandtechnologies:8617401002
 gh:quberesearchandtechnologies:8623972002
 gh:quberesearchandtechnologies:8749918002
