@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:07Z",
+ "updated": "2026-12-30T15:12Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -11119,20 +11119,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "gh:asana:8443370",
-   "title": "Software Engineer Intern",
-   "location": "Vancouver, BC",
-   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-   "posted": "2026-12-10",
-   "posted_at": "2026-12-10T15:24:51-05:00",
-   "company": "Asana",
-   "ck": "asana",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-10T00:00Z"
-  },
-  {
    "id": "gh:asana:8443434",
    "title": "Software Engineer Intern",
    "location": "Reykjavík",
@@ -11153,6 +11139,20 @@
    "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
    "posted": "2026-12-10",
    "posted_at": "2026-12-10T15:24:47-05:00",
+   "company": "Asana",
+   "ck": "asana",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
+   "id": "gh:asana:8443370",
+   "title": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+   "posted": "2026-12-10",
+   "posted_at": "2026-12-10T15:24:51-05:00",
    "company": "Asana",
    "ck": "asana",
    "fields": [
@@ -49225,22 +49225,6 @@
    "ck": "doordashusa",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-09-14T00:00Z"
-  },
-  {
-   "id": "lv:ekimetrics:8df1a768-c6b0-4082-9c41-b3171c0fb548",
-   "title": "2027 Internship (6 Months) - Data Science & Marketing Effectiveness, London",
-   "location": "London",
-   "url": "https://jobs.lever.co/ekimetrics/8df1a768-c6b0-4082-9c41-b3171c0fb548",
-   "posted": "2026-09-14",
-   "posted_at": "2026-09-14T16:57:20.727000+00:00",
-   "company": "Ekimetrics",
-   "ck": "ekimetrics",
-   "fields": [
-    "data",
-    "marketing",
-    "science"
    ],
    "first_seen": "2026-09-14T00:00Z"
   },
