@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:52Z",
+ "updated": "2026-12-30T17:56Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -43203,20 +43203,6 @@
    "ck": "boschgroup",
    "fields": [
     "mechanical"
-   ],
-   "first_seen": "2026-10-02T00:00Z"
-  },
-  {
-   "id": "sr:Eurofins:744000153085752",
-   "title": "Internship - IT (Software)",
-   "location": "Bukit Mertajam, Penang, MY",
-   "url": "https://jobs.smartrecruiters.com/Eurofins/744000153085752",
-   "posted": "2026-10-02",
-   "posted_at": "2026-10-02T02:28:13.632Z",
-   "company": "Eurofins",
-   "ck": "eurofins",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-02T00:00Z"
   },
