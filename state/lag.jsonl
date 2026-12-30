@@ -397,3 +397,4 @@
 {"id": "ab:clera:76f48515-535c-480d-a00c-dd73c66fddbf", "company": "Clera", "title": "Working Student GTM", "posted_at": "2026-12-30T17:03:03.236+00:00", "first_seen": "2026-12-30T17:04Z", "lag_min": 1, "suspect": false}
 {"id": "ab:clera:dae8acac-91b9-461e-bba4-ef3b7d9bdcf2", "company": "Clera", "title": "Founders Associate Intern", "posted_at": "2026-12-30T17:10:23.491+00:00", "first_seen": "2026-12-30T17:11Z", "lag_min": 1, "suspect": false}
 {"id": "sr:NorthwesternMedicine:744000169422359", "company": "Northwestern Medicine", "title": "Human Resources Undergraduate Intern Program - Summer 2027", "posted_at": "2026-12-30T17:05:18.428Z", "first_seen": "2026-12-30T17:22Z", "lag_min": 17, "suspect": false}
+{"id": "ab:clera:4d4e673b-ff83-481c-b92e-80aa68f7d182", "company": "Clera", "title": "Marketing Intern", "posted_at": "2026-12-30T17:20:30.664+00:00", "first_seen": "2026-12-30T17:26Z", "lag_min": 5, "suspect": false}

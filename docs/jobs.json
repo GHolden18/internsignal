@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T17:22Z",
+ "updated": "2026-12-30T17:26Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "ab:clera:4d4e673b-ff83-481c-b92e-80aa68f7d182",
+   "title": "Marketing Intern",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/4d4e673b-ff83-481c-b92e-80aa68f7d182",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T17:20:30.664+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-30T17:26Z"
+  },
   {
    "id": "sr:NorthwesternMedicine:744000169422359",
    "title": "Human Resources Undergraduate Intern Program - Summer 2027",
