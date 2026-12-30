@@ -855,3 +855,4 @@
 {"at": "2026-12-30T20:59Z", "companies_ok": 15, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
 {"at": "2026-12-30T21:17Z", "companies_ok": 15, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["seeq"]}}}
 {"at": "2026-12-30T21:54Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["staffordgray"]}}}
+{"at": "2026-12-30T21:59Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
