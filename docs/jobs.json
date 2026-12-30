@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:24Z",
+ "updated": "2026-12-30T13:46Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -24978,20 +24978,6 @@
    "fields": [
     "business",
     "marketing"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "ab:pebl:10c7b7d7-835c-46a9-b107-81577ed3c4a0",
-   "title": "DevSecOps Intern",
-   "location": " Palo Alto, CA ",
-   "url": "https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T14:50:18.352+00:00",
-   "company": "Pebl",
-   "ck": "pebl",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
