@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:03Z",
+ "updated": "2026-12-30T05:30Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -24977,20 +24977,6 @@
    "ck": "minitab",
    "fields": [
     "data"
-   ],
-   "first_seen": "2026-11-19T00:00Z"
-  },
-  {
-   "id": "gh:neptunemedical:4756286005",
-   "title": "Robotics Product Development Engineering Co-op",
-   "location": "Burlingame, California, United States",
-   "url": "https://job-boards.greenhouse.io/neptunemedical/jobs/4756286005",
-   "posted": "2026-11-19",
-   "posted_at": "2026-11-19T12:47:29-05:00",
-   "company": "Neptune Medical",
-   "ck": "neptunemedical",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },

@@ -804,3 +804,4 @@
 {"at": "2026-12-30T04:40Z", "companies_ok": 11, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
 {"at": "2026-12-30T04:58Z", "companies_ok": 10, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["esgusa"]}}}
 {"at": "2026-12-30T05:03Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["scitec"]}}}
+{"at": "2026-12-30T05:30Z", "companies_ok": 14, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["zippd"]}}}
