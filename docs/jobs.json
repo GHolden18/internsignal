@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:05Z",
+ "updated": "2026-12-30T15:07Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -46394,20 +46394,6 @@
    "first_seen": "2026-09-22T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4736603005",
-   "title": "Security Engineer Intern - Summer 2027",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4736603005",
-   "posted": "2026-09-22",
-   "posted_at": "2026-09-22T09:52:06-04:00",
-   "company": "DV Trading",
-   "ck": "dvtrading",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-09-22T00:00Z"
-  },
-  {
    "id": "gh:genevatrading:5242196007",
    "title": "Python Developer Intern",
    "location": "Chicago Office",
@@ -56097,12 +56083,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719125005",
+   "id": "gh:dvtrading:4719119005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "London",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
+   "location": "New York",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:43:54-04:00",
+   "posted_at": "2026-08-10T18:40:33-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
@@ -56111,12 +56097,12 @@
    "first_seen": "2026-08-10T00:00Z"
   },
   {
-   "id": "gh:dvtrading:4719119005",
+   "id": "gh:dvtrading:4719125005",
    "title": "Software Engineer Intern - Summer 2027 (DV Commodities)",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719119005",
+   "location": "London",
+   "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4719125005",
    "posted": "2026-08-10",
-   "posted_at": "2026-08-10T18:40:33-04:00",
+   "posted_at": "2026-08-10T18:43:54-04:00",
    "company": "DV Trading",
    "ck": "dvtrading",
    "fields": [
