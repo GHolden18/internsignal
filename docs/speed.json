@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 364,
+ "postings_measured": 366,
  "median_min": 4,
  "p90_min": 678,
  "within_60_min_pct": 69,
@@ -112,6 +112,7 @@
   "STCU": 665,
   "Samsung Research America": 2,
   "SharkNinja": 3,
+  "SiTime": 0,
   "Silna Health": 2,
   "Smiths Detection Group": 592,
   "Snowflake": 6,
@@ -141,5 +142,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-30T18:47Z"
+ "updated": "2026-12-30T18:56Z"
 }
