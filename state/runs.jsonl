@@ -846,3 +846,4 @@
 {"at": "2026-12-30T18:46Z", "companies_ok": 16, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["wyetechllc"]}, "workable: HTTP 429": {"n": 1, "keys": ["bmlltech"]}}}
 {"at": "2026-12-30T18:47Z", "companies_ok": 14, "companies_failed": 3, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["wwprosolutions"]}, "workable: HTTP 429": {"n": 1, "keys": ["willisaviation"]}}}
 {"at": "2026-12-30T18:56Z", "companies_ok": 14, "companies_failed": 2, "new": 2, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
+{"at": "2026-12-30T18:58Z", "companies_ok": 13, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["esgusa"]}}}

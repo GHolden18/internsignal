@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T18:56Z",
+ "updated": "2026-12-30T18:58Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:cologix:8d2050b3-a146-4e9d-af81-a048537abd81",
+   "title": "Summer Internship - Marketing",
+   "location": "Columbus, OH",
+   "url": "https://jobs.lever.co/cologix/8d2050b3-a146-4e9d-af81-a048537abd81",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T18:56:13.819000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-30T18:58Z"
+  },
   {
    "id": "gh:rocketlab:8237280003",
    "title": "Information Systems Intern Summer 2027",
@@ -885,7 +899,7 @@
   },
   {
    "id": "lv:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-   "title": "Data Center AI and Software Development Intern",
+   "title": "Summer Internship - Data Center AI and Software Development",
    "location": "Columbus, OH",
    "url": "https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
    "posted": "2026-12-28",
