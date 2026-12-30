@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 367,
+ "postings_measured": 369,
  "median_min": 3,
  "p90_min": 678,
- "within_60_min_pct": 69,
+ "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 82,
   "AEG": 5,
@@ -114,6 +114,7 @@
   "SharkNinja": 3,
   "SiTime": 0,
   "Silna Health": 2,
+  "Skydio": 3,
   "Smiths Detection Group": 592,
   "Snowflake": 6,
   "Société Générale de Surveillance (SGS)": 421,
@@ -142,5 +143,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-30T18:58Z"
+ "updated": "2026-12-30T19:16Z"
 }

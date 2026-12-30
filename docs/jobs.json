@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-30T18:58Z",
+ "updated": "2026-12-30T19:16Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:cologix:7517b398-b299-4c89-83c8-6525f885db31",
+   "title": "Summer Internship: Partner Event Marketing",
+   "location": "Columbus, OH",
+   "url": "https://jobs.lever.co/cologix/7517b398-b299-4c89-83c8-6525f885db31",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T19:16:06.703000+00:00",
+   "company": "Cologix",
+   "ck": "cologix",
+   "fields": [
+    "marketing",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-30T19:16Z"
+  },
+  {
+   "id": "ab:skydio:8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "title": "Embedded Software Engineer Intern - Fall 2027",
+   "location": "San Mateo, California, United States",
+   "url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T19:13:23.132+00:00",
+   "company": "Skydio",
+   "ck": "skydio",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-30T19:16Z"
+  },
   {
    "id": "lv:cologix:8d2050b3-a146-4e9d-af81-a048537abd81",
    "title": "Summer Internship - Marketing",
