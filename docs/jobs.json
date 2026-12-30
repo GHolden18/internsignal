@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T01:19Z",
+ "updated": "2026-12-30T01:43Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:diamondfoundry:f8007144-e63d-4bea-8936-85af8a1697ff",
+   "title": "Summer R&D Intern",
+   "location": "Bay Area, California",
+   "url": "https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T20:53:21.042000+00:00",
+   "company": "Diamond Foundry",
+   "ck": "diamondfoundry",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-30T01:43Z"
+  },
   {
    "id": "ab:cowboyspace:d2b9796b-4f5d-4ab3-80dc-25480f7dd8bd",
    "title": "Legal Intern",

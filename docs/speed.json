@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 351,
+ "postings_measured": 352,
  "median_min": 4,
- "p90_min": 678,
+ "p90_min": 703,
  "within_60_min_pct": 68,
  "by_company_median_min": {
   "AECOM": 86,
@@ -42,6 +42,7 @@
   "Crystal Dynamics": 1,
   "DLH": 2,
   "Detroit Lions": 1,
+  "Diamond Foundry": 1730,
   "Divergent": 1,
   "Dropbox": 1,
   "Engelhart": 5,
@@ -136,5 +137,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-30T01:19Z"
+ "updated": "2026-12-30T01:43Z"
 }
