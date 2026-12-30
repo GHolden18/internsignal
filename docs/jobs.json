@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T17:04Z",
+ "updated": "2026-12-30T17:11Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "ab:clera:dae8acac-91b9-461e-bba4-ef3b7d9bdcf2",
+   "title": "Founders Associate Intern",
+   "location": "Berlin",
+   "url": "https://jobs.ashbyhq.com/Clera/dae8acac-91b9-461e-bba4-ef3b7d9bdcf2",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T17:10:23.491+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-30T17:11Z"
+  },
   {
    "id": "ab:clera:76f48515-535c-480d-a00c-dd73c66fddbf",
    "title": "Working Student GTM",
@@ -2194,20 +2208,6 @@
     "media"
    ],
    "first_seen": "2026-12-23T17:39Z"
-  },
-  {
-   "id": "ab:clera:e7f0b930-50a7-46cf-b926-aa2d6df39851",
-   "title": "Growth & Marketing Intern / New Graduate",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/e7f0b930-50a7-46cf-b926-aa2d6df39851",
-   "posted": "2026-12-23",
-   "posted_at": "2026-12-23T17:22:04.777+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-23T17:26Z"
   },
   {
    "id": "gh:samsungresearchamericainternship:8994178002",
