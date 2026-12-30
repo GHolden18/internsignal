@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:28Z",
+ "updated": "2026-12-30T23:18Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -40415,12 +40415,12 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8034168003",
+   "id": "gh:sigmacomputing:8034205003",
    "title": "Technical Writer Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
    "posted": "2026-10-14",
-   "posted_at": "2026-10-14T18:38:59-04:00",
+   "posted_at": "2026-10-14T18:39:02-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -40429,12 +40429,12 @@
    "first_seen": "2026-10-14T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8034205003",
+   "id": "gh:sigmacomputing:8034168003",
    "title": "Technical Writer Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034205003",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8034168003",
    "posted": "2026-10-14",
-   "posted_at": "2026-10-14T18:39:02-04:00",
+   "posted_at": "2026-10-14T18:38:59-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -42012,12 +42012,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:7861424003",
+   "id": "gh:sigmacomputing:8015269003",
    "title": "AI/ML PhD Intern (Summer 2027)",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T18:56:51-04:00",
+   "posted_at": "2026-10-06T21:58:00-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -42026,12 +42026,12 @@
    "first_seen": "2026-10-06T00:00Z"
   },
   {
-   "id": "gh:sigmacomputing:8015269003",
+   "id": "gh:sigmacomputing:7861424003",
    "title": "AI/ML PhD Intern (Summer 2027)",
-   "location": "New York, New York",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8015269003",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7861424003",
    "posted": "2026-10-06",
-   "posted_at": "2026-10-06T21:58:00-04:00",
+   "posted_at": "2026-10-06T18:56:51-04:00",
    "company": "Sigma Computing",
    "ck": "sigmacomputing",
    "fields": [
@@ -47955,20 +47955,6 @@
    "fields": [
     "data",
     "business"
-   ],
-   "first_seen": "2026-09-16T00:00Z"
-  },
-  {
-   "id": "ab:base-power:1b275bc7-7ea3-49f2-a41a-209431458d36",
-   "title": "Accounting Intern",
-   "location": "Austin, TX",
-   "url": "https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T23:16:43.287+00:00",
-   "company": "Base Power",
-   "ck": "basepower",
-   "fields": [
-    "finance"
    ],
    "first_seen": "2026-09-16T00:00Z"
   },

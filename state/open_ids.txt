@@ -126,7 +126,6 @@ ab:barnes:edd25332-7cf2-491d-950c-bb0eeb6d5aea
 ab:barnes:fe259ef2-8e4b-4d43-9c2f-b2fc147fbf3e
 ab:base-power:0594dd17-1291-4802-90fb-14e0d775d2d6
 ab:base-power:0f7fefdb-7218-40c6-893f-859b08fb3935
-ab:base-power:1b275bc7-7ea3-49f2-a41a-209431458d36
 ab:base-power:21470d4f-c3bd-4e04-a15a-2b45f8fe7b64
 ab:base-power:5353ea33-57d4-46fa-9a96-e392a3f841bc
 ab:base-power:5b89ac7c-732a-460a-bf28-ed729ee057af
