@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:29Z",
+ "updated": "2026-12-30T19:35Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -18110,21 +18110,6 @@
    "ck": "robinhood",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8421830",
-   "title": "Finance and Strategy Intern (Summer 2027)",
-   "location": "Menlo Park, CA; New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance",
-    "business"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
