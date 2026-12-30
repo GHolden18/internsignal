@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T04:40Z",
+ "updated": "2026-12-30T04:58Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "sr:AECOM2:744000169355199",
+   "title": "Engineering Intern III",
+   "location": "Honolulu, HI, US",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T04:55:58.851Z",
+   "company": "AECOM",
+   "ck": "aecom2",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-30T04:58Z"
+  },
   {
    "id": "gh:asteraearlycareer2026:4767530005",
    "title": "Physical Design AMS Engineer (Intern)",
@@ -9574,20 +9588,6 @@
    "ck": "westerndigital",
    "fields": [
     "electrical"
-   ],
-   "first_seen": "2026-12-14T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000167039749",
-   "title": "Structural Engineering Intern",
-   "location": "Providence, RI, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167039749",
-   "posted": "2026-12-14",
-   "posted_at": "2026-12-14T21:31:55.199Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "civil"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
