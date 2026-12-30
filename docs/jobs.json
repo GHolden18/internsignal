@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T15:43Z",
+ "updated": "2026-12-30T15:51Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:evr:e8a7d435-ec4b-4257-831b-e89133ebc1a3",
+   "title": "January 2027 Geotechnical/Geological Engineering Co-op",
+   "location": "Elkford, BC",
+   "url": "https://jobs.lever.co/evr/e8a7d435-ec4b-4257-831b-e89133ebc1a3",
+   "posted": "2026-08-27",
+   "posted_at": "2026-08-27T18:01:57.501000+00:00",
+   "company": "Elk Valley Resources",
+   "ck": "evr",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-30T15:51Z"
+  },
   {
    "id": "gh:oscar:8521556",
    "title": "Pharmacy Intern",
@@ -47358,12 +47372,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984568003",
+   "id": "gh:rocketlab:7990063003",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:51-04:00",
+   "posted_at": "2026-09-17T12:04:41-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47372,12 +47386,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990063003",
+   "id": "gh:rocketlab:7984568003",
    "title": "Supply Chain Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990063003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984568003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:41-04:00",
+   "posted_at": "2026-09-17T16:57:51-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47862,12 +47876,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7988835003",
+   "id": "gh:rocketlab:7984564003",
    "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T16:41:44-04:00",
+   "posted_at": "2026-09-16T15:02:36-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47877,12 +47891,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984564003",
+   "id": "gh:rocketlab:7988835003",
    "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:36-04:00",
+   "posted_at": "2026-09-16T16:41:44-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
