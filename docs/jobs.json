@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:30Z",
+ "updated": "2026-12-30T18:46Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -37490,20 +37490,6 @@
    "ck": "stratolaunch",
    "fields": [
     "industrial"
-   ],
-   "first_seen": "2026-10-23T00:00Z"
-  },
-  {
-   "id": "ab:telus-digital:63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
-   "title": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
-   "location": "Vancouver",
-   "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
-   "posted": "2026-10-23",
-   "posted_at": "2026-10-23T15:59:36.876+00:00",
-   "company": "TELUS Digital",
-   "ck": "telusdigital",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-10-23T00:00Z"
   },

@@ -637,7 +637,6 @@ ab:sygaldry-technologies:97918981-2ef3-4f17-96e1-1ad379f7dab1
 ab:tacit:9d8cf04c-4033-40ff-9af4-91dd8e4f02c6
 ab:tacit:cadc8b71-ee79-4b44-951b-da7c5a0142eb
 ab:tacit:d001e2d9-90af-4d0b-bc97-fd6fa149ad19
-ab:telus-digital:63b0654a-9849-4d74-bc3f-94b2ccceb2c2
 ab:terranova:58b4f28b-80eb-449a-ad41-63469edb8c6d
 ab:terranova:7ba048ea-818d-46b5-8ff8-3ce58d39bcc6
 ab:terranova:8d28627e-0828-4acc-833d-cf53c4cce31f
