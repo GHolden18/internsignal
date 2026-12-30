@@ -100,7 +100,6 @@ ab:aurora-operations-inc:058e3b3a-dd13-4736-84a8-b19d5de2c9f5
 ab:axiommath:aa792a94-04dc-4bad-a0bf-c2dea06b6927
 ab:axiommath:bc494f2d-64d0-4f8e-a18a-3c9059d5940e
 ab:barnes:08c075ed-d5f4-4c4d-88d4-3f73b05b42cd
-ab:barnes:1881dbc0-846e-4805-968f-4e27d663f7b0
 ab:barnes:224732cb-82c7-448a-b806-9a27c8fd0815
 ab:barnes:2a9b02ce-d549-4993-a97b-46f8eb115e1e
 ab:barnes:37710e1c-f21d-4c99-ba78-0de881100612
