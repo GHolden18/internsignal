@@ -813,3 +813,4 @@
 {"at": "2026-12-30T10:18Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
 {"at": "2026-12-30T11:18Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["credence"]}}}
 {"at": "2026-12-30T12:19Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: HTTP 502": {"n": 1, "keys": ["arrivelogistics"]}, "workable: HTTP 429": {"n": 1, "keys": ["vortexa"]}}}
+{"at": "2026-12-30T13:21Z", "companies_ok": 19, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["pattern"]}, "workable: HTTP 429": {"n": 1, "keys": ["bipventures"]}}}
