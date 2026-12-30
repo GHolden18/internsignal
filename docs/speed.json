@@ -1,6 +1,6 @@
 {
  "window_days": 30,
- "postings_measured": 356,
+ "postings_measured": 357,
  "median_min": 4,
  "p90_min": 703,
  "within_60_min_pct": 69,
@@ -84,7 +84,7 @@
   "NielsenIQ": 703,
   "Nuro": 0,
   "OpusClip": 3,
-  "Oscar Health": 3,
+  "Oscar Health": 6,
   "Oura": 1097,
   "Overview Energy": 3,
   "Pacific Fusion": 0,
@@ -138,5 +138,5 @@
   "Woven": 127,
   "stow Group": 720
  },
- "updated": "2026-12-30T14:35Z"
+ "updated": "2026-12-30T14:46Z"
 }

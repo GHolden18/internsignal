@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-30T14:35Z",
+ "updated": "2026-12-30T14:46Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:oscar:8521556",
+   "title": "Pharmacy Intern",
+   "location": "New York, New York, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8521556",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T09:40:25-05:00",
+   "company": "Oscar Health",
+   "ck": "oscar",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-30T14:46Z"
+  },
   {
    "id": "sr:AECOM2:744000169355199",
    "title": "Engineering Intern III",
