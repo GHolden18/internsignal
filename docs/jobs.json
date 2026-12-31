@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:52Z",
+ "updated": "2026-12-31T23:37Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -54933,20 +54933,6 @@
    "posted_at": "2026-08-18T12:31:26-04:00",
    "company": "Zipline",
    "ck": "zipline",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-08-18T00:00Z"
-  },
-  {
-   "id": "gh:freeformfuturecorp:7894117003",
-   "title": "Mechanical Engineering Intern (Summer 2027)",
-   "location": "Los Angeles, CA (On-site)",
-   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
-   "posted": "2026-08-18",
-   "posted_at": "2026-08-18T13:58:31-04:00",
-   "company": "Freeform",
-   "ck": "freeformfuturecorp",
    "fields": [
     "mechanical"
    ],
