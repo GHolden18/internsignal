@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-31T20:07Z",
+ "updated": "2026-12-31T20:38Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:elitedentalpartnersllc:5342022007",
+   "title": "Business Development Intern",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T15:34:03-05:00",
+   "company": "Elite Dental Partners",
+   "ck": "elitedentalpartnersllc",
+   "fields": [
+    "business",
+    "sales"
+   ],
+   "first_seen": "2026-12-31T20:38Z"
+  },
   {
    "id": "lv:rosaiclabs:ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
    "title": "Platforms - Intern",
