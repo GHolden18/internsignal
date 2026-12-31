@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:39Z",
+ "updated": "2026-12-31T13:12Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -5905,20 +5905,6 @@
    "ck": "handshake",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "gh:hearst:4555944009",
-   "title": "Audience Team Intern - Summer 2027",
-   "location": "Dallas, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4555944009",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T11:14:32-05:00",
-   "company": "Hearst",
-   "ck": "hearst",
-   "fields": [
-    "media"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
