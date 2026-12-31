@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37Z",
+ "updated": "2026-12-31T23:52Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -54180,20 +54180,6 @@
    "ck": "freeformfuturecorp",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
-   "id": "gh:freeformfuturecorp:7921114003",
-   "title": "Mechanical Engineering Intern (Spring 2027)",
-   "location": "Los Angeles, CA (On-site)",
-   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7921114003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T12:39:49-04:00",
-   "company": "Freeform",
-   "ck": "freeformfuturecorp",
-   "fields": [
-    "mechanical"
    ],
    "first_seen": "2026-08-24T00:00Z"
   },
