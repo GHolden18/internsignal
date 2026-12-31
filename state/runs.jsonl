@@ -868,3 +868,4 @@
 {"at": "2026-12-31T05:41Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
 {"at": "2026-12-31T06:42Z", "companies_ok": 12, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
 {"at": "2026-12-31T07:42Z", "companies_ok": 8, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
+{"at": "2026-12-31T08:42Z", "companies_ok": 9, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
