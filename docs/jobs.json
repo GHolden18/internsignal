@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31T18:32Z",
+ "updated": "2026-12-31T19:13Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "lv:rosaiclabs:ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+   "title": "Platforms - Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T19:06:41.647000+00:00",
+   "company": "RosaicLabs",
+   "ck": "rosaiclabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-31T19:13Z"
+  },
   {
    "id": "sr:NorthwesternMedicine:744000169535130",
    "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 2027",
@@ -31842,20 +31856,6 @@
    "ck": "etched",
    "fields": [
     "engineering"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "gh:galaxydigitalservices:6250004004",
-   "title": "2027 Research Intern - NYC",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T13:20:53-05:00",
-   "company": "Galaxy",
-   "ck": "galaxydigitalservices",
-   "fields": [
-    "science"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
