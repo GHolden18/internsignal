@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:42Z",
+ "updated": "2026-12-31T10:30Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -56552,6 +56552,20 @@
    "posted_at": "2026-08-03T13:41:40-04:00",
    "company": "SpaceX",
    "ck": "spacex",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-08-03T00:00Z"
+  },
+  {
+   "id": "gh:samsara:8082093",
+   "title": "Software Engineering Internship - London",
+   "location": "London - UK2",
+   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+   "posted": "2026-08-03",
+   "posted_at": "2026-08-03T12:00:00-04:00",
+   "company": "Samsara",
+   "ck": "samsara",
    "fields": [
     "software"
    ],
