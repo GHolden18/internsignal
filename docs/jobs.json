@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:26Z",
+ "updated": "2026-12-31T19:30Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -44252,20 +44252,6 @@
    "ck": "graphcore",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "ab:helion:fdf8229e-34e4-45f2-b97e-57d056f46a31",
-   "title": "Plasma Diagnostics Summer 2027 Intern",
-   "location": "Everett, WA",
-   "url": "https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T23:07:43.284+00:00",
-   "company": "Helion Energy",
-   "ck": "helion",
-   "fields": [
-    "nuclear"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },

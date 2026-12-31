@@ -886,3 +886,4 @@
 {"at": "2026-12-31T18:32Z", "companies_ok": 12, "companies_failed": 4, "new": 2, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["avalore"]}}}
 {"at": "2026-12-31T19:13Z", "companies_ok": 13, "companies_failed": 4, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["lovey"]}}}
 {"at": "2026-12-31T19:26Z", "companies_ok": 9, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
+{"at": "2026-12-31T19:30Z", "companies_ok": 13, "companies_failed": 4, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["libertymutualcanada"]}}}
