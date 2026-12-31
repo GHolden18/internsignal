@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:13Z",
+ "updated": "2026-12-31T19:26Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -8033,20 +8033,6 @@
    "fields": [
     "marketing",
     "health"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "wk:geoprobe:540C0AE19A",
-   "title": "Engineering Intern",
-   "location": "Salina, Kansas, United States",
-   "url": "https://apply.workable.com/j/540C0AE19A",
-   "posted": "2026-12-16",
-   "posted_at": "",
-   "company": "Geoprobe Systems",
-   "ck": "geoprobe",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
