@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:31Z",
+ "updated": "2026-12-31T12:39Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -26547,20 +26547,6 @@
    "ck": "westerndigital",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
-   "id": "sr:McWaneInc:3743990016917686",
-   "title": "McWane Ductile Ohio - Storeroom Intern",
-   "location": "Coshocton, OH, US",
-   "url": "https://jobs.smartrecruiters.com/McWaneInc/3743990016917686",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T19:50:49.173Z",
-   "company": "McWane",
-   "ck": "mcwaneinc",
-   "fields": [
-    "business"
    ],
    "first_seen": "2026-11-17T00:00Z"
   },
