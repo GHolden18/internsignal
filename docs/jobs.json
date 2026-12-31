@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31T00:34Z",
+ "updated": "2026-12-31T01:02Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:nuro:8470421",
+   "title": "2027 Summer Intern, Embedded Software Engineer",
+   "location": "Mountain View, California (HQ)",
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T20:01:39-05:00",
+   "company": "Nuro",
+   "ck": "nuro",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2026-12-31T01:02Z"
+  },
   {
    "id": "sr:AECOM2:744000169430784",
    "title": "Roadway Engineering Intern - Hiring Event with AECOM - Coral Gables, FL",
