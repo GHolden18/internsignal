@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:19Z",
+ "updated": "2026-12-31T15:32Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -26931,20 +26931,6 @@
    "ck": "genscript",
    "fields": [
     "people"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
-   "id": "gh:iconiqhandshake:8394060",
-   "title": "2027 Engineering Intern",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T15:18:39-05:00",
-   "company": "ICONIQ Capital",
-   "ck": "iconiqhandshake",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
