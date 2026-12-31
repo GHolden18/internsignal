@@ -1,7 +1,36 @@
 {
- "updated": "2026-12-31T18:06Z",
+ "updated": "2026-12-31T18:32Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "sr:NorthwesternMedicine:744000169535130",
+   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 2027",
+   "location": "Lake Forest, IL, US",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169535130",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T16:57:51.375Z",
+   "company": "Northwestern Medicine",
+   "ck": "northwesternmedicine",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-31T18:32Z"
+  },
+  {
+   "id": "sr:NorthwesternMedicine:744000169536089",
+   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027",
+   "location": "Chicago, IL, US",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169536089",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T16:57:01.703Z",
+   "company": "Northwestern Medicine",
+   "ck": "northwesternmedicine",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-31T18:32Z"
+  },
   {
    "id": "gh:samsungresearchamericainternship:9001225002",
    "title": "2027 Summer Intern, AI Wireless Research",
@@ -11095,35 +11124,6 @@
    "ck": "northwesternmedicine",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:NorthwesternMedicine:744000166671095",
-   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027",
-   "location": "Chicago, IL, US",
-   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166671095",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:45:01.742Z",
-   "company": "Northwestern Medicine",
-   "ck": "northwesternmedicine",
-   "fields": [
-    "health"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:NorthwesternMedicine:744000166673559",
-   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 2027",
-   "location": "Lake Forest, IL, US",
-   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166673559",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:44:21.386Z",
-   "company": "Northwestern Medicine",
-   "ck": "northwesternmedicine",
-   "fields": [
-    "health",
-    "environment"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },

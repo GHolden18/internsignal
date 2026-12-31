@@ -1,9 +1,9 @@
 {
  "window_days": 30,
- "postings_measured": 375,
+ "postings_measured": 377,
  "median_min": 3,
  "p90_min": 665,
- "within_60_min_pct": 70,
+ "within_60_min_pct": 69,
  "by_company_median_min": {
   "AECOM": 86,
   "AEG": 5,
@@ -84,7 +84,7 @@
   "NORY": 1,
   "Nielsen": 167,
   "NielsenIQ": 703,
-  "Northwestern Medicine": 17,
+  "Northwestern Medicine": 94,
   "Nuro": 0,
   "OpusClip": 3,
   "Oscar Health": 6,
@@ -143,5 +143,5 @@
   "Woven": 65,
   "stow Group": 720
  },
- "updated": "2026-12-31T18:06Z"
+ "updated": "2026-12-31T18:32Z"
 }
