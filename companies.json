@@ -90,6 +90,9 @@
    "mechanical",
    "electrical",
    "software"
+  ],
+  "usual": [
+   "software"
   ]
  },
  {
@@ -584,6 +587,9 @@
   "fields": [
    "electrical",
    "software"
+  ],
+  "usual": [
+   "science"
   ]
  },
  {
@@ -3131,7 +3137,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "botauto",
@@ -3410,7 +3419,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "camstex",
@@ -3918,7 +3930,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "clarium",
@@ -4746,7 +4761,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "ddome",
@@ -5735,7 +5753,10 @@
    "mechanical",
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "electrical"
+  ]
  },
  {
   "key": "etherfi",
@@ -6595,7 +6616,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "hospitality"
+  ]
  },
  {
   "key": "futoorg",
@@ -6780,7 +6804,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "generalmagic",
@@ -8201,7 +8228,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "imc",
@@ -8490,7 +8520,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "intrinsicrobotics",
@@ -9442,7 +9475,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "linqapp",
@@ -9843,7 +9879,10 @@
    "electrical",
    "mechanical"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "electrical"
+  ]
  },
  {
   "key": "mavensecuritiesholdingltd",
@@ -11037,7 +11076,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "finance"
+  ]
  },
  {
   "key": "northslopetechnologies",
@@ -14063,7 +14105,10 @@
    "electrical",
    "mechanical"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "scoutmotors",
@@ -15745,7 +15790,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "business"
+  ]
  },
  {
   "key": "the20browser20company",
@@ -16998,7 +17046,10 @@
   "fields": [
    "software"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "software"
+  ]
  },
  {
   "key": "wealthcom",
@@ -22778,7 +22829,10 @@
   "fields": [
    "business"
   ],
-  "every": 5
+  "every": 5,
+  "usual": [
+   "design"
+  ]
  },
  {
   "key": "ideo",
@@ -24779,6 +24833,51 @@
   "slug": "charliehealth",
   "fields": [
    "health"
+  ],
+  "every": 5
+ },
+ {
+  "key": "attainsports",
+  "name": "Attain Sports",
+  "ats": "greenhouse",
+  "slug": "attainsports",
+  "fields": [
+   "hospitality",
+   "marketing",
+   "media"
+  ],
+  "usual": [
+   "hospitality"
+  ],
+  "every": 5
+ },
+ {
+  "key": "complex",
+  "name": "Complex",
+  "ats": "lever",
+  "slug": "Complex",
+  "fields": [
+   "media",
+   "design",
+   "marketing"
+  ],
+  "usual": [
+   "media"
+  ],
+  "every": 5
+ },
+ {
+  "key": "themaritimeaquarium",
+  "name": "The Maritime Aquarium",
+  "ats": "greenhouse",
+  "slug": "themaritimeaquarium",
+  "fields": [
+   "environment",
+   "science",
+   "education"
+  ],
+  "usual": [
+   "environment"
   ],
   "every": 5
  }
