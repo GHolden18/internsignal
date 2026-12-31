@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:52Z",
+ "updated": "2026-12-31T23:56Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -5578,20 +5578,6 @@
    "fields": [
     "business",
     "science"
-   ],
-   "first_seen": "2026-12-18T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312275007",
-   "title": "Human Resources - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312275007?gh_jid=5312275007",
-   "posted": "2026-12-18",
-   "posted_at": "2026-12-18T11:17:19-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "people"
    ],
    "first_seen": "2026-12-18T00:00Z"
   },
@@ -12861,20 +12847,6 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
-   "id": "gh:sphereentertainment:5321509007",
-   "title": "Creative & Design - Summer 2027 Student Associate",
-   "location": "Burbank, CA",
-   "url": "https://www.sphereentertainmentco.com/job/5321509007?gh_jid=5321509007",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T16:30:24-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "design"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
    "id": "gh:waymo:8464008",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
    "location": "Mountain View, California",
@@ -19544,34 +19516,6 @@
    "ck": "calicolabs",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312200007",
-   "title": "Corporate Development - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312200007?gh_jid=5312200007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:04:59-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312270007",
-   "title": "Guest Services - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312270007?gh_jid=5312270007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:52:01-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "hospitality"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
