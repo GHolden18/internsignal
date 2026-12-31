@@ -865,3 +865,4 @@
 {"at": "2026-12-31T02:40Z", "companies_ok": 10, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["eagleseven"]}}}
 {"at": "2026-12-31T03:41Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["financeit"]}}}
 {"at": "2026-12-31T04:41Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["prevail"]}}}
+{"at": "2026-12-31T05:41Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["getcareersite"]}}}
