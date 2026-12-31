@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:38Z",
+ "updated": "2026-12-31T21:15Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -47021,12 +47021,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47035,12 +47035,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47077,6 +47077,20 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
+   "id": "gh:rocketlab:7990270003",
+   "title": "Systems Engineering Intern Summer 2027",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "posted": "2026-09-17",
+   "posted_at": "2026-09-17T16:59:30-04:00",
+   "company": "Rocket Lab",
+   "ck": "rocketlab",
+   "fields": [
+    "systems"
+   ],
+   "first_seen": "2026-09-17T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:7990138003",
    "title": "Systems Engineering Intern Summer 2027",
    "location": "Pasadena, CA",
@@ -47097,20 +47111,6 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
    "posted_at": "2026-09-17T16:58:26-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-09-17T00:00Z"
-  },
-  {
-   "id": "gh:rocketlab:7990270003",
-   "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
-   "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47553,12 +47553,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984564003",
+   "id": "gh:rocketlab:7988835003",
    "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:36-04:00",
+   "posted_at": "2026-09-16T16:41:44-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47568,12 +47568,12 @@
    "first_seen": "2026-09-16T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7988835003",
+   "id": "gh:rocketlab:7984564003",
    "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
+   "location": "Long Beach, CA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T16:41:44-04:00",
+   "posted_at": "2026-09-16T15:02:36-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -50430,21 +50430,6 @@
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:rocketlab:7987208003",
-   "title": "Turbomachinery Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T19:45:13-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "aerospace",
     "mechanical"
    ],
    "first_seen": "2026-09-09T00:00Z"
