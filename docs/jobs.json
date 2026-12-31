@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-31T15:32Z",
+ "updated": "2026-12-31T15:36Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:samsungresearchamericainternship:8993715002",
+   "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T10:34:51-05:00",
+   "company": "Samsung Research America",
+   "ck": "samsungresearchamericainternship",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-31T15:36Z"
+  },
   {
    "id": "gh:rocketlab:8246867003",
    "title": "Spacecraft Operations Intern Summer 2027",
