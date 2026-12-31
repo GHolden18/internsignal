@@ -861,3 +861,4 @@
 {"at": "2026-12-30T23:33Z", "companies_ok": 10, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
 {"at": "2026-12-31T00:34Z", "companies_ok": 12, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["tsmg"]}, "workable: HTTP 429": {"n": 1, "keys": ["ssci"]}}}
 {"at": "2026-12-31T01:02Z", "companies_ok": 13, "companies_failed": 2, "new": 1, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["jccgreaterboston"]}}}
+{"at": "2026-12-31T02:02Z", "companies_ok": 11, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["tribalscale"]}, "workable: HTTP 429": {"n": 1, "keys": ["nuquantum"]}}}
