@@ -95,7 +95,7 @@
     <div class="two">
       <div class="plan"><img src="/art/t-mail.svg" alt="" loading="lazy"><div>
         <h3>Free</h3><p class="p"><b class="num">$0</b></p>
-        <ul><li>Every open internship on this site</li><li>A weekly roundup email</li><li>One playbook chapter: Find your people</li><li>Filters by field and company</li></ul>
+        <ul><li>Every open internship on this site</li><li>A weekly roundup email</li><li>One playbook chapter: Find your people</li><li>Filters by field, place, term and company</li></ul>
         <button class="b line" type="button" onclick="openSignup()">Get the free roundup</button></div></div>
       <div class="plan hot dark"><img src="/art/t-alert.svg" alt="" loading="lazy"><div>
         <h3>Your account</h3><p class="p"><b class="num">$9.99</b>a month, after a free week</p>
@@ -121,7 +121,7 @@
       <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
       <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Any type</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="when" aria-label="Filter by start term"><option value="">Any start term</option></select><select id="place" aria-label="Filter by place"><option value="">Anywhere</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
-    <div class="found"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear filters</button></div>
+    <div class="found"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear filters</button><button type="button" id="share" hidden>Copy link to this list</button></div>
     <p class="tnote" id="tnote" hidden></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="b ink" id="moreBtn" type="button" hidden>Show more</button></p>
@@ -254,7 +254,8 @@ function render() {
   note.textContent = start ? `Showing roles whose title points to ${start}. Many postings don't name a term, so check the others too.` : "";
   document.getElementById("moreBtn").hidden = list.length <= shown;
   document.getElementById("count").textContent = `${roles.length.toLocaleString("en-US")} open role${roles.length === 1 ? "" : "s"}`;
-  document.getElementById("clear").hidden = !(field || group !== "All" || company || kind || start || place || words.length);
+  $id("share").textContent = "Copy link to this list";
+  $id("share").hidden = $id("clear").hidden = !(field || group !== "All" || company || kind || start || place || words.length);
 }
 
 function filters() {
@@ -272,6 +273,13 @@ $id("clear").onclick = () => {
   group = "All"; field = company = kind = start = place = ""; words = []; clearTimeout(typing);
   for (const id of ["q", "kind", "when", "place", "co"]) $id(id).value = "";
   filters(); changed(); $id("q").focus();
+};
+$id("share").onclick = async () => {
+  clearTimeout(typing); remember();
+  const u = new URL(location.href);
+  for (const k of ["src", "ref", "start"]) u.searchParams.delete(k); // where this visitor came from isn't part of the list
+  try { await navigator.clipboard.writeText(u.href); $id("share").textContent = "Link copied"; }
+  catch (e) { prompt("Copy this link:", u.href); }
 };
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 

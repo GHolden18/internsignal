@@ -298,5 +298,16 @@
   ],
   "every": 5,
   "note": "Not active: Ashby board 404 since Dec 26, 2026; Helsing's Greenhouse board (key helsing) is tracked."
+ },
+ {
+  "key": "tribalscale",
+  "name": "TribalScale",
+  "ats": "greenhouse",
+  "slug": "tribalscale",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: Greenhouse board 404 since Dec 30, 2026."
  }
 ]

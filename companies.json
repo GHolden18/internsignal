@@ -16229,16 +16229,6 @@
   "every": 5
  },
  {
-  "key": "tribalscale",
-  "name": "TribalScale",
-  "ats": "greenhouse",
-  "slug": "tribalscale",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "tripadvisor",
   "name": "TripAdvisor",
   "ats": "greenhouse",
@@ -24878,6 +24868,50 @@
   ],
   "usual": [
    "environment"
+  ],
+  "every": 5
+ },
+ {
+  "key": "imafinancialgroup",
+  "name": "IMA Financial Group",
+  "ats": "greenhouse",
+  "slug": "imafinancialgroup",
+  "fields": [
+   "finance",
+   "sales",
+   "business"
+  ],
+  "usual": [
+   "finance"
+  ],
+  "every": 5
+ },
+ {
+  "key": "nyisointernships",
+  "name": "New York ISO",
+  "ats": "greenhouse",
+  "slug": "nyisointernships",
+  "fields": [
+   "engineering",
+   "law",
+   "marketing"
+  ],
+  "usual": [
+   "business"
+  ],
+  "every": 5
+ },
+ {
+  "key": "davidzwirnergallery",
+  "name": "David Zwirner",
+  "ats": "greenhouse",
+  "slug": "davidzwirnergallery",
+  "fields": [
+   "design",
+   "business"
+  ],
+  "usual": [
+   "design"
   ],
   "every": 5
  }
