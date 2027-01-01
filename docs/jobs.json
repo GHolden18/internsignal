@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:56Z",
+ "updated": "2027-01-01T00:01Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -12146,20 +12146,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "gh:sphereentertainment:5321548007",
-   "title": "Technology Operations - Summer 2027 Graduate Student Associate",
-   "location": "Burbank, CA",
-   "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
-   "posted": "2026-12-10",
-   "posted_at": "2026-12-10T10:14:31-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-10T00:00Z"
-  },
-  {
    "id": "gh:lucidmotors:5290774007",
    "title": "Intern, IT Salesforce Engineering, Summer 2027",
    "location": "Newark, CA",
@@ -19516,63 +19502,6 @@
    "ck": "calicolabs",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5308475007",
-   "title": "Sphere Sales - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5308475007?gh_jid=5308475007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:29:09-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "sales"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312190007",
-   "title": "Strategic Operations & Alliances - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312190007?gh_jid=5312190007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:53:01-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312195007",
-   "title": "Strategy & Consumer Insights - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:04:41-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "data",
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312268007",
-   "title": "Venue Technical Production - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312268007?gh_jid=5312268007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:50:51-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "hospitality"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
