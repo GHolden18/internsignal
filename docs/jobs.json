@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:20Z",
+ "updated": "2027-01-01T08:00Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -2838,21 +2838,6 @@
     "business"
    ],
    "first_seen": "2026-12-22T22:52Z"
-  },
-  {
-   "id": "gh:robinhood:8207970",
-   "title": "Security Risk Management Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T10:59:41-04:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-12-22T22:21Z"
   },
   {
    "id": "lv:kepler:5e0ef66e-59c3-48ba-9315-52f5c50fcd05",
@@ -10395,20 +10380,6 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:robinhood:8475675",
-   "title": "Financial Reporting Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T18:52:12-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
    "id": "gh:pinterest:8443069",
    "title": "Product Manager Intern 2027 (USA)",
    "location": "San Francisco, CA, US",
@@ -17930,92 +17901,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8417892",
-   "title": "Capital Markets Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8415840",
-   "title": "Corporate and Commercial Legal Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "business",
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8383411",
-   "title": "Corporate Systems Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417835",
-   "title": "Corporate Treasury Operations Intern (Summer 2027)",
-   "location": "New York, NY; Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8421058",
-   "title": "Crypto Compliance Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417792",
-   "title": "Crypto Legal Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8421861",
    "title": "Enterprise Risk Management Intern (Summer 2027)",
    "location": "Washington, DC",
@@ -18031,80 +17916,10 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8383312",
-   "title": "Enterprise Security Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8430292",
    "title": "External Affairs Intern (Summer 2027)",
    "location": "New York, NY; Washington, DC",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8430220",
-   "title": "Financial Analyst Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T12:30:00-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8415762",
-   "title": "Government Affairs Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8412547",
-   "title": "Internal Audit Intern (Summer 2027)",
-   "location": "Chicago, IL; Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8412429",
-   "title": "Internal Communications Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T03:00:35-05:00",
    "company": "Robinhood",
@@ -18129,20 +17944,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8406644",
-   "title": "Product Design Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "design"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8422091",
    "title": "Product Regulatory and Privacy Intern (Summer 2027)",
    "location": "New York, NY; Washington, DC",
@@ -18153,20 +17954,6 @@
    "ck": "robinhood",
    "fields": [
     "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417735",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
