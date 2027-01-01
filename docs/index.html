@@ -37,8 +37,9 @@
   #join { width:min(560px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); padding:0; border:0; border-radius:26px; background:#fff; color:var(--ink); } #join::backdrop { background:rgba(7,19,43,.72); } #join > img { width:100%; height:150px; object-fit:contain; background:#e0662a; }
   #signup { position:relative; padding:26px 28px; } #signup h2 { font-size:36px; } #signup p { margin:10px 0 0; } #signup .x { position:absolute; top:-138px; right:12px; width:44px; height:44px; border:0; border-radius:50%; background:#fff; color:var(--ink); font-size:26px; line-height:1; cursor:pointer; }
   #signup .el { display:block; margin:18px 0 8px; font-weight:700; } #email { width:100%; min-height:54px; padding:12px 15px; border:2px solid #8492a8; border-radius:12px; font:inherit; color:var(--ink); } #email::placeholder { color:#5f6f86; } #join-go { width:100%; margin-top:14px; } #signup .consent { font-size:14px; color:#526077; } #signup #signup-msg { color:#b42318; font-weight:600; } #signup-msg:empty { display:none; } #signup .invited { display:none; padding:11px 14px; border-radius:12px; background:var(--warm); }
+  .row.none { display:flex; flex-wrap:wrap; gap:10px; align-items:center; } .none p { flex:1 1 100%; margin:0; } .none button { min-height:44px; padding:8px 16px; border:2px solid #8492a8; border-radius:12px; background:#fff; color:var(--ink); font:inherit; font-weight:600; text-align:left; cursor:pointer; }
   @media (max-width:900px) { .fit { grid-template-columns:minmax(0,1fr); gap:26px; padding:32px 24px 24px; text-align:center; } .fit p { margin-left:auto; margin-right:auto; } .sample { text-align:left; } }
-  @media (max-width:760px) { .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 10px; } .hstats span { font-size:15px; } .two, .bgrid, .refer { grid-template-columns:minmax(0,1fr); } .refer { padding:20px; } .refer .pic { max-width:240px; margin:0 auto; } .plan img { height:150px; } .plan > div { padding:22px 20px; } .plan.voiced { flex-direction:column; } .plan.voiced img { width:100%; height:150px; object-position:50% 40%; } .why3 > * { flex-basis:100%; } .why3 .pic { max-width:300px; margin:0 auto; } .bar { grid-template-columns:minmax(0,1fr); } .pick select { flex:1 1 100%; } .co { grid-column:1; } .age { grid-column:2; grid-row:1; } .sample { gap:14px; padding:20px 18px; } .sample .num { font-size:54px; } .fit .b { width:100%; } }
+  @media (max-width:760px) { .hstats { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 10px; } .hstats span { font-size:15px; } .two, .bgrid, .refer { grid-template-columns:minmax(0,1fr); } .refer { padding:20px; } .refer .pic { max-width:240px; margin:0 auto; } .plan img { height:150px; } .plan > div { padding:22px 20px; } .plan.voiced { flex-direction:column; } .plan.voiced img { width:100%; height:150px; object-position:50% 40%; } .why3 > * { flex-basis:100%; } .why3 .pic { max-width:300px; margin:0 auto; } .bar { grid-template-columns:minmax(0,1fr); } .pick select { flex:1 1 calc(50% - 5px); text-overflow:ellipsis; } .pick #fld { flex-basis:100%; } .co { grid-column:1; } .age { grid-column:2; grid-row:1; } .sample { gap:14px; padding:20px 18px; } .sample .num { font-size:54px; } .fit .b { width:100%; } }
 </style>
 </head>
 <body>
@@ -95,7 +96,7 @@
     <div class="two">
       <div class="plan"><img src="/art/t-mail.svg" alt="" loading="lazy"><div>
         <h3>Free</h3><p class="p"><b class="num">$0</b></p>
-        <ul><li>Every open internship on this site</li><li>A weekly roundup email</li><li>One playbook chapter: Find your people</li><li>Filters by field and company</li></ul>
+        <ul><li>Every open internship on this site</li><li>A weekly roundup email</li><li>One playbook chapter: Find your people</li><li>Filters by field, place, term and company</li></ul>
         <button class="b line" type="button" onclick="openSignup()">Get the free roundup</button></div></div>
       <div class="plan hot dark"><img src="/art/t-alert.svg" alt="" loading="lazy"><div>
         <h3>Your account</h3><p class="p"><b class="num">$9.99</b>a month, after a free week</p>
@@ -119,9 +120,9 @@
   <section class="sec" id="openings" aria-labelledby="openings-h">
     <div class="bar">
       <div><h2 id="openings-h"><span id="main" tabindex="-1">Open right now</span></h2><div id="updated">Loading…</div></div>
-      <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Internships and co-ops</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="when" aria-label="Filter by start term"><option value="">Any start term</option></select><select id="place" aria-label="Filter by place"><option value="">Anywhere</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
+      <div class="pick"><input id="q" type="search" aria-label="Search by title, company or place" placeholder="Search title, company or place" autocomplete="off"><div class="filters" id="filters" role="group" aria-label="Filter by field"></div><select id="fld" aria-label="Filter by field"><option value="">All fields</option></select><select id="kind" aria-label="Internship or co-op"><option value="">Any type</option><option value="intern">Internships</option><option value="coop">Co-ops</option></select><select id="when" aria-label="Filter by start term"><option value="">Any start term</option></select><select id="place" aria-label="Filter by place"><option value="">Anywhere</option></select><select id="co" aria-label="Filter by company"><option value="">All companies</option></select></div>
     </div>
-    <div class="found"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear filters</button></div>
+    <div class="found"><p id="count" role="status"></p><button type="button" id="clear" hidden>Clear filters</button><button type="button" id="share" hidden>Copy link to this list</button></div>
     <p class="tnote" id="tnote" hidden></p>
     <div class="list" id="rows"><div class="row">Loading…</div></div>
     <p class="more"><button class="b ink" id="moreBtn" type="button" hidden>Show more</button></p>
@@ -238,9 +239,29 @@ const tags = j => (isCoop(j) ? `<span class="tag t-coop">Co-op</span>` : "") + j
 
 const places = rest => rest.length ? `<details class="places"><summary>${rest.length} more opening${rest.length > 1 ? "s" : ""}<span class="sr"> for ${esc(rest[0].title)} at ${esc(rest[0].company)}</span></summary><ul>${rest.map(j => `<li><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.location || "Location not listed")}</a></li>`).join("")}</ul></details>` : "";
 
+const fits = (j, f) => (f.field ? j.fields.includes(f.field) : f.group === "All" || j.fields.some(x => GROUPS[f.group].includes(x))) && (!f.start || j.terms.includes(f.start)) && (!f.place || (f.place === "us" ? j.us : f.place === "remote" ? j.remote : j.states.includes(f.place))) && (!f.company || j.company === f.company) && (!f.kind || (f.kind === "coop" ? isCoop(j) : isIntern(j)))
+  && (!f.words.length || f.words.every(w => j.find.includes(w)));
+// When nothing matches: which one filter to take off, and how many roles that opens up.
+function loosen(on) {
+  const opts = [["q", { words: [] }, on.words.length && `“${$id("q").value.trim()}”`], ["fld", { field: "", group: "All" }, FIELDS[on.field] || on.group !== "All" && on.group], ["when", { start: "" }, on.start],
+    ["place", { place: "" }, { us: "United States", remote: "Remote" }[on.place] || on.place], ["co", { company: "" }, on.company], ["kind", { kind: "" }, on.kind && (on.kind === "coop" ? "Co-ops" : "Internships")]];
+  return opts.filter(o => o[2]).map(([id, off, name]) => [id, name, jobs.filter(j => fits(j, { ...on, ...off })).length]).filter(o => o[2]).sort((a, b) => b[2] - a[2])
+    .map(([id, name, n]) => `<button type="button" data-off="${id}">Remove ${esc(name)} (${n.toLocaleString("en-US")})</button>`).join("");
+}
+$id("rows").addEventListener("click", e => {
+  const off = e.target.dataset.off;
+  if (!off) return;
+  if (off === "fld") { group = "All"; field = ""; filters(); } else $id(off).value = "";
+  if (off === "q") { words = []; clearTimeout(typing); }
+  if (off === "when") start = "";
+  if (off === "place") place = "";
+  if (off === "co") company = "";
+  if (off === "kind") kind = "";
+  changed(); $id("main").focus({ preventScroll: true }); // the button is gone, so keyboard focus moves to the heading
+});
+
 function render() {
-  const roles = jobs.filter(j => (field ? j.fields.includes(field) : group === "All" || j.fields.some(f => GROUPS[group].includes(f))) && (!start || j.terms.includes(start)) && (!place || (place === "us" ? j.us : place === "remote" ? j.remote : j.states.includes(place))) && (!company || j.company === company) && (!kind || (kind === "coop" ? isCoop(j) : isIntern(j)))
-    && (!words.length || words.every(w => j.find.includes(w))));
+  const on = { field, group, start, place, company, kind, words }, roles = jobs.filter(j => fits(j, on));
   // One row per role: the same title at the same company in several places shares a row, newest first.
   const same = new Map();
   for (const j of roles) { const k = j.company + "|" + j.title.replace(/[–—]/g, "-").toLowerCase(); same.has(k) ? same.get(k).push(j) : same.set(k, [j]); }
@@ -248,13 +269,14 @@ function render() {
   document.getElementById("rows").innerHTML = list.slice(0, shown).map(([j, ...rest]) => {
     const t = seenAt(j), fresh = Date.now() - t < 2 * 864e5;
     return `<div class="row"><div><a class="go" href="${esc(j.url)}" target="_blank" rel="noopener"><b>${esc(j.title)}</b></a><div class="tags">${tags(j)}</div>${places(rest)}</div><div class="co">${esc(j.company)}<small>${esc(j.location)}</small></div><div class="age${fresh ? " fresh" : ""}">${ago(t)}</div></div>`;
-  }).join("") || `<div class="row">${words.length || place || start || kind || company ? "No open roles match. Try fewer words or another filter." : "Nothing open here right now. Check back soon."}</div>`;
+  }).join("") || `<div class="row none"><p>${words.length || place || start || kind || company ? "No open roles match all of that." : "Nothing open here right now. Check back soon."}</p>${loosen(on)}</div>`;
   const note = document.getElementById("tnote");
   note.hidden = !start;
   note.textContent = start ? `Showing roles whose title points to ${start}. Many postings don't name a term, so check the others too.` : "";
   document.getElementById("moreBtn").hidden = list.length <= shown;
   document.getElementById("count").textContent = `${roles.length.toLocaleString("en-US")} open role${roles.length === 1 ? "" : "s"}`;
-  document.getElementById("clear").hidden = !(field || group !== "All" || company || kind || start || place || words.length);
+  $id("share").textContent = "Copy link to this list";
+  $id("share").hidden = $id("clear").hidden = !(field || group !== "All" || company || kind || start || place || words.length);
 }
 
 function filters() {
@@ -272,6 +294,13 @@ $id("clear").onclick = () => {
   group = "All"; field = company = kind = start = place = ""; words = []; clearTimeout(typing);
   for (const id of ["q", "kind", "when", "place", "co"]) $id(id).value = "";
   filters(); changed(); $id("q").focus();
+};
+$id("share").onclick = async () => {
+  clearTimeout(typing); remember();
+  const u = new URL(location.href);
+  for (const k of ["src", "ref", "start"]) u.searchParams.delete(k); // where this visitor came from isn't part of the list
+  try { await navigator.clipboard.writeText(u.href); $id("share").textContent = "Link copied"; }
+  catch (e) { prompt("Copy this link:", u.href); }
 };
 document.getElementById("moreBtn").onclick = () => { shown += 25; render(); };
 
