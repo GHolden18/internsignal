@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:06Z",
+ "updated": "2027-01-01T07:20Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -43491,20 +43491,6 @@
    "ck": "aecom2",
    "fields": [
     "civil"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
-   "id": "gh:sothebys:6212456004",
-   "title": "2027 Summer Intern Program (New York)",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/sothebys/jobs/6212456004",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T13:51:24-04:00",
-   "company": "Sotheby's",
-   "ck": "sothebys",
-   "fields": [
-    "other"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
