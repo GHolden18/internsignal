@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T15:39Z",
- "tracked": 2368,
+ "updated": "2027-01-01T16:03Z",
+ "tracked": 2373,
  "jobs": [
   {
    "id": "ab:clera:220318b0-3382-4e64-a38c-7e830ebd6290",
@@ -55,8 +55,7 @@
    "company": "Northwestern Medicine",
    "ck": "northwesternmedicine",
    "fields": [
-    "health",
-    "environment"
+    "health"
    ],
    "first_seen": "2026-12-31T18:32Z"
   },
@@ -130,6 +129,48 @@
     "software"
    ],
    "first_seen": "2026-12-31T01:02Z"
+  },
+  {
+   "id": "gh:atwellinternships:5341977007",
+   "title": "Civil Engineering Internship - Summer 2027",
+   "location": "Bonita Springs, Florida, United States; Fort Myers, Florida, United States; Palm Beach Gardens, Florida, United States; Tampa, Florida, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5341977007",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T14:49:48-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-31T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5342025007",
+   "title": "Land Surveying Internship - Summer 2027",
+   "location": "Fort Worth, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5342025007",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T15:36:23-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-31T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5341983007",
+   "title": "Land Surveying Internship - Summer 2027",
+   "location": "Broadview Heights, Ohio, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5341983007",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T15:16:44-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-31T00:00Z"
   },
   {
    "id": "sr:AECOM2:744000169430784",
@@ -443,6 +484,150 @@
    "first_seen": "2026-12-30T00:04Z"
   },
   {
+   "id": "gh:marinomanagementllc:6307420004",
+   "title": "Communications Intern - Summer 2027",
+   "location": "New York, NY ",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307420004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:29:17-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307409004",
+   "title": "Data Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:51:53-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "data"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307862004",
+   "title": "Finance & Accounting Operations Intern",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307862004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:30:51-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "finance",
+    "business"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307977004",
+   "title": "Global Real Estate Operations Intern",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:31:44-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "finance",
+    "business"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6308074004",
+   "title": "Global Strategic Planning Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308074004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:51:01-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307415004",
+   "title": "Knowledge Engineering Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:53:17-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307859004",
+   "title": "Legal Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307859004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:54:23-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "law"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307405004",
+   "title": "Operations & Projects Summer Intern",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307405004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:56:18-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6307423004",
+   "title": "Philanthropies Programs and Operations Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:55:19-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "business",
+    "education"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
+   "id": "gh:marinomanagementllc:6308069004",
+   "title": "Tax Operations Intern - Summer 2027",
+   "location": "Westport, CT",
+   "url": "https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308069004",
+   "posted": "2026-12-30",
+   "posted_at": "2026-12-30T16:57:13-05:00",
+   "company": "Dalio Family Office",
+   "ck": "daliofamilyoffice",
+   "fields": [
+    "finance",
+    "business"
+   ],
+   "first_seen": "2026-12-30T00:00Z"
+  },
+  {
    "id": "gh:glydways:5340331007",
    "title": "Autonomy Software Engineering Intern",
    "location": "Remote",
@@ -578,7 +763,7 @@
    "company": "AECOM",
    "ck": "aecom2",
    "fields": [
-    "other"
+    "media"
    ],
    "first_seen": "2026-12-29T20:28Z"
   },
@@ -1320,7 +1505,7 @@
    "company": "FC Cincinnati",
    "ck": "fccincinnati",
    "fields": [
-    "other"
+    "hospitality"
    ],
    "first_seen": "2026-12-28T16:02Z"
   },
@@ -1497,6 +1682,20 @@
     "business"
    ],
    "first_seen": "2026-12-28T02:30Z"
+  },
+  {
+   "id": "gh:themaritimeaquarium:5517108008",
+   "title": "Early Career Intern (Seasonal)",
+   "location": "Norwalk, Connecticut",
+   "url": "https://job-boards.greenhouse.io/themaritimeaquarium/jobs/5517108008",
+   "posted": "2026-12-28",
+   "posted_at": "2026-12-28T13:07:15-05:00",
+   "company": "The Maritime Aquarium",
+   "ck": "themaritimeaquarium",
+   "fields": [
+    "environment"
+   ],
+   "first_seen": "2026-12-28T00:00Z"
   },
   {
    "id": "ab:clera:d67d29be-fc00-4881-9a21-2d740b899a14",
@@ -2812,6 +3011,151 @@
    "first_seen": "2026-12-23T00:00Z"
   },
   {
+   "id": "gh:attainsports:5519252008",
+   "title": "Summer 2027 Box Office Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519252008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T09:54:27-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519802008",
+   "title": "Summer 2027 Broadcast Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519802008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:32:50-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "media"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519827008",
+   "title": "Summer 2027 Community Outreach and Stadium Events Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519827008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:48:55-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "education",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519757008",
+   "title": "Summer 2027 Gameday and Promotions Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519757008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:10:35-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519805008",
+   "title": "Summer 2027 Groundskeeper Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519805008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:36:05-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "environment"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519769008",
+   "title": "Summer 2027 Marketing Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519769008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:16:42-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519801008",
+   "title": "Summer 2027 Partnership Activations Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519801008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:29:38-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519816008",
+   "title": "Summer 2027 Photography Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519816008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:41:26-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519782008",
+   "title": "Summer 2027 Sales and Hospitality Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519782008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:23:19-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "sales",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5519817008",
+   "title": "Summer 2027 Stadium Operations Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5519817008",
+   "posted": "2026-12-23",
+   "posted_at": "2026-12-23T16:44:27-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-23T00:00Z"
+  },
+  {
    "id": "gh:astranis:4706026006",
    "title": "Avionics Intern (Spring 2027)",
    "location": "San Francisco",
@@ -3350,6 +3694,20 @@
    "ck": "elementbiosciences",
    "fields": [
     "software"
+   ],
+   "first_seen": "2026-12-22T00:00Z"
+  },
+  {
+   "id": "gh:davidzwirnergallery:5334786007",
+   "title": "Research & Exhibitions Intern",
+   "location": "New York, NY",
+   "url": "https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5334786007",
+   "posted": "2026-12-22",
+   "posted_at": "2026-12-22T13:14:52-05:00",
+   "company": "David Zwirner",
+   "ck": "davidzwirnergallery",
+   "fields": [
+    "science"
    ],
    "first_seen": "2026-12-22T00:00Z"
   },
@@ -8164,6 +8522,34 @@
    "first_seen": "2026-12-16T00:00Z"
   },
   {
+   "id": "gh:themaritimeaquarium:5509249008",
+   "title": "Undergraduate Research Intern (Seasonal)",
+   "location": "Norwalk, Connecticut",
+   "url": "https://job-boards.greenhouse.io/themaritimeaquarium/jobs/5509249008",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T10:33:23-05:00",
+   "company": "The Maritime Aquarium",
+   "ck": "themaritimeaquarium",
+   "fields": [
+    "science"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
+   "id": "gh:davidzwirnergallery:5329186007",
+   "title": "Operations Intern",
+   "location": "London, UK",
+   "url": "https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5329186007",
+   "posted": "2026-12-16",
+   "posted_at": "2026-12-16T15:14:01-05:00",
+   "company": "David Zwirner",
+   "ck": "davidzwirnergallery",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-16T00:00Z"
+  },
+  {
    "id": "gh:andurilindustries:5286702007",
    "title": "2027 Program Manager Intern",
    "location": "Honolulu, Hawaii, United States",
@@ -9555,7 +9941,7 @@
    "company": "The Brattle Group",
    "ck": "thebrattlegroup",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -10214,6 +10600,48 @@
    "ck": "compasshealthcenter",
    "fields": [
     "health"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5325990007",
+   "title": "Intern - External Communications",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5325990007",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14T09:27:47-05:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5325976007",
+   "title": "Intern - Market Training",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5325976007",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14T09:25:14-05:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-14T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5325994007",
+   "title": "Intern - Regulatory Affairs",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5325994007",
+   "posted": "2026-12-14",
+   "posted_at": "2026-12-14T09:30:09-05:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "law"
    ],
    "first_seen": "2026-12-14T00:00Z"
   },
@@ -11010,7 +11438,7 @@
    "company": "Netcompany",
    "ck": "netcompany1",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -12102,6 +12530,34 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
+   "id": "gh:attainsports:5507658008",
+   "title": "Stadium Events Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5507658008",
+   "posted": "2026-12-10",
+   "posted_at": "2026-12-10T10:44:37-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "hospitality"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
+   "id": "lv:Complex:15582a41-9892-419c-81b3-701a41174c50",
+   "title": "Studio Operations (XR FOCUSED) Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/15582a41-9892-419c-81b3-701a41174c50",
+   "posted": "2026-12-10",
+   "posted_at": "2026-12-10T20:24:37.625000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-10T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5290774007",
    "title": "Intern, IT Salesforce Engineering, Summer 2027",
    "location": "Newark, CA",
@@ -12789,6 +13245,132 @@
    "first_seen": "2026-12-09T00:00Z"
   },
   {
+   "id": "lv:Complex:42d756c7-cf3b-4c2c-b623-f796381e7dd3",
+   "title": "Complex News Intern 2027- College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/42d756c7-cf3b-4c2c-b623-f796381e7dd3",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T17:37:36.422000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "media"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4540493009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Atlanta, GA, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4540493009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:38:51-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544307009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Charlotte, NC, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544307009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:39:12-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4540502009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Houston, TX, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4540502009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:39:30-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544300009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Ponte Vedra Beach, FL, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544300009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:39:50-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544357009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "King of Prussia, PA, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544357009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:40:08-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544338009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Raleigh, NC, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544338009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:40:26-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544350009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "Richmond, VA, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544350009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:40:43-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4544480009",
+   "title": "Architectural Intern (Summer 2027)",
+   "location": "New York, NY, US; White Plains, NY, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4544480009",
+   "posted": "2026-12-09",
+   "posted_at": "2026-12-09T10:41:02-05:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-09T00:00Z"
+  },
+  {
    "id": "gh:waymo:8464008",
    "title": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
    "location": "Mountain View, California",
@@ -13066,7 +13648,8 @@
    "company": "FC Cincinnati",
    "ck": "fccincinnati",
    "fields": [
-    "business"
+    "business",
+    "hospitality"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -13972,6 +14555,62 @@
    "ck": "span",
    "fields": [
     "finance"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5505077008",
+   "title": "Merchandise Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5505077008",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T10:46:28-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5505066008",
+   "title": "Photography Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5505066008",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T10:40:08-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5505090008",
+   "title": "Sponsorship Activations Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5505090008",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T10:51:15-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-08T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5505047008",
+   "title": "Stadium Events Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5505047008",
+   "posted": "2026-12-08",
+   "posted_at": "2026-12-08T10:30:15-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "hospitality"
    ],
    "first_seen": "2026-12-08T00:00Z"
   },
@@ -14930,6 +15569,105 @@
    "posted_at": "2026-12-07T08:58:49-05:00",
    "company": "Energize Colleges",
    "ck": "enco",
+   "fields": [
+    "environment"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5504447008",
+   "title": "Box Office Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5504447008",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T17:13:32-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business",
+    "hospitality"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5504474008",
+   "title": "Marketing Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5504474008",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T17:25:45-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5504461008",
+   "title": "Promotions Intern - Orange Ambassadors, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5504461008",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T17:19:37-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5504483008",
+   "title": "Sales Intern, Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5504483008",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T17:31:04-05:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "sales"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "lv:Complex:db52f84a-cbaa-47a1-9255-6f8216faf31c",
+   "title": "Logistics & Fulfillment Intern 2027 - College Credit",
+   "location": "Los Angeles",
+   "url": "https://jobs.lever.co/Complex/db52f84a-cbaa-47a1-9255-6f8216faf31c",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T20:28:59.631000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5319094007",
+   "title": "Civil Engineering Internship - Summer 2027",
+   "location": "Lincolnshire, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5319094007",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T16:33:35-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-12-07T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5319109007",
+   "title": "Field Safety Internship - Summer 2027",
+   "location": "Dallas, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5319109007",
+   "posted": "2026-12-07",
+   "posted_at": "2026-12-07T16:53:05-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
    "fields": [
     "environment"
    ],
@@ -16673,6 +17411,22 @@
    "first_seen": "2026-12-03T00:00Z"
   },
   {
+   "id": "lv:Complex:4c3a35bb-dfc4-4291-9dc4-2c4e955119cf",
+   "title": "Social Media Analytics Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/4c3a35bb-dfc4-4291-9dc4-2c4e955119cf",
+   "posted": "2026-12-03",
+   "posted_at": "2026-12-03T18:13:33.426000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "data",
+    "marketing",
+    "media"
+   ],
+   "first_seen": "2026-12-03T00:00Z"
+  },
+  {
    "id": "gh:lucidmotors:5306666007",
    "title": "Sales Operations Intern",
    "location": "Amsterdam, NH",
@@ -17293,7 +18047,7 @@
    "company": "Wayve",
    "ck": "wayve",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-02T00:00Z"
   },
@@ -18681,7 +19435,7 @@
    "company": "Wayve",
    "ck": "wayve",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -18969,7 +19723,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "media"
+    "design"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -18983,7 +19737,7 @@
    "company": "Sony Music",
    "ck": "sonymusicentertainment",
    "fields": [
-    "media"
+    "design"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -22629,6 +23383,7 @@
    "company": "Illumio",
    "ck": "illumio",
    "fields": [
+    "business",
     "marketing"
    ],
    "first_seen": "2026-11-23T00:00Z"
@@ -23017,6 +23772,34 @@
    "ck": "harrisonst",
    "fields": [
     "finance"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275186007",
+   "title": "Retirement Intern - Summer 2027",
+   "location": "Atlanta, GA",
+   "url": "https://imacorp.com/careers/openings/5275186007?gh_jid=5275186007",
+   "posted": "2026-11-23",
+   "posted_at": "2026-11-23T11:05:12-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-23T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5307317007",
+   "title": "Civil Engineering Internship - Summer 2027",
+   "location": "Dallas, Texas, United States; Fort Worth, Texas, United States; Frisco, Texas, United States",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5307317007",
+   "posted": "2026-11-23",
+   "posted_at": "2026-11-23T16:26:57-05:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
    ],
    "first_seen": "2026-11-23T00:00Z"
   },
@@ -24447,7 +25230,7 @@
    "company": "Etched",
    "ck": "etched",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-11-19T00:00Z"
   },
@@ -27932,6 +28715,20 @@
    "first_seen": "2026-11-13T00:00Z"
   },
   {
+   "id": "gh:imafinancialgroup:5275126007",
+   "title": "Commercial Lines Intern - Summer 2027",
+   "location": "Dallas, TX",
+   "url": "https://imacorp.com/careers/openings/5275126007?gh_jid=5275126007",
+   "posted": "2026-11-13",
+   "posted_at": "2026-11-13T11:39:42-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-13T00:00Z"
+  },
+  {
    "id": "lv:zoox:0f42ac76-3821-4805-8b59-446477d1e1db",
    "title": "Data Scientist Intern [Summer 2027]",
    "location": "Foster City, CA",
@@ -30057,7 +30854,7 @@
    "company": "InterSystems",
    "ck": "intersystems",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -30516,6 +31313,20 @@
    "fields": [
     "marketing",
     "media"
+   ],
+   "first_seen": "2026-11-10T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274410007",
+   "title": "Commercial Lines Intern - Summer 2027",
+   "location": "Overland Park, KS",
+   "url": "https://imacorp.com/careers/openings/5274410007?gh_jid=5274410007",
+   "posted": "2026-11-10",
+   "posted_at": "2026-11-10T10:23:20-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -31856,7 +32667,7 @@
    "company": "InterSystems",
    "ck": "intersystems",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -32172,6 +32983,20 @@
    "ck": "belmondukltd",
    "fields": [
     "people"
+   ],
+   "first_seen": "2026-11-05T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274388007",
+   "title": "Accounting Intern - Summer 2027",
+   "location": "Wichita, KS",
+   "url": "https://imacorp.com/careers/openings/5274388007?gh_jid=5274388007",
+   "posted": "2026-11-05",
+   "posted_at": "2026-11-05T12:54:27-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
    ],
    "first_seen": "2026-11-05T00:00Z"
   },
@@ -32778,6 +33603,20 @@
    "first_seen": "2026-11-04T00:00Z"
   },
   {
+   "id": "gh:imafinancialgroup:5275345007",
+   "title": "Human Resources Intern - Summer 2027",
+   "location": "Denver, CO; Wichita, KS",
+   "url": "https://imacorp.com/careers/openings/5275345007?gh_jid=5275345007",
+   "posted": "2026-11-04",
+   "posted_at": "2026-11-04T18:03:59-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "people"
+   ],
+   "first_seen": "2026-11-04T00:00Z"
+  },
+  {
    "id": "lv:cfsenergy:deff5f97-d48c-45fe-800b-55cc0f359568",
    "title": "Intern - R&D Multiphysics Simulation Intern - Spring or Summer 2027",
    "location": "Somerville, MA",
@@ -33253,6 +34092,48 @@
    "fields": [
     "business",
     "hospitality"
+   ],
+   "first_seen": "2026-11-03T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274488007",
+   "title": "Commercial Lines Intern - Summer 2027",
+   "location": "Bellevue, WA",
+   "url": "https://imacorp.com/careers/openings/5274488007?gh_jid=5274488007",
+   "posted": "2026-11-03",
+   "posted_at": "2026-11-03T08:30:38-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-03T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275235007",
+   "title": "Enterprise Benefits Solutions Intern - Summer 2027",
+   "location": "Denver, CO",
+   "url": "https://imacorp.com/careers/openings/5275235007?gh_jid=5275235007",
+   "posted": "2026-11-03",
+   "posted_at": "2026-11-03T15:14:07-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-03T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275161007",
+   "title": "Purpose Intern - Summer 2027",
+   "location": "Denver, CO",
+   "url": "https://imacorp.com/careers/openings/5275161007?gh_jid=5275161007",
+   "posted": "2026-11-03",
+   "posted_at": "2026-11-03T13:59:12-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
    ],
    "first_seen": "2026-11-03T00:00Z"
   },
@@ -33859,6 +34740,119 @@
    "fields": [
     "business",
     "hospitality"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275119007",
+   "title": "Commercial Lines Specialties Intern - Summer 2027",
+   "location": "Denver, CO",
+   "url": "https://imacorp.com/careers/openings/5275119007?gh_jid=5275119007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T13:11:14-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274474007",
+   "title": "Diversified Intern & Advanced Industries - Summer 2027",
+   "location": "Denver, CO",
+   "url": "https://imacorp.com/careers/openings/5274474007?gh_jid=5274474007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T20:20:18-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274449007",
+   "title": "Employee Benefits Intern - Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://imacorp.com/careers/openings/5274449007?gh_jid=5274449007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T20:10:40-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274428007",
+   "title": "Employee Benefits Intern - Summer 2027",
+   "location": "Atlanta, GA",
+   "url": "https://imacorp.com/careers/openings/5274428007?gh_jid=5274428007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T14:13:51-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274498007",
+   "title": "Employee Benefits Private Equity M&A Intern - Summer 2027",
+   "location": "Denver, CO",
+   "url": "https://imacorp.com/careers/openings/5274498007?gh_jid=5274498007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T13:31:26-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275248007",
+   "title": "Property and Casualty Intern - Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://imacorp.com/careers/openings/5275248007?gh_jid=5275248007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T13:50:12-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275147007",
+   "title": "Risk Control Intern - Summer 2027",
+   "location": "Dallas, TX",
+   "url": "https://imacorp.com/careers/openings/5275147007?gh_jid=5275147007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T10:58:36-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-11-02T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275138007",
+   "title": "Sales Management Intern - Summer 2027",
+   "location": "New York City, NY",
+   "url": "https://imacorp.com/careers/openings/5275138007?gh_jid=5275138007",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T13:01:01-05:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business",
+    "sales"
    ],
    "first_seen": "2026-11-02T00:00Z"
   },
@@ -34545,6 +35539,62 @@
    "first_seen": "2026-10-30T00:00Z"
   },
   {
+   "id": "gh:imafinancialgroup:5274434007",
+   "title": "Client Experience & Sales Intern - Summer 2027",
+   "location": "Pasadena, CA",
+   "url": "https://imacorp.com/careers/openings/5274434007?gh_jid=5274434007",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T17:01:29-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "sales"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274494007",
+   "title": "Commercial Lines Intern - Summer 2027",
+   "location": "Harrison, NY",
+   "url": "https://imacorp.com/careers/openings/5274494007?gh_jid=5274494007",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T14:20:06-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5275283007",
+   "title": "Employee Benefits Intern - Summer 2027",
+   "location": "Overland Park, KS",
+   "url": "https://imacorp.com/careers/openings/5275283007?gh_jid=5275283007",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T16:54:33-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274464007",
+   "title": "Employee Benefits Intern - Summer 2027",
+   "location": "Harrison, NY",
+   "url": "https://imacorp.com/careers/openings/5274464007?gh_jid=5274464007",
+   "posted": "2026-10-30",
+   "posted_at": "2026-10-30T13:53:48-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
+   ],
+   "first_seen": "2026-10-30T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:8042031003",
    "title": "Quality Engineering Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -34961,6 +36011,34 @@
    "ck": "hellofresh",
    "fields": [
     "marketing"
+   ],
+   "first_seen": "2026-10-29T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274173007",
+   "title": "Sales Intern - Summer 2027",
+   "location": "Salt Lake City, UT",
+   "url": "https://imacorp.com/careers/openings/5274173007?gh_jid=5274173007",
+   "posted": "2026-10-29",
+   "posted_at": "2026-10-29T16:23:50-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "sales"
+   ],
+   "first_seen": "2026-10-29T00:00Z"
+  },
+  {
+   "id": "gh:imafinancialgroup:5274335007",
+   "title": "W3 Intern - Summer 2027",
+   "location": "St. Petersburg, FL",
+   "url": "https://imacorp.com/careers/openings/5274335007?gh_jid=5274335007",
+   "posted": "2026-10-29",
+   "posted_at": "2026-10-29T13:08:24-04:00",
+   "company": "IMA Financial Group",
+   "ck": "imafinancialgroup",
+   "fields": [
+    "finance"
    ],
    "first_seen": "2026-10-29T00:00Z"
   },
@@ -36585,7 +37663,7 @@
    "company": "Boson Ai",
    "ck": "bosonai",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-23T00:00Z"
   },
@@ -36614,7 +37692,7 @@
    "company": "Linkup",
    "ck": "linkup",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-23T00:00Z"
   },
@@ -38918,7 +39996,7 @@
    "company": "Waymo",
    "ck": "waymo",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-15T00:00Z"
   },
@@ -39996,6 +41074,108 @@
    "first_seen": "2026-10-13T00:00Z"
   },
   {
+   "id": "gh:attainsports:5451296008",
+   "title": "Box Office Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451296008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T13:34:49-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business",
+    "hospitality"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451309008",
+   "title": "Community Outreach and Stadium Events Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451309008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T13:39:44-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "education",
+    "hospitality"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451343008",
+   "title": "Game Presentation Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451343008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T14:01:54-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "hospitality"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451346008",
+   "title": "Grounds Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451346008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T14:06:18-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "environment"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451020008",
+   "title": "Public Relations Intern - Chesapeake Baysox",
+   "location": "Bowie, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451020008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T10:36:21-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "marketing"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451478008",
+   "title": "Sales and Hospitality Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451478008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T15:20:26-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "sales",
+    "hospitality"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
+   "id": "gh:attainsports:5451490008",
+   "title": "Stadium Operations Intern - Frederick Keys",
+   "location": "Frederick, MD",
+   "url": "https://job-boards.greenhouse.io/attainsports/jobs/5451490008",
+   "posted": "2026-10-13",
+   "posted_at": "2026-10-13T15:24:52-04:00",
+   "company": "Attain Sports",
+   "ck": "attainsports",
+   "fields": [
+    "business",
+    "hospitality"
+   ],
+   "first_seen": "2026-10-13T00:00Z"
+  },
+  {
    "id": "gh:rocketlab:8013534003",
    "title": "Export Compliance Intern Spring 2027",
    "location": "Long Beach, CA",
@@ -40889,7 +42069,7 @@
    "company": "MatX",
    "ck": "matx",
    "fields": [
-    "other"
+    "electrical"
    ],
    "first_seen": "2026-10-07T00:00Z"
   },
@@ -41910,7 +43090,6 @@
    "company": "American Public Health Association",
    "ck": "americanpublichealthassociation",
    "fields": [
-    "finance",
     "health",
     "environment"
    ],
@@ -42876,7 +44055,7 @@
    "company": "Datacor",
    "ck": "datacor",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-10-01T00:00Z"
   },
@@ -43589,7 +44768,7 @@
    "company": "General Intuition & Medal",
    "ck": "generalintuitionmedal",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-09-29T00:00Z"
   },
@@ -46530,7 +47709,7 @@
    "company": "Waymo",
    "ck": "waymo",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-09-17T00:00Z"
   },
@@ -48020,6 +49199,48 @@
    "ck": "advancedagrilytics",
    "fields": [
     "environment"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5236688007",
+   "title": "Intern - Energy Market Research & Engineering",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5236688007",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T10:25:33-04:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5236018007",
+   "title": "Intern - Interconnection Coordination Engineering",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5236018007",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T10:25:07-04:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "engineering"
+   ],
+   "first_seen": "2026-09-15T00:00Z"
+  },
+  {
+   "id": "gh:nyisointernships:5236071007",
+   "title": "Intern - IT Service Delivery",
+   "location": "Rensselaer, New York, United States",
+   "url": "https://job-boards.greenhouse.io/nyisointernships/jobs/5236071007",
+   "posted": "2026-09-15",
+   "posted_at": "2026-09-15T10:25:35-04:00",
+   "company": "New York ISO",
+   "ck": "nyisointernships",
+   "fields": [
+    "software"
    ],
    "first_seen": "2026-09-15T00:00Z"
   },
@@ -50349,6 +51570,76 @@
    "first_seen": "2026-09-09T00:00Z"
   },
   {
+   "id": "gh:atwellinternships:5233788007",
+   "title": "Summer 2027 Internship - Hydrocarbons",
+   "location": "Atwell",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5233788007",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T15:16:07-04:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "environment"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5233689007",
+   "title": "Summer 2027 Internship - Land Development",
+   "location": "Atwell",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5233689007",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T14:15:42-04:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5233813007",
+   "title": "Summer 2027 Internship - RVi",
+   "location": "RVi",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5233813007",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T15:33:06-04:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5233770007",
+   "title": "Summer 2027 Internship - Survey & Mapping",
+   "location": "Atwell",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5233770007",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T15:00:15-04:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
+   "id": "gh:atwellinternships:5233806007",
+   "title": "Summer Internship 2027 - Power & Energy",
+   "location": "Atwell",
+   "url": "https://job-boards.greenhouse.io/atwellinternships/jobs/5233806007",
+   "posted": "2026-09-09",
+   "posted_at": "2026-09-09T15:22:04-04:00",
+   "company": "Atwell",
+   "ck": "atwellinternships",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-09-09T00:00Z"
+  },
+  {
    "id": "gh:formlabs:8186619",
    "title": "Hardware Reliability Intern (Summer 2027)",
    "location": "Somerville, MA",
@@ -52142,7 +53433,7 @@
    "company": "Northmarq",
    "ck": "northmarq",
    "fields": [
-    "other"
+    "finance"
    ],
    "first_seen": "2026-09-02T00:00Z"
   },
@@ -53977,6 +55268,20 @@
    "posted_at": "2026-08-24T14:31:43-04:00",
    "company": "ARCO",
    "ck": "arco",
+   "fields": [
+    "civil"
+   ],
+   "first_seen": "2026-08-24T00:00Z"
+  },
+  {
+   "id": "gh:onefourtwo:4379311009",
+   "title": "Structural Engineering Intern (Summer 2027)",
+   "location": "White Plains, NY, US",
+   "url": "https://job-boards.greenhouse.io/onefourtwo/jobs/4379311009",
+   "posted": "2026-08-24",
+   "posted_at": "2026-08-24T13:29:04-04:00",
+   "company": "OneFourTwo Design Group",
+   "ck": "onefourtwo",
    "fields": [
     "civil"
    ],
@@ -57946,7 +59251,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
-    "other"
+    "business"
    ],
    "first_seen": "2026-05-11T00:00Z"
   },
@@ -58549,7 +59854,7 @@
    "company": "Scout AI",
    "ck": "scoutai",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-03-31T00:00Z"
   },
@@ -59414,7 +60719,7 @@
    "company": "Imbue",
    "ck": "imbueunlisted",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2026-01-27T00:00Z"
   },
@@ -59776,20 +61081,6 @@
    "first_seen": "2026-01-05T00:00Z"
   },
   {
-   "id": "ab:kirin:f3ee27f7-aa1c-4645-b367-62c5c6c7b664",
-   "title": "VC Intern 风险投资实习生",
-   "location": "Shenzhen",
-   "url": "https://jobs.ashbyhq.com/Kirin/f3ee27f7-aa1c-4645-b367-62c5c6c7b664",
-   "posted": "2025-12-27",
-   "posted_at": "2025-12-27T19:36:19.667+00:00",
-   "company": "Kirin",
-   "ck": "kirin",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2025-12-27T00:00Z"
-  },
-  {
    "id": "wk:flexion-robotics:BC921EFCF7",
    "title": "Internship - Humanoid Motion Generation (Diffusion or Flow Matching)",
    "location": "Zürich, Zurich, Switzerland",
@@ -59870,6 +61161,7 @@
    "company": "Palantir",
    "ck": "palantir",
    "fields": [
+    "business",
     "law"
    ],
    "first_seen": "2025-12-11T00:00Z"
@@ -60100,7 +61392,7 @@
    "company": "PsiQuantum",
    "ck": "psiquantum",
    "fields": [
-    "other"
+    "science"
    ],
    "first_seen": "2025-11-05T00:00Z"
   },
@@ -60652,6 +61944,7 @@
    "company": "Major League Baseball",
    "ck": "majorleaguebaseball",
    "fields": [
+    "marketing",
     "sales"
    ],
    "first_seen": "2025-08-14T00:00Z"
@@ -60985,6 +62278,20 @@
    "first_seen": "2025-05-21T00:00Z"
   },
   {
+   "id": "lv:Complex:9482847a-1957-44ac-af3a-77d738ab5f33",
+   "title": "Talent Relations Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/9482847a-1957-44ac-af3a-77d738ab5f33",
+   "posted": "2025-05-20",
+   "posted_at": "2025-05-20T17:55:18.084000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "people"
+   ],
+   "first_seen": "2025-05-20T00:00Z"
+  },
+  {
    "id": "gh:neuralink:6576326003",
    "title": "Robot Optics Intern",
    "location": "Austin, Texas, United States; South San Francisco, California, United States",
@@ -61255,6 +62562,48 @@
    "first_seen": "2025-02-04T00:00Z"
   },
   {
+   "id": "lv:Complex:5847fdbd-0863-4bd7-8e71-9e959405bf15",
+   "title": "Design Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/5847fdbd-0863-4bd7-8e71-9e959405bf15",
+   "posted": "2025-01-17",
+   "posted_at": "2025-01-17T18:52:08.337000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "design"
+   ],
+   "first_seen": "2025-01-17T00:00Z"
+  },
+  {
+   "id": "lv:Complex:15867bbe-1a12-4b61-9aea-4e65b93f1920",
+   "title": "Production Management Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/15867bbe-1a12-4b61-9aea-4e65b93f1920",
+   "posted": "2025-01-17",
+   "posted_at": "2025-01-17T18:34:19.735000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2025-01-17T00:00Z"
+  },
+  {
+   "id": "lv:Complex:564cc0a7-7f34-45b6-a301-bb99d6f09dc5",
+   "title": "Studio Operations Intern 2027 - College Credit",
+   "location": "New York",
+   "url": "https://jobs.lever.co/Complex/564cc0a7-7f34-45b6-a301-bb99d6f09dc5",
+   "posted": "2025-01-17",
+   "posted_at": "2025-01-17T18:44:48.638000+00:00",
+   "company": "Complex",
+   "ck": "complex",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2025-01-17T00:00Z"
+  },
+  {
    "id": "gh:neuralink:5469305003",
    "title": "Software Engineer Intern, Robotics",
    "location": "Austin, Texas, United States; South San Francisco, California, United States",
@@ -61407,7 +62756,7 @@
    "company": "Clarity Innovations",
    "ck": "clarityinnovates",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2024-10-23T00:00Z"
   },
@@ -61449,7 +62798,7 @@
    "company": "Cambridge Mobile Telematics",
    "ck": "cmt",
    "fields": [
-    "other"
+    "software"
    ],
    "first_seen": "2024-10-03T00:00Z"
   },
