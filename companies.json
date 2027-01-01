@@ -1299,16 +1299,6 @@
   "every": 5
  },
  {
-  "key": "affirmedrxpbc",
-  "name": "AffirmedRx",
-  "ats": "greenhouse",
-  "slug": "affirmedrxpbc",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "afterquery",
   "name": "AfterQuery",
   "ats": "ashby",
@@ -5919,16 +5909,6 @@
   "every": 5
  },
  {
-  "key": "fschumacherco",
-  "name": "F. Schumacher & Co.",
-  "ats": "greenhouse",
-  "slug": "fschumacherco",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
   "key": "fab2",
   "name": "Fab2",
   "ats": "ashby",
@@ -8964,16 +8944,6 @@
   "name": "Kira",
   "ats": "ashby",
   "slug": "kira",
-  "fields": [
-   "software"
-  ],
-  "every": 5
- },
- {
-  "key": "kirin",
-  "name": "Kirin",
-  "ats": "ashby",
-  "slug": "kirin",
   "fields": [
    "software"
   ],
@@ -24912,6 +24882,43 @@
   ],
   "usual": [
    "design"
+  ],
+  "every": 5
+ },
+ {
+  "key": "daliofamilyoffice",
+  "name": "Dalio Family Office",
+  "ats": "greenhouse",
+  "slug": "marinomanagementllc",
+  "fields": [
+   "business",
+   "finance",
+   "law"
+  ],
+  "every": 5
+ },
+ {
+  "key": "onefourtwo",
+  "name": "OneFourTwo Design Group",
+  "ats": "greenhouse",
+  "slug": "onefourtwo",
+  "fields": [
+   "design",
+   "civil"
+  ],
+  "every": 5
+ },
+ {
+  "key": "atwellinternships",
+  "name": "Atwell",
+  "ats": "greenhouse",
+  "slug": "atwellinternships",
+  "fields": [
+   "civil",
+   "environment"
+  ],
+  "usual": [
+   "civil"
   ],
   "every": 5
  }

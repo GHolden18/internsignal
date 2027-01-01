@@ -309,5 +309,38 @@
   ],
   "every": 5,
   "note": "Not active: Greenhouse board 404 since Dec 30, 2026."
+ },
+ {
+  "key": "kirin",
+  "name": "Kirin",
+  "ats": "ashby",
+  "slug": "kirin",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: its job board has answered 404 since Dec 31, 2026."
+ },
+ {
+  "key": "affirmedrxpbc",
+  "name": "AffirmedRx",
+  "ats": "greenhouse",
+  "slug": "affirmedrxpbc",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: its job board has answered 404 since Dec 31, 2026."
+ },
+ {
+  "key": "fschumacherco",
+  "name": "F. Schumacher & Co.",
+  "ats": "greenhouse",
+  "slug": "fschumacherco",
+  "fields": [
+   "software"
+  ],
+  "every": 5,
+  "note": "Not active: its job board has answered 404 since Dec 31, 2026."
  }
 ]
