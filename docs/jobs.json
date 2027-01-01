@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:03Z",
+ "updated": "2027-01-01T02:58Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -59916,20 +59916,6 @@
    "ck": "imc",
    "fields": [
     "finance"
-   ],
-   "first_seen": "2026-01-21T00:00Z"
-  },
-  {
-   "id": "ab:verne:bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
-   "title": "Engineering Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
-   "posted": "2026-01-21",
-   "posted_at": "2026-01-21T01:21:18.365+00:00",
-   "company": "Verne Robotics",
-   "ck": "verne",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-01-21T00:00Z"
   },

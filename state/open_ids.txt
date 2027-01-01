@@ -659,7 +659,6 @@ ab:twin-so:84c83c66-3683-4afd-abd5-afb12ec232c4
 ab:veeda-ai:31d097db-83ac-4a6d-9520-8dc29a8dbe08
 ab:veeda-ai:84dfad5c-d790-4c4a-9411-40b676b1abbb
 ab:vendelux:ec44a794-9622-444e-a789-491fa12726dd
-ab:verne:bb78cdd4-449b-49f0-bd10-2c62fc85f83b
 ab:vital-lyfe:04fa8f15-e129-4cf0-8c2a-af9c773d51d2
 ab:vital-lyfe:47fae5bd-29f1-4c67-ab09-071a34d5247a
 ab:vital-lyfe:5b5e7e6d-d59e-410b-9a7f-619717c3c942
