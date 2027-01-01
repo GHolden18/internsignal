@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:01Z",
+ "updated": "2027-01-01T05:05Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -29411,20 +29411,6 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "ab:regent:8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
-   "title": "State Estimation Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T02:47:11.095+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
    "id": "ab:regent:2b98602b-2060-45c7-a916-ae7ca9656fd3",
    "title": "Radar Signal Processing Intern (Summer)",
    "location": "North Kingstown, Rhode Island, USA",
@@ -30444,77 +30430,6 @@
    "ck": "parspec",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-   "title": "Mission Software Engineering Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T02:45:08.138+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "aerospace",
-    "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:f2a3c474-c7e6-47b5-bf78-1ebbf3298526",
-   "title": "Human Factors Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:54:34.214+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:9cdc5628-fa73-4c8a-9aac-7a7399153a5b",
-   "title": "Performance Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/9cdc5628-fa73-4c8a-9aac-7a7399153a5b",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:19:08.254+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:bca4be90-229d-49c4-8424-44a15dd72b1c",
-   "title": "Modeling & Simulation Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/bca4be90-229d-49c4-8424-44a15dd72b1c",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:43:30.817+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "title": "Mass Properties Engineering Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T02:09:04.285+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-11-10T00:00Z"
   },
@@ -31625,34 +31540,6 @@
    "fields": [
     "finance",
     "science"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "ab:regent:eec58f59-934a-4426-95b1-312fa5d9f7c2",
-   "title": "Electric Propulsion Unit (EPU) Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T12:14:12.691+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "aerospace"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "ab:regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
-   "title": "Energy Storage System (ESS) Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T12:20:30.216+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
