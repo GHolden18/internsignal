@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:01Z",
+ "updated": "2027-01-01T00:02Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -980,20 +980,6 @@
    "ck": "ramboll3",
    "fields": [
     "health",
-    "environment"
-   ],
-   "first_seen": "2026-12-29T07:40Z"
-  },
-  {
-   "id": "sr:Ramboll3:744000169145788",
-   "title": "Intern, Air Quality",
-   "location": "San Francisco, California, US",
-   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000169145788",
-   "posted": "2026-12-28",
-   "posted_at": "2026-12-28T16:51:53.699Z",
-   "company": "Ramboll",
-   "ck": "ramboll3",
-   "fields": [
     "environment"
    ],
    "first_seen": "2026-12-29T07:40Z"
