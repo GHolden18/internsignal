@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:03Z",
+ "updated": "2027-01-01T17:06Z",
  "tracked": 2373,
  "jobs": [
   {
@@ -1897,20 +1897,6 @@
     "other"
    ],
    "first_seen": "2026-12-26T18:31Z"
-  },
-  {
-   "id": "ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48",
-   "title": "AI Engineering Intern",
-   "location": "Munich",
-   "url": "https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48",
-   "posted": "2026-12-25",
-   "posted_at": "2026-12-25T17:19:29.042+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-25T17:21Z"
   },
   {
    "id": "wk:connectprep:620BFD5091",
@@ -4178,20 +4164,6 @@
     "design"
    ],
    "first_seen": "2026-12-21T17:19Z"
-  },
-  {
-   "id": "ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
-   "title": "Strategic Operations Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Clera/c7034e21-ca7a-4df3-9c1c-7930849a8c1c",
-   "posted": "2026-12-21",
-   "posted_at": "2026-12-21T17:15:31.149+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-21T17:16Z"
   },
   {
    "id": "gh:motional:8240616003",

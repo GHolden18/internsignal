@@ -920,3 +920,4 @@
 {"at": "2027-01-01T15:39Z", "companies_ok": 9, "companies_failed": 6, "new": 0, "fails": {"ashby: HTTP 404": {"n": 1, "keys": ["kirin"]}, "greenhouse: HTTP 404": {"n": 3, "keys": ["affirmedrxpbc", "fschumacherco", "tribalscale"]}, "lever: TimeoutError": {"n": 1, "keys": ["tsmg"]}, "workable: HTTP 429": {"n": 1, "keys": ["rebellion"]}}}
 {"at": "2027-01-01T16:03Z", "companies_ok": 20, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["getwingapp"]}, "workable: HTTP 429": {"n": 1, "keys": ["tplinkusacorp"]}}}
 {"at": "2027-01-01T17:03Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["nuovophotography"]}}}
+{"at": "2027-01-01T17:06Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["onyxcapitalgroup"]}}}

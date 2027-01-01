@@ -189,11 +189,9 @@ ab:clera:5280779a-bcd0-499c-9c3b-41e5dc493092
 ab:clera:76f48515-535c-480d-a00c-dd73c66fddbf
 ab:clera:94b8b3d0-2199-4f04-9fe5-7b1139b956ba
 ab:clera:b45df272-e51b-44c6-a301-832c74aa46b0
-ab:clera:c7034e21-ca7a-4df3-9c1c-7930849a8c1c
 ab:clera:d3c69268-3324-4a84-b911-7a4303672767
 ab:clera:d67d29be-fc00-4881-9a21-2d740b899a14
 ab:clera:dae8acac-91b9-461e-bba4-ef3b7d9bdcf2
-ab:clera:dffbd50d-bd50-4a83-aa13-d36567d89c48
 ab:clickhouse:558c0c16-5fde-407a-966b-7a2255d3531b
 ab:cobot:413b33ca-8093-484e-9fc7-a434ed1e2686
 ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27
