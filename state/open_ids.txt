@@ -1659,7 +1659,6 @@ gh:krollbondratingagency:8985179002
 gh:krollbondratingagency:8986063002
 gh:krollbondratingagency:8992750002
 gh:labelbox:5177341007
-gh:laclippers:4732392006
 gh:langanengineeringandenvironmentalservicesllc:4328830009
 gh:langanengineeringandenvironmentalservicesllc:4332727009
 gh:langanengineeringandenvironmentalservicesllc:4337918009

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:17Z",
+ "updated": "2027-01-01T14:26Z",
  "tracked": 2368,
  "jobs": [
   {
@@ -20204,21 +20204,6 @@
    "ck": "auterion",
    "fields": [
     "aerospace"
-   ],
-   "first_seen": "2026-11-27T00:00Z"
-  },
-  {
-   "id": "gh:laclippers:4732392006",
-   "title": "2027 Business Operations Intern - Sustainability",
-   "location": "Inglewood, CA",
-   "url": "https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732392006",
-   "posted": "2026-11-27",
-   "posted_at": "2026-11-27T14:30:58-05:00",
-   "company": "LA Clippers",
-   "ck": "laclippers",
-   "fields": [
-    "business",
-    "environment"
    ],
    "first_seen": "2026-11-27T00:00Z"
   },
