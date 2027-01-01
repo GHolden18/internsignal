@@ -921,3 +921,4 @@
 {"at": "2027-01-01T16:03Z", "companies_ok": 20, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["getwingapp"]}, "workable: HTTP 429": {"n": 1, "keys": ["tplinkusacorp"]}}}
 {"at": "2027-01-01T17:03Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["nuovophotography"]}}}
 {"at": "2027-01-01T17:06Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["onyxcapitalgroup"]}}}
+{"at": "2027-01-01T18:07Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["msrfsr"]}}}
