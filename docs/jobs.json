@@ -1,7 +1,94 @@
 {
- "updated": "2026-12-31T10:30Z",
+ "updated": "2027-01-01T11:00Z",
  "tracked": 2368,
  "jobs": [
+  {
+   "id": "gh:elitedentalpartnersllc:5342022007",
+   "title": "Business Development Intern",
+   "location": "Chicago, Illinois, United States",
+   "url": "https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T15:34:03-05:00",
+   "company": "Elite Dental Partners",
+   "ck": "elitedentalpartnersllc",
+   "fields": [
+    "business",
+    "sales"
+   ],
+   "first_seen": "2026-12-31T20:38Z"
+  },
+  {
+   "id": "lv:rosaiclabs:ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+   "title": "Platforms - Intern",
+   "location": "Santa Clara, CA",
+   "url": "https://jobs.lever.co/rosaiclabs/ee22c3b4-9a3d-433d-adb2-6bb0affb126c",
+   "posted": "2026-11-02",
+   "posted_at": "2026-11-02T19:06:41.647000+00:00",
+   "company": "RosaicLabs",
+   "ck": "rosaiclabs",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-31T19:13Z"
+  },
+  {
+   "id": "sr:NorthwesternMedicine:744000169535130",
+   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 2027",
+   "location": "Lake Forest, IL, US",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169535130",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T16:57:51.375Z",
+   "company": "Northwestern Medicine",
+   "ck": "northwesternmedicine",
+   "fields": [
+    "health",
+    "environment"
+   ],
+   "first_seen": "2026-12-31T18:32Z"
+  },
+  {
+   "id": "sr:NorthwesternMedicine:744000169536089",
+   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027",
+   "location": "Chicago, IL, US",
+   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000169536089",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T16:57:01.703Z",
+   "company": "Northwestern Medicine",
+   "ck": "northwesternmedicine",
+   "fields": [
+    "health"
+   ],
+   "first_seen": "2026-12-31T18:32Z"
+  },
+  {
+   "id": "gh:samsungresearchamericainternship:9001225002",
+   "title": "2027 Summer Intern, AI Wireless Research",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T11:27:18-05:00",
+   "company": "Samsung Research America",
+   "ck": "samsungresearchamericainternship",
+   "fields": [
+    "software",
+    "science"
+   ],
+   "first_seen": "2026-12-31T16:30Z"
+  },
+  {
+   "id": "gh:samsungresearchamericainternship:8993715002",
+   "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
+   "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+   "posted": "2026-12-31",
+   "posted_at": "2026-12-31T10:34:51-05:00",
+   "company": "Samsung Research America",
+   "ck": "samsungresearchamericainternship",
+   "fields": [
+    "other"
+   ],
+   "first_seen": "2026-12-31T15:36Z"
+  },
   {
    "id": "gh:rocketlab:8246867003",
    "title": "Spacecraft Operations Intern Summer 2027",
@@ -898,20 +985,6 @@
    "first_seen": "2026-12-29T07:40Z"
   },
   {
-   "id": "sr:Ramboll3:744000169145788",
-   "title": "Intern, Air Quality",
-   "location": "San Francisco, California, US",
-   "url": "https://jobs.smartrecruiters.com/Ramboll3/744000169145788",
-   "posted": "2026-12-28",
-   "posted_at": "2026-12-28T16:51:53.699Z",
-   "company": "Ramboll",
-   "ck": "ramboll3",
-   "fields": [
-    "environment"
-   ],
-   "first_seen": "2026-12-29T07:40Z"
-  },
-  {
    "id": "sr:AccorCorpo:744000168973599",
    "title": "Corporate Communications Intern F/M/X",
    "location": "Issy-les-Moulineaux, IDF, FR",
@@ -1424,20 +1497,6 @@
     "marketing"
    ],
    "first_seen": "2026-12-27T17:21Z"
-  },
-  {
-   "id": "ab:clera:07b5eb62-a8b8-418e-87a3-b18a9201b20a",
-   "title": "Product Engineer Intern, Mobile",
-   "location": "United States",
-   "url": "https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a",
-   "posted": "2026-12-27",
-   "posted_at": "2026-12-27T17:14:40.276+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-12-27T17:16Z"
   },
   {
    "id": "gh:clear:8501848",
@@ -2639,21 +2698,6 @@
    "first_seen": "2026-12-23T07:26Z"
   },
   {
-   "id": "sr:Continental:744000168682319",
-   "title": "Working Student - Administration & Internal Communications for Quality Management (m/f/d) - REF101393Y",
-   "location": "Hannover, NDS, DE",
-   "url": "https://jobs.smartrecruiters.com/Continental/744000168682319",
-   "posted": "2026-12-23",
-   "posted_at": "2026-12-23T06:14:30.375Z",
-   "company": "Continental",
-   "ck": "continental",
-   "fields": [
-    "business",
-    "marketing"
-   ],
-   "first_seen": "2026-12-23T06:19Z"
-  },
-  {
    "id": "sr:Continental:744000168574089",
    "title": "Intern de Automatización - Ingeniería de Procesos en Extrusión - Recetas (estudiante activo)",
    "location": "San Luis Potosí, S.L.P., MX",
@@ -2794,21 +2838,6 @@
     "business"
    ],
    "first_seen": "2026-12-22T22:52Z"
-  },
-  {
-   "id": "gh:robinhood:8207970",
-   "title": "Security Risk Management Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T10:59:41-04:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-12-22T22:21Z"
   },
   {
    "id": "lv:kepler:5e0ef66e-59c3-48ba-9315-52f5c50fcd05",
@@ -4822,20 +4851,6 @@
    "first_seen": "2026-12-18T19:25Z"
   },
   {
-   "id": "gh:renaissancelearning-nam:5508493008",
-   "title": "Government Affairs Intern",
-   "location": "Remote - US",
-   "url": "https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5508493008",
-   "posted": "2026-12-18",
-   "posted_at": "2026-12-18T14:19:54-05:00",
-   "company": "Renaissance",
-   "ck": "renaissancelearningnam",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-18T19:20Z"
-  },
-  {
    "id": "gh:bgeinc:5515349008",
    "title": "FORT WORTH - Survey, Internship",
    "location": "777 Main St., Suite 1900, Fort Worth, Texas 76102",
@@ -5538,20 +5553,6 @@
    "first_seen": "2026-12-18T00:00Z"
   },
   {
-   "id": "gh:sphereentertainment:5312275007",
-   "title": "Human Resources - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312275007?gh_jid=5312275007",
-   "posted": "2026-12-18",
-   "posted_at": "2026-12-18T11:17:19-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "people"
-   ],
-   "first_seen": "2026-12-18T00:00Z"
-  },
-  {
    "id": "gh:planetlabs:8458821",
    "title": "Intern, Edge AI",
    "location": "San Francisco, CA",
@@ -5905,20 +5906,6 @@
    "ck": "handshake",
    "fields": [
     "software"
-   ],
-   "first_seen": "2026-12-17T00:00Z"
-  },
-  {
-   "id": "gh:hearst:4555944009",
-   "title": "Audience Team Intern - Summer 2027",
-   "location": "Dallas, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4555944009",
-   "posted": "2026-12-17",
-   "posted_at": "2026-12-17T11:14:32-05:00",
-   "company": "Hearst",
-   "ck": "hearst",
-   "fields": [
-    "media"
    ],
    "first_seen": "2026-12-17T00:00Z"
   },
@@ -8018,20 +8005,6 @@
    "fields": [
     "marketing",
     "health"
-   ],
-   "first_seen": "2026-12-16T00:00Z"
-  },
-  {
-   "id": "wk:geoprobe:540C0AE19A",
-   "title": "Engineering Intern",
-   "location": "Salina, Kansas, United States",
-   "url": "https://apply.workable.com/j/540C0AE19A",
-   "posted": "2026-12-16",
-   "posted_at": "",
-   "company": "Geoprobe Systems",
-   "ck": "geoprobe",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-12-16T00:00Z"
   },
@@ -10407,20 +10380,6 @@
    "first_seen": "2026-12-11T00:00Z"
   },
   {
-   "id": "gh:robinhood:8475675",
-   "title": "Financial Reporting Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T18:52:12-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
    "id": "gh:pinterest:8443069",
    "title": "Product Manager Intern 2027 (USA)",
    "location": "San Francisco, CA, US",
@@ -11123,35 +11082,6 @@
    "ck": "northwesternmedicine",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:NorthwesternMedicine:744000166671095",
-   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Memorial Hospital - Summer 2027",
-   "location": "Chicago, IL, US",
-   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166671095",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:45:01.742Z",
-   "company": "Northwestern Medicine",
-   "ck": "northwesternmedicine",
-   "fields": [
-    "health"
-   ],
-   "first_seen": "2026-12-11T00:00Z"
-  },
-  {
-   "id": "sr:NorthwesternMedicine:744000166673559",
-   "title": "Pre-Physician Assistant Undergraduate Intern Program - Northwestern Medicine Lake Forest Hospital - Summer 2027",
-   "location": "Lake Forest, IL, US",
-   "url": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166673559",
-   "posted": "2026-12-11",
-   "posted_at": "2026-12-11T14:44:21.386Z",
-   "company": "Northwestern Medicine",
-   "ck": "northwesternmedicine",
-   "fields": [
-    "health",
-    "environment"
    ],
    "first_seen": "2026-12-11T00:00Z"
   },
@@ -12173,20 +12103,6 @@
    "first_seen": "2026-12-10T00:00Z"
   },
   {
-   "id": "gh:sphereentertainment:5321548007",
-   "title": "Technology Operations - Summer 2027 Graduate Student Associate",
-   "location": "Burbank, CA",
-   "url": "https://www.sphereentertainmentco.com/job/5321548007?gh_jid=5321548007",
-   "posted": "2026-12-10",
-   "posted_at": "2026-12-10T10:14:31-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-10T00:00Z"
-  },
-  {
    "id": "gh:lucidmotors:5290774007",
    "title": "Intern, IT Salesforce Engineering, Summer 2027",
    "location": "Newark, CA",
@@ -12868,20 +12784,6 @@
    "posted_at": "2026-12-09T17:37:15-05:00",
    "company": "Riot Games",
    "ck": "riotgames",
-   "fields": [
-    "design"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5321509007",
-   "title": "Creative & Design - Summer 2027 Student Associate",
-   "location": "Burbank, CA",
-   "url": "https://www.sphereentertainmentco.com/job/5321509007?gh_jid=5321509007",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T16:30:24-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
    "fields": [
     "design"
    ],
@@ -16701,20 +16603,6 @@
    "first_seen": "2026-12-03T00:00Z"
   },
   {
-   "id": "gh:humanrightswatch:8970415002",
-   "title": "Crisis, Conflict and Arms Division Intern",
-   "location": "London, England, United Kingdom",
-   "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002",
-   "posted": "2026-12-03",
-   "posted_at": "2026-12-03T09:13:25-05:00",
-   "company": "Human Rights Watch",
-   "ck": "humanrightswatch",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-03T00:00Z"
-  },
-  {
    "id": "gh:powerdigitalmarketing:5316103007",
    "title": "B2B Copywriting Intern, Spring 2027",
    "location": "Remote - United States",
@@ -18013,92 +17901,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8417892",
-   "title": "Capital Markets Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8415840",
-   "title": "Corporate and Commercial Legal Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "business",
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8383411",
-   "title": "Corporate Systems Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417835",
-   "title": "Corporate Treasury Operations Intern (Summer 2027)",
-   "location": "New York, NY; Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8421058",
-   "title": "Crypto Compliance Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417792",
-   "title": "Crypto Legal Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8421861",
    "title": "Enterprise Risk Management Intern (Summer 2027)",
    "location": "Washington, DC",
@@ -18114,80 +17916,10 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8383312",
-   "title": "Enterprise Security Intern (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8430292",
    "title": "External Affairs Intern (Summer 2027)",
    "location": "New York, NY; Washington, DC",
    "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8430220",
-   "title": "Financial Analyst Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T12:30:00-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8415762",
-   "title": "Government Affairs Intern (Summer 2027)",
-   "location": "Washington, DC",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8412547",
-   "title": "Internal Audit Intern (Summer 2027)",
-   "location": "Chicago, IL; Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8412429",
-   "title": "Internal Communications Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
    "posted": "2026-12-01",
    "posted_at": "2026-12-01T03:00:35-05:00",
    "company": "Robinhood",
@@ -18212,20 +17944,6 @@
    "first_seen": "2026-12-01T00:00Z"
   },
   {
-   "id": "gh:robinhood:8406644",
-   "title": "Product Design Intern (Summer 2027)",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:35-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "design"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
    "id": "gh:robinhood:8422091",
    "title": "Product Regulatory and Privacy Intern (Summer 2027)",
    "location": "New York, NY; Washington, DC",
@@ -18236,20 +17954,6 @@
    "ck": "robinhood",
    "fields": [
     "law"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:robinhood:8417735",
-   "title": "Software Engineering Intern, iOS (Summer 2027)",
-   "location": "Menlo Park, CA",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T03:00:34-05:00",
-   "company": "Robinhood",
-   "ck": "robinhood",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -19557,91 +19261,6 @@
    "ck": "calicolabs",
    "fields": [
     "science"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312200007",
-   "title": "Corporate Development - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312200007?gh_jid=5312200007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:04:59-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312270007",
-   "title": "Guest Services - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312270007?gh_jid=5312270007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:52:01-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "hospitality"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5308475007",
-   "title": "Sphere Sales - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5308475007?gh_jid=5308475007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:29:09-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "sales"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312190007",
-   "title": "Strategic Operations & Alliances - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312190007?gh_jid=5312190007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:53:01-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312195007",
-   "title": "Strategy & Consumer Insights - Summer 2027 Graduate Student Associate",
-   "location": "New York City, NY",
-   "url": "https://www.sphereentertainmentco.com/job/5312195007?gh_jid=5312195007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T09:04:41-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "data",
-    "business"
-   ],
-   "first_seen": "2026-12-01T00:00Z"
-  },
-  {
-   "id": "gh:sphereentertainment:5312268007",
-   "title": "Venue Technical Production - Summer 2027 Student Associate",
-   "location": "Las Vegas, NV",
-   "url": "https://www.sphereentertainmentco.com/job/5312268007?gh_jid=5312268007",
-   "posted": "2026-12-01",
-   "posted_at": "2026-12-01T11:50:51-05:00",
-   "company": "Sphere Entertainment",
-   "ck": "sphereentertainment",
-   "fields": [
-    "hospitality"
    ],
    "first_seen": "2026-12-01T00:00Z"
   },
@@ -21060,20 +20679,6 @@
    "ck": "vitallyfe",
    "fields": [
     "marketing"
-   ],
-   "first_seen": "2026-11-26T00:00Z"
-  },
-  {
-   "id": "ab:vital-lyfe:0a604bb1-8230-45fa-8f65-5101e5774a8c",
-   "title": "Supply Chain Engineer Internship - Summer 2027",
-   "location": "Los Angeles - Greater Area",
-   "url": "https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c",
-   "posted": "2026-11-26",
-   "posted_at": "2026-11-26T04:35:02.728+00:00",
-   "company": "Vital Lyfe",
-   "ck": "vitallyfe",
-   "fields": [
-    "industrial"
    ],
    "first_seen": "2026-11-26T00:00Z"
   },
@@ -26551,20 +26156,6 @@
    "first_seen": "2026-11-17T00:00Z"
   },
   {
-   "id": "sr:McWaneInc:3743990016917686",
-   "title": "McWane Ductile Ohio - Storeroom Intern",
-   "location": "Coshocton, OH, US",
-   "url": "https://jobs.smartrecruiters.com/McWaneInc/3743990016917686",
-   "posted": "2026-11-17",
-   "posted_at": "2026-11-17T19:50:49.173Z",
-   "company": "McWane",
-   "ck": "mcwaneinc",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-17T00:00Z"
-  },
-  {
    "id": "sr:Experian:744000161988609",
    "title": "Software Engineering Intern",
    "location": "Cyberjaya, Selangor, MY",
@@ -26974,20 +26565,6 @@
    "ck": "genscript",
    "fields": [
     "people"
-   ],
-   "first_seen": "2026-11-16T00:00Z"
-  },
-  {
-   "id": "gh:iconiqhandshake:8394060",
-   "title": "2027 Engineering Intern",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
-   "posted": "2026-11-16",
-   "posted_at": "2026-11-16T15:18:39-05:00",
-   "company": "ICONIQ Capital",
-   "ck": "iconiqhandshake",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-11-16T00:00Z"
   },
@@ -29533,256 +29110,6 @@
    "first_seen": "2026-11-11T00:00Z"
   },
   {
-   "id": "lv:epwealth:6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
-   "title": "Cybersecurity Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/6f92e3ad-ab55-44bf-b2d6-395cdd4dc7a9",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T20:13:23.215000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:b9b8ce36-70e5-495e-8ec2-f06456b5851b",
-   "title": "Data AI Engineering Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/b9b8ce36-70e5-495e-8ec2-f06456b5851b",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T20:07:19.377000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "software",
-    "data"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:9620e011-fbcd-48be-b8ea-935543dc057c",
-   "title": "Estate Planning Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/9620e011-fbcd-48be-b8ea-935543dc057c",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T20:11:33.990000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:34ddfd6f-b6d0-4295-8b16-c44b1c57e163",
-   "title": "HR Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/34ddfd6f-b6d0-4295-8b16-c44b1c57e163",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T20:01:28.458000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "people"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:59bcae35-8a8c-4829-bede-8b9d4b9f10a6",
-   "title": "IT Service Desk Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/59bcae35-8a8c-4829-bede-8b9d4b9f10a6",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:51:54.686000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:cf36aa2e-831e-4cc6-9085-c140a484dba2",
-   "title": "M&A Partnerships Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/cf36aa2e-831e-4cc6-9085-c140a484dba2",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T20:04:00.039000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7",
-   "title": "Marketing Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/31ba8fbf-48c2-4339-9cb3-cccb5e3b51d7",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:56:37.242000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:1a433b78-fd46-4acf-91c3-9363661dfc92",
-   "title": "Wealth Management Intern",
-   "location": "Walnut Creek CA",
-   "url": "https://jobs.lever.co/epwealth/1a433b78-fd46-4acf-91c3-9363661dfc92",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:36:12.581000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:3b89bf77-8841-44ef-99f3-736b1bdde15f",
-   "title": "Wealth Management Intern",
-   "location": "Santa Fe NM",
-   "url": "https://jobs.lever.co/epwealth/3b89bf77-8841-44ef-99f3-736b1bdde15f",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:19:09.966000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:8fd7eb78-cd90-4b8b-a8a2-8291af238b0b",
-   "title": "Wealth Management Intern",
-   "location": "San Diego CA",
-   "url": "https://jobs.lever.co/epwealth/8fd7eb78-cd90-4b8b-a8a2-8291af238b0b",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:37:32.855000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:90bf753d-f2ef-495a-9e5d-7ecc7ac277be",
-   "title": "Wealth Management Intern",
-   "location": "Norwood MA",
-   "url": "https://jobs.lever.co/epwealth/90bf753d-f2ef-495a-9e5d-7ecc7ac277be",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:33:45.967000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:bbfc0d39-fa97-4014-8ecf-e370e7083f5a",
-   "title": "Wealth Management Intern",
-   "location": "Vancouver WA",
-   "url": "https://jobs.lever.co/epwealth/bbfc0d39-fa97-4014-8ecf-e370e7083f5a",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:35:13.182000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:c77ac1d0-fe2f-4d00-8324-2fbe6f303df6",
-   "title": "Wealth Management Intern",
-   "location": "Irvine CA",
-   "url": "https://jobs.lever.co/epwealth/c77ac1d0-fe2f-4d00-8324-2fbe6f303df6",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:39:11.596000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:d3b9db3d-2a26-4635-95be-bfbffbed0a06",
-   "title": "Wealth Management Intern",
-   "location": "Brighton MI",
-   "url": "https://jobs.lever.co/epwealth/d3b9db3d-2a26-4635-95be-bfbffbed0a06",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:30:55.260000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4",
-   "title": "Wealth Management Intern",
-   "location": "Chicago/Skokie IL",
-   "url": "https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:32:31.740000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:eb68f365-2d79-4c78-98fd-f62183c19255",
-   "title": "Wealth Management Intern",
-   "location": "Salt Lake City UT",
-   "url": "https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:29:01.959000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "lv:epwealth:f73a2a50-c32d-4c43-8cbf-37667e546d28",
-   "title": "Wealth Management Intern",
-   "location": "Torrance CA",
-   "url": "https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T19:43:19.481000+00:00",
-   "company": "EP Wealth Advisors",
-   "ck": "epwealth",
-   "fields": [
-    "finance",
-    "business"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
    "id": "gh:exoduspoint:8938482002",
    "title": "Rates Internship – Hong Kong",
    "location": "Hong Kong",
@@ -29867,20 +29194,6 @@
     "software",
     "data",
     "science"
-   ],
-   "first_seen": "2026-11-11T00:00Z"
-  },
-  {
-   "id": "ab:regent:8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
-   "title": "State Estimation Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/8c76e568-34ce-49d0-ade8-fcc6bdf656cf",
-   "posted": "2026-11-11",
-   "posted_at": "2026-11-11T02:47:11.095+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-11-11T00:00Z"
   },
@@ -30908,77 +30221,6 @@
    "first_seen": "2026-11-10T00:00Z"
   },
   {
-   "id": "ab:regent:1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-   "title": "Mission Software Engineering Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/1da518a0-9030-48d1-a58c-15d1f88f0eaa",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T02:45:08.138+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "aerospace",
-    "software"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:f2a3c474-c7e6-47b5-bf78-1ebbf3298526",
-   "title": "Human Factors Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/f2a3c474-c7e6-47b5-bf78-1ebbf3298526",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:54:34.214+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:9cdc5628-fa73-4c8a-9aac-7a7399153a5b",
-   "title": "Performance Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/9cdc5628-fa73-4c8a-9aac-7a7399153a5b",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:19:08.254+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:bca4be90-229d-49c4-8424-44a15dd72b1c",
-   "title": "Modeling & Simulation Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/bca4be90-229d-49c4-8424-44a15dd72b1c",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T01:43:30.817+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "systems"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
-   "id": "ab:regent:7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "title": "Mass Properties Engineering Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/7c8fd767-dbac-41d8-a9f8-a364741d6c2a",
-   "posted": "2026-11-10",
-   "posted_at": "2026-11-10T02:09:04.285+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "engineering"
-   ],
-   "first_seen": "2026-11-10T00:00Z"
-  },
-  {
    "id": "ab:regent:9f25824f-486e-4d3a-b444-116b474619d7",
    "title": "Embedded Software Engineering Intern (Summer)",
    "location": "North Kingstown, Rhode Island, USA",
@@ -31902,20 +31144,6 @@
    "first_seen": "2026-11-06T00:00Z"
   },
   {
-   "id": "gh:galaxydigitalservices:6250004004",
-   "title": "2027 Research Intern - NYC",
-   "location": "New York",
-   "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250004004",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T13:20:53-05:00",
-   "company": "Galaxy",
-   "ck": "galaxydigitalservices",
-   "fields": [
-    "science"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
    "id": "ab:hoyoverse:432bf860-11c1-4a8f-92a1-b3773ac42280",
    "title": "Research Scientist Intern - Video Generation",
    "location": "Mountain View",
@@ -32099,34 +31327,6 @@
    "fields": [
     "finance",
     "science"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "ab:regent:eec58f59-934a-4426-95b1-312fa5d9f7c2",
-   "title": "Electric Propulsion Unit (EPU) Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/eec58f59-934a-4426-95b1-312fa5d9f7c2",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T12:14:12.691+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "aerospace"
-   ],
-   "first_seen": "2026-11-06T00:00Z"
-  },
-  {
-   "id": "ab:regent:ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
-   "title": "Energy Storage System (ESS) Intern (Summer)",
-   "location": "North Kingstown, Rhode Island, USA",
-   "url": "https://jobs.ashbyhq.com/REGENT/ddde6e0f-38ba-4e95-abff-eceb8a79a4d3",
-   "posted": "2026-11-06",
-   "posted_at": "2026-11-06T12:20:30.216+00:00",
-   "company": "REGENT",
-   "ck": "regent",
-   "fields": [
-    "electrical"
    ],
    "first_seen": "2026-11-06T00:00Z"
   },
@@ -36858,12 +36058,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466386009",
+   "id": "gh:hearst:4466419009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:49:10-04:00",
+   "posted_at": "2026-10-26T12:40:26-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -36872,12 +36072,12 @@
    "first_seen": "2026-10-26T00:00Z"
   },
   {
-   "id": "gh:hearst:4466419009",
+   "id": "gh:hearst:4466386009",
    "title": "Audience Intern - Summer 2027",
    "location": "Houston, TX, United States",
-   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466419009",
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466386009",
    "posted": "2026-10-26",
-   "posted_at": "2026-10-26T12:40:26-04:00",
+   "posted_at": "2026-10-26T12:49:10-04:00",
    "company": "Hearst",
    "ck": "hearst",
    "fields": [
@@ -37348,20 +36548,6 @@
    "ck": "scoutcleanenergy",
    "fields": [
     "environment"
-   ],
-   "first_seen": "2026-10-26T00:00Z"
-  },
-  {
-   "id": "wk:utilisave-llc-1:6638DD2261",
-   "title": "Marketing Intern",
-   "location": "New York City, New York, United States",
-   "url": "https://apply.workable.com/j/6638DD2261",
-   "posted": "2026-10-26",
-   "posted_at": "",
-   "company": "UtiliSave",
-   "ck": "utilisavellc1",
-   "fields": [
-    "marketing"
    ],
    "first_seen": "2026-10-26T00:00Z"
   },
@@ -44096,20 +43282,6 @@
    "first_seen": "2026-10-01T00:00Z"
   },
   {
-   "id": "gh:sothebys:6212456004",
-   "title": "2027 Summer Intern Program (New York)",
-   "location": "New York, United States",
-   "url": "https://job-boards.greenhouse.io/sothebys/jobs/6212456004",
-   "posted": "2026-10-01",
-   "posted_at": "2026-10-01T13:51:24-04:00",
-   "company": "Sotheby's",
-   "ck": "sothebys",
-   "fields": [
-    "other"
-   ],
-   "first_seen": "2026-10-01T00:00Z"
-  },
-  {
    "id": "gh:astranis:4718211006",
    "title": "Automation & Controls Engineering Associate (Summer 2027)",
    "location": "San Francisco",
@@ -44336,20 +43508,6 @@
    "ck": "graphcore",
    "fields": [
     "business"
-   ],
-   "first_seen": "2026-09-30T00:00Z"
-  },
-  {
-   "id": "ab:helion:fdf8229e-34e4-45f2-b97e-57d056f46a31",
-   "title": "Plasma Diagnostics Summer 2027 Intern",
-   "location": "Everett, WA",
-   "url": "https://jobs.ashbyhq.com/helion/fdf8229e-34e4-45f2-b97e-57d056f46a31",
-   "posted": "2026-09-30",
-   "posted_at": "2026-09-30T23:07:43.284+00:00",
-   "company": "Helion Energy",
-   "ck": "helion",
-   "fields": [
-    "nuclear"
    ],
    "first_seen": "2026-09-30T00:00Z"
   },
@@ -47354,12 +46512,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990378003",
+   "id": "gh:rocketlab:7990069003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:57:03-04:00",
+   "posted_at": "2026-09-17T12:04:24-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47368,12 +46526,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990069003",
+   "id": "gh:rocketlab:7990378003",
    "title": "Supply Chain Intern Spring 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990069003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990378003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T12:04:24-04:00",
+   "posted_at": "2026-09-17T16:57:03-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47410,12 +46568,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990270003",
+   "id": "gh:rocketlab:7990272003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Tucson, AZ",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+   "location": "Chantilly, VA",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:59:30-04:00",
+   "posted_at": "2026-09-17T16:58:26-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47424,12 +46582,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7990272003",
+   "id": "gh:rocketlab:7990270003",
    "title": "Systems Engineering Intern Summer 2027",
-   "location": "Chantilly, VA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+   "location": "Tucson, AZ",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
    "posted": "2026-09-17",
-   "posted_at": "2026-09-17T16:58:26-04:00",
+   "posted_at": "2026-09-17T16:59:30-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47871,12 +47029,12 @@
    "first_seen": "2026-09-17T00:00Z"
   },
   {
-   "id": "gh:rocketlab:7984943003",
-   "title": "Manufacturing Engineering Intern Spring 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984943003",
+   "id": "gh:rocketlab:7988835003",
+   "title": "Manufacturing Engineering Intern Summer 2027",
+   "location": "Middle River, MD",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
    "posted": "2026-09-16",
-   "posted_at": "2026-09-16T15:02:01-04:00",
+   "posted_at": "2026-09-16T16:41:44-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -47892,21 +47050,6 @@
    "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7984564003",
    "posted": "2026-09-16",
    "posted_at": "2026-09-16T15:02:36-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "mechanical",
-    "industrial"
-   ],
-   "first_seen": "2026-09-16T00:00Z"
-  },
-  {
-   "id": "gh:rocketlab:7988835003",
-   "title": "Manufacturing Engineering Intern Summer 2027",
-   "location": "Middle River, MD",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7988835003",
-   "posted": "2026-09-16",
-   "posted_at": "2026-09-16T16:41:44-04:00",
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
@@ -50763,21 +49906,6 @@
    "company": "Rocket Lab",
    "ck": "rocketlab",
    "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-09-09T00:00Z"
-  },
-  {
-   "id": "gh:rocketlab:7987208003",
-   "title": "Turbomachinery Intern Summer 2027",
-   "location": "Long Beach, CA",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7987208003",
-   "posted": "2026-09-09",
-   "posted_at": "2026-09-09T19:45:13-04:00",
-   "company": "Rocket Lab",
-   "ck": "rocketlab",
-   "fields": [
-    "aerospace",
     "mechanical"
    ],
    "first_seen": "2026-09-09T00:00Z"
@@ -54561,20 +53689,6 @@
    "first_seen": "2026-08-24T00:00Z"
   },
   {
-   "id": "gh:freeformfuturecorp:7921114003",
-   "title": "Mechanical Engineering Intern (Spring 2027)",
-   "location": "Los Angeles, CA (On-site)",
-   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7921114003",
-   "posted": "2026-08-24",
-   "posted_at": "2026-08-24T12:39:49-04:00",
-   "company": "Freeform",
-   "ck": "freeformfuturecorp",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-08-24T00:00Z"
-  },
-  {
    "id": "ab:gritt:df9254b5-e323-411a-a36f-57bd24a3de56",
    "title": "Robotics Planning & Controls Engineer Intern",
    "location": "South San Francisco",
@@ -55310,20 +54424,6 @@
    "posted_at": "2026-08-18T12:31:26-04:00",
    "company": "Zipline",
    "ck": "zipline",
-   "fields": [
-    "mechanical"
-   ],
-   "first_seen": "2026-08-18T00:00Z"
-  },
-  {
-   "id": "gh:freeformfuturecorp:7894117003",
-   "title": "Mechanical Engineering Intern (Summer 2027)",
-   "location": "Los Angeles, CA (On-site)",
-   "url": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7894117003",
-   "posted": "2026-08-18",
-   "posted_at": "2026-08-18T13:58:31-04:00",
-   "company": "Freeform",
-   "ck": "freeformfuturecorp",
    "fields": [
     "mechanical"
    ],
@@ -60462,20 +59562,6 @@
    "ck": "imc",
    "fields": [
     "finance"
-   ],
-   "first_seen": "2026-01-21T00:00Z"
-  },
-  {
-   "id": "ab:verne:bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
-   "title": "Engineering Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/Verne/bb78cdd4-449b-49f0-bd10-2c62fc85f83b",
-   "posted": "2026-01-21",
-   "posted_at": "2026-01-21T01:21:18.365+00:00",
-   "company": "Verne Robotics",
-   "ck": "verne",
-   "fields": [
-    "engineering"
    ],
    "first_seen": "2026-01-21T00:00Z"
   },
