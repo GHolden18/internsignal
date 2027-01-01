@@ -925,3 +925,4 @@
 {"at": "2027-01-01T19:08Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["focusgroup"]}}}
 {"at": "2027-01-01T20:08Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["debenhamsgroup"]}}}
 {"at": "2027-01-01T21:08Z", "companies_ok": 9, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["pointclickcare"]}, "workable: HTTP 429": {"n": 1, "keys": ["zippd"]}}}
+{"at": "2027-01-01T21:17Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["murphyresearch"]}}}
