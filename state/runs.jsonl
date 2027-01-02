@@ -932,3 +932,4 @@
 {"at": "2027-01-02T01:18Z", "companies_ok": 12, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ssci"]}}}
 {"at": "2027-01-02T02:18Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"lever: TimeoutError": {"n": 1, "keys": ["weloglobal"]}, "workable: HTTP 429": {"n": 1, "keys": ["willisaviation"]}}}
 {"at": "2027-01-02T03:19Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
+{"at": "2027-01-02T04:19Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["bradymartz"]}}}
