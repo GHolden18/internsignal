@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:11Z",
+ "updated": "2027-01-02T17:42Z",
  "tracked": 2373,
  "jobs": [
   {
@@ -23789,79 +23789,6 @@
     "civil"
    ],
    "first_seen": "2026-11-23T00:00Z"
-  },
-  {
-   "id": "gh:cellsignalingtechnology79:4731461006",
-   "title": "Business Development Internship",
-   "location": "DANVERS, MA ",
-   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731461006",
-   "posted": "2026-11-22",
-   "posted_at": "2026-11-22T18:08:41-05:00",
-   "company": "Cell Signaling Technology",
-   "ck": "cellsignalingtechnology79",
-   "fields": [
-    "business",
-    "sales"
-   ],
-   "first_seen": "2026-11-22T00:00Z"
-  },
-  {
-   "id": "gh:cellsignalingtechnology79:4731457006",
-   "title": "Commercial Internship",
-   "location": "DANVERS, MA ",
-   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006",
-   "posted": "2026-11-22",
-   "posted_at": "2026-11-22T17:46:24-05:00",
-   "company": "Cell Signaling Technology",
-   "ck": "cellsignalingtechnology79",
-   "fields": [
-    "business"
-   ],
-   "first_seen": "2026-11-22T00:00Z"
-  },
-  {
-   "id": "gh:cellsignalingtechnology79:4731459006",
-   "title": "Data & Information Technology Internship",
-   "location": "DANVERS, MA ",
-   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731459006",
-   "posted": "2026-11-22",
-   "posted_at": "2026-11-22T17:53:57-05:00",
-   "company": "Cell Signaling Technology",
-   "ck": "cellsignalingtechnology79",
-   "fields": [
-    "software",
-    "data"
-   ],
-   "first_seen": "2026-11-22T00:00Z"
-  },
-  {
-   "id": "gh:cellsignalingtechnology79:4731463006",
-   "title": "Environmental & Social Responsibility / Sustainability Internship",
-   "location": "Danvers, MA",
-   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731463006",
-   "posted": "2026-11-22",
-   "posted_at": "2026-11-22T18:12:55-05:00",
-   "company": "Cell Signaling Technology",
-   "ck": "cellsignalingtechnology79",
-   "fields": [
-    "education",
-    "environment"
-   ],
-   "first_seen": "2026-11-22T00:00Z"
-  },
-  {
-   "id": "gh:cellsignalingtechnology79:4730880006",
-   "title": "Lab Internship",
-   "location": "DANVERS, MA ",
-   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4730880006",
-   "posted": "2026-11-22",
-   "posted_at": "2026-11-22T12:07:19-05:00",
-   "company": "Cell Signaling Technology",
-   "ck": "cellsignalingtechnology79",
-   "fields": [
-    "science"
-   ],
-   "first_seen": "2026-11-22T00:00Z"
   },
   {
    "id": "ab:Etched:45639738-0414-43e2-a5e7-b4acc928d62d",
