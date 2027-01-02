@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:19Z",
+ "updated": "2027-01-02T11:23Z",
  "tracked": 2373,
  "jobs": [
   {
@@ -20558,20 +20558,6 @@
    "ck": "solidigm",
    "fields": [
     "chemical"
-   ],
-   "first_seen": "2026-11-30T00:00Z"
-  },
-  {
-   "id": "sr:AECOM2:744000164341558",
-   "title": "Interior Design Intern",
-   "location": "Chicago, IL, US",
-   "url": "https://jobs.smartrecruiters.com/AECOM2/744000164341558",
-   "posted": "2026-11-30",
-   "posted_at": "2026-11-30T15:50:55.345Z",
-   "company": "AECOM",
-   "ck": "aecom2",
-   "fields": [
-    "design"
    ],
    "first_seen": "2026-11-30T00:00Z"
   },
