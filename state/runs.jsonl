@@ -951,3 +951,4 @@
 {"at": "2027-01-02T17:06Z", "companies_ok": 9, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["ageo"]}}}
 {"at": "2027-01-02T17:11Z", "companies_ok": 9, "companies_failed": 1, "new": 1, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["theanywherecompany"]}}}
 {"at": "2027-01-02T17:42Z", "companies_ok": 9, "companies_failed": 3, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["hellbenderinc"]}, "lever: TimeoutError": {"n": 1, "keys": ["gopuff"]}, "workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
+{"at": "2027-01-02T18:43Z", "companies_ok": 8, "companies_failed": 2, "new": 0, "fails": {"greenhouse: HTTP 404": {"n": 1, "keys": ["hellbenderinc"]}, "workable: HTTP 429": {"n": 1, "keys": ["soliriusconsulting1"]}}}
