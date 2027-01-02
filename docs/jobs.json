@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T17:06Z",
+ "updated": "2027-01-02T17:11Z",
  "tracked": 2373,
  "jobs": [
+  {
+   "id": "ab:clera:f1bcc43f-954a-4859-b0fe-306ccabc17ef",
+   "title": "AI Engineering Intern",
+   "location": "Munich",
+   "url": "https://jobs.ashbyhq.com/Clera/f1bcc43f-954a-4859-b0fe-306ccabc17ef",
+   "posted": "2027-01-02",
+   "posted_at": "2027-01-02T17:06:55.082+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2027-01-02T17:11Z"
+  },
   {
    "id": "ab:clera:b389b62f-7d52-4c3d-a962-5e3b6c39069b",
    "title": "Strategic Operations Intern",

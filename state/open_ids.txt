@@ -192,6 +192,7 @@ ab:clera:b389b62f-7d52-4c3d-a962-5e3b6c39069b
 ab:clera:b45df272-e51b-44c6-a301-832c74aa46b0
 ab:clera:d3c69268-3324-4a84-b911-7a4303672767
 ab:clera:dae8acac-91b9-461e-bba4-ef3b7d9bdcf2
+ab:clera:f1bcc43f-954a-4859-b0fe-306ccabc17ef
 ab:clickhouse:558c0c16-5fde-407a-966b-7a2255d3531b
 ab:cobot:413b33ca-8093-484e-9fc7-a434ed1e2686
 ab:cobot:4ebb8088-8efe-4944-b8fd-08747ef7db27
