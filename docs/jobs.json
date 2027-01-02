@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:19Z",
+ "updated": "2027-01-02T04:35Z",
  "tracked": 2373,
  "jobs": [
   {
@@ -60434,20 +60434,6 @@
     "electrical"
    ],
    "first_seen": "2026-02-24T00:00Z"
-  },
-  {
-   "id": "lv:multiplylabs:8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b",
-   "title": "Software Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b",
-   "posted": "2026-02-19",
-   "posted_at": "2026-02-19T23:42:37.687000+00:00",
-   "company": "Multiply Labs",
-   "ck": "multiplylabs",
-   "fields": [
-    "software"
-   ],
-   "first_seen": "2026-02-19T00:00Z"
   },
   {
    "id": "gh:neuralink:7565469003",
