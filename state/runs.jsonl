@@ -943,3 +943,4 @@
 {"at": "2027-01-02T10:18Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
 {"at": "2027-01-02T11:19Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["nuquantum"]}}}
 {"at": "2027-01-02T11:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["kanbrick"]}}}
+{"at": "2027-01-02T12:23Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["texassportsacademymain"]}}}
