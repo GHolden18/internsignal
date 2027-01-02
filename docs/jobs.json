@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T18:43Z",
+ "updated": "2027-01-02T19:13Z",
  "tracked": 2373,
  "jobs": [
+  {
+   "id": "gh:brex:8936403002",
+   "title": "Software Engineer, Intern (Summer 2027)",
+   "location": "San Francisco, California, United States",
+   "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
+   "posted": "2026-11-11",
+   "posted_at": "2026-11-11T11:23:25-05:00",
+   "company": "Brex",
+   "ck": "brex",
+   "fields": [
+    "software"
+   ],
+   "first_seen": "2027-01-02T19:13Z"
+  },
   {
    "id": "ab:clera:f1bcc43f-954a-4859-b0fe-306ccabc17ef",
    "title": "AI Engineering Intern",
