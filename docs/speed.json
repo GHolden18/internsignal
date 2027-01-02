@@ -1,8 +1,8 @@
 {
  "window_days": 30,
- "postings_measured": 380,
+ "postings_measured": 381,
  "median_min": 3,
- "p90_min": 665,
+ "p90_min": 657,
  "within_60_min_pct": 70,
  "by_company_median_min": {
   "AECOM": 86,
@@ -144,5 +144,5 @@
   "Woven": 65,
   "stow Group": 720
  },
- "updated": "2027-01-02T16:27Z"
+ "updated": "2027-01-02T17:06Z"
 }

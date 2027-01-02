@@ -1,7 +1,21 @@
 {
- "updated": "2027-01-02T16:27Z",
+ "updated": "2027-01-02T17:06Z",
  "tracked": 2373,
  "jobs": [
+  {
+   "id": "ab:clera:b389b62f-7d52-4c3d-a962-5e3b6c39069b",
+   "title": "Strategic Operations Intern",
+   "location": "San Francisco",
+   "url": "https://jobs.ashbyhq.com/Clera/b389b62f-7d52-4c3d-a962-5e3b6c39069b",
+   "posted": "2027-01-02",
+   "posted_at": "2027-01-02T17:02:09.540+00:00",
+   "company": "Clera",
+   "ck": "clera",
+   "fields": [
+    "business"
+   ],
+   "first_seen": "2027-01-02T17:06Z"
+  },
   {
    "id": "ab:relling:a87ee9bf-1080-4793-afb9-052b54230e88",
    "title": "Manufacturing Engineering Intern",
@@ -1711,20 +1725,6 @@
     "environment"
    ],
    "first_seen": "2026-12-28T00:00Z"
-  },
-  {
-   "id": "ab:clera:d67d29be-fc00-4881-9a21-2d740b899a14",
-   "title": "Werkstudent Content & Brand (m/w/d)",
-   "location": "Berlin",
-   "url": "https://jobs.ashbyhq.com/Clera/d67d29be-fc00-4881-9a21-2d740b899a14",
-   "posted": "2026-12-27",
-   "posted_at": "2026-12-27T17:19:35.078+00:00",
-   "company": "Clera",
-   "ck": "clera",
-   "fields": [
-    "marketing"
-   ],
-   "first_seen": "2026-12-27T17:21Z"
   },
   {
    "id": "gh:clear:8501848",
