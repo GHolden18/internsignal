@@ -940,3 +940,4 @@
 {"at": "2027-01-02T08:10Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["jeffreymconsulting"]}}}
 {"at": "2027-01-02T08:17Z", "companies_ok": 10, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["focusgroup"]}}}
 {"at": "2027-01-02T09:18Z", "companies_ok": 9, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["gomedia"]}}}
+{"at": "2027-01-02T10:18Z", "companies_ok": 8, "companies_failed": 1, "new": 0, "fails": {"workable: HTTP 429": {"n": 1, "keys": ["grayce"]}}}
