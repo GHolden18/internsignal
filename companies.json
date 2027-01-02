@@ -24921,5 +24921,51 @@
    "civil"
   ],
   "every": 5
+ },
+ {
+  "key": "oceanx",
+  "name": "OceanX",
+  "ats": "greenhouse",
+  "slug": "oceanx",
+  "fields": [
+   "media",
+   "environment",
+   "business",
+   "science"
+  ],
+  "usual": [
+   "environment"
+  ],
+  "every": 5
+ },
+ {
+  "key": "sbusa",
+  "name": "S&B USA",
+  "ats": "greenhouse",
+  "slug": "sbusa",
+  "fields": [
+   "civil",
+   "marketing",
+   "environment"
+  ],
+  "usual": [
+   "civil"
+  ],
+  "every": 5
+ },
+ {
+  "key": "felixconstruction",
+  "name": "Felix Construction",
+  "ats": "lever",
+  "slug": "felix-construction",
+  "fields": [
+   "civil",
+   "marketing",
+   "people"
+  ],
+  "usual": [
+   "civil"
+  ],
+  "every": 5
  }
 ]
