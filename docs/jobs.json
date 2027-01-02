@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:13Z",
+ "updated": "2027-01-02T19:17Z",
  "tracked": 2373,
  "jobs": [
   {
@@ -12840,20 +12840,6 @@
    "fields": [
     "software",
     "science"
-   ],
-   "first_seen": "2026-12-09T00:00Z"
-  },
-  {
-   "id": "ab:hypercubic:3eccd189-8e95-4279-abf5-b790534fca2f",
-   "title": "Founding Software Engineer (Backend) - Intern",
-   "location": "San Francisco",
-   "url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f",
-   "posted": "2026-12-09",
-   "posted_at": "2026-12-09T19:34:29.858+00:00",
-   "company": "Hypercubic",
-   "ck": "hypercubic",
-   "fields": [
-    "software"
    ],
    "first_seen": "2026-12-09T00:00Z"
   },
